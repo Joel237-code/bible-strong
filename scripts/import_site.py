@@ -1,7 +1,8 @@
-"""One-time import of the published application, with pinned SHA-256 checks."""
+"""Prepare the published application and apply verified alignment corrections."""
 import hashlib,json,time,urllib.request
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
+from correct_strong_alignments import main as correct_strong_alignments
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE='https://bible-strong-etude-joel.sunnylamp68.chatgpt.site/'
 files=json.loads((ROOT/'scripts/migration-files.json').read_text())
@@ -26,3 +27,4 @@ if __name__=='__main__':
     with ThreadPoolExecutor(max_workers=6) as pool:list(pool.map(transfer,files.items()))
     (ROOT/'docs/.nojekyll').touch()
     print(f'{len(files)} application files present; migration complete.')
+    correct_strong_alignments()
