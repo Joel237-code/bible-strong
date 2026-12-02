@@ -70,3 +70,6 @@ Workflow .github/workflows/lexicon-audit.yml créé (commit e4a6f1e94d2f80600331
 
 ## Inventaire global exécuté avec succès
 Actions run 46988067377, job 143847170660, artifact 15662043097. 184 fichiers source + 184 français, 18224 variantes de chaque côté, 18224 lignes. Anomalies : definition_equals_summary 1641, known_bad_phrase 62 (candidats à examiner, pas nécessairement erreurs), source_lemma 1. Aucun autre indicateur structurel déclenché. 448 assets, aucun fichier lexical absent du manifeste. Les catégories peuvent se chevaucher. Priorité : extraire les candidats, vérifier les expressions et le lemme puis traiter les définitions répétitives. Aucune certification sémantique ou philologique. Artefact conservé 30 jours.
+
+## Phase 3 — anomalies prioritaires, lot 1
+Run 46988435563 a extrait les candidats. Neuf variantes corrigées : G28 G340 G406 G559 G689 G742 G751 G892 G958. Adaptations éditoriales d’après gloses sources et références, non traductions intégrales. Cache v38/v25. 53 candidats expressions restent à examiner, plus G2199 variante 1 (lemme absent, ne pas inventer). Nouveau comptage global et navigateur non vérifiés.
