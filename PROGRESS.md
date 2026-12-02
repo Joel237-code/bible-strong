@@ -34,3 +34,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Rapprochement de l’overlay hébreu
 377 identifiants : 351 corrections ciblées, 24 à vérifier, 2 corrections de définition sans statut (H5053, H6477). Avant intervention, 375 définitions identiques au résumé et 26 gloses >60 caractères. H2224, H2287, H2490 : explications développées à partir des sources, gloses raccourcies ; 372 définitions identiques restantes selon ce critère. Les deux entrées partielles ne sont pas assimilées à des validations. Priorité suivante : définitions longues de l’overlay et inventaire intégral ; ne pas doubler les comptages des passes grecques. Cache renouvelé, navigateur non testé.
+
+## Revue approfondie H2217–H2498
+22 entrées de l’overlay réécrites après comparaison directe des définitions source H22–H24 : H2217 H2223 H2248 H2250 H2283 H2305 H2308 H2314 H2330 H2342 H2347 H2351 H2405 H2435 H2440 H2441 H2455 H2457 H2470 H2475 H2492 H2498. H2223/H2498 restent incertains, H2475 ajouté aux cas à vérifier. Après modification : 350 définitions identiques au résumé, 22 gloses >60 caractères, 25 cas à vérifier. Cache renouvelé. Prochaine plage H2500 et suivantes ; contexte de chaque occurrence, validation indépendante et navigateur non vérifiés.
