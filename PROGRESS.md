@@ -79,3 +79,6 @@ Réécritures des 53 variantes restantes ciblées d’après les définitions so
 
 ## G2199H et file de révision
 G2199H : définition française corrigée pour distinguer l’épouse de Zébédée ; lemme source vide conservé et documenté, anomalie structurelle attendue. Cache renouvelé. Script exporte repetitive.json avec sources et indices, affiche les 40 premiers candidats dans les logs ; workflow conserve tous CSV/JSON. Nouveau run pas encore visible à la première interrogation. Aucune révision exhaustive des définitions répétitives effectuée dans ce lot.
+
+## Définitions répétitives — lot 1
+Run 46989380522 confirme zéro known_bad_phrase, 1640 répétitions, une lacune source G2199H documentée. 40 variantes G6102–G6203 développées à partir de gloses sources très courtes, 38 dans G61 et 2 dans G62. G6109 ambigu (fine), à confirmer par lemme/contexte. Explications éditoriales non validées par lexique complémentaire ni occurrences. 1600 restantes attendues, à confirmer au prochain run. Cache renouvelé ; navigateur non testé.
