@@ -20,11 +20,13 @@ def load(paths):
             result[k]=(p.name,v)
     return result
 src,fr=load(src_paths),load(fr_paths)
+overlay=json.loads((DOC/'data/french-audit-corrections.json').read_text())
 rows=[]; counts=Counter()
 for key in sorted(src.keys()|fr.keys(),key=lambda k:(k[0],int(k[1:]))):
     sf,sv=src.get(key,('',[])); ff,fv=fr.get(key,('',[]))
     for i in range(max(len(sv),len(fv))):
         s=sv[i] if i<len(sv) else {}; f=fv[i] if i<len(fv) else {}
+        f={**f, **overlay.get(key,{})} if f else f
         issues=[]
         if not s or not f: issues.append('missing_variant')
         if s.get('variant')!=f.get('variant'): issues.append('variant_mismatch')
@@ -35,6 +37,8 @@ for key in sorted(src.keys()|fr.keys(),key=lambda k:(k[0],int(k[1:]))):
         g=f.get('gloss_fr') or ''
         if g!=g.strip(): issues.append('gloss_whitespace')
         if len(g)>60: issues.append('gloss_length')
+        if f.get('definition_fr') and f.get('definition_fr')==f.get('summary_fr'): issues.append('definition_equals_summary')
+        if re.search(r"c'est une bonne idée|ordre du jour|c'est pas vrai|dévastater", str(f.get('definition_fr',''))+' '+g,re.I): issues.append('known_bad_phrase')
         counts.update(issues)
         rows.append(dict(strong=key,index=i,variant=s.get('variant',''),lemma=s.get('lemma',''),trans=s.get('trans',''),gloss_source=s.get('gloss',''),gloss_fr=g,summary_fr=f.get('summary_fr',''),summary_method=f.get('summary_method',''),source_file=sf,french_file=ff,structural_issues=';'.join(issues),source_digest=hashlib.sha256(json.dumps(s,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),french_digest=hashlib.sha256(json.dumps(f,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),alignment_status='a_verifier',transcription_status='a_verifier',brief_status='a_verifier',translation_status='a_verifier',definition_status='a_verifier',theology_status='a_verifier',evidence=''))
 with (OUT/'inventory.csv').open('w',encoding='utf-8',newline='') as h:
