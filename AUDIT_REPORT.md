@@ -11,3 +11,10 @@ Rapport retrouvé sur main : [docs/AUDIT-GLOSSAIRE-2026-12-02.md](docs/AUDIT-GLO
 
 ## Inventaire actif — 2 décembre 2026
 Manifeste hors ligne : 448 ressources, 184 fichiers français et 184 fichiers sources. G2049 corrigé dans les deux gloses françaises et le rapport, cache renouvelé (shell v23, data v10). Contrôle structurel direct du lot G20 : 101 variantes, 100 identifiants, 0 anomalies selon les critères testés. Générateur scripts/build_audit_inventory.py ajouté ; exécution intégrale sur checkout local encore à faire, aucun CSV exhaustif produit à ce stade. Prochain point : exécuter le générateur et conserver les résultats, puis reprendre la revue lexicale. Publication et test navigateur non vérifiés.
+
+
+## Mise à jour de la reprise — 2 décembre 2026
+
+Le contrôle a maintenant couvert structurellement 18 224 variantes françaises et comparé 5 709 variantes grecques G1–G5624 à leurs sources. Les plages grecques G1–G2800 et G2801–G5624 ont reçu des corrections ciblées de faux sens. Le contrôle structurel de cinq livres porte sur 4 773 versets et 110 719 tokens. Quatorze réalignements Strong sont appliqués au rendu dans l’application. Les commits `bbaa162` (application) et `f47bebd` (rapport) sont publiés par GitHub Pages avec succès.
+
+Ces résultats ne certifient pas la revue individuelle de chaque variante. La révision linguistique des entrées hébraïques, l’examen de la concordance entière et les cas ambigus identifiés dans le rapport principal restent ouverts. Le générateur d’inventaire existe, mais son CSV exhaustif n’a pas encore été généré.

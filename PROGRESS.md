@@ -1,16 +1,29 @@
-# Suivi de reprise — 2 décembre 2026
-- [x] Accès GitHub au dépôt Joel237-code/bible-strong vérifié ; branche par défaut main ; droits push disponibles.
-- [x] README consulté et exigences connues synthétisées.
-- [ ] Récupérer les anciens rapports, révisions et commits ; résoudre le lien d'audit non récupérable.
-- [ ] Inventorier et compter les données réelles et les occurrences ; établir un registre exhaustif.
-- [ ] Contrôler les alignements mot/Strong, puis sens bref, français, transcription et approfondissement.
-- [ ] Revue critique théologique et linguistique avec sources ; traiter les désaccords.
-- [ ] Appliquer les corrections justifiées, exécuter les tests et vérifier la publication et le hors ligne.
-- [ ] Produire un rapport final chiffré, avec limites et éléments non validés.
-Point de reprise : inventaire des audits et données. Aucun contrôle exhaustif ni correction applicative effectué dans cette session de documentation. Ne pas recommencer les corrections historiques sans vérifier leurs commits.
+# Suivi de l’audit Bible Strong — 2 décembre 2026
 
-## Reprise suivante — 2 décembre 2026
-Rapport principal et sources retrouvés sous docs/ ; historique récent et quatre commits de correction examinés. Récupération partielle des audits terminée, mais liste des 17 corrections hébraïques historiques encore non recoupée. Prochain point de reprise : inventaire réel des fichiers actifs et registre par variante ; vérifier G2049 et reprendre la couverture grecque après G2800 sans considérer les champs déjà parcourus comme définitivement validés.
+## Réalisé
 
-## Inventaire actif — 2 décembre 2026
-Manifeste hors ligne : 448 ressources, 184 fichiers français et 184 fichiers sources. G2049 corrigé dans les deux gloses françaises et le rapport, cache renouvelé (shell v23, data v10). Contrôle structurel direct du lot G20 : 101 variantes, 100 identifiants, 0 anomalies selon les critères testés. Générateur scripts/build_audit_inventory.py ajouté ; exécution intégrale sur checkout local encore à faire, aucun CSV exhaustif produit à ce stade. Prochain point : exécuter le générateur et conserver les résultats, puis reprendre la revue lexicale. Publication et test navigateur non vérifiés.
+- Accès au dépôt `Joel237-code/bible-strong`, branche `main`, confirmé.
+- Les anciens rapports, les commits de corrections et les règles de validation ont été relus. Le rapport courant est [docs/AUDIT-GLOSSAIRE-2026-12-02.md](docs/AUDIT-GLOSSAIRE-2026-12-02.md).
+- Inventaire structurel existant : 18 224 variantes françaises dans 184 fichiers; les variantes ont un champ de glose, résumé et définition française. Ce constat structurel ne valide pas les traductions.
+- Comparaison des sources et du français pour les variantes grecques G1–G5624 : 5 709 variantes sur deux plages; corrections manifestes appliquées à G1–G2800 et G2801–G5624.
+- Contrôle structurel des transcriptions d’Exode, Proverbes, Jérémie, Zacharie et Job : 4 773 versets, 110 719 tokens, concaténation texte/tokens conforme.
+- Quatorze réalignements Strong ciblés ont été implémentés au rendu de l’application; leurs fichiers sources de texte biblique n’ont pas été modifiés.
+- Définitions/glose grecques corrigées dans les lots audités; cache PWA renouvelé. Le commit applicatif `bbaa162` et la mise à jour du rapport `f47bebd` ont passé le workflow GitHub Pages.
+
+## À poursuivre
+
+- Revue linguistique et théologique individuelle des variantes hébraïques/araméennes non encore auditées; aucune validation humaine exhaustive des 18 224 variantes n’est acquise.
+- Vérification de chaque occurrence Strong dans toute la concordance : les contrôles d’alignement restent ciblés.
+- Reprendre les cas ambigus listés dans le rapport (Proverbes 4:23, Job 5:5 et Job 6:17) avec une source interlinéaire vérifiable.
+- Recouper la liste complète des anciennes corrections hébraïques et éliminer les résidus automatiques des définitions longues.
+- Le générateur `scripts/build_audit_inventory.py` est présent, mais aucun inventaire CSV exhaustif produit par lui n’est encore conservé dans le dépôt.
+
+## Commits de cette reprise
+
+- `adb1202` — corrections grecques et rapport G2801–G5624.
+- `bbaa162` — réalignements Strong au rendu des versets.
+- `f47bebd` — résultats de vérification ajoutés au rapport; publication réussie.
+
+## Règle de comptage
+
+Ne marquer « vérifiée » que l’entrée effectivement comparée à la source avec une justification. Une correction ciblée ou une vérification de structure ne vaut pas validation théologique de toutes les occurrences.
