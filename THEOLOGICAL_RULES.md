@@ -1,0 +1,7 @@
+# Protocole de validation
+1. Identifier le texte source, la référence, la forme fléchie, le lemme, le numéro Strong et l'alignement français ; contrôler les ambiguïtés et les expressions à plusieurs mots.
+2. Contrôler séparément transcription/translittération, sens bref, définition approfondie et traduction française. Distinguer sens lexical, sens contextuel et interprétation théologique. Ne pas imposer une traduction unique à toutes les occurrences. Ne pas inventer d'étymologie ou de fréquence.
+3. Vérifier grammaire, syntaxe, genre littéraire, contexte historique et variantes pertinentes. Signaler les lectures disputées sans imposer une tradition confessionnelle. Strong seul ne suffit pas à valider un sens.
+4. Organiser quatre passes distinctes : alignements ; sens bref et français ; approfondissement et transcription ; revue critique linguistique et théologique. Une passe simulée par un même assistant ne constitue pas une expertise humaine indépendante.
+5. Pour chaque entrée, consigner identifiant, occurrence si pertinente, ancienne valeur, nouvelle valeur, sources précises, justification, statut et contrôleur. Statuts : à vérifier, corrigé, vérifié, ambigu, bloqué. Aucune validation sans preuve. Conserver les sources et licences.
+6. Tester structure, liens, interface, cache hors ligne et régressions avant publication. Ne pas assimiler succès technique à validation philologique. Documenter les limites et demander une revue humaine qualifiée lorsque nécessaire.
