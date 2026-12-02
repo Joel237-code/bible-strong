@@ -151,3 +151,6 @@ Les liens à forte certitude suivants ont été corrigés : 2 Chroniques 7:8 (H1
 ## Portée réelle de la revue
 
 L’audit structurel du lexique porte sur les 18 224 variantes et la comparaison détaillée des gloses françaises aux sources couvre les plages grecques G1–G5624. Les corrections ci-dessus sont les erreurs manifestes retenues par les audits et contrôles spécialisés. **Cela ne signifie pas que 18 224 variantes ont toutes reçu une validation théologique humaine intégrale** : une revue exhaustive de chaque définition et de chaque occurrence biblique reste à poursuivre, en particulier dans les définitions longues encore marquées par des résidus de traduction automatique.
+
+
+**Implémentation des réalignements :** l’application applique ces corrections de Strong au rendu des tokens des versets concernés. Les fichiers de texte biblique source ne sont pas réécrits; le clic ouvre le Strong corrigé et le téléchargement hors ligne récupère le nouveau `app.js` via le cache renouvelé.
