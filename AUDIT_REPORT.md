@@ -66,3 +66,6 @@ Run 46988435563 a extrait les candidats. Neuf variantes corrigées : G28 G340 G4
 
 ## Expressions aberrantes — lot final
 Réécritures des 53 variantes restantes ciblées d’après les définitions sources du run 46988435563. Deux appels interrompus par la limite d’outils, reprise des shards suivants ; contrôle global postérieur nécessaire pour confirmer zéro candidat. G2199 lemme absent non modifié. Cache renouvelé. Adaptations éditoriales non intégrales, alignements et navigateur non vérifiés.
+
+## G2199H et file de révision
+G2199H : définition française corrigée pour distinguer l’épouse de Zébédée ; lemme source vide conservé et documenté, anomalie structurelle attendue. Cache renouvelé. Script exporte repetitive.json avec sources et indices, affiche les 40 premiers candidats dans les logs ; workflow conserve tous CSV/JSON. Nouveau run pas encore visible à la première interrogation. Aucune révision exhaustive des définitions répétitives effectuée dans ce lot.
