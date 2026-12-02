@@ -25,3 +25,6 @@ Le total historique annoncé est de 18 224 variantes. La somme des plages comp
 ## Règle de comptage
 
 Une entrée n’est « vérifiée » que si sa source, son sens lexical, son contexte et sa justification sont documentés. Comparaison structurelle, correction de glose et succès de déploiement ne valent pas validation théologique de chaque emploi.
+
+## Reprise grecque G28–G32 — 2 décembre 2026
+Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 3 ; total 424 variantes / 403 identifiants, aucune anomalie selon les critères testés. Balayage ciblé des gloses suspectes, non relecture exhaustive. G3011 (charge publique, serviteur/ministre), G3157 (Matthan), G3158 G/H (Matthat) corrigés dans gloses, résumés et définitions françaises d'après les fichiers lex-G30 et lex-G31 ; quatre variantes. Cache shell v24/data v11. Le clone local a échoué (DNS github.com), inventaire intégral non exécuté. Reprendre par les lots suivants du manifeste, puis revenir aux définitions détaillées des lots parcourus. Déploiement navigateur non vérifié.
