@@ -57,3 +57,6 @@ H2498 H2742 H2871 H3049 H3173 comparés aux pages BDB/Strong BibleHub effectivem
 
 ## Phase 3 — contrôle structurel H1–H1999
 1999 entrées françaises effectives (overlay inclus) lues via GitHub : zéro définition vide, zéro définition identique au résumé, zéro glose >60 caractères, zéro occurrence des quatre expressions aberrantes recherchées. Script inventaire adapté à l’overlay et aux deux nouveaux tests ; exécution globale non effectuée. Aucun changement de données applicatives. Reprise H2000 ; contrôle sémantique et sources non effectués dans ce lot.
+
+## Inventaire global exécuté avec succès
+Actions run 46988067377, job 143847170660, artifact 15662043097. 184 fichiers source + 184 français, 18224 variantes de chaque côté, 18224 lignes. Anomalies : definition_equals_summary 1641, known_bad_phrase 62 (candidats à examiner, pas nécessairement erreurs), source_lemma 1. Aucun autre indicateur structurel déclenché. 448 assets, aucun fichier lexical absent du manifeste. Les catégories peuvent se chevaucher. Priorité : extraire les candidats, vérifier les expressions et le lemme puis traiter les définitions répétitives. Aucune certification sémantique ou philologique. Artefact conservé 30 jours.
