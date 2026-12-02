@@ -91,3 +91,6 @@ Run 46989380522 confirme zéro known_bad_phrase, 1640 répétitions, une lacune 
 
 ## Lot 002 — G7370–G8471
 500 gloses examinées, 500 définitions sources identiques aux gloses. 265 corrections françaises appliquées (af583b698e3c1ea76e8a360685fedb07fe1412d2), 235 sans modification. File audit/review-batch-002.json. Répétitions conservées, validation contextuelle et lexiques complémentaires nécessaires, notamment termes ambigus et identifications zoologiques. Cache renouvelé ; audit et déploiement post-commit non confirmés. Reprise après G8471. Total des deux lots : 1000 examinées, 473 corrections de gloses et 29 développements.
+
+## Lots 003 et 004 — première passe achevée
+G8474–G9639 : 500 examinées, 251 corrections. G9641–G9841 : 100 examinées, 50 corrections. 600 sources courtes identiques à leur définition. 301 corrections appliquées sur main (10ea967f809d0a4dea2dcc88a20dfd8cbb7c0701), cache renouvelé. Inventaires audit/review-batch-003.json et audit/review-batch-004.json. Cumul initial 1640 examinées : 69 développements éditoriaux, 774 corrections de gloses, 797 sans modification. Les 1571 sources courtes restent à documenter, sans validation contextuelle, transcription ou théologie exhaustive. Audit et déploiement post-commit à confirmer.
