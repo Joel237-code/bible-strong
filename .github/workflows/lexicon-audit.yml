@@ -28,5 +28,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: lexicon-inventory
-          path: audit/inventory.*
+          path: |
+            audit/*.json
+            audit/*.csv
           retention-days: 30
