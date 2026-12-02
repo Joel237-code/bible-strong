@@ -156,3 +156,18 @@ L’audit structurel du lexique porte sur les 18 224 variantes et la comparais
 **Implémentation des réalignements :** l’application applique ces corrections de Strong au rendu des tokens des versets concernés. Les fichiers de texte biblique source ne sont pas réécrits; le clic ouvre le Strong corrigé et le téléchargement hors ligne récupère le nouveau `app.js` via le cache renouvelé.
 
 **Contrôle technique final :** le JavaScript de l’application passe l’analyse syntaxique; les 14 scénarios de réalignement implémentés ont été vérifiés sur des cas de contrôle isolés.
+
+
+## Revue hébraïque H1–H8674 — premier lot
+
+Quatre passes de comparaison source/français couvrent les plages H1–H2200 (2 200 variantes), H2201–H4400 (2 200), H4401–H6600 (2 200) et H6601–H8674 (2 074). Les relecteurs signalent pour chacune des plages l’absence d’identifiant/variante manquant et l’ordre concordant. Ces nombres par intervalle viennent des passes; **ils ne se réconcilient pas encore avec le total historique de 18 224 variantes** annoncé dans le relevé global. La génération et le rapprochement d’un inventaire unique restent nécessaires avant d’annoncer un total vérifié.
+
+Corrections hébraïques appliquées dans les données de l’application : **H103, H162, H253 (définition), H431, H718, H905, H962, H1163, H1253, H1481, H1669, H1727, H1729, H1887, H1888, H1889, H2009 (définition), H2168, H2201, H2229, H2230, H2231, H3597, H3891 et H4281**. Les changements remplacent notamment « C’est pas vrai » par des interjections adéquates, corrigent des faux amis et réparent les calques « pin », « gousser », « semènes », « luge-hameçon » et « porte de pique-nique ».
+
+### Erreurs détectées qui restent à corriger
+
+- La plage H2201–H4400 contient 156 entrées où « correctement » traduit le marqueur étymologique anglais *properly* au lieu du sens lexical; 91 entrées de H4401–H6600 et 53 de H6601–H8674 présentent le même défaut. Ce sont des anomalies confirmées, pas des corrections déjà appliquées.
+- D’autres faux sens manifestes ont été relevés dans H4401–H6600 et H6601–H8674, notamment H4548, H4730, H4806, H4941, H5081, H5222, H5429, H5512, H5551, H6237, H6471, H6666, H6942, H7626, H7721, H8240 et H8279. Leur application attend un lot de corrections cohérent.
+- À examiner avant traduction définitive : H2212 (filtrer/extraire/clarifier), H2261 (nom de plante), H5303 (Nephilim/tyran), H5619, H5961, H6522, H6945 (interprétation discutée), H7692 (terme poétique débattu) et H7736.
+
+La comparaison des champs et de l’ordre des variantes n’est pas une validation de chaque définition longue ni de chaque emploi biblique. La revue des occurrences concordancielles reste ciblée.
