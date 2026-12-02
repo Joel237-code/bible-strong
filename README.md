@@ -12,7 +12,7 @@ Après une mise à jour, ouvrir l’application avec une connexion internet. Pou
 
 Le lexique français comprend 18 224 variantes réparties dans 184 fichiers. Les traductions et résumés courts proviennent en grande partie d’un traitement automatique ; ils ne constituent pas une validation linguistique ou théologique exhaustive. Les contrôles structurels ne prouvent pas l’exactitude de chaque traduction ou de chaque lien Strong.
 
-Les corrections ciblées et les contrôles réalisés le 2 décembre 2026 sont décrits dans [le rapport d’audit du glossaire](AUDIT-GLOSSAIRE-2026-12-02.md). Les sources et licences figurent dans [SOURCES.md](SOURCES.md). Ne pas appliquer une licence globale incompatible aux données.
+Les corrections ciblées et les contrôles réalisés le 2 décembre 2026 sont décrits dans [le rapport d’audit du glossaire](docs/AUDIT-GLOSSAIRE-2026-12-02.md). Les sources et licences figurent dans [SOURCES.md](docs/SOURCES.md). Ne pas appliquer une licence globale incompatible aux données.
 
 ## Développement
 
