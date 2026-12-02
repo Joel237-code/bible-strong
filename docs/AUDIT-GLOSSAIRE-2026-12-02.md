@@ -116,3 +116,38 @@ La plage contient **2 902 variantes** correspondant à **2 799 identifiants 
 - **G2743** : « marquer au fer »
 
 Cette passe compare toutes les gloses de la plage à leur entrée source et applique les corrections de sens manifestes relevées par l’audit. Elle ne constitue pas une relecture humaine exhaustive de chaque définition détaillée ni de chaque emploi biblique.
+
+
+## Audit systématique des variantes grecques G2801–G5624
+
+Les fichiers français et les entrées sources ont été comparés sur **2 807 variantes grecques correspondant à 2 724 identifiants Strong** : aucun identifiant français manquant ou orphelin et l’ordre des variantes concorde. Treize entrées ont été corrigées dans l’application après comparaison au lemme et à la définition source :
+
+| Strong | Correction appliquée |
+| --- | --- |
+| G2802 | Cauda (île au large de la Crète) |
+| G2946 | lieu où l’on se roule ; bourbier |
+| G2947 | rouler ; se rouler ou se débattre au sol |
+| G3089 | délier/libérer ; défaire/détruire/annuler selon le contexte |
+| G3158 | Matthat (variantes G et H) |
+| G3160 | Mattatha |
+| G3481 | Nathan |
+| G3670 | reconnaître/confesser, et autres emplois selon le contexte |
+| G3959 | Patara |
+| G4481 | Rephan ; identification du nom signalée comme variable |
+| G4527G | Sala ; la variante H « Shelah » reste distincte |
+| G4613 | Simon (variantes lexicales) |
+| G5547 | Christ/Messie est défini comme titre « oint », pas comme simple partie du nom de Jésus |
+
+Ces corrections réécrivent les définitions de ces entrées en français concis lorsque l’ancienne traduction était contaminée par des fragments sans rapport. Elles ne valident pas individuellement chaque emploi biblique cité par les longues définitions historiques.
+
+## Contrôle structurel de transcriptions et réalignements ciblés
+
+Le contrôle des livres d’Exode, Proverbes, Jérémie, Zacharie et Job a parcouru **4 773 versets et 110 719 tokens** : le texte visible de chaque verset correspond à la concaténation exacte de ses tokens. Les 372 tokens sans texte Strong attendu sont des éléments de traduction ou de ponctuation, pas des entrées de lexique manquantes.
+
+Les liens à forte certitude suivants ont été corrigés : 2 Chroniques 7:8 (H1419 sur « grande », H935 sur « venue »); Jérémie 10:22 (H935 sur « vient », H776 rattaché à « du » dans « du septentrion »); Ésaïe 41:10 (retrait de H637 « aussi/en effet » de « viens » et « Je »); Ésaïe 41:14 (H589 « je » replacé sur « Je »); Ecclésiaste 2:24 (retrait de H1931 de « vient »); Juges 16:5, 6, 15 et Ecclésiaste 7:10 (H4100 « quoi/pourquoi » replacé sur « d’où »); Genèse 42:14 (H559 retiré de « viens », conservé sur « dit »); 1 Thessaloniciens 2:6 et Romains 2:29 (G1537 « de/du » replacé sur « des » devant « hommes »); Galates 6:1 (G2532 retiré de « vient »); Zacharie 13:6 (H996 ajouté à « aux » dans « aux mains »).
+
+**Cas laissés ouverts faute de preuve suffisante :** Proverbes 4:23, H4929 reste sans mot français lié car la formulation Segond « les sources de la vie » est une paraphrase dont le mot précis correspondant n’est pas établi; Job 6:17, le lien entre H2527 et « feux » demeure à vérifier contre la source interlinéaire; Job 5:5, la correspondance de H6782 avec « hommes altérés » n’est pas assez sûre pour déplacer le Strong. Exode 22:23 conserve « viennent » sans Strong pour ne pas lui attribuer le sens « crier » de H6817.
+
+## Portée réelle de la revue
+
+L’audit structurel du lexique porte sur les 18 224 variantes et la comparaison détaillée des gloses françaises aux sources couvre les plages grecques G1–G5624. Les corrections ci-dessus sont les erreurs manifestes retenues par les audits et contrôles spécialisés. **Cela ne signifie pas que 18 224 variantes ont toutes reçu une validation théologique humaine intégrale** : une revue exhaustive de chaque définition et de chaque occurrence biblique reste à poursuivre, en particulier dans les définitions longues encore marquées par des résidus de traduction automatique.
