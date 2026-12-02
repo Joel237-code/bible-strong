@@ -67,3 +67,6 @@ H2498 H2742 H2871 H3049 H3173 comparés aux pages BDB/Strong BibleHub effectivem
 
 ## Phase 3 — automatisation
 Workflow .github/workflows/lexicon-audit.yml créé (commit e4a6f1e94d2f8060033140bc3be0df63f04fa96d). Déclenchement sur push des données ou du script et manuel. Rapport JSON dans le résumé Actions, CSV/JSON en artefact (30 jours). Première interrogation des runs : aucun résultat encore. Ne pas considérer le contrôle global exécuté avant lecture du rapport. Contrôle structurel uniquement.
+
+## Inventaire global exécuté avec succès
+Actions run 46988067377, job 143847170660, artifact 15662043097. 184 fichiers source + 184 français, 18224 variantes de chaque côté, 18224 lignes. Anomalies : definition_equals_summary 1641, known_bad_phrase 62 (candidats à examiner, pas nécessairement erreurs), source_lemma 1. Aucun autre indicateur structurel déclenché. 448 assets, aucun fichier lexical absent du manifeste. Les catégories peuvent se chevaucher. Priorité : extraire les candidats, vérifier les expressions et le lemme puis traiter les définitions répétitives. Aucune certification sémantique ou philologique. Artefact conservé 30 jours.
