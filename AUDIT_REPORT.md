@@ -63,3 +63,6 @@ Actions run 46988067377, job 143847170660, artifact 15662043097. 184 fichiers so
 
 ## Phase 3 — anomalies prioritaires, lot 1
 Run 46988435563 a extrait les candidats. Neuf variantes corrigées : G28 G340 G406 G559 G689 G742 G751 G892 G958. Adaptations éditoriales d’après gloses sources et références, non traductions intégrales. Cache v38/v25. 53 candidats expressions restent à examiner, plus G2199 variante 1 (lemme absent, ne pas inventer). Nouveau comptage global et navigateur non vérifiés.
+
+## Expressions aberrantes — lot final
+Réécritures des 53 variantes restantes ciblées d’après les définitions sources du run 46988435563. Deux appels interrompus par la limite d’outils, reprise des shards suivants ; contrôle global postérieur nécessaire pour confirmer zéro candidat. G2199 lemme absent non modifié. Cache renouvelé. Adaptations éditoriales non intégrales, alignements et navigateur non vérifiés.
