@@ -69,3 +69,50 @@ Un balayage complémentaire des définitions et gloses a fait ressortir les erre
 | H7827 | « échelle » dans une entrée d’ingrédient aromatique | « coquille aromatique ; onycha » |
 
 Ces entrées ont été comparées à leur source lexicale et réécrites brièvement pour éviter de conserver des paragraphes déformés par la traduction automatique. Les définitions anglaises sources restent visibles à côté. Cette passe est un contrôle ciblé; elle n’équivaut pas à une révision exhaustive de toutes les définitions.
+
+
+## Audit systématique des variantes grecques G1–G2800
+
+La plage contient **2 902 variantes** correspondant à **2 799 identifiants Strong**. Les fichiers sources et français ont été comparés : aucune entrée française ne manque et le nombre/l’ordre des variantes concorde. La vérification a confirmé et corrigé les faux sens suivants dans les gloses ou résumés :
+
+- **G91** : « faire du tort ; léser »
+- **G233** : « saler »
+- **G242** : « bondir ; jaillir »
+- **G313** : « engendrer de nouveau ; régénérer »
+- **G328** : « ceindre ; se ceindre »
+- **G388** : « crucifier de nouveau »
+- **G393** : « se lever ; paraître »
+- **G542** : « fixer les yeux sur ; regarder attentivement »
+- **G554** : « ôter ; se dépouiller de »
+- **G586** : « prélever ou verser la dîme »
+- **G606** : « être mis de côté ; être réservé »
+- **G700** : « plaire »
+- **G718** : « fiancer ; promettre en mariage »
+- **G1001** : « sonder ; prendre des mesures de profondeur »
+- **G1018** : « arbitrer ; décider »
+- **G1089** : « goûter ; faire goûter »
+- **G1165** : « exposer publiquement ; déshonorer »
+- **G1562** : « dévêtir ; dépouiller »
+- **G1710** : « faire commerce de ; trafiquer de »
+- **G1827** : « convaincre de faute ; confondre »
+- **G1993** : « faire taire »
+- **G2028** : « nommer ; appeler par un nom »
+- **G2049** : « dévastater ; ravager »
+- **G2220** : « faire lever ; faire fermenter »
+- **G2323** : « servir ; soigner ; guérir »
+- **G2334** : « observer ; éprouver »
+- **G2373** : « être irrité ; être en colère »
+- **G2416** : « piller un temple ; commettre un sacrilège »
+- **G2508** : « émonder ; tailler »
+- **G2524** : « faire descendre ; laisser descendre »
+- **G2551** : « médire ; insulter ; maltraiter »
+- **G2585** : « faire commerce de ; trafiquer de »
+- **G2642** : « lapider »
+- **G2647** : « détruire ; loger/séjourner »
+- **G2683** : « couvrir de son ombre ; ombrager »
+- **G2694** : « traîner ; entraîner »
+- **G2715** : « exercer l’autorité sur ; dominer »
+- **G2722** : « retenir ; tenir fermement »
+- **G2743** : « marquer au fer »
+
+Cette passe compare toutes les gloses de la plage à leur entrée source et applique les corrections de sens manifestes relevées par l’audit. Elle ne constitue pas une relecture humaine exhaustive de chaque définition détaillée ni de chaque emploi biblique.
