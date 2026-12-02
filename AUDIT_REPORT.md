@@ -48,3 +48,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Ambiguïtés — lot 1
 H2223 H2475 H2872 H2941 H2961 revus à partir des entrées https://biblehub.com/hebrew/{numéro}.htm (BDB disponible sauf H2941, concordances). Quatre statuts contextuels clôturés, H2223 reste incertain quant à l’espèce. 36 entrées à vérifier restantes, dont H2223 documentée. Cache renouvelé ; navigateur non testé. Statut contextuel ne signifie pas validation indépendante ni contrôle des alignements internes.
+
+## Ambiguïtés — lot 2
+H2498 H2742 H2871 H3049 H3173 comparés aux pages BDB/Strong BibleHub effectivement consultées. Quatre statuts contextuels clôturés, H3049 reste discuté. Cumul : 10 étudiées, 8 clarifiées, 2 incertitudes documentées, 30 non étudiées dans cette phase. Cache actualisé ; alignements, validation indépendante et navigateur non vérifiés.
