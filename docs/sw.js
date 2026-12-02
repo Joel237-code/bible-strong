@@ -1,6 +1,6 @@
-const SHELL='logos-shell-fr-v19', DATA='logos-data-fr-v6';
+const SHELL='logos-shell-fr-v20', DATA='logos-data-fr-v7';
 const ASSETS=['./','./index.html','./style.css','./app.js','./carnet.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
-const UPDATED_DATA=['Exod','Prov','Jer','Zech','Job','concordance','renderings-fr']
+const UPDATED_DATA=['Exod','Prov','Jer','Zech','Job','concordance','renderings-fr','lex-fr-G30','lex-fr-G41','lex-fr-G60','lex-fr-G61','lex-fr-G64','lex-fr-G97','lex-fr-H0','lex-fr-H1','lex-fr-H36','lex-fr-H51','lex-fr-H81']
   .map(name=>new Request('./data/'+name+'.json',{cache:'reload'}));
 self.addEventListener('install',e=>e.waitUntil(caches.open(SHELL).then(c=>c.addAll([...ASSETS,...UPDATED_DATA])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('logos-shell-')&&k!==SHELL).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

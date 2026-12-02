@@ -1,3 +1,5 @@
+> **État de l’application au 2 décembre 2026 :** les fichiers français actifs sont `docs/data/lex-fr-G*.json` et `docs/data/lex-fr-H*.json` (18 224 variantes, 184 fichiers). La plupart des résumés sont des extractions automatiques marquées non révisées. Le contrôle structurel ne vaut pas validation philologique. Pour les corrections ciblées et leurs limites, voir [le rapport d’audit](AUDIT-GLOSSAIRE-2026-12-02.md). Les statistiques et chemins `processed/` ci-dessous décrivent l’export de référence contrôlé le 9 novembre 2026.
+
 # Base de données — Étude biblique Strong
 
 État au 9 novembre 2026. Application web et PWA construites et publiées sur GitHub Pages ; Bible, lexiques et concordance disponibles hors ligne.
