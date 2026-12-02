@@ -154,3 +154,5 @@ L’audit structurel du lexique porte sur les 18 224 variantes et la comparais
 
 
 **Implémentation des réalignements :** l’application applique ces corrections de Strong au rendu des tokens des versets concernés. Les fichiers de texte biblique source ne sont pas réécrits; le clic ouvre le Strong corrigé et le téléchargement hors ligne récupère le nouveau `app.js` via le cache renouvelé.
+
+**Contrôle technique final :** le JavaScript de l’application passe l’analyse syntaxique; les 14 scénarios de réalignement implémentés ont été vérifiés sur des cas de contrôle isolés.
