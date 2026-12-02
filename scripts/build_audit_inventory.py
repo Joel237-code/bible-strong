@@ -21,7 +21,7 @@ def load(paths):
     return result
 src,fr=load(src_paths),load(fr_paths)
 overlay=json.loads((DOC/'data/french-audit-corrections.json').read_text())
-rows=[]; counts=Counter(); candidates=[]
+rows=[]; counts=Counter(); candidates=[]; repetitive=[]
 for key in sorted(src.keys()|fr.keys(),key=lambda k:(k[0],int(k[1:]))):
     sf,sv=src.get(key,('',[])); ff,fv=fr.get(key,('',[]))
     for i in range(max(len(sv),len(fv))):
@@ -40,6 +40,8 @@ for key in sorted(src.keys()|fr.keys(),key=lambda k:(k[0],int(k[1:]))):
         if f.get('definition_fr') and f.get('definition_fr')==f.get('summary_fr'): issues.append('definition_equals_summary')
         if re.search(r"c'est une bonne idée|ordre du jour|c'est pas vrai|dévastater", str(f.get('definition_fr',''))+' '+g,re.I): issues.append('known_bad_phrase')
         counts.update(issues)
+        if 'definition_equals_summary' in issues:
+            repetitive.append(dict(strong=key,index=i,variant=s.get('variant'),lemma=s.get('lemma'),source_gloss=s.get('gloss'),source_definition=s.get('definition'),gloss_fr=g,definition_fr=f.get('definition_fr'),french_file=ff))
         if 'known_bad_phrase' in issues or 'source_lemma' in issues:
             candidates.append(dict(strong=key,index=i,variant=s.get('variant'),source_gloss=s.get('gloss'),source_definition=s.get('definition'),gloss_fr=g,definition_fr=f.get('definition_fr'),issues=issues))
         rows.append(dict(strong=key,index=i,variant=s.get('variant',''),lemma=s.get('lemma',''),trans=s.get('trans',''),gloss_source=s.get('gloss',''),gloss_fr=g,summary_fr=f.get('summary_fr',''),summary_method=f.get('summary_method',''),source_file=sf,french_file=ff,structural_issues=';'.join(issues),source_digest=hashlib.sha256(json.dumps(s,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),french_digest=hashlib.sha256(json.dumps(f,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),alignment_status='a_verifier',transcription_status='a_verifier',brief_status='a_verifier',translation_status='a_verifier',definition_status='a_verifier',theology_status='a_verifier',evidence=''))
@@ -48,5 +50,7 @@ with (OUT/'inventory.csv').open('w',encoding='utf-8',newline='') as h:
 report=dict(source_files=len(src_paths),french_files=len(fr_paths),source_variants=sum(len(v) for _,v in src.values()),french_variants=sum(len(v) for _,v in fr.values()),inventory_rows=len(rows),structural_issues=dict(counts),offline_assets=len(assets),missing_offline_files=[p.name for p in src_paths+fr_paths if './data/'+p.name not in assets],philological_validation=False)
 (OUT/'inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 (OUT/'candidates.json').write_text(json.dumps(candidates,ensure_ascii=False,indent=2)+'\n')
+(OUT/'repetitive.json').write_text(json.dumps(repetitive,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(report,ensure_ascii=False,indent=2))
+for item in repetitive[:40]: print('REPETITIVE '+json.dumps(item,ensure_ascii=False))
 for candidate in candidates: print('CANDIDATE '+json.dumps(candidate,ensure_ascii=False))
