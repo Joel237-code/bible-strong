@@ -42,3 +42,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Revue approfondie H3411–H3797
 43 entrées réécrites après comparaison directe des sources H34–H37, gloses étendues synchronisées. H3415 H3491 H3594 H3670 H3676 ajoutés aux cas à vérifier. Restent 224 définitions identiques au résumé, 14 gloses >60 caractères, 34 cas à vérifier. Cache renouvelé. Reprise H3800 ; validation indépendante, occurrences et navigateur non vérifiés.
+
+## Achèvement de la révision rédactionnelle de l’overlay hébreu
+224 dernières définitions réécrites en trois lots (56 H3804–H4349, 80 H4414–H5595, 88 H5608–H8548 et H6522), comparées aux gloses anglaises source. Total cumulé 375 définitions initialement répétitives traitées. Relecture du JSON distant : {"total":377,"repeat":0,"long":0,"uncertain":40}. Gloses étendues synchronisées ; cache renouvelé. Les 2 corrections partielles H5053/H6477 restent distinctes. Ce résultat concerne uniquement l’overlay de 377 identifiants, pas l’ensemble du lexique. Validation philologique indépendante, vérification de toutes les occurrences, inventaire intégral et test navigateur restent ouverts. Les définitions sont des adaptations éditoriales, non des traductions intégrales.
