@@ -1,4 +1,4 @@
-const SHELL='logos-shell-fr-v18', DATA='logos-data-fr-v6';
+const SHELL='logos-shell-fr-v19', DATA='logos-data-fr-v6';
 const ASSETS=['./','./index.html','./style.css','./app.js','./carnet.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const UPDATED_DATA=['Exod','Prov','Jer','Zech','Job','concordance','renderings-fr']
   .map(name=>new Request('./data/'+name+'.json',{cache:'reload'}));
