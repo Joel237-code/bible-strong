@@ -72,3 +72,6 @@ G2199H : définition française corrigée pour distinguer l’épouse de Zébéd
 
 ## Définitions répétitives — lot 1
 Run 46989380522 confirme zéro known_bad_phrase, 1640 répétitions, une lacune source G2199H documentée. 40 variantes G6102–G6203 développées à partir de gloses sources très courtes, 38 dans G61 et 2 dans G62. G6109 ambigu (fine), à confirmer par lemme/contexte. Explications éditoriales non validées par lexique complémentaire ni occurrences. 1600 restantes attendues, à confirmer au prochain run. Cache renouvelé ; navigateur non testé.
+
+## Lot de 500 — point intermédiaire
+29 variantes G6206–G6297 révisées sur gloses sources, dont erreurs balbuzard, agnelle, étendues salines, impossible à mâcher. 29/500 du lot demandé, 69/1640 cumul, 1571 restantes estimées. Reprise G6300. Contexte et lexiques complémentaires non vérifiés ; cache renouvelé.
