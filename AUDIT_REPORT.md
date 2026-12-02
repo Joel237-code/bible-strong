@@ -39,3 +39,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Revue approfondie H3148–H3390
 25 entrées de l’overlay réécrites après comparaison des définitions source H31–H33 : H3148 H3162 H3173 H3191 H3202 H3221 H3255 H3276 H3280 H3282 H3284 H3295 H3302 H3306 H3307 H3319 H3345 H3351 H3352 H3353 H3358 H3363 H3367 H3384 H3390. Gloses étendues synchronisées. H3284/H3307 ajoutés aux cas à vérifier. Restent 267 définitions identiques au résumé, 15 gloses >60 caractères, 29 cas à vérifier. Cache renouvelé. Reprise H3400. Validation indépendante, occurrences et navigateur non vérifiés.
+
+## Revue approfondie H3411–H3797
+43 entrées réécrites après comparaison directe des sources H34–H37, gloses étendues synchronisées. H3415 H3491 H3594 H3670 H3676 ajoutés aux cas à vérifier. Restent 224 définitions identiques au résumé, 14 gloses >60 caractères, 34 cas à vérifier. Cache renouvelé. Reprise H3800 ; validation indépendante, occurrences et navigateur non vérifiés.
