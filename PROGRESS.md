@@ -43,3 +43,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Revue approfondie H2803–H3053
 29 entrées de l’overlay réécrites après comparaison directe des définitions source H28–H30 : H2803 H2808 H2835 H2841 H2852 H2863 H2871 H2872 H2885 H2920 H2921 H2926 H2941 H2942 H2948 H2950 H2954 H2961 H2962 H2973 H2986 H3021 H3028 H3032 H3033 H3046 H3049 H3052 H3053. Gloses étendues synchronisées pour ce lot. H2872/H2961 ajoutés aux cas à vérifier. Après modification : 292 définitions identiques au résumé, 18 gloses >60 caractères, 27 cas à vérifier. Cache renouvelé. Prochaine plage H3100 et suivantes. Les références bibliques illustratives ne constituent pas une revue des occurrences ; validation indépendante et navigateur non vérifiés.
+
+## Revue approfondie H3148–H3390
+25 entrées de l’overlay réécrites après comparaison des définitions source H31–H33 : H3148 H3162 H3173 H3191 H3202 H3221 H3255 H3276 H3280 H3282 H3284 H3295 H3302 H3306 H3307 H3319 H3345 H3351 H3352 H3353 H3358 H3363 H3367 H3384 H3390. Gloses étendues synchronisées. H3284/H3307 ajoutés aux cas à vérifier. Restent 267 définitions identiques au résumé, 15 gloses >60 caractères, 29 cas à vérifier. Cache renouvelé. Reprise H3400. Validation indépendante, occurrences et navigateur non vérifiés.
