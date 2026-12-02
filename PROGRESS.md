@@ -61,3 +61,6 @@ H2498 H2742 H2871 H3049 H3173 comparés aux pages BDB/Strong BibleHub effectivem
 
 ## Ambiguïtés — dernier lot de 30
 30 entrées révisées, 29 pages lexicales BibleHub accessibles, H3594 source externe inaccessible (révision provisoire). 16 statuts clôturés dans ce lot ; cumul 24 clarifiées, 16 encore signalées dont H3594 à compléter. Les autres incertitudes sont documentées, sans validation indépendante. Cache actualisé ; alignements et navigateur non testés. Les titres automatiques de BibleHub ne sont pas retenus lorsqu’ils contredisent les données lexicales.
+
+## Phase 3 — contrôle structurel H1–H1999
+1999 entrées françaises effectives (overlay inclus) lues via GitHub : zéro définition vide, zéro définition identique au résumé, zéro glose >60 caractères, zéro occurrence des quatre expressions aberrantes recherchées. Script inventaire adapté à l’overlay et aux deux nouveaux tests ; exécution globale non effectuée. Aucun changement de données applicatives. Reprise H2000 ; contrôle sémantique et sources non effectués dans ce lot.
