@@ -1,0 +1,32 @@
+name: Lexicon audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/data/lex-*.json'
+      - 'docs/data/french-audit-corrections.json'
+      - 'docs/offline-assets.json'
+      - 'scripts/build_audit_inventory.py'
+      - '.github/workflows/lexicon-audit.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build inventory
+        run: python3 scripts/build_audit_inventory.py
+      - name: Publish summary
+        run: |
+          echo '## Structural inventory (not philological validation)' >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+          cat audit/inventory.json >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexicon-inventory
+          path: audit/inventory.*
+          retention-days: 30
