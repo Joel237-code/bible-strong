@@ -85,3 +85,6 @@ Run 46989380522 confirme zéro known_bad_phrase, 1640 répétitions, une lacune 
 
 ## Lot de 500 — point intermédiaire
 29 variantes G6206–G6297 révisées sur gloses sources, dont erreurs balbuzard, agnelle, étendues salines, impossible à mâcher. 29/500 du lot demandé, 69/1640 cumul, 1571 restantes estimées. Reprise G6300. Contexte et lexiques complémentaires non vérifiés ; cache renouvelé.
+
+## Lot 001 — 500 entrées examinées
+29 précédemment développées + 471 G6305–G7369 examinées sur gloses sources (471/471 définition source identique à glose). 208 corrections françaises appliquées en un commit 7d6229245c73451e6f5956e825fc867513ce3eba ; 263 sans modification dans ce passage. File audit/review-batch-001.json. Les 471 restent à documenter avec des lexiques complémentaires ; répétitions conservées volontairement pour ne pas simuler un enrichissement. Cache renouvelé. Déploiement et audit post-commit non confirmés. Reprise après G7369 pour le prochain lot de tri, et retour sur ces 471 pour validation approfondie.
