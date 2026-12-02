@@ -45,3 +45,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Achèvement de la révision rédactionnelle de l’overlay hébreu
 224 dernières définitions réécrites en trois lots (56 H3804–H4349, 80 H4414–H5595, 88 H5608–H8548 et H6522), comparées aux gloses anglaises source. Total cumulé 375 définitions initialement répétitives traitées. Relecture du JSON distant : {"total":377,"repeat":0,"long":0,"uncertain":40}. Gloses étendues synchronisées ; cache renouvelé. Les 2 corrections partielles H5053/H6477 restent distinctes. Ce résultat concerne uniquement l’overlay de 377 identifiants, pas l’ensemble du lexique. Validation philologique indépendante, vérification de toutes les occurrences, inventaire intégral et test navigateur restent ouverts. Les définitions sont des adaptations éditoriales, non des traductions intégrales.
+
+## Ambiguïtés — lot 1
+H2223 H2475 H2872 H2941 H2961 revus à partir des entrées https://biblehub.com/hebrew/{numéro}.htm (BDB disponible sauf H2941, concordances). Quatre statuts contextuels clôturés, H2223 reste incertain quant à l’espèce. 36 entrées à vérifier restantes, dont H2223 documentée. Cache renouvelé ; navigateur non testé. Statut contextuel ne signifie pas validation indépendante ni contrôle des alignements internes.
