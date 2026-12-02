@@ -1,0 +1,6 @@
+# Contexte permanent — Logos / Bible Strong
+Établi le 2 décembre 2026 à partir des exigences connues ; à compléter après récupération des anciens audits.
+Application annexe d’étude biblique, Louis Segond 1910, Strong grec/hébreu, PWA mobile et ordinateur, hors ligne d’abord. Français à côté des sources anglaises si nécessaire, signaler les traductions. Pas de compte obligatoire initialement. Notes, catégories personnalisables, surlignages multicolores avec noms, import/export JSON local. Reprendre au dernier passage ouvert. Fermer réellement le glossaire avec la croix.
+Chaque mot souligné doit correspondre au bon lemme et numéro Strong dans son contexte. Sens bref concis et contextualisé, approfondissement fidèle aux sources, transcription correcte ; supprimer la formule « sa traduction dans le verset ». Ne pas confondre glossaire et traduction du verset. Cas de régression à vérifier : logos en Jean 1:1, theos, Yahvé, liaison erronée « viennent » / ratsar (référence à retrouver).
+Publication via main et GitHub Pages selon README. Préserver les données locales et les licences ; actualiser les caches si données hors ligne modifiées.
+Avant toute reprise : lire PROGRESS.md, AUDIT_REPORT.md, THEOLOGICAL_RULES.md et les rapports historiques disponibles. Ne jamais supposer qu'un audit est terminé sans preuves.
