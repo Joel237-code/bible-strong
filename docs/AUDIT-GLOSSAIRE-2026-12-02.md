@@ -97,7 +97,7 @@ La plage contient **2 902 variantes** correspondant à **2 799 identifiants 
 - **G1827** : « convaincre de faute ; confondre »
 - **G1993** : « faire taire »
 - **G2028** : « nommer ; appeler par un nom »
-- **G2049** : « dévastater ; ravager »
+- **G2049** : « dévaster ; ravager »
 - **G2220** : « faire lever ; faire fermenter »
 - **G2323** : « servir ; soigner ; guérir »
 - **G2334** : « observer ; éprouver »
