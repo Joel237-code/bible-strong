@@ -30,3 +30,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Revue approfondie H2217–H2498
 22 entrées de l’overlay réécrites après comparaison directe des définitions source H22–H24 : H2217 H2223 H2248 H2250 H2283 H2305 H2308 H2314 H2330 H2342 H2347 H2351 H2405 H2435 H2440 H2441 H2455 H2457 H2470 H2475 H2492 H2498. H2223/H2498 restent incertains, H2475 ajouté aux cas à vérifier. Après modification : 350 définitions identiques au résumé, 22 gloses >60 caractères, 25 cas à vérifier. Cache renouvelé. Prochaine plage H2500 et suivantes ; contexte de chaque occurrence, validation indépendante et navigateur non vérifiés.
+
+## Revue approfondie H2513–H2782
+29 entrées de l’overlay réécrites après comparaison directe des définitions source H25–H27 : H2513 H2521 H2541 H2559 H2560 H2596 H2626 H2630 H2644 H2648 H2654 H2671 H2680 H2684 H2685 H2686 H2708 H2710 H2723 H2727 H2737 H2738 H2742 H2749 H2754 H2757 H2762 H2779 H2782. Statuts incertains conservés. Après modification : 321 définitions identiques au résumé, 20 gloses >60 caractères, 25 cas à vérifier. Cache renouvelé. Prochaine plage H2800 et suivantes. Les champs gloss_expanded_fr historiques sont conservés ; cohérence du rendu et contexte de chaque occurrence restent à vérifier, ainsi que validation indépendante et navigateur.
