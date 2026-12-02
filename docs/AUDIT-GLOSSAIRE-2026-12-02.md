@@ -6,7 +6,7 @@
 
 ## Portée et résultat général
 
-Les 184 fichiers français ont été parcourus : **18 224 variantes**. Toutes possédaient un champ de glose et un résumé ; aucun espace initial ou final n’a été trouvé dans les gloses, et aucune glose ne dépassait 60 caractères. En revanche, les 18 224 champs `summary_method` indiquaient une extraction automatique non révisée. Ces contrôles de structure ne démontrent donc pas que chaque sens français est philologiquement juste.
+Les 184 fichiers français ont été parcourus : **18 224 variantes**. Toutes possédaient une glose, une définition et un résumé français. Le premier relevé automatique comptait 18 092 résumés extraits des gloses, 100 résumés éditoriaux assistés par IA d’après les définitions anglaises et 32 résumés éditoriaux comparés à la source anglaise; aucun n’a été validé par un comité scientifique. Depuis ce relevé, les corrections décrites plus bas ont ajouté des résumés éditoriaux ciblés. Ces contrôles ne démontrent pas que chaque sens français est philologiquement juste.
 
 La révision antérieure mentionnait 17 corrections hébraïques, mais ces changements n’étaient pas présents dans la révision de départ et leur liste complète n’a pas pu être recoupée. Les entrées ci-dessous ont été comparées à leurs définitions source disponibles dans le dépôt et corrigées dans l’application. Ce rapport ne prétend pas à une validation spécialisée exhaustive des 18 224 variantes.
 
@@ -44,3 +44,28 @@ Les corrections ont été ajoutées aux fichiers de lexique français concernés
 - Les liens bibliques ont été contrôlés sur les cas signalés, pas sur l’intégralité de la concordance.
 - G4151 reste polysémique : « esprit », « souffle » et « vent » doivent être interprétés selon le verset ; la séparation des variantes ne constitue pas encore une sélection automatique du sens par contexte.
 - Les autres traductions automatiques ou formulations suspectes repérées lors du balayage doivent encore être revues une par une.
+
+
+## Passe complémentaire — traductions françaises à faux sens
+
+Un balayage complémentaire des définitions et gloses a fait ressortir les erreurs suivantes, comparées au lexique anglais source. Elles ont été corrigées dans cette révision :
+
+| Strong | Erreur repérée | Correction |
+| --- | --- | --- |
+| G1247, G1248 | fragments automatiques incohérents (« pour ministre », « C'est pas vrai ») | définitions françaises concises de service / ministère |
+| G1844 | insertion de « Bonjour » à la place d’une abréviation grammaticale | définition française contrôlée : faire prêter serment / adjurer |
+| G2147 | résidu anglais « meet » dans la glose | « rencontrer » |
+| G2218 | faux sens « empiècement/échelles » | « joug ; balance » |
+| G2303 | faux sens « C'est un problème de taille » | définition de soufre / soufre brûlant |
+| G2306 | répétition impropre dans la définition de « sulfureux » | définition française reformulée |
+| G2369 | « censeur » pour l’anglais *censer* | « encensoir ; autel de l’encens »; nuance d’Hébreux 9:4 conservée |
+| G2418 | « au ministre » pour un verbe de service rituel | accomplir des rites / servir dans un ministère sacerdotal |
+| G3000, G3008 | « au ministre » pour deux verbes distincts | servir / rendre un culte (G3000); servir / exercer un ministère (G3008) |
+| G3013 | « échelle » pour l’écaille de poisson | « écaille » |
+| G3031 | « censeur » pour un encensoir | « encensoir » |
+| H6425 | « un solde » | « balance ; poids » |
+| H7130 | « correctement » | « intérieur ; milieu ; entrailles » |
+| H7193 | « échelle » pour l’écaille de poisson | « écaille ; cuirasse » |
+| H7827 | « échelle » dans une entrée d’ingrédient aromatique | « coquille aromatique ; onycha » |
+
+Ces entrées ont été comparées à leur source lexicale et réécrites brièvement pour éviter de conserver des paragraphes déformés par la traduction automatique. Les définitions anglaises sources restent visibles à côté. Cette passe est un contrôle ciblé; elle n’équivaut pas à une révision exhaustive de toutes les définitions.
