@@ -64,3 +64,6 @@ H2498 H2742 H2871 H3049 H3173 comparés aux pages BDB/Strong BibleHub effectivem
 
 ## Phase 3 — contrôle structurel H1–H1999
 1999 entrées françaises effectives (overlay inclus) lues via GitHub : zéro définition vide, zéro définition identique au résumé, zéro glose >60 caractères, zéro occurrence des quatre expressions aberrantes recherchées. Script inventaire adapté à l’overlay et aux deux nouveaux tests ; exécution globale non effectuée. Aucun changement de données applicatives. Reprise H2000 ; contrôle sémantique et sources non effectués dans ce lot.
+
+## Phase 3 — automatisation
+Workflow .github/workflows/lexicon-audit.yml créé (commit e4a6f1e94d2f8060033140bc3be0df63f04fa96d). Déclenchement sur push des données ou du script et manuel. Rapport JSON dans le résumé Actions, CSV/JSON en artefact (30 jours). Première interrogation des runs : aucun résultat encore. Ne pas considérer le contrôle global exécuté avant lecture du rapport. Contrôle structurel uniquement.
