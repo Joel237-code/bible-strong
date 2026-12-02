@@ -52,5 +52,5 @@ report=dict(source_files=len(src_paths),french_files=len(fr_paths),source_varian
 (OUT/'candidates.json').write_text(json.dumps(candidates,ensure_ascii=False,indent=2)+'\n')
 (OUT/'repetitive.json').write_text(json.dumps(repetitive,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(report,ensure_ascii=False,indent=2))
-for item in repetitive[:500]: print('REPETITIVE '+json.dumps(item,ensure_ascii=False))
+for item in [item for item in repetitive if item['strong'].startswith('H') or int(item['strong'][1:])>7369][:500]: print('REPETITIVE '+json.dumps(item,ensure_ascii=False))
 for candidate in candidates: print('CANDIDATE '+json.dumps(candidate,ensure_ascii=False))
