@@ -31,3 +31,6 @@ Contrôle structurel direct : G28 103 variantes, G29 103, G30 104, G31 111, G32 
 
 ## Lots G33–G37
 502 variantes / 497 identifiants comparés structurellement, aucune anomalie selon les critères testés. Balayage ciblé des gloses : G3473, G3723, G3758 corrigés après comparaison aux sources anglaises. Relecture exhaustive non effectuée. Données corrigées relues après push. Une autre révision du cache v26/v13 et une liste de corrections supplémentaires sont apparues dans main ; préserver ces changements et rapprocher leur rapport avant de poursuivre. Cache actualisé à partir de cette version. Prochain lot G38, après rapprochement des travaux concurrents. Déploiement non vérifié.
+
+## Rapprochement de l’overlay hébreu
+377 identifiants : 351 corrections ciblées, 24 à vérifier, 2 corrections de définition sans statut (H5053, H6477). Avant intervention, 375 définitions identiques au résumé et 26 gloses >60 caractères. H2224, H2287, H2490 : explications développées à partir des sources, gloses raccourcies ; 372 définitions identiques restantes selon ce critère. Les deux entrées partielles ne sont pas assimilées à des validations. Priorité suivante : définitions longues de l’overlay et inventaire intégral ; ne pas doubler les comptages des passes grecques. Cache renouvelé, navigateur non testé.
