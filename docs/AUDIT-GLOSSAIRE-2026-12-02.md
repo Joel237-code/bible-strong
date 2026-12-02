@@ -171,3 +171,16 @@ Corrections hébraïques appliquées dans les données de l’application : **H1
 - À examiner avant traduction définitive : H2212 (filtrer/extraire/clarifier), H2261 (nom de plante), H5303 (Nephilim/tyran), H5619, H5961, H6522, H6945 (interprétation discutée), H7692 (terme poétique débattu) et H7736.
 
 La comparaison des champs et de l’ordre des variantes n’est pas une validation de chaque définition longue ni de chaque emploi biblique. La revue des occurrences concordancielles reste ciblée.
+
+
+## Corrections hébraïques de résidus automatiques
+
+Une passe sur les sources a repéré **300 gloses hébraïques** où l’adverbe lexicographique anglais *properly* a été rendu à tort par « correctement » : H2201–H4400 (156), H4401–H6600 (91) et H6601–H8674 (53). L’application remplace ces gloses/résumés par des sens français issus de la source, ou affiche « À vérifier » pour les **24** cas que les relecteurs ont jugés ambigus. Les 47 résumés français commençant par une accolade ont aussi été nettoyés ou signalés. D’autres faux amis manifestes (dont « un peg », « apiculture », « Péché » comme nom propre Sin, « une mer » pour la mesure séa, et « Levant » pour « montée ») sont corrigés ou harmonisés dans le même lot.
+
+Les corrections révisables sont rassemblées dans `docs/data/french-audit-corrections.json` et appliquées par `app.js` au rendu du glossaire. Le lot comprend **377 identifiants Strong**; il ne réécrit pas les fichiers de langue source. Les sources anglaises restent affichées dans l’application. Le cache PWA a été renouvelé pour précharger les corrections. Les entrées marquées « À vérifier » restent des questions ouvertes, pas des traductions validées.
+
+Les 26 candidats repérés par l’heuristique des mots composés ne sont pas tous des erreurs : noms propres et termes normaux ont été écartés. Les corrections de forme sûres incluent Chelkath-Tsurim (H2521), Chatsi-ham-Menachtite (H2680), « réticent » (H3986) et « bélier de siège » (H4239); H2261 (meadow-saffron) reste à vérifier botaniquement.
+
+## Limites de la validation hébraïque
+
+Les plages H1–H8674 ont été parcourues pour l’appariement structurel et les anomalies manifestes, mais les définitions longues et chaque occurrence biblique n’ont pas reçu une validation spécialiste indépendante. La quantité cumulée annoncée par les lots hébreux ne concorde pas encore avec le total historique de 18 224 variantes; le rapport ne traite donc pas ce total comme recompté. Les interprétations discutées (notamment H6945, H7496 et H7692) restent signalées au lieu d’être imposées.
