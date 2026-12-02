@@ -58,3 +58,6 @@ H2223 H2475 H2872 H2941 H2961 revus à partir des entrées https://biblehub.com/
 
 ## Ambiguïtés — lot 2
 H2498 H2742 H2871 H3049 H3173 comparés aux pages BDB/Strong BibleHub effectivement consultées. Quatre statuts contextuels clôturés, H3049 reste discuté. Cumul : 10 étudiées, 8 clarifiées, 2 incertitudes documentées, 30 non étudiées dans cette phase. Cache actualisé ; alignements, validation indépendante et navigateur non vérifiés.
+
+## Ambiguïtés — dernier lot de 30
+30 entrées révisées, 29 pages lexicales BibleHub accessibles, H3594 source externe inaccessible (révision provisoire). 16 statuts clôturés dans ce lot ; cumul 24 clarifiées, 16 encore signalées dont H3594 à compléter. Les autres incertitudes sont documentées, sans validation indépendante. Cache actualisé ; alignements et navigateur non testés. Les titres automatiques de BibleHub ne sont pas retenus lorsqu’ils contredisent les données lexicales.
