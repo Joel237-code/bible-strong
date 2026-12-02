@@ -1,0 +1,3502 @@
+[
+  {
+    "strong": "G8474",
+    "index": 0,
+    "variant": "G8474 =",
+    "source_gloss": "slothful",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8476",
+    "index": 0,
+    "variant": "G8476 =",
+    "source_gloss": "eight hundred",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8477",
+    "index": 0,
+    "variant": "G8477 =",
+    "source_gloss": "eight cubits",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8482",
+    "index": 0,
+    "variant": "G8482 =",
+    "source_gloss": "short-lived",
+    "gloss_fr": "de courte durée"
+  },
+  {
+    "strong": "G8485",
+    "index": 0,
+    "variant": "G8485 =",
+    "source_gloss": "be faint-hearted",
+    "gloss_fr": "manquer de courage"
+  },
+  {
+    "strong": "G8486",
+    "index": 0,
+    "variant": "G8486 =",
+    "source_gloss": "faint-heartedness",
+    "gloss_fr": "pusillanimité"
+  },
+  {
+    "strong": "G8492",
+    "index": 0,
+    "variant": "G8492 =",
+    "source_gloss": "a whole offering",
+    "gloss_fr": "offrande entière"
+  },
+  {
+    "strong": "G8493",
+    "index": 0,
+    "variant": "G8493 =",
+    "source_gloss": "a whole offering",
+    "gloss_fr": "offrande entière"
+  },
+  {
+    "strong": "G8494",
+    "index": 0,
+    "variant": "G8494 =",
+    "source_gloss": "wholly burnt",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8495",
+    "index": 0,
+    "variant": "G8495 =",
+    "source_gloss": "bringing of a whole burnt-offering",
+    "gloss_fr": "présentation d’un holocauste"
+  },
+  {
+    "strong": "G8497",
+    "index": 0,
+    "variant": "G8497 =",
+    "source_gloss": "entirely of purple",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8498",
+    "index": 0,
+    "variant": "G8498 =",
+    "source_gloss": "entirely from a root",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8499",
+    "index": 0,
+    "variant": "G8499 =",
+    "source_gloss": "soundly",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8501",
+    "index": 0,
+    "variant": "G8501 =",
+    "source_gloss": "of oaten bread",
+    "gloss_fr": "de pain d’avoine"
+  },
+  {
+    "strong": "G8503",
+    "index": 0,
+    "variant": "G8503 =",
+    "source_gloss": "leveling",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8504",
+    "index": 0,
+    "variant": "G8504 =",
+    "source_gloss": "a shower",
+    "gloss_fr": "averse"
+  },
+  {
+    "strong": "G8506",
+    "index": 0,
+    "variant": "G8506 =",
+    "source_gloss": "confessedly",
+    "gloss_fr": "de l’aveu même"
+  },
+  {
+    "strong": "G8513",
+    "index": 0,
+    "variant": "G8513 =",
+    "source_gloss": "be sour",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8519",
+    "index": 0,
+    "variant": "G8519 =",
+    "source_gloss": "a satyr",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8523",
+    "index": 0,
+    "variant": "G8523 =",
+    "source_gloss": "onyx",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8524",
+    "index": 0,
+    "variant": "G8524 =",
+    "source_gloss": "cloven-footed",
+    "gloss_fr": "au sabot fendu"
+  },
+  {
+    "strong": "G8525",
+    "index": 0,
+    "variant": "G8525 =",
+    "source_gloss": "swiftly",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8526",
+    "index": 0,
+    "variant": "G8526 =",
+    "source_gloss": "writing fast",
+    "gloss_fr": "écriture rapide"
+  },
+  {
+    "strong": "G8530",
+    "index": 0,
+    "variant": "G8530 =",
+    "source_gloss": "a shoemaker's awl",
+    "gloss_fr": "alêne de cordonnier"
+  },
+  {
+    "strong": "G8532",
+    "index": 0,
+    "variant": "G8532 =",
+    "source_gloss": "backwardly",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8533",
+    "index": 0,
+    "variant": "G8533 =",
+    "source_gloss": "convulsion",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8534",
+    "index": 0,
+    "variant": "G8534 =",
+    "source_gloss": "backwards",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8537",
+    "index": 0,
+    "variant": "G8537 =",
+    "source_gloss": "an armory",
+    "gloss_fr": "arsenal"
+  },
+  {
+    "strong": "G8540",
+    "index": 0,
+    "variant": "G8540 =",
+    "source_gloss": "to behold",
+    "gloss_fr": "contempler"
+  },
+  {
+    "strong": "G8542",
+    "index": 0,
+    "variant": "G8542 =",
+    "source_gloss": "a storehouse of fruits",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8543",
+    "index": 0,
+    "variant": "G8543 =",
+    "source_gloss": "an observer",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8544",
+    "index": 0,
+    "variant": "G8544 =",
+    "source_gloss": "observant",
+    "gloss_fr": "attentif"
+  },
+  {
+    "strong": "G8549",
+    "index": 0,
+    "variant": "G8549 =",
+    "source_gloss": "pendant",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8551",
+    "index": 0,
+    "variant": "G8551 =",
+    "source_gloss": "a small bird",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8552",
+    "index": 0,
+    "variant": "G8552 =",
+    "source_gloss": "to use augury",
+    "gloss_fr": "pratiquer la divination"
+  },
+  {
+    "strong": "G8555",
+    "index": 0,
+    "variant": "G8555 =",
+    "source_gloss": "roofing",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8557",
+    "index": 0,
+    "variant": "G8557 =",
+    "source_gloss": "a gazelle",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8560",
+    "index": 0,
+    "variant": "G8560 =",
+    "source_gloss": "whatsoever",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8563",
+    "index": 0,
+    "variant": "G8563 =",
+    "source_gloss": "a smell",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8566",
+    "index": 0,
+    "variant": "G8566 =",
+    "source_gloss": "a discoloration",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8570",
+    "index": 0,
+    "variant": "G8570 =",
+    "source_gloss": "urine",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8571",
+    "index": 0,
+    "variant": "G8571 =",
+    "source_gloss": "clear to the eyes",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8572",
+    "index": 0,
+    "variant": "G8572 =",
+    "source_gloss": "a crawling locust",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8574",
+    "index": 0,
+    "variant": "G8574 =",
+    "source_gloss": "rioting",
+    "gloss_fr": "débauche ; tumulte"
+  },
+  {
+    "strong": "G8581",
+    "index": 0,
+    "variant": "G8581 =",
+    "source_gloss": "a mourner",
+    "gloss_fr": "personne en deuil"
+  },
+  {
+    "strong": "G8585",
+    "index": 0,
+    "variant": "G8585 =",
+    "source_gloss": "a palm (plant)",
+    "gloss_fr": "palmier"
+  },
+  {
+    "strong": "G8587",
+    "index": 0,
+    "variant": "G8587 =",
+    "source_gloss": "that which has grown old",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8588",
+    "index": 0,
+    "variant": "G8588 =",
+    "source_gloss": "that which has grown old",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8589",
+    "index": 0,
+    "variant": "G8589 =",
+    "source_gloss": "a concubine",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8592",
+    "index": 0,
+    "variant": "G8592 =",
+    "source_gloss": "abundant herbage",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8597",
+    "index": 0,
+    "variant": "G8597 =",
+    "source_gloss": "to trick",
+    "gloss_fr": "tromper"
+  },
+  {
+    "strong": "G8600",
+    "index": 0,
+    "variant": "G8600 =",
+    "source_gloss": "deeply dyed",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8601",
+    "index": 0,
+    "variant": "G8601 =",
+    "source_gloss": "to cast aside",
+    "gloss_fr": "rejeter"
+  },
+  {
+    "strong": "G8604",
+    "index": 0,
+    "variant": "G8604 =",
+    "source_gloss": "a scraper",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8605",
+    "index": 0,
+    "variant": "G8605 =",
+    "source_gloss": "a carpenter's square",
+    "gloss_fr": "équerre de charpentier"
+  },
+  {
+    "strong": "G8610",
+    "index": 0,
+    "variant": "G8610 =",
+    "source_gloss": "a sash",
+    "gloss_fr": "ceinture ; écharpe"
+  },
+  {
+    "strong": "G8613",
+    "index": 0,
+    "variant": "G8613 =",
+    "source_gloss": "to press against",
+    "gloss_fr": "presser contre"
+  },
+  {
+    "strong": "G8616",
+    "index": 0,
+    "variant": "G8616 =",
+    "source_gloss": "to deposit in care of",
+    "gloss_fr": "confier en dépôt"
+  },
+  {
+    "strong": "G8618",
+    "index": 0,
+    "variant": "G8618 =",
+    "source_gloss": "comforting",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8619",
+    "index": 0,
+    "variant": "G8619 =",
+    "source_gloss": "a comforter",
+    "gloss_fr": "consolateur"
+  },
+  {
+    "strong": "G8620",
+    "index": 0,
+    "variant": "G8620 =",
+    "source_gloss": "a mistress",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8622",
+    "index": 0,
+    "variant": "G8622 =",
+    "source_gloss": "to speak improperly",
+    "gloss_fr": "parler de manière inconvenante"
+  },
+  {
+    "strong": "G8628",
+    "index": 0,
+    "variant": "G8628 =",
+    "source_gloss": "unlawfully",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8633",
+    "index": 0,
+    "variant": "G8633 =",
+    "source_gloss": "derangement",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8636",
+    "index": 0,
+    "variant": "G8636 =",
+    "source_gloss": "a sheet of leather",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8639",
+    "index": 0,
+    "variant": "G8639 =",
+    "source_gloss": "to resemble",
+    "gloss_fr": "ressembler"
+  },
+  {
+    "strong": "G8643",
+    "index": 0,
+    "variant": "G8643 =",
+    "source_gloss": "ranting",
+    "gloss_fr": "discours emporté"
+  },
+  {
+    "strong": "G8644",
+    "index": 0,
+    "variant": "G8644 =",
+    "source_gloss": "a shoot",
+    "gloss_fr": "pousse ; rejeton"
+  },
+  {
+    "strong": "G8646",
+    "index": 0,
+    "variant": "G8646 =",
+    "source_gloss": "to ignore",
+    "gloss_fr": "ignorer"
+  },
+  {
+    "strong": "G8648",
+    "index": 0,
+    "variant": "G8648 =",
+    "source_gloss": "a deferment",
+    "gloss_fr": "ajournement"
+  },
+  {
+    "strong": "G8650",
+    "index": 0,
+    "variant": "G8650 =",
+    "source_gloss": "to move out of place",
+    "gloss_fr": "déplacer"
+  },
+  {
+    "strong": "G8655",
+    "index": 0,
+    "variant": "G8655 =",
+    "source_gloss": "a sojourning",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8656",
+    "index": 0,
+    "variant": "G8656 =",
+    "source_gloss": "a sojourning",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8658",
+    "index": 0,
+    "variant": "G8658 =",
+    "source_gloss": "be in heat",
+    "gloss_fr": "être en chaleur"
+  },
+  {
+    "strong": "G8661",
+    "index": 0,
+    "variant": "G8661 =",
+    "source_gloss": "a shoulder strap",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8664",
+    "index": 0,
+    "variant": "G8664 =",
+    "source_gloss": "nuptial chamber",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8665",
+    "index": 0,
+    "variant": "G8665 =",
+    "source_gloss": "a chamber",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8666",
+    "index": 0,
+    "variant": "G8666 =",
+    "source_gloss": "trampled",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8667",
+    "index": 0,
+    "variant": "G8667 =",
+    "source_gloss": "trampled",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8668",
+    "index": 0,
+    "variant": "G8668 =",
+    "source_gloss": "an uncle",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8669",
+    "index": 0,
+    "variant": "G8669 =",
+    "source_gloss": "a patriarchal idol",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8671",
+    "index": 0,
+    "variant": "G8671 =",
+    "source_gloss": "cessation",
+    "gloss_fr": "cessation"
+  },
+  {
+    "strong": "G8678",
+    "index": 0,
+    "variant": "G8678 =",
+    "source_gloss": "to maraud",
+    "gloss_fr": "marauder"
+  },
+  {
+    "strong": "G8682",
+    "index": 0,
+    "variant": "G8682 =",
+    "source_gloss": "pelican",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8684",
+    "index": 0,
+    "variant": "G8684 =",
+    "source_gloss": "hewn",
+    "gloss_fr": "taillé"
+  },
+  {
+    "strong": "G8686",
+    "index": 0,
+    "variant": "G8686 =",
+    "source_gloss": "dark colored",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8687",
+    "index": 0,
+    "variant": "G8687 =",
+    "source_gloss": "be darkened",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8697",
+    "index": 0,
+    "variant": "G8697 =",
+    "source_gloss": "five-fold",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8698",
+    "index": 0,
+    "variant": "G8698 =",
+    "source_gloss": "five-fold way",
+    "gloss_fr": "de manière quintuple"
+  },
+  {
+    "strong": "G8699",
+    "index": 0,
+    "variant": "G8699 =",
+    "source_gloss": "fifteen",
+    "gloss_fr": "quinze"
+  },
+  {
+    "strong": "G8700",
+    "index": 0,
+    "variant": "G8700 =",
+    "source_gloss": "fifty-two",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8701",
+    "index": 0,
+    "variant": "G8701 =",
+    "source_gloss": "fifty-six",
+    "gloss_fr": "cinquante-six"
+  },
+  {
+    "strong": "G8702",
+    "index": 0,
+    "variant": "G8702 =",
+    "source_gloss": "fifty-seven",
+    "gloss_fr": "cinquante-sept"
+  },
+  {
+    "strong": "G8703",
+    "index": 0,
+    "variant": "G8703 =",
+    "source_gloss": "fifty-five",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8704",
+    "index": 0,
+    "variant": "G8704 =",
+    "source_gloss": "fifty years",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8706",
+    "index": 0,
+    "variant": "G8706 =",
+    "source_gloss": "fifty-three",
+    "gloss_fr": "cinquante-trois"
+  },
+  {
+    "strong": "G8707",
+    "index": 0,
+    "variant": "G8707 =",
+    "source_gloss": "fifty-four",
+    "gloss_fr": "cinquante-quatre"
+  },
+  {
+    "strong": "G8713",
+    "index": 0,
+    "variant": "G8713 =",
+    "source_gloss": "a limit",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8714",
+    "index": 0,
+    "variant": "G8714 =",
+    "source_gloss": "a traveler",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8716",
+    "index": 0,
+    "variant": "G8716 =",
+    "source_gloss": "to silver plate",
+    "gloss_fr": "argenter"
+  },
+  {
+    "strong": "G8718",
+    "index": 0,
+    "variant": "G8718 =",
+    "source_gloss": "a wrap-around",
+    "gloss_fr": "vêtement enveloppant"
+  },
+  {
+    "strong": "G8721",
+    "index": 0,
+    "variant": "G8721 =",
+    "source_gloss": "be an advantage",
+    "gloss_fr": "être avantageux"
+  },
+  {
+    "strong": "G8722",
+    "index": 0,
+    "variant": "G8722 =",
+    "source_gloss": "to eat at a wake",
+    "gloss_fr": "manger lors d’une veillée funèbre"
+  },
+  {
+    "strong": "G8727",
+    "index": 0,
+    "variant": "G8727 =",
+    "source_gloss": "an adornment",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8728",
+    "index": 0,
+    "variant": "G8728 =",
+    "source_gloss": "to purge",
+    "gloss_fr": "purger"
+  },
+  {
+    "strong": "G8729",
+    "index": 0,
+    "variant": "G8729 =",
+    "source_gloss": "to purge",
+    "gloss_fr": "purger"
+  },
+  {
+    "strong": "G8733",
+    "index": 0,
+    "variant": "G8733 =",
+    "source_gloss": "a legging",
+    "gloss_fr": "jambière"
+  },
+  {
+    "strong": "G8734",
+    "index": 0,
+    "variant": "G8734 =",
+    "source_gloss": "to adorn sumptuously",
+    "gloss_fr": "orner somptueusement"
+  },
+  {
+    "strong": "G8735",
+    "index": 0,
+    "variant": "G8735 =",
+    "source_gloss": "surrounding",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8737",
+    "index": 0,
+    "variant": "G8737 =",
+    "source_gloss": "an embrace",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8738",
+    "index": 0,
+    "variant": "G8738 =",
+    "source_gloss": "residue",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8743",
+    "index": 0,
+    "variant": "G8743 =",
+    "source_gloss": "to trim nails",
+    "gloss_fr": "couper les ongles"
+  },
+  {
+    "strong": "G8744",
+    "index": 0,
+    "variant": "G8744 =",
+    "source_gloss": "prized possession",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8750",
+    "index": 0,
+    "variant": "G8750 =",
+    "source_gloss": "by chance",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8752",
+    "index": 0,
+    "variant": "G8752 =",
+    "source_gloss": "to inlay",
+    "gloss_fr": "incruster"
+  },
+  {
+    "strong": "G8754",
+    "index": 0,
+    "variant": "G8754 =",
+    "source_gloss": "to cover",
+    "gloss_fr": "couvrir"
+  },
+  {
+    "strong": "G8756",
+    "index": 0,
+    "variant": "G8756 =",
+    "source_gloss": "outskirts",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8759",
+    "index": 0,
+    "variant": "G8759 =",
+    "source_gloss": "a breast-plate",
+    "gloss_fr": "pectoral ; cuirasse"
+  },
+  {
+    "strong": "G8760",
+    "index": 0,
+    "variant": "G8760 =",
+    "source_gloss": "attire",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8761",
+    "index": 0,
+    "variant": "G8761 =",
+    "source_gloss": "a cleft",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8767",
+    "index": 0,
+    "variant": "G8767 =",
+    "source_gloss": "a rampart",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8772",
+    "index": 0,
+    "variant": "G8772 =",
+    "source_gloss": "to brass plate",
+    "gloss_fr": "plaquer de laiton"
+  },
+  {
+    "strong": "G8776",
+    "index": 0,
+    "variant": "G8776 =",
+    "source_gloss": "to gild",
+    "gloss_fr": "dorer"
+  },
+  {
+    "strong": "G8777",
+    "index": 0,
+    "variant": "G8777 =",
+    "source_gloss": "to grow dark",
+    "gloss_fr": "s’assombrir"
+  },
+  {
+    "strong": "G8786",
+    "index": 0,
+    "variant": "G8786 =",
+    "source_gloss": "baking",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8793",
+    "index": 0,
+    "variant": "G8793 =",
+    "source_gloss": "bitterness",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8794",
+    "index": 0,
+    "variant": "G8794 =",
+    "source_gloss": "a bitter herb",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8795",
+    "index": 0,
+    "variant": "G8795 =",
+    "source_gloss": "of mother of pearl",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8803",
+    "index": 0,
+    "variant": "G8803 =",
+    "source_gloss": "an enlargement",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8806",
+    "index": 0,
+    "variant": "G8806 =",
+    "source_gloss": "surplus",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8807",
+    "index": 0,
+    "variant": "G8807 =",
+    "source_gloss": "usury",
+    "gloss_fr": "usure"
+  },
+  {
+    "strong": "G8808",
+    "index": 0,
+    "variant": "G8808 =",
+    "source_gloss": "superabundant",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8814",
+    "index": 0,
+    "variant": "G8814 =",
+    "source_gloss": "a trespass",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8817",
+    "index": 0,
+    "variant": "G8817 =",
+    "source_gloss": "making of bricks",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8821",
+    "index": 0,
+    "variant": "G8821 =",
+    "source_gloss": "brickmaking",
+    "gloss_fr": "fabrication de briques"
+  },
+  {
+    "strong": "G8823",
+    "index": 0,
+    "variant": "G8823 =",
+    "source_gloss": "a braid",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8825",
+    "index": 0,
+    "variant": "G8825 =",
+    "source_gloss": "be carried by wind",
+    "gloss_fr": "être emporté par le vent"
+  },
+  {
+    "strong": "G8826",
+    "index": 0,
+    "variant": "G8826 =",
+    "source_gloss": "carried by wind",
+    "gloss_fr": "emporté par le vent"
+  },
+  {
+    "strong": "G8833",
+    "index": 0,
+    "variant": "G8833 =",
+    "source_gloss": "an embroiderer",
+    "gloss_fr": "brodeur"
+  },
+  {
+    "strong": "G8834",
+    "index": 0,
+    "variant": "G8834 =",
+    "source_gloss": "embroidery",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8836",
+    "index": 0,
+    "variant": "G8836 =",
+    "source_gloss": "variously",
+    "gloss_fr": "diversement"
+  },
+  {
+    "strong": "G8842",
+    "index": 0,
+    "variant": "G8842 =",
+    "source_gloss": "grayness of hair",
+    "gloss_fr": "cheveux grisonnants"
+  },
+  {
+    "strong": "G8848",
+    "index": 0,
+    "variant": "G8848 =",
+    "source_gloss": "a cemetery",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8849",
+    "index": 0,
+    "variant": "G8849 =",
+    "source_gloss": "full of mercy",
+    "gloss_fr": "plein de miséricorde"
+  },
+  {
+    "strong": "G8850",
+    "index": 0,
+    "variant": "G8850 =",
+    "source_gloss": "of many days",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8851",
+    "index": 0,
+    "variant": "G8851 =",
+    "source_gloss": "many ways",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8852",
+    "index": 0,
+    "variant": "G8852 =",
+    "source_gloss": "a great multitude",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8853",
+    "index": 0,
+    "variant": "G8853 =",
+    "source_gloss": "to manifoldly multiply",
+    "gloss_fr": "multiplier abondamment"
+  },
+  {
+    "strong": "G8854",
+    "index": 0,
+    "variant": "G8854 =",
+    "source_gloss": "be numerous",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8855",
+    "index": 0,
+    "variant": "G8855 =",
+    "source_gloss": "to greatly multiply",
+    "gloss_fr": "multiplier grandement"
+  },
+  {
+    "strong": "G8857",
+    "index": 0,
+    "variant": "G8857 =",
+    "source_gloss": "talkative",
+    "gloss_fr": "bavard"
+  },
+  {
+    "strong": "G8858",
+    "index": 0,
+    "variant": "G8858 =",
+    "source_gloss": "prolific",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8859",
+    "index": 0,
+    "variant": "G8859 =",
+    "source_gloss": "to delay long",
+    "gloss_fr": "tarder longtemps"
+  },
+  {
+    "strong": "G8865",
+    "index": 0,
+    "variant": "G8865 =",
+    "source_gloss": "a trek",
+    "gloss_fr": "long trajet"
+  },
+  {
+    "strong": "G8868",
+    "index": 0,
+    "variant": "G8868 =",
+    "source_gloss": "a whoremonger",
+    "gloss_fr": "débauché"
+  },
+  {
+    "strong": "G8870",
+    "index": 0,
+    "variant": "G8870 =",
+    "source_gloss": "purple-legged stork",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8871",
+    "index": 0,
+    "variant": "G8871 =",
+    "source_gloss": "how often",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8872",
+    "index": 0,
+    "variant": "G8872 =",
+    "source_gloss": "a drink",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8873",
+    "index": 0,
+    "variant": "G8873 =",
+    "source_gloss": "a channel",
+    "gloss_fr": "canal"
+  },
+  {
+    "strong": "G8875",
+    "index": 0,
+    "variant": "G8875 =",
+    "source_gloss": "leek colored",
+    "gloss_fr": "vert poireau"
+  },
+  {
+    "strong": "G8878",
+    "index": 0,
+    "variant": "G8878 =",
+    "source_gloss": "gentle-minded",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8884",
+    "index": 0,
+    "variant": "G8884 =",
+    "source_gloss": "toothed",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8885",
+    "index": 0,
+    "variant": "G8885 =",
+    "source_gloss": "a saw",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8887",
+    "index": 0,
+    "variant": "G8887 =",
+    "source_gloss": "to prefer",
+    "gloss_fr": "préférer"
+  },
+  {
+    "strong": "G8888",
+    "index": 0,
+    "variant": "G8888 =",
+    "source_gloss": "to sprout up early",
+    "gloss_fr": "germer tôt"
+  },
+  {
+    "strong": "G8889",
+    "index": 0,
+    "variant": "G8889 =",
+    "source_gloss": "to forewarn",
+    "gloss_fr": "avertir à l’avance"
+  },
+  {
+    "strong": "G8893",
+    "index": 0,
+    "variant": "G8893 =",
+    "source_gloss": "to put forth first",
+    "gloss_fr": "produire en premier"
+  },
+  {
+    "strong": "G8899",
+    "index": 0,
+    "variant": "G8899 =",
+    "source_gloss": "a wine press",
+    "gloss_fr": "pressoir à vin"
+  },
+  {
+    "strong": "G8900",
+    "index": 0,
+    "variant": "G8900 =",
+    "source_gloss": "a crop",
+    "gloss_fr": "récolte"
+  },
+  {
+    "strong": "G8901",
+    "index": 0,
+    "variant": "G8901 =",
+    "source_gloss": "a battlement",
+    "gloss_fr": "créneau de rempart"
+  },
+  {
+    "strong": "G8905",
+    "index": 0,
+    "variant": "G8905 =",
+    "source_gloss": "a forefather",
+    "gloss_fr": "ancêtre"
+  },
+  {
+    "strong": "G8910",
+    "index": 0,
+    "variant": "G8910 =",
+    "source_gloss": "to die in addition",
+    "gloss_fr": "mourir également"
+  },
+  {
+    "strong": "G8912",
+    "index": 0,
+    "variant": "G8912 =",
+    "source_gloss": "amalgamated",
+    "gloss_fr": "amalgamé"
+  },
+  {
+    "strong": "G8913",
+    "index": 0,
+    "variant": "G8913 =",
+    "source_gloss": "unite with",
+    "gloss_fr": "s’unir à"
+  },
+  {
+    "strong": "G8914",
+    "index": 0,
+    "variant": "G8914 =",
+    "source_gloss": "acceptable",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8918",
+    "index": 0,
+    "variant": "G8918 =",
+    "source_gloss": "to burn besides",
+    "gloss_fr": "brûler également"
+  },
+  {
+    "strong": "G8921",
+    "index": 0,
+    "variant": "G8921 =",
+    "source_gloss": "to convert",
+    "gloss_fr": "convertir"
+  },
+  {
+    "strong": "G8925",
+    "index": 0,
+    "variant": "G8925 =",
+    "source_gloss": "to press to",
+    "gloss_fr": "presser contre"
+  },
+  {
+    "strong": "G8928",
+    "index": 0,
+    "variant": "G8928 =",
+    "source_gloss": "burnt",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8930",
+    "index": 0,
+    "variant": "G8930 =",
+    "source_gloss": "a pillow",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8933",
+    "index": 0,
+    "variant": "G8933 =",
+    "source_gloss": "to mingle with",
+    "gloss_fr": "se mêler à"
+  },
+  {
+    "strong": "G8937",
+    "index": 0,
+    "variant": "G8937 =",
+    "source_gloss": "to shut",
+    "gloss_fr": "fermer"
+  },
+  {
+    "strong": "G8938",
+    "index": 0,
+    "variant": "G8938 =",
+    "source_gloss": "a loathsome thing",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8942",
+    "index": 0,
+    "variant": "G8942 =",
+    "source_gloss": "to salivate upon",
+    "gloss_fr": "saliver sur"
+  },
+  {
+    "strong": "G8944",
+    "index": 0,
+    "variant": "G8944 =",
+    "source_gloss": "an antechamber",
+    "gloss_fr": "antichambre"
+  },
+  {
+    "strong": "G8946",
+    "index": 0,
+    "variant": "G8946 =",
+    "source_gloss": "to rejoice with",
+    "gloss_fr": "se réjouir avec"
+  },
+  {
+    "strong": "G8947",
+    "index": 0,
+    "variant": "G8947 =",
+    "source_gloss": "to pour on",
+    "gloss_fr": "verser sur"
+  },
+  {
+    "strong": "G8950",
+    "index": 0,
+    "variant": "G8950 =",
+    "source_gloss": "area around a wall",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8954",
+    "index": 0,
+    "variant": "G8954 =",
+    "source_gloss": "offered as an excuse",
+    "gloss_fr": "présenté comme excuse"
+  },
+  {
+    "strong": "G8959",
+    "index": 0,
+    "variant": "G8959 =",
+    "source_gloss": "excrement",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8961",
+    "index": 0,
+    "variant": "G8961 =",
+    "source_gloss": "from morning",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8963",
+    "index": 0,
+    "variant": "G8963 =",
+    "source_gloss": "be seated first",
+    "gloss_fr": "être assis en premier"
+  },
+  {
+    "strong": "G8964",
+    "index": 0,
+    "variant": "G8964 =",
+    "source_gloss": "to put forth first",
+    "gloss_fr": "produire en premier"
+  },
+  {
+    "strong": "G8965",
+    "index": 0,
+    "variant": "G8965 =",
+    "source_gloss": "first-born",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8966",
+    "index": 0,
+    "variant": "G8966 =",
+    "source_gloss": "first produce",
+    "gloss_fr": "premières productions ; prémices"
+  },
+  {
+    "strong": "G8968",
+    "index": 0,
+    "variant": "G8968 =",
+    "source_gloss": "beginning of speaking",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8969",
+    "index": 0,
+    "variant": "G8969 =",
+    "source_gloss": "to give a right of first-born",
+    "gloss_fr": "accorder le droit d’aînesse"
+  },
+  {
+    "strong": "G8970",
+    "index": 0,
+    "variant": "G8970 =",
+    "source_gloss": "to give birth first time",
+    "gloss_fr": "enfanter pour la première fois"
+  },
+  {
+    "strong": "G8974",
+    "index": 0,
+    "variant": "G8974 =",
+    "source_gloss": "trickery",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8976",
+    "index": 0,
+    "variant": "G8976 =",
+    "source_gloss": "to grow wings",
+    "gloss_fr": "développer des ailes"
+  },
+  {
+    "strong": "G8980",
+    "index": 0,
+    "variant": "G8980 =",
+    "source_gloss": "hairless",
+    "gloss_fr": "sans poils"
+  },
+  {
+    "strong": "G8981",
+    "index": 0,
+    "variant": "G8981 =",
+    "source_gloss": "spittle",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8982",
+    "index": 0,
+    "variant": "G8982 =",
+    "source_gloss": "fold",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8983",
+    "index": 0,
+    "variant": "G8983 =",
+    "source_gloss": "fold",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G8984",
+    "index": 0,
+    "variant": "G8984 =",
+    "source_gloss": "to make poor",
+    "gloss_fr": "appauvrir"
+  },
+  {
+    "strong": "G8990",
+    "index": 0,
+    "variant": "G8990 =",
+    "source_gloss": "boxwood",
+    "gloss_fr": "buis"
+  },
+  {
+    "strong": "G8991",
+    "index": 0,
+    "variant": "G8991 =",
+    "source_gloss": "a towered fortification",
+    "gloss_fr": "fortification munie de tours"
+  },
+  {
+    "strong": "G8997",
+    "index": 0,
+    "variant": "G8997 =",
+    "source_gloss": "be reddish",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9001",
+    "index": 0,
+    "variant": "G9001 =",
+    "source_gloss": "a refiner",
+    "gloss_fr": "affineur"
+  },
+  {
+    "strong": "G9003",
+    "index": 0,
+    "variant": "G9003 =",
+    "source_gloss": "a breach",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9004",
+    "index": 0,
+    "variant": "G9004 =",
+    "source_gloss": "a tender branch",
+    "gloss_fr": "jeune branche tendre"
+  },
+  {
+    "strong": "G9005",
+    "index": 0,
+    "variant": "G9005 =",
+    "source_gloss": "broom shrub",
+    "gloss_fr": "genêt"
+  },
+  {
+    "strong": "G9008",
+    "index": 0,
+    "variant": "G9008 =",
+    "source_gloss": "ragged",
+    "gloss_fr": "déchiqueté ; en haillons"
+  },
+  {
+    "strong": "G9009",
+    "index": 0,
+    "variant": "G9009 =",
+    "source_gloss": "thread",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9010",
+    "index": 0,
+    "variant": "G9010 =",
+    "source_gloss": "white-thorn",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9011",
+    "index": 0,
+    "variant": "G9011 =",
+    "source_gloss": "speckled",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9014",
+    "index": 0,
+    "variant": "G9014 =",
+    "source_gloss": "courier",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9015",
+    "index": 0,
+    "variant": "G9015 =",
+    "source_gloss": "to dash down",
+    "gloss_fr": "précipiter"
+  },
+  {
+    "strong": "G9016",
+    "index": 0,
+    "variant": "G9016 =",
+    "source_gloss": "a stitcher",
+    "gloss_fr": "personne qui coud"
+  },
+  {
+    "strong": "G9017",
+    "index": 0,
+    "variant": "G9017 =",
+    "source_gloss": "a stitched work",
+    "gloss_fr": "ouvrage cousu"
+  },
+  {
+    "strong": "G9019",
+    "index": 0,
+    "variant": "G9019 =",
+    "source_gloss": "to snore",
+    "gloss_fr": "ronfler"
+  },
+  {
+    "strong": "G9020",
+    "index": 0,
+    "variant": "G9020 =",
+    "source_gloss": "to stray",
+    "gloss_fr": "s’égarer"
+  },
+  {
+    "strong": "G9021",
+    "index": 0,
+    "variant": "G9021 =",
+    "source_gloss": "to stray",
+    "gloss_fr": "s’égarer"
+  },
+  {
+    "strong": "G9023",
+    "index": 0,
+    "variant": "G9023 =",
+    "source_gloss": "balm",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9028",
+    "index": 0,
+    "variant": "G9028 =",
+    "source_gloss": "ventilated",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9032",
+    "index": 0,
+    "variant": "G9032 =",
+    "source_gloss": "a pomegranate figure",
+    "gloss_fr": "motif de grenade"
+  },
+  {
+    "strong": "G9035",
+    "index": 0,
+    "variant": "G9035 =",
+    "source_gloss": "a pomegranate grove",
+    "gloss_fr": "plantation de grenadiers"
+  },
+  {
+    "strong": "G9039",
+    "index": 0,
+    "variant": "G9039 =",
+    "source_gloss": "a rescuer",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9040",
+    "index": 0,
+    "variant": "G9040 =",
+    "source_gloss": "a perfumer",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9041",
+    "index": 0,
+    "variant": "G9041 =",
+    "source_gloss": "stone",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9042",
+    "index": 0,
+    "variant": "G9042 =",
+    "source_gloss": "6",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9044",
+    "index": 0,
+    "variant": "G9044 =",
+    "source_gloss": "glory",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9045",
+    "index": 0,
+    "variant": "G9045 =",
+    "source_gloss": "a thicket",
+    "gloss_fr": "fourré"
+  },
+  {
+    "strong": "G9048",
+    "index": 0,
+    "variant": "G9048 =",
+    "source_gloss": "a plain",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9049",
+    "index": 0,
+    "variant": "G9049 =",
+    "source_gloss": "ranks",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9051",
+    "index": 0,
+    "variant": "G9051 =",
+    "source_gloss": "to disintegrate",
+    "gloss_fr": "se désintégrer"
+  },
+  {
+    "strong": "G9053",
+    "index": 0,
+    "variant": "G9053 =",
+    "source_gloss": "planked",
+    "gloss_fr": "garni de planches"
+  },
+  {
+    "strong": "G9054",
+    "index": 0,
+    "variant": "G9054 =",
+    "source_gloss": "rottenness",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9055",
+    "index": 0,
+    "variant": "G9055 =",
+    "source_gloss": "to rot",
+    "gloss_fr": "pourrir"
+  },
+  {
+    "strong": "G9056",
+    "index": 0,
+    "variant": "G9056 =",
+    "source_gloss": "pantaloons",
+    "gloss_fr": "pantalons"
+  },
+  {
+    "strong": "G9057",
+    "index": 0,
+    "variant": "G9057 =",
+    "source_gloss": "a carnelian",
+    "gloss_fr": "cornaline"
+  },
+  {
+    "strong": "G9061",
+    "index": 0,
+    "variant": "G9061 =",
+    "source_gloss": "cheese",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9062",
+    "index": 0,
+    "variant": "G9062 =",
+    "source_gloss": "clearly",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9064",
+    "index": 0,
+    "variant": "G9064 =",
+    "source_gloss": "a spear",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9066",
+    "index": 0,
+    "variant": "G9066 =",
+    "source_gloss": "of three years",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9067",
+    "index": 0,
+    "variant": "G9067 =",
+    "source_gloss": "seraphim",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9068",
+    "index": 0,
+    "variant": "G9068 =",
+    "source_gloss": "a beet",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9071",
+    "index": 0,
+    "variant": "G9071 =",
+    "source_gloss": "a signal",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9072",
+    "index": 0,
+    "variant": "G9072 =",
+    "source_gloss": "putrefaction",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9074",
+    "index": 0,
+    "variant": "G9074 =",
+    "source_gloss": "a jawbone",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9077",
+    "index": 0,
+    "variant": "G9077 =",
+    "source_gloss": "saliva",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9078",
+    "index": 0,
+    "variant": "G9078 =",
+    "source_gloss": "a portion",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9079",
+    "index": 0,
+    "variant": "G9079 =",
+    "source_gloss": "a shekel",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9080",
+    "index": 0,
+    "variant": "G9080 =",
+    "source_gloss": "a cucumber garden",
+    "gloss_fr": "jardin de concombres"
+  },
+  {
+    "strong": "G9082",
+    "index": 0,
+    "variant": "G9082 =",
+    "source_gloss": "ornaments",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9083",
+    "index": 0,
+    "variant": "G9083 =",
+    "source_gloss": "a consecrated lock of hair",
+    "gloss_fr": "mèche de cheveux consacrée"
+  },
+  {
+    "strong": "G9084",
+    "index": 0,
+    "variant": "G9084 =",
+    "source_gloss": "be well fed",
+    "gloss_fr": "être bien nourri"
+  },
+  {
+    "strong": "G9085",
+    "index": 0,
+    "variant": "G9085 =",
+    "source_gloss": "a granary",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9087",
+    "index": 0,
+    "variant": "G9087 =",
+    "source_gloss": "provision",
+    "gloss_fr": "provision"
+  },
+  {
+    "strong": "G9088",
+    "index": 0,
+    "variant": "G9088 =",
+    "source_gloss": "to measure out grain",
+    "gloss_fr": "mesurer le grain"
+  },
+  {
+    "strong": "G9091",
+    "index": 0,
+    "variant": "G9091 =",
+    "source_gloss": "a veil",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9093",
+    "index": 0,
+    "variant": "G9093 =",
+    "source_gloss": "crooked",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9094",
+    "index": 0,
+    "variant": "G9094 =",
+    "source_gloss": "to trip up",
+    "gloss_fr": "faire trébucher"
+  },
+  {
+    "strong": "G9097",
+    "index": 0,
+    "variant": "G9097 =",
+    "source_gloss": "a shelterer",
+    "gloss_fr": "protecteur"
+  },
+  {
+    "strong": "G9099",
+    "index": 0,
+    "variant": "G9099 =",
+    "source_gloss": "protected",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9103",
+    "index": 0,
+    "variant": "G9103 =",
+    "source_gloss": "provisions officer",
+    "gloss_fr": "intendant des vivres"
+  },
+  {
+    "strong": "G9105",
+    "index": 0,
+    "variant": "G9105 =",
+    "source_gloss": "an awning",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9107",
+    "index": 0,
+    "variant": "G9107 =",
+    "source_gloss": "hard-hearted",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9108",
+    "index": 0,
+    "variant": "G9108 =",
+    "source_gloss": "harsh",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9110",
+    "index": 0,
+    "variant": "G9110 =",
+    "source_gloss": "a midge",
+    "gloss_fr": "moucheron"
+  },
+  {
+    "strong": "G9113",
+    "index": 0,
+    "variant": "G9113 =",
+    "source_gloss": "crookedly",
+    "gloss_fr": "de manière tortueuse"
+  },
+  {
+    "strong": "G9114",
+    "index": 0,
+    "variant": "G9114 =",
+    "source_gloss": "a high rock",
+    "gloss_fr": "rocher élevé"
+  },
+  {
+    "strong": "G9116",
+    "index": 0,
+    "variant": "G9116 =",
+    "source_gloss": "garlic",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9117",
+    "index": 0,
+    "variant": "G9117 =",
+    "source_gloss": "to darken",
+    "gloss_fr": "assombrir"
+  },
+  {
+    "strong": "G9118",
+    "index": 0,
+    "variant": "G9118 =",
+    "source_gloss": "moonlight",
+    "gloss_fr": "clair de lune"
+  },
+  {
+    "strong": "G9123",
+    "index": 0,
+    "variant": "G9123 =",
+    "source_gloss": "an impediment",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9124",
+    "index": 0,
+    "variant": "G9124 =",
+    "source_gloss": "an emerald",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9125",
+    "index": 0,
+    "variant": "G9125 =",
+    "source_gloss": "beauty treatment",
+    "gloss_fr": "soin de beauté"
+  },
+  {
+    "strong": "G9126",
+    "index": 0,
+    "variant": "G9126 =",
+    "source_gloss": "to diminish",
+    "gloss_fr": "diminuer"
+  },
+  {
+    "strong": "G9128",
+    "index": 0,
+    "variant": "G9128 =",
+    "source_gloss": "an emery stone",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9129",
+    "index": 0,
+    "variant": "G9129 =",
+    "source_gloss": "of myrrh",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9131",
+    "index": 0,
+    "variant": "G9131 =",
+    "source_gloss": "to give wisdom",
+    "gloss_fr": "donner la sagesse"
+  },
+  {
+    "strong": "G9132",
+    "index": 0,
+    "variant": "G9132 =",
+    "source_gloss": "wisely",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9139",
+    "index": 0,
+    "variant": "G9139 =",
+    "source_gloss": "a discharge of semen",
+    "gloss_fr": "émission de sperme"
+  },
+  {
+    "strong": "G9143",
+    "index": 0,
+    "variant": "G9143 =",
+    "source_gloss": "ashen",
+    "gloss_fr": "couleur de cendre"
+  },
+  {
+    "strong": "G9144",
+    "index": 0,
+    "variant": "G9144 =",
+    "source_gloss": "a libation bowl",
+    "gloss_fr": "coupe à libation"
+  },
+  {
+    "strong": "G9146",
+    "index": 0,
+    "variant": "G9146 =",
+    "source_gloss": "a drop (liquid)",
+    "gloss_fr": "goutte de liquide"
+  },
+  {
+    "strong": "G9149",
+    "index": 0,
+    "variant": "G9149 =",
+    "source_gloss": "a scale-weight",
+    "gloss_fr": "poids de balance"
+  },
+  {
+    "strong": "G9152",
+    "index": 0,
+    "variant": "G9152 =",
+    "source_gloss": "balsam",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9153",
+    "index": 0,
+    "variant": "G9153 =",
+    "source_gloss": "to trickle",
+    "gloss_fr": "ruisseler"
+  },
+  {
+    "strong": "G9154",
+    "index": 0,
+    "variant": "G9154 =",
+    "source_gloss": "a dried grape",
+    "gloss_fr": "raisin sec"
+  },
+  {
+    "strong": "G9156",
+    "index": 0,
+    "variant": "G9156 =",
+    "source_gloss": "to grow fat",
+    "gloss_fr": "grossir"
+  },
+  {
+    "strong": "G9164",
+    "index": 0,
+    "variant": "G9164 =",
+    "source_gloss": "straitness",
+    "gloss_fr": "étroitesse"
+  },
+  {
+    "strong": "G9165",
+    "index": 0,
+    "variant": "G9165 =",
+    "source_gloss": "hard-hearted",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9169",
+    "index": 0,
+    "variant": "G9169 =",
+    "source_gloss": "a breastband",
+    "gloss_fr": "bandeau de poitrine"
+  },
+  {
+    "strong": "G9170",
+    "index": 0,
+    "variant": "G9170 =",
+    "source_gloss": "a breast",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9172",
+    "index": 0,
+    "variant": "G9172 =",
+    "source_gloss": "an inscription on a monument",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9174",
+    "index": 0,
+    "variant": "G9174 =",
+    "source_gloss": "a pillar",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9178",
+    "index": 0,
+    "variant": "G9178 =",
+    "source_gloss": "densely",
+    "gloss_fr": "densément"
+  },
+  {
+    "strong": "G9179",
+    "index": 0,
+    "variant": "G9179 =",
+    "source_gloss": "antimony",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9182",
+    "index": 0,
+    "variant": "G9182 =",
+    "source_gloss": "to brighten",
+    "gloss_fr": "éclaircir"
+  },
+  {
+    "strong": "G9183",
+    "index": 0,
+    "variant": "G9183 =",
+    "source_gloss": "shine",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9185",
+    "index": 0,
+    "variant": "G9185 =",
+    "source_gloss": "to pile",
+    "gloss_fr": "entasser"
+  },
+  {
+    "strong": "G9189",
+    "index": 0,
+    "variant": "G9189 =",
+    "source_gloss": "a uniform",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9190",
+    "index": 0,
+    "variant": "G9190 =",
+    "source_gloss": "a keeper of wardrobe",
+    "gloss_fr": "gardien des vêtements"
+  },
+  {
+    "strong": "G9192",
+    "index": 0,
+    "variant": "G9192 =",
+    "source_gloss": "a thinker",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9193",
+    "index": 0,
+    "variant": "G9193 =",
+    "source_gloss": "perverseness",
+    "gloss_fr": "perversité"
+  },
+  {
+    "strong": "G9194",
+    "index": 0,
+    "variant": "G9194 =",
+    "source_gloss": "insidious",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9195",
+    "index": 0,
+    "variant": "G9195 =",
+    "source_gloss": "to wring out",
+    "gloss_fr": "essorer"
+  },
+  {
+    "strong": "G9196",
+    "index": 0,
+    "variant": "G9196 =",
+    "source_gloss": "herald of an army",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9197",
+    "index": 0,
+    "variant": "G9197 =",
+    "source_gloss": "a  military encampment",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9201",
+    "index": 0,
+    "variant": "G9201 =",
+    "source_gloss": "tough",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9204",
+    "index": 0,
+    "variant": "G9204 =",
+    "source_gloss": "round",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9205",
+    "index": 0,
+    "variant": "G9205 =",
+    "source_gloss": "a battleline",
+    "gloss_fr": "ligne de bataille"
+  },
+  {
+    "strong": "G9206",
+    "index": 0,
+    "variant": "G9206 =",
+    "source_gloss": "to chirp",
+    "gloss_fr": "gazouiller"
+  },
+  {
+    "strong": "G9211",
+    "index": 0,
+    "variant": "G9211 =",
+    "source_gloss": "turnings",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9215",
+    "index": 0,
+    "variant": "G9215 =",
+    "source_gloss": "of hemp",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9216",
+    "index": 0,
+    "variant": "G9216 =",
+    "source_gloss": "hemp",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9218",
+    "index": 0,
+    "variant": "G9218 =",
+    "source_gloss": "be intimate with",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9220",
+    "index": 0,
+    "variant": "G9220 =",
+    "source_gloss": "to interweave",
+    "gloss_fr": "entrelacer"
+  },
+  {
+    "strong": "G9222",
+    "index": 0,
+    "variant": "G9222 =",
+    "source_gloss": "a marriage veil",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9223",
+    "index": 0,
+    "variant": "G9223 =",
+    "source_gloss": "to inherit together",
+    "gloss_fr": "hériter ensemble"
+  },
+  {
+    "strong": "G9226",
+    "index": 0,
+    "variant": "G9226 =",
+    "source_gloss": "to carry together",
+    "gloss_fr": "porter ensemble"
+  },
+  {
+    "strong": "G9229",
+    "index": 0,
+    "variant": "G9229 =",
+    "source_gloss": "to mix horns",
+    "gloss_fr": "entremêler les cornes"
+  },
+  {
+    "strong": "G9230",
+    "index": 0,
+    "variant": "G9230 =",
+    "source_gloss": "a splinter",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9232",
+    "index": 0,
+    "variant": "G9232 =",
+    "source_gloss": "a joinery",
+    "gloss_fr": "assemblage de menuiserie"
+  },
+  {
+    "strong": "G9234",
+    "index": 0,
+    "variant": "G9234 =",
+    "source_gloss": "joined",
+    "gloss_fr": "joint"
+  },
+  {
+    "strong": "G9236",
+    "index": 0,
+    "variant": "G9236 =",
+    "source_gloss": "to engulf",
+    "gloss_fr": "engloutir"
+  },
+  {
+    "strong": "G9237",
+    "index": 0,
+    "variant": "G9237 =",
+    "source_gloss": "a bed-mate",
+    "gloss_fr": "compagnon de lit"
+  },
+  {
+    "strong": "G9240",
+    "index": 0,
+    "variant": "G9240 =",
+    "source_gloss": "interpretation",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9244",
+    "index": 0,
+    "variant": "G9244 =",
+    "source_gloss": "to tie together",
+    "gloss_fr": "lier ensemble"
+  },
+  {
+    "strong": "G9246",
+    "index": 0,
+    "variant": "G9246 =",
+    "source_gloss": "a fig grove",
+    "gloss_fr": "plantation de figuiers"
+  },
+  {
+    "strong": "G9252",
+    "index": 0,
+    "variant": "G9252 =",
+    "source_gloss": "to join in reviling",
+    "gloss_fr": "participer aux outrages"
+  },
+  {
+    "strong": "G9253",
+    "index": 0,
+    "variant": "G9253 =",
+    "source_gloss": "be compared with",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9254",
+    "index": 0,
+    "variant": "G9254 =",
+    "source_gloss": "a coupling",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9255",
+    "index": 0,
+    "variant": "G9255 =",
+    "source_gloss": "a coupling",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9256",
+    "index": 0,
+    "variant": "G9256 =",
+    "source_gloss": "an ally",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9258",
+    "index": 0,
+    "variant": "G9258 =",
+    "source_gloss": "be fond of carousing",
+    "gloss_fr": "aimer les beuveries"
+  },
+  {
+    "strong": "G9260",
+    "index": 0,
+    "variant": "G9260 =",
+    "source_gloss": "to feed together",
+    "gloss_fr": "se nourrir ensemble"
+  },
+  {
+    "strong": "G9274",
+    "index": 0,
+    "variant": "G9274 =",
+    "source_gloss": "closely joined",
+    "gloss_fr": "étroitement uni"
+  },
+  {
+    "strong": "G9276",
+    "index": 0,
+    "variant": "G9276 =",
+    "source_gloss": "fulfillment",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9279",
+    "index": 0,
+    "variant": "G9279 =",
+    "source_gloss": "to clasp together",
+    "gloss_fr": "joindre étroitement"
+  },
+  {
+    "strong": "G9281",
+    "index": 0,
+    "variant": "G9281 =",
+    "source_gloss": "to adhere with",
+    "gloss_fr": "adhérer à"
+  },
+  {
+    "strong": "G9282",
+    "index": 0,
+    "variant": "G9282 =",
+    "source_gloss": "to grapple together",
+    "gloss_fr": "lutter ensemble"
+  },
+  {
+    "strong": "G9285",
+    "index": 0,
+    "variant": "G9285 =",
+    "source_gloss": "to lament together",
+    "gloss_fr": "se lamenter ensemble"
+  },
+  {
+    "strong": "G9287",
+    "index": 0,
+    "variant": "G9287 =",
+    "source_gloss": "to parch",
+    "gloss_fr": "dessécher ; griller"
+  },
+  {
+    "strong": "G9289",
+    "index": 0,
+    "variant": "G9289 =",
+    "source_gloss": "harmoniously",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9293",
+    "index": 0,
+    "variant": "G9293 =",
+    "source_gloss": "intermingling with",
+    "gloss_fr": "mélange avec"
+  },
+  {
+    "strong": "G9294",
+    "index": 0,
+    "variant": "G9294 =",
+    "source_gloss": "to join in carrying off",
+    "gloss_fr": "participer à l’enlèvement"
+  },
+  {
+    "strong": "G9295",
+    "index": 0,
+    "variant": "G9295 =",
+    "source_gloss": "a meeting with",
+    "gloss_fr": "rencontre avec"
+  },
+  {
+    "strong": "G9296",
+    "index": 0,
+    "variant": "G9296 =",
+    "source_gloss": "an event",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9300",
+    "index": 0,
+    "variant": "G9300 =",
+    "source_gloss": "an association",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9304",
+    "index": 0,
+    "variant": "G9304 =",
+    "source_gloss": "to  sit together with",
+    "gloss_fr": "s’asseoir avec"
+  },
+  {
+    "strong": "G9305",
+    "index": 0,
+    "variant": "G9305 =",
+    "source_gloss": "to join in making war",
+    "gloss_fr": "faire la guerre ensemble"
+  },
+  {
+    "strong": "G9306",
+    "index": 0,
+    "variant": "G9306 =",
+    "source_gloss": "to go forth together",
+    "gloss_fr": "partir ensemble"
+  },
+  {
+    "strong": "G9312",
+    "index": 0,
+    "variant": "G9312 =",
+    "source_gloss": "to consider together",
+    "gloss_fr": "examiner ensemble"
+  },
+  {
+    "strong": "G9316",
+    "index": 0,
+    "variant": "G9316 =",
+    "source_gloss": "a female companion",
+    "gloss_fr": "compagne"
+  },
+  {
+    "strong": "G9318",
+    "index": 0,
+    "variant": "G9318 =",
+    "source_gloss": "to bring understanding to",
+    "gloss_fr": "faire comprendre"
+  },
+  {
+    "strong": "G9319",
+    "index": 0,
+    "variant": "G9319 =",
+    "source_gloss": "expertly",
+    "gloss_fr": "avec expertise"
+  },
+  {
+    "strong": "G9320",
+    "index": 0,
+    "variant": "G9320 =",
+    "source_gloss": "be glad with",
+    "gloss_fr": "se réjouir avec"
+  },
+  {
+    "strong": "G9322",
+    "index": 0,
+    "variant": "G9322 =",
+    "source_gloss": "to acquiesce",
+    "gloss_fr": "acquiescer"
+  },
+  {
+    "strong": "G9323",
+    "index": 0,
+    "variant": "G9323 =",
+    "source_gloss": "an agreement with",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9328",
+    "index": 0,
+    "variant": "G9328 =",
+    "source_gloss": "to collect clouds together",
+    "gloss_fr": "rassembler les nuages"
+  },
+  {
+    "strong": "G9330",
+    "index": 0,
+    "variant": "G9330 =",
+    "source_gloss": "a sister-in-law",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9333",
+    "index": 0,
+    "variant": "G9333 =",
+    "source_gloss": "closing of a wound",
+    "gloss_fr": "fermeture d’une plaie"
+  },
+  {
+    "strong": "G9334",
+    "index": 0,
+    "variant": "G9334 =",
+    "source_gloss": "an arranged order",
+    "gloss_fr": "ordre établi"
+  },
+  {
+    "strong": "G9338",
+    "index": 0,
+    "variant": "G9338 =",
+    "source_gloss": "custom (tax)",
+    "gloss_fr": "droit de douane"
+  },
+  {
+    "strong": "G9342",
+    "index": 0,
+    "variant": "G9342 =",
+    "source_gloss": "a defeat",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9343",
+    "index": 0,
+    "variant": "G9343 =",
+    "source_gloss": "to roll together",
+    "gloss_fr": "rouler ensemble"
+  },
+  {
+    "strong": "G9345",
+    "index": 0,
+    "variant": "G9345 =",
+    "source_gloss": "a woven part",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9350",
+    "index": 0,
+    "variant": "G9350 =",
+    "source_gloss": "a hissing",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9357",
+    "index": 0,
+    "variant": "G9357 =",
+    "source_gloss": "a quaking",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9358",
+    "index": 0,
+    "variant": "G9358 =",
+    "source_gloss": "to shake",
+    "gloss_fr": "secouer"
+  },
+  {
+    "strong": "G9363",
+    "index": 0,
+    "variant": "G9363 =",
+    "source_gloss": "a knob",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9367",
+    "index": 0,
+    "variant": "G9367 =",
+    "source_gloss": "a trip",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9372",
+    "index": 0,
+    "variant": "G9372 =",
+    "source_gloss": "to wedge",
+    "gloss_fr": "caler"
+  },
+  {
+    "strong": "G9377",
+    "index": 0,
+    "variant": "G9377 =",
+    "source_gloss": "to strike with a hammer",
+    "gloss_fr": "frapper au marteau"
+  },
+  {
+    "strong": "G9378",
+    "index": 0,
+    "variant": "G9378 =",
+    "source_gloss": "a hammer-smith",
+    "gloss_fr": "forgeron"
+  },
+  {
+    "strong": "G9381",
+    "index": 0,
+    "variant": "G9381 =",
+    "source_gloss": "kindling",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9383",
+    "index": 0,
+    "variant": "G9383 =",
+    "source_gloss": "a fissure",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9390",
+    "index": 0,
+    "variant": "G9390 =",
+    "source_gloss": "a choice vine",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9392",
+    "index": 0,
+    "variant": "G9392 =",
+    "source_gloss": "ram's horn",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9396",
+    "index": 0,
+    "variant": "G9396 =",
+    "source_gloss": "miserably",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9401",
+    "index": 0,
+    "variant": "G9401 =",
+    "source_gloss": "be humble-minded",
+    "gloss_fr": "être humble"
+  },
+  {
+    "strong": "G9410",
+    "index": 0,
+    "variant": "G9410 =",
+    "source_gloss": "a stonemason",
+    "gloss_fr": "tailleur de pierre"
+  },
+  {
+    "strong": "G9415",
+    "index": 0,
+    "variant": "G9415 =",
+    "source_gloss": "to perfect a work",
+    "gloss_fr": "achever un ouvrage"
+  },
+  {
+    "strong": "G9420",
+    "index": 0,
+    "variant": "G9420 =",
+    "source_gloss": "an observer of signs",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9424",
+    "index": 0,
+    "variant": "G9424 =",
+    "source_gloss": "delightfulness",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9427",
+    "index": 0,
+    "variant": "G9427 =",
+    "source_gloss": "forty-two",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9428",
+    "index": 0,
+    "variant": "G9428 =",
+    "source_gloss": "forty-seven",
+    "gloss_fr": "quarante-sept"
+  },
+  {
+    "strong": "G9429",
+    "index": 0,
+    "variant": "G9429 =",
+    "source_gloss": "forty-eight",
+    "gloss_fr": "quarante-huit"
+  },
+  {
+    "strong": "G9430",
+    "index": 0,
+    "variant": "G9430 =",
+    "source_gloss": "forty-five",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9431",
+    "index": 0,
+    "variant": "G9431 =",
+    "source_gloss": "forty-three",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9434",
+    "index": 0,
+    "variant": "G9434 =",
+    "source_gloss": "four-drachma",
+    "gloss_fr": "quatre drachmes"
+  },
+  {
+    "strong": "G9437",
+    "index": 0,
+    "variant": "G9437 =",
+    "source_gloss": "four hundredth",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9438",
+    "index": 0,
+    "variant": "G9438 =",
+    "source_gloss": "quadrangular",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9439",
+    "index": 0,
+    "variant": "G9439 =",
+    "source_gloss": "fourfold",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9441",
+    "index": 0,
+    "variant": "G9441 =",
+    "source_gloss": "arranged in four rows",
+    "gloss_fr": "disposé en quatre rangées"
+  },
+  {
+    "strong": "G9443",
+    "index": 0,
+    "variant": "G9443 =",
+    "source_gloss": "Tebeth",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9444",
+    "index": 0,
+    "variant": "G9444 =",
+    "source_gloss": "a frying pan",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9445",
+    "index": 0,
+    "variant": "G9445 =",
+    "source_gloss": "radiance",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9447",
+    "index": 0,
+    "variant": "G9447 =",
+    "source_gloss": "radiance",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9449",
+    "index": 0,
+    "variant": "G9449 =",
+    "source_gloss": "to suckle",
+    "gloss_fr": "allaiter ; téter"
+  },
+  {
+    "strong": "G9452",
+    "index": 0,
+    "variant": "G9452 =",
+    "source_gloss": "to assess",
+    "gloss_fr": "évaluer"
+  },
+  {
+    "strong": "G9453",
+    "index": 0,
+    "variant": "G9453 =",
+    "source_gloss": "vibration",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9457",
+    "index": 0,
+    "variant": "G9457 =",
+    "source_gloss": "birth",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9461",
+    "index": 0,
+    "variant": "G9461 =",
+    "source_gloss": "a pruning knife",
+    "gloss_fr": "serpette"
+  },
+  {
+    "strong": "G9462",
+    "index": 0,
+    "variant": "G9462 =",
+    "source_gloss": "a roll of papyrus",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9466",
+    "index": 0,
+    "variant": "G9466 =",
+    "source_gloss": "a toparch",
+    "gloss_fr": "toparque"
+  },
+  {
+    "strong": "G9469",
+    "index": 0,
+    "variant": "G9469 =",
+    "source_gloss": "plainly",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9471",
+    "index": 0,
+    "variant": "G9471 =",
+    "source_gloss": "to stiffen the neck",
+    "gloss_fr": "raidir le cou"
+  },
+  {
+    "strong": "G9473",
+    "index": 0,
+    "variant": "G9473 =",
+    "source_gloss": "thirty-two",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9474",
+    "index": 0,
+    "variant": "G9474 =",
+    "source_gloss": "thirty-nine",
+    "gloss_fr": "trente-neuf"
+  },
+  {
+    "strong": "G9475",
+    "index": 0,
+    "variant": "G9475 =",
+    "source_gloss": "thirty-six",
+    "gloss_fr": "trente-six"
+  },
+  {
+    "strong": "G9476",
+    "index": 0,
+    "variant": "G9476 =",
+    "source_gloss": "thirty-seven",
+    "gloss_fr": "trente-sept"
+  },
+  {
+    "strong": "G9478",
+    "index": 0,
+    "variant": "G9478 =",
+    "source_gloss": "thirty-eight",
+    "gloss_fr": "trente-huit"
+  },
+  {
+    "strong": "G9479",
+    "index": 0,
+    "variant": "G9479 =",
+    "source_gloss": "thirty-five",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9480",
+    "index": 0,
+    "variant": "G9480 =",
+    "source_gloss": "thirty-three",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9481",
+    "index": 0,
+    "variant": "G9481 =",
+    "source_gloss": "thirty-four",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9485",
+    "index": 0,
+    "variant": "G9485 =",
+    "source_gloss": "be three years old",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9486",
+    "index": 0,
+    "variant": "G9486 =",
+    "source_gloss": "third day",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9487",
+    "index": 0,
+    "variant": "G9487 =",
+    "source_gloss": "be three parts",
+    "gloss_fr": "être en trois parties"
+  },
+  {
+    "strong": "G9489",
+    "index": 0,
+    "variant": "G9489 =",
+    "source_gloss": "triple",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9490",
+    "index": 0,
+    "variant": "G9490 =",
+    "source_gloss": "thirteen",
+    "gloss_fr": "treize"
+  },
+  {
+    "strong": "G9492",
+    "index": 0,
+    "variant": "G9492 =",
+    "source_gloss": "to do three times",
+    "gloss_fr": "faire trois fois"
+  },
+  {
+    "strong": "G9494",
+    "index": 0,
+    "variant": "G9494 =",
+    "source_gloss": "to do a third time",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9496",
+    "index": 0,
+    "variant": "G9496 =",
+    "source_gloss": "a tribune",
+    "gloss_fr": "tribun ; tribune"
+  },
+  {
+    "strong": "G9498",
+    "index": 0,
+    "variant": "G9498 =",
+    "source_gloss": "a braid",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9502",
+    "index": 0,
+    "variant": "G9502 =",
+    "source_gloss": "to nourish",
+    "gloss_fr": "nourrir"
+  },
+  {
+    "strong": "G9504",
+    "index": 0,
+    "variant": "G9504 =",
+    "source_gloss": "a disc",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9505",
+    "index": 0,
+    "variant": "G9505 =",
+    "source_gloss": "a grape gatherer",
+    "gloss_fr": "vendangeur"
+  },
+  {
+    "strong": "G9507",
+    "index": 0,
+    "variant": "G9507 =",
+    "source_gloss": "wine with dregs",
+    "gloss_fr": "vin avec sa lie"
+  },
+  {
+    "strong": "G9509",
+    "index": 0,
+    "variant": "G9509 =",
+    "source_gloss": "cheese",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9511",
+    "index": 0,
+    "variant": "G9511 =",
+    "source_gloss": "delicacy",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9514",
+    "index": 0,
+    "variant": "G9514 =",
+    "source_gloss": "performing on a tambourine",
+    "gloss_fr": "jeu du tambourin"
+  },
+  {
+    "strong": "G9516",
+    "index": 0,
+    "variant": "G9516 =",
+    "source_gloss": "be sovereign",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9518",
+    "index": 0,
+    "variant": "G9518 =",
+    "source_gloss": "to curdle into cheese",
+    "gloss_fr": "faire cailler en fromage"
+  },
+  {
+    "strong": "G9522",
+    "index": 0,
+    "variant": "G9522 =",
+    "source_gloss": "to heal",
+    "gloss_fr": "guérir"
+  },
+  {
+    "strong": "G9524",
+    "index": 0,
+    "variant": "G9524 =",
+    "source_gloss": "fairly",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9526",
+    "index": 0,
+    "variant": "G9526 =",
+    "source_gloss": "wetness",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9527",
+    "index": 0,
+    "variant": "G9527 =",
+    "source_gloss": "an aqueduct",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9529",
+    "index": 0,
+    "variant": "G9529 =",
+    "source_gloss": "a water-pot",
+    "gloss_fr": "jarre à eau"
+  },
+  {
+    "strong": "G9532",
+    "index": 0,
+    "variant": "G9532 =",
+    "source_gloss": "to rain",
+    "gloss_fr": "pleuvoir"
+  },
+  {
+    "strong": "G9535",
+    "index": 0,
+    "variant": "G9535 =",
+    "source_gloss": "singing of praise",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9539",
+    "index": 0,
+    "variant": "G9539 =",
+    "source_gloss": "to remove secretly",
+    "gloss_fr": "enlever secrètement"
+  },
+  {
+    "strong": "G9540",
+    "index": 0,
+    "variant": "G9540 =",
+    "source_gloss": "far above",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9541",
+    "index": 0,
+    "variant": "G9541 =",
+    "source_gloss": "overflowing",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9542",
+    "index": 0,
+    "variant": "G9542 =",
+    "source_gloss": "to shield",
+    "gloss_fr": "protéger"
+  },
+  {
+    "strong": "G9543",
+    "index": 0,
+    "variant": "G9543 =",
+    "source_gloss": "shielding",
+    "gloss_fr": "protection"
+  },
+  {
+    "strong": "G9544",
+    "index": 0,
+    "variant": "G9544 =",
+    "source_gloss": "a defender",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9545",
+    "index": 0,
+    "variant": "G9545 =",
+    "source_gloss": "to overpower",
+    "gloss_fr": "dominer par la force"
+  },
+  {
+    "strong": "G9547",
+    "index": 0,
+    "variant": "G9547 =",
+    "source_gloss": "to overflow",
+    "gloss_fr": "déborder"
+  },
+  {
+    "strong": "G9549",
+    "index": 0,
+    "variant": "G9549 =",
+    "source_gloss": "a lintel",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9550",
+    "index": 0,
+    "variant": "G9550 =",
+    "source_gloss": "to excel in strength",
+    "gloss_fr": "surpasser en force"
+  },
+  {
+    "strong": "G9552",
+    "index": 0,
+    "variant": "G9552 =",
+    "source_gloss": "to prevail against",
+    "gloss_fr": "l’emporter sur"
+  },
+  {
+    "strong": "G9553",
+    "index": 0,
+    "variant": "G9553 =",
+    "source_gloss": "immense",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9555",
+    "index": 0,
+    "variant": "G9555 =",
+    "source_gloss": "a pestle",
+    "gloss_fr": "pilon"
+  },
+  {
+    "strong": "G9556",
+    "index": 0,
+    "variant": "G9556 =",
+    "source_gloss": "neglect",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9558",
+    "index": 0,
+    "variant": "G9558 =",
+    "source_gloss": "disdain",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9560",
+    "index": 0,
+    "variant": "G9560 =",
+    "source_gloss": "overwhelming",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9562",
+    "index": 0,
+    "variant": "G9562 =",
+    "source_gloss": "overjoyed",
+    "gloss_fr": "comblé de joie"
+  },
+  {
+    "strong": "G9563",
+    "index": 0,
+    "variant": "G9563 =",
+    "source_gloss": "to overflow",
+    "gloss_fr": "déborder"
+  },
+  {
+    "strong": "G9564",
+    "index": 0,
+    "variant": "G9564 =",
+    "source_gloss": "head and shoulders above",
+    "gloss_fr": "nettement supérieur"
+  },
+  {
+    "strong": "G9570",
+    "index": 0,
+    "variant": "G9570 =",
+    "source_gloss": "subterranean",
+    "gloss_fr": "souterrain"
+  },
+  {
+    "strong": "G9572",
+    "index": 0,
+    "variant": "G9572 =",
+    "source_gloss": "an underpart",
+    "gloss_fr": "partie inférieure"
+  },
+  {
+    "strong": "G9574",
+    "index": 0,
+    "variant": "G9574 =",
+    "source_gloss": "to cover up",
+    "gloss_fr": "recouvrir"
+  },
+  {
+    "strong": "G9575",
+    "index": 0,
+    "variant": "G9575 =",
+    "source_gloss": "from beneath",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9579",
+    "index": 0,
+    "variant": "G9579 =",
+    "source_gloss": "a loosening",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9582",
+    "index": 0,
+    "variant": "G9582 =",
+    "source_gloss": "a memoir",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9583",
+    "index": 0,
+    "variant": "G9583 =",
+    "source_gloss": "a recorder",
+    "gloss_fr": "scribe ; greffier"
+  },
+  {
+    "strong": "G9587",
+    "index": 0,
+    "variant": "G9587 =",
+    "source_gloss": "be reddish",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9589",
+    "index": 0,
+    "variant": "G9589 =",
+    "source_gloss": "a fall",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9590",
+    "index": 0,
+    "variant": "G9590 =",
+    "source_gloss": "a garrison",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9591",
+    "index": 0,
+    "variant": "G9591 =",
+    "source_gloss": "a support",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9592",
+    "index": 0,
+    "variant": "G9592 =",
+    "source_gloss": "to support",
+    "gloss_fr": "soutenir"
+  },
+  {
+    "strong": "G9593",
+    "index": 0,
+    "variant": "G9593 =",
+    "source_gloss": "under a breast",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9596",
+    "index": 0,
+    "variant": "G9596 =",
+    "source_gloss": "subject to tribute",
+    "gloss_fr": "soumis au tribut"
+  },
+  {
+    "strong": "G9598",
+    "index": 0,
+    "variant": "G9598 =",
+    "source_gloss": "a spleen",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9600",
+    "index": 0,
+    "variant": "G9600 =",
+    "source_gloss": "an oil flask",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9603",
+    "index": 0,
+    "variant": "G9603 =",
+    "source_gloss": "a bruise",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9604",
+    "index": 0,
+    "variant": "G9604 =",
+    "source_gloss": "an afterthought",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9607",
+    "index": 0,
+    "variant": "G9607 =",
+    "source_gloss": "a weaver",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9608",
+    "index": 0,
+    "variant": "G9608 =",
+    "source_gloss": "a woven work",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9610",
+    "index": 0,
+    "variant": "G9610 =",
+    "source_gloss": "a proud heart",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9611",
+    "index": 0,
+    "variant": "G9611 =",
+    "source_gloss": "act of exaltation",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9616",
+    "index": 0,
+    "variant": "G9616 =",
+    "source_gloss": "baldness",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9620",
+    "index": 0,
+    "variant": "G9620 =",
+    "source_gloss": "a compound",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9622",
+    "index": 0,
+    "variant": "G9622 =",
+    "source_gloss": "a passover",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9624",
+    "index": 0,
+    "variant": "G9624 =",
+    "source_gloss": "to decorate with fretwork",
+    "gloss_fr": "décorer de motifs ajourés"
+  },
+  {
+    "strong": "G9625",
+    "index": 0,
+    "variant": "G9625 =",
+    "source_gloss": "a fretwork",
+    "gloss_fr": "ouvrage ajouré"
+  },
+  {
+    "strong": "G9627",
+    "index": 0,
+    "variant": "G9627 =",
+    "source_gloss": "a careless attitude",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9628",
+    "index": 0,
+    "variant": "G9628 =",
+    "source_gloss": "disparagement",
+    "gloss_fr": "dénigrement"
+  },
+  {
+    "strong": "G9629",
+    "index": 0,
+    "variant": "G9629 =",
+    "source_gloss": "heedless",
+    "gloss_fr": "insouciant"
+  },
+  {
+    "strong": "G9630",
+    "index": 0,
+    "variant": "G9630 =",
+    "source_gloss": "giving light",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9632",
+    "index": 0,
+    "variant": "G9632 =",
+    "source_gloss": "to endow",
+    "gloss_fr": "doter"
+  },
+  {
+    "strong": "G9633",
+    "index": 0,
+    "variant": "G9633 =",
+    "source_gloss": "corruption",
+    "gloss_fr": null
+  },
+  {
+    "strong": "G9635",
+    "index": 0,
+    "variant": "G9635 =",
+    "source_gloss": "to fumigate",
+    "gloss_fr": "fumiger"
+  },
+  {
+    "strong": "G9636",
+    "index": 0,
+    "variant": "G9636 =",
+    "source_gloss": "to wane",
+    "gloss_fr": "décroître"
+  },
+  {
+    "strong": "G9637",
+    "index": 0,
+    "variant": "G9637 =",
+    "source_gloss": "fond of sinning",
+    "gloss_fr": "enclin à pécher"
+  },
+  {
+    "strong": "G9639",
+    "index": 0,
+    "variant": "G9639 =",
+    "source_gloss": "to befriend",
+    "gloss_fr": "se lier d’amitié"
+  }
+]
