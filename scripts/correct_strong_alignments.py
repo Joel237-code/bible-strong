@@ -51,6 +51,59 @@ CORRECTIONS = {
         ([("viennent", ["H3947"]), (" l’enlever ", [])],
          [("viennent ", []), ("l’enlever", ["H3947"]), (" ", [])]),
     ],
+    # Genèse 17.20 : אֹתוֹ reprend Ismaël comme objet de « bénirai ».
+    # L’intensification מְאֹד מְאֹד est rendue par « à l’infini ».
+    "Gen.17.20": [
+        ([(", je le ", []), ("bénirai", ["H1288"])],
+         [(", je ", []), ("le", ["H853"]), (" ", []), ("bénirai", ["H1288"])]),
+        ([(" à ", []), ("l’", ["H853"]), ("infini", ["H3966"]), ("\u202f", []), (";", ["H3966"])],
+         [(" ", []), ("à l’infini", ["H3966"]), ("", ["H3966"]), ("\u202f;", [])]),
+    ],
+    # Genèse 19.8 : בְּעֵינֵיכֶם est rendu par « vous » dans « vous plaira ».
+    "Gen.19.8": [
+        ([(" ce qu’il vous ", []), ("plaira", ["H2896"]), (".", ["H5869"])],
+         [(" ce qu’il ", []), ("vous", ["H5869"]), (" ", []), ("plaira", ["H2896"]), (".", [])]),
+    ],
+    # Genèse 31.8 : כָל se rapporte chaque fois aux brebis et non aux petits.
+    "Gen.31.8": [
+        ([(", toutes les ", []), ("brebis", ["H6629"]), (" ", []),
+          ("faisaient", ["H3205"]), (" des ", []), ("petits", ["H3605"]), (" ", []), ("tachetés", ["H5348"])],
+         [(", ", []), ("toutes", ["H3605"]), (" les ", []), ("brebis", ["H6629"]), (" ", []),
+          ("faisaient", ["H3205"]), (" des petits ", []), ("tachetés", ["H5348"])]),
+        ([(", toutes les ", []), ("brebis", ["H6629"]), (" ", []),
+          ("faisaient", ["H3205"]), (" des ", []), ("petits", ["H3605"]), (" ", []), ("rayés", ["H6124"])],
+         [(", ", []), ("toutes", ["H3605"]), (" les ", []), ("brebis", ["H6629"]), (" ", []),
+          ("faisaient", ["H3205"]), (" des petits ", []), ("rayés", ["H6124"])]),
+    ],
+    # Genèse 41.11 : אֲנִי וָהוּא, « l’un et l’autre ».
+    "Gen.41.11": [
+        ([(" l’un et l’autre un ", [])],
+         [(" ", []), ("l’un et l’autre", ["H589", "H1931"]), (" un ", [])]),
+        ([("\u202f", []), (";", ["H589"]), (" ", []), ("et", ["H1931"])],
+         [("\u202f; et", [])]),
+    ],
+    # Genèse 41.46 : יצא מלפני, « quitta », littéralement « sortit de devant ».
+    "Gen.41.46": [
+        ([("quitta", ["H3318"]), (" ", []), ("Pharaon", ["H6547"]), (",", ["H6440"])],
+         [("quitta", ["H3318", "H6440"]), (" ", []), ("Pharaon", ["H6547"]), (",", [])]),
+    ],
+    # Genèse 42.4 : אֶת־אֶחָיו, « avec eux », désigne les frères de Benjamin.
+    "Gen.42.4": [
+        ([(" eux ", []), ("Benjamin", ["H1144"]), (",", ["H251"]), (" ", []), ("frère", ["H251"])],
+         [(" ", []), ("eux", ["H251"]), (" ", []), ("Benjamin", ["H1144"]), (", ", []), ("frère", ["H251"])]),
+    ],
+    # Genèse 44.33 : וְעַתָּה introduit la demande et correspond à « donc ».
+    "Gen.44.33": [
+        ([("Permets donc, je te ", []), ("prie", ["H4994"]), (",", ["H6258"])],
+         [("Permets ", []), ("donc", ["H6258"]), (", je te ", []), ("prie", ["H4994"]), (",", [])]),
+    ],
+    # Genèse 45.5 : יִחַר בְּעֵינֵיכֶם constitue l’expression traduite « fâchés ».
+    "Gen.45.5": [
+        ([("fâchés", ["H2734"]), (" de ", []), ("m’", ["H853"]), ("avoir ", []),
+          ("vendu", ["H4376"]), (" pour être conduit ", []), ("ici", ["H2008"]), (",", ["H5869"])],
+         [("fâchés", ["H2734", "H5869"]), (" de ", []), ("m’", ["H853"]), ("avoir ", []),
+          ("vendu", ["H4376"]), (" pour être conduit ", []), ("ici", ["H2008"]), (",", [])]),
+    ],
     # MorphGNT/SBLGNT, révision aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d.
     # Matt.16.13 : αὐτοῦ est possessif, λέγουσιν a pour sujet οἱ ἄνθρωποι.
     "Matt.16.13": [
@@ -81,6 +134,102 @@ CORRECTIONS = {
     "1Thess.2.6": [
         ([("vient", ["G1537"]), (" des ", []), ("hommes", ["G444"])],
          [("vient ", []), ("des", ["G1537"]), (" ", []), ("hommes", ["G444"])]),
+    ],
+    # Luc.15.8 : la seconde δραχμή est reprise par le pronom partitif.
+    "Luke.15.8": [
+        ([(", et qu’elle en ", []), ("perde", ["G622"]), (" ", []), ("une", ["G1520"]), (",", ["G1406"])],
+         [(", et qu’elle ", []), ("en", ["G1406"]), (" ", []), ("perde", ["G622"]), (" ", []), ("une", ["G1520"]), (",", [])]),
+    ],
+    # Marc.5.40 : ἀνακείμενον est attesté dans le texte byzantin et le
+    # Textus Receptus, sans équivalent dans la Segond.
+    # https://biblehub.com/text/mark/5-40.htm
+    "Mark.5.40": [
+        ([("enfant", ["G3813"]), (".", ["G345"])],
+         [("enfant", ["G3813"]), ("", ["G345"]), (".", [])]),
+    ],
+    # Jean.1.27 : αὐτοῦ se rapporte à la sandale, rendue au pluriel.
+    "John.1.27": [
+        ([("la", ["G846"]), (" ", []), ("courroie", ["G2438"]), (" de ", []), ("ses", ["G3588"])],
+         [("la", ["G3588"]), (" ", []), ("courroie", ["G2438"]), (" de ", []), ("ses", ["G3588", "G846"])]),
+    ],
+    # Jean.19.29 : le second ὄξος est repris par le pronom partitif.
+    "John.19.29": [
+        ([(" Les soldats en ", []), ("remplirent", ["G4130"]), (" une ", []), ("éponge", ["G4699"]), (",", ["G3690"])],
+         [(" Les soldats ", []), ("en", ["G3690"]), (" ", []), ("remplirent", ["G4130"]), (" une ", []), ("éponge", ["G4699"]), (",", [])]),
+    ],
+    # Actes.1.25 : ἴδιον détermine τόπον, « son lieu ».
+    "Acts.1.25": [
+        ([(" son ", []), ("lieu", ["G5117"]), (".", ["G2398"])],
+         [(" ", []), ("son", ["G2398"]), (" ", []), ("lieu", ["G5117"]), (".", [])]),
+    ],
+    # Actes.22.2 : μᾶλλον παρέσχον correspond à « redoublèrent ».
+    "Acts.22.2": [
+        ([(",", ["G3123"]), (" ils ", []), ("redoublèrent", ["G3930"])],
+         [(", ils ", []), ("redoublèrent", ["G3930", "G3123"])]),
+    ],
+    # Actes.24.25 : τὸ νῦν ἔχον est une expression temporelle.
+    "Acts.24.25": [
+        ([("\u00a0: Pour le ", []), ("moment", ["G3568"]), (" ", []), ("retire", ["G4198"]), ("-", ["G2192"])],
+         [("\u00a0: ", []), ("Pour le moment", ["G3568", "G2192"]), (" ", []), ("retire", ["G4198"]), ("-", [])]),
+    ],
+    # Actes.26.9 : ἐγώ et ἐμαυτῷ sont rendus par la construction « Pour moi ».
+    "Acts.26.9": [
+        ([("moi", ["G1473"]), ("", ["G3767"]), (",", ["G1683"])],
+         [("moi", ["G1473", "G1683"]), ("", ["G3767"]), (",", [])]),
+    ],
+    # Actes.26.14 : le second με est le complément de διώκεις.
+    "Acts.26.14": [
+        ([(" me ", []), ("persécutes", ["G1377"]), ("-", ["G3165"])],
+         [(" ", []), ("me", ["G3165"]), (" ", []), ("persécutes", ["G1377"]), ("-", [])]),
+    ],
+    # Rom.7.18 : τοῦτ’ ἔστιν se rend ici par « c’est-à-dire ».
+    "Rom.7.18": [
+        ([(",", ["G5124"]), (" c’", []), ("est-à-dire", ["G1510"])],
+         [(", ", []), ("c’est-à-dire", ["G5124", "G1510"])]),
+    ],
+    # Rom.8.13 : μέλλετε ἀποθνῄσκειν rend une conséquence à venir.
+    "Rom.8.13": [
+        ([(",", ["G3195"]), (" vous ", []), ("mourrez", ["G599"])],
+         [(", vous ", []), ("mourrez", ["G599", "G3195"])]),
+    ],
+    # Rom.14.4 : ἰδίῳ (« son propre ») détermine κυρίῳ.
+    "Rom.14.4": [
+        ([(",", ["G2398"]), (" ", []), ("ou", ["G2228"]), (" s’il ", []),
+          ("tombe", ["G4098"]), (", cela regarde son ", []), ("maître", ["G2962"])],
+         [(", ", []), ("ou", ["G2228"]), (" s’il ", []), ("tombe", ["G4098"]),
+          (", cela regarde ", []), ("son", ["G2398"]), (" ", []), ("maître", ["G2962"])]),
+    ],
+    # 1 Cor.7.10 : οὐκ ἐγώ, « non pas moi ».
+    "1Cor.7.10": [
+        ([(" pas moi", []), (",", ["G1473"]), (" ", [])],
+         [(" pas ", []), ("moi", ["G1473"]), (", ", [])]),
+    ],
+    # 1 Cor.15.23 : le possessif « son » exprime τῷ ἰδίῳ devant τάγματι.
+    "1Cor.15.23": [
+        ([("son", ["G3588"]), (" ", []), ("rang", ["G5001"]), (".", ["G2398"])],
+         [("son", ["G3588", "G2398"]), (" ", []), ("rang", ["G5001"]), (".", [])]),
+    ],
+    # Col.3.16 : πλουσίως porte sur ἐνοικείτω.
+    "Col.3.16": [
+        ([(" abondamment\u202f; ", []), ("instruisez", ["G1321"]), ("-vous ", []), ("et", ["G2532"]),
+          (" ", []), ("exhortez", ["G3560"]), ("-", ["G4146"])],
+         [(" ", []), ("abondamment", ["G4146"]), ("\u202f; ", []), ("instruisez", ["G1321"]),
+          ("-vous ", []), ("et", ["G2532"]), (" ", []), ("exhortez", ["G3560"]), ("-", [])]),
+    ],
+    # Héb.7.27 : τοῦτο γὰρ ἐποίησεν, « car ceci, il l’a fait ».
+    "Heb.7.27": [
+        ([(",", ["G5124"]), (" -car ceci, il ", []), ("l’", ["G1063"])],
+         [(", -", []), ("car", ["G1063"]), (" ", []), ("ceci", ["G5124"]), (", il l’", [])]),
+    ],
+    # Apoc.12.5 : ἄρσεν qualifie υἱόν, sans adjectif distinct en français.
+    "Rev.12.5": [
+        ([("fils", ["G5207"]), (",", ["G730"]), (" ", [])],
+         [("fils", ["G5207", "G730"]), (", ", [])]),
+    ],
+    # Apoc.18.6 : la reprise française de αὐτῇ est « lui », pas « au ».
+    "Rev.18.6": [
+        ([("rendez", ["G1363"]), ("-lui ", []), ("au", ["G846"]), (" ", []), ("double", ["G1362"])],
+         [("rendez", ["G1363"]), ("-", []), ("lui", ["G846"]), (" au ", []), ("double", ["G1362"])]),
     ],
 }
 

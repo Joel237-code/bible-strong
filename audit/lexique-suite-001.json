@@ -4630,6 +4630,27 @@
             "https://www.jbtc.org/v27/TC-2022_Tekoniemi.pdf#page=4"
           ],
           "justification": "Le BDB, H492, confirme la formule pour un lieu non nommé. En 4 Règnes 6.8, l’interlinéaire ABP présente ελμωνι et en 1 Règnes 21.3 l’édition grecque consultée présente Ἀλεμωνί. L’index Bruhman ne donne aucune occurrence pour G7192. Il reste à trouver un témoin qui donne εμμωνείμ. L’apparat Brooke–McLean de 1 Règnes 21 relève notamment εμμεινι, μεμμενει et le latin Nemomim. Tekoniemi relève φελμουνει dans la tradition antiochienne de 4 Règnes 6.8. Ces variantes ne suffisent pas à établir εμμωνείμ."
+        },
+        {
+          "statut": "bloqué",
+          "controleur": "Codex",
+          "sources_consultees": [
+            "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TFLSJ%20extra%20-%20Translators%20Formatted%20full%20LSJ%20Bible%20lexicon%20-%20STEPBible.org%20CC%20BY.txt#L1237"
+          ],
+          "ancienne_valeur": {
+            "definition_fr": "tel ou tel lieu",
+            "lexical_reference": null
+          },
+          "nouvelle_valeur": {
+            "definition_fr": "Le lexique TFLSJ rapproche εμμωνείμ de l’hébreu אַלְמֹנִי, employé dans une formule qui laisse un lieu sans nom. En 4 Règnes 6.8, le grec attesté dans Rahlfs donne ελμωνι pour ce contexte. La graphie exacte εμμωνείμ reste à localiser dans un témoin.",
+            "lexical_reference": {
+              "source": "STEPBible, TFLSJ extra",
+              "id": "G7192",
+              "url": "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TFLSJ%20extra%20-%20Translators%20Formatted%20full%20LSJ%20Bible%20lexicon%20-%20STEPBible.org%20CC%20BY.txt#L1237",
+              "license": "CC BY 4.0"
+            }
+          },
+          "justification": "Le TFLSJ extra atteste le rapprochement lexical avec H492. Il ne donne aucun verset ni témoin pour εμμωνείμ."
         }
       ]
     },

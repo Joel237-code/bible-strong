@@ -51,7 +51,7 @@ async function read(b=book,c=chapter,v=0,restoreY=null){let seq=++readSeq;book=b
 async function navigateRef(ref){const [b,c,v]=ref.split('.');if(innerWidth<901)$('#lexicon').classList.remove('open');await read(b,c,v)}
 function frenchBrief(t,v){if(!t||t.variant!==v)return "";const editorial=t.summary_method?.startsWith("résumé éditorial"),brief=editorial?t.summary_fr:t.gloss_fr;if(!brief)return "";const credit=t.lexical_reference?"Glose éditoriale avec source lexicale":editorial?"Résumé éditorial assisté par IA":"Glose française automatique";return "<section class=\"french-brief\" lang=\"fr\"><div class=\"label\">LE SENS EN BREF</div><p>"+esc(brief.trim())+"</p><small>"+credit+" · à lire dans le contexte du verset.</small></section>"}
 function frenchDefinitionCredit(entry){
-  if(entry.review_status==="bloqué")return "Traduction provisoire. La forme grecque exacte reste à confirmer dans un témoin.";
+  if(entry.review_status==="bloqué")return entry.lexical_reference?"Identification provisoire. La preuve textuelle reste à confirmer.":"Traduction provisoire. La forme grecque exacte reste à confirmer dans un témoin.";
   const source=entry.lexical_reference;
   if(!source)return "Traduction automatique de l’anglais — non révisée. Des erreurs de sens sont possibles ; comparez avec la source anglaise.";
   const review=entry.review_status==="ambigu"?"Sens ou identification en contexte à confirmer.":"Alignements et revue philologique complète à confirmer.";

@@ -1,0 +1,367 @@
+[
+  {
+    "strong": "G921",
+    "index": 0,
+    "variante": "G0921G =",
+    "avant": {
+      "gloss_fr": "Barnabas",
+      "gloss_expanded_fr": "Barnabas",
+      "summary_fr": "Barnabas",
+      "definition_fr": "Compagnon de Paul, appelé fils d’encouragement en Actes 4:36. L’étymologie exacte du nom araméen reste discutée.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Barnabé",
+      "gloss_expanded_fr": "Barnabé",
+      "summary_fr": "Barnabé",
+      "definition_fr": "Nom donné à Joseph, lévite originaire de Chypre, par les apôtres. Actes 4.36 explique le surnom par « fils d’encouragement » ou « fils de consolation ». Actes 11.22–26 le présente auprès de la communauté d’Antioche et raconte qu’il y amène Saul.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Actes 4.36 et 11.22–26",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G921",
+    "index": 1,
+    "variante": "G0921H =",
+    "avant": {
+      "gloss_fr": "père de Barnabas (variante source)",
+      "gloss_expanded_fr": "père de Barnabas (variante source)",
+      "summary_fr": "père de Barnabas (variante source)",
+      "definition_fr": "La source distingue une variante référentielle concernant le père de Barnabas, sans fournir de nom personnel distinct. Son alignement reste à vérifier.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "père de Barnabé (mention lexicale à confirmer)",
+      "gloss_expanded_fr": "père de Barnabé (mention lexicale à confirmer)",
+      "summary_fr": "père de Barnabé (mention lexicale à confirmer)",
+      "definition_fr": "TBESG réserve cette variante au père de Barnabé. Actes 4.36 présente Barnabé, son origine et son surnom, sans nommer son père. Le grec Βαρναβᾶς dans ce passage désigne Barnabé lui-même.",
+      "review_status": "bloqué",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "TBESG G0921H et Actes 4.36",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2156",
+    "index": 0,
+    "variante": "G2156 =",
+    "avant": {
+      "gloss_fr": "correctement",
+      "gloss_expanded_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "εὐσχημόνως\nadv. (εὐσχήμων),\ndécemment, carrément :1Co.14:40; περιπατεῖν, Rom.13:13, 1Th.4:12.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "dignement, d’une manière convenable",
+      "gloss_expanded_fr": "dignement, d’une manière convenable",
+      "summary_fr": "dignement, d’une manière convenable",
+      "definition_fr": "Adverbe qui qualifie une manière de se conduire ou d’agir. Romains 13.13 l’emploie à propos de la conduite quotidienne, et 1 Thessaloniciens 4.12 au sujet des relations avec les personnes extérieures à la communauté. En 1 Corinthiens 14.40, il accompagne l’appel à agir de manière convenable et ordonnée dans l’assemblée.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Romains 13.13, 1 Corinthiens 14.40 et 1 Thessaloniciens 4.12",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2199",
+    "index": 1,
+    "variante": "G2199H =",
+    "avant": {
+      "gloss_fr": "épouse de Zébédée",
+      "gloss_expanded_fr": "épouse de Zébédée",
+      "summary_fr": "épouse de Zébédée",
+      "definition_fr": "Variante référentielle de G2199 : épouse de Zébédée et mère de ses fils Jacques et Jean (Matthieu 20:20 ; 27:56). Le champ lemme de cette variante est vide dans la source ; la définition source renvoie au nom masculin Ζεβεδαῖος. Aucun nom personnel féminin distinct n’est fourni.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "épouse de Zébédée, mère de Jacques et de Jean",
+      "gloss_expanded_fr": "épouse de Zébédée, mère de Jacques et de Jean",
+      "summary_fr": "épouse de Zébédée, mère de Jacques et de Jean",
+      "definition_fr": "Matthieu 20.20 et 27.56 parlent de la mère des fils de Zébédée. Matthieu 4.21 les nomme Jacques et Jean. Le texte de ces passages ne donne à leur mère aucun nom personnel. TBESG répertorie cette relation familiale et laisse le champ du lemme vide.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Matthieu 4.21, 20.20 et 27.56",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2266",
+    "index": 0,
+    "variante": "G2266G =",
+    "avant": {
+      "gloss_fr": "Hérodias",
+      "gloss_expanded_fr": "Hérodias",
+      "summary_fr": "Hérodias",
+      "definition_fr": "Ἡρῳδιάς (Rec. Ἡρω-), -άδος, ἡ\nHérodias, petite-fille d'Hérode le Grand: Mat.14:3, 6, Mrk.6:17, 19 6:22, Luk.3:19.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Hérodias",
+      "gloss_expanded_fr": "Hérodias",
+      "summary_fr": "Hérodias",
+      "definition_fr": "Hérodias figure dans le récit de la mort de Jean le Baptiste. En Matthieu 14.6–8, sa fille danse lors de la fête d’Hérode et demande ensuite, sur les instances de sa mère, la tête de Jean. Le nom Ἡρῳδιάς désigne la mère dans ce passage.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Matthieu 14.3 et 14.6–8",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2266",
+    "index": 1,
+    "variante": "G2266H =",
+    "avant": {
+      "gloss_fr": "[Salomé]",
+      "gloss_expanded_fr": "[Salomé]",
+      "summary_fr": "[Salomé]",
+      "definition_fr": "Ἡρῳδιάς (Rec. Ἡρω-), -άδος, ἡ\nHérodias, petite-fille d'Hérode le Grand: Mat.14:3, 6, Mrk.6:17, 19 6:22, Luk.3:19.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "fille d’Hérodias (Salomé chez Josèphe)",
+      "gloss_expanded_fr": "fille d’Hérodias (Salomé chez Josèphe)",
+      "summary_fr": "fille d’Hérodias (Salomé chez Josèphe)",
+      "definition_fr": "TBESG rattache cette fiche à la fille d’Hérodias. Matthieu 14.6 et Marc 6.22 dans le SBLGNT désignent la jeune fille par sa filiation. Le nom Salomé est donné à la fille d’Hérodias par Flavius Josèphe. La tradition textuelle de Marc 6.22 présente aussi une lecture dans laquelle la jeune fille porte le nom Hérodias.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Matthieu 14.6, Marc 6.22 et Antiquités judaïques 18.136–137",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex",
+    "source_complémentaire": "https://greekdoc.com/DOCUMENTS/josephus/ant-18.html"
+  },
+  {
+    "strong": "G2533",
+    "index": 0,
+    "variante": "G2533G =",
+    "avant": {
+      "gloss_fr": "Caïphes",
+      "gloss_expanded_fr": "Caïphes",
+      "summary_fr": "Caïphes",
+      "definition_fr": "Καιάφας (T, Καϊ-), -α ὁ,\nCaïphes (sur le nom, voir Exp. Times, x, 185): Mat.26:3, 57, Luk.3:2, Jhn.11:4 18:13-14, 24 18:28 Act.4:6.†\nΚαΐφαςpour Καιάφας, qui voient: Luk.3:2 (L)\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Caïphe",
+      "gloss_expanded_fr": "Caïphe",
+      "summary_fr": "Caïphe",
+      "definition_fr": "Nom du grand prêtre dans les récits de la comparution de Jésus. Jean 18.13 l’identifie comme le gendre d’Anne. Matthieu 26.57 rapporte que Jésus est emmené devant Caïphe, chez qui les scribes et les anciens se réunissent.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Matthieu 26.57 et Jean 18.13",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2533",
+    "index": 1,
+    "variante": "G2533H =",
+    "avant": {
+      "gloss_fr": "[épouse de Ciaphas]",
+      "gloss_expanded_fr": "[épouse de Ciaphas]",
+      "summary_fr": "[épouse de Ciaphas]",
+      "definition_fr": "Καιάφας (T, Καϊ-), -α ὁ,\nCaïphes (sur le nom, voir Exp. Times, x, 185): Mat.26:3, 57, Luk.3:2, Jhn.11:4 18:13-14, 24 18:28 Act.4:6.†\nΚαΐφαςpour Καιάφας, qui voient: Luk.3:2 (L)\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "épouse de Caïphe, non nommée",
+      "gloss_expanded_fr": "épouse de Caïphe, non nommée",
+      "summary_fr": "épouse de Caïphe, non nommée",
+      "definition_fr": "Variante que TBESG affecte à l’épouse de Caïphe. Jean 18.13 indique qu’Anne est le beau-père de Caïphe. La parenté explique la notice, tandis que le nom Καϊάφας dans le récit désigne le grand prêtre et qu’aucun nom de son épouse n’y est donné.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "TBESG G2533H et Jean 18.13",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2976",
+    "index": 1,
+    "variante": "G2976H =",
+    "avant": {
+      "gloss_fr": "Lazare",
+      "gloss_expanded_fr": "Lazare",
+      "summary_fr": "Lazare",
+      "definition_fr": "Λάζαρος, -ου, ὁ\nabréviation Ἐλεαζάρ (άζαρος ), qui voient),\nLazare;\n1. de Béthanie : Jhn.11:1 - Oui. Jhn.12:1-2, 9-10 12:17.\n2. Le mendiant dans la parabole: Luk.16:20, 23-25.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Lazare de Béthanie",
+      "gloss_expanded_fr": "Lazare de Béthanie",
+      "summary_fr": "Lazare de Béthanie",
+      "definition_fr": "Personnage que Jean 11.1 situe à Béthanie, auprès de Marthe et de Marie, ses sœurs. Jésus l’appelle hors du tombeau en Jean 11.43. Le même nom grec est porté par un personnage de la parabole de Luc 16, que TBESG répertorie séparément.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Jean 11.1–3 et 11.43–44",
+        "url": "https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2976",
+    "index": 0,
+    "variante": "G2976G =",
+    "avant": {
+      "gloss_fr": "Lazare",
+      "gloss_expanded_fr": "Lazare",
+      "summary_fr": "Lazare",
+      "definition_fr": "Λάζαρος, -ου, ὁ\nabréviation Ἐλεαζάρ (άζαρος ), qui voient),\nLazare;\n1. de Béthanie : Jhn.11:1 - Oui. Jhn.12:1-2, 9-10 12:17.\n2. Le mendiant dans la parabole: Luk.16:20, 23-25.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Lazare, le pauvre de la parabole",
+      "gloss_expanded_fr": "Lazare, le pauvre de la parabole",
+      "summary_fr": "Lazare, le pauvre de la parabole",
+      "definition_fr": "Personnage nommé dans la parabole du riche et de Lazare. En Luc 16.20–22, il se trouve à la porte du riche avant d’être emporté auprès d’Abraham dans le récit. Cette fiche concerne le personnage de la parabole.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Luc 16.19–25",
+        "url": "https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2976",
+    "index": 2,
+    "variante": "G2976I =",
+    "avant": {
+      "gloss_fr": "[père de Lazare]",
+      "gloss_expanded_fr": "[père de Lazare]",
+      "summary_fr": "[père de Lazare]",
+      "definition_fr": "Λάζαρος, -ου, ὁ\nabréviation Ἐλεαζάρ (άζαρος ), qui voient),\nLazare;\n1. de Béthanie : Jhn.11:1 - Oui. Jhn.12:1-2, 9-10 12:17.\n2. Le mendiant dans la parabole: Luk.16:20, 23-25.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "père de Lazare (mention lexicale à confirmer)",
+      "gloss_expanded_fr": "père de Lazare (mention lexicale à confirmer)",
+      "summary_fr": "père de Lazare (mention lexicale à confirmer)",
+      "definition_fr": "TBESG attribue cette variante à un « père de Lazare ». Jean 11.1–3 situe Lazare de Béthanie auprès de ses sœurs, et Luc 16.20–25 nomme le pauvre dans la parabole. Aucun de ces passages n’identifie un père. Il reste à établir la référence et le personnage visés par la notice.",
+      "review_status": "bloqué",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "TBESG G2976I, Jean 11.1–3 et Luc 16.20–25",
+        "url": "https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G4074",
+    "index": 0,
+    "variante": "G4074G =",
+    "avant": {
+      "gloss_fr": "Pierre",
+      "gloss_expanded_fr": "Pierre",
+      "summary_fr": "Pierre",
+      "definition_fr": "Πέτρος, -ου, ὁ (c'est-à-dire une pierre, voir: πέτρα, Κηφᾶς),\nSimon Pierre, l'apôtre: Mat.4:18 10:2, Mrk.3:16, Luk.5:8, Jhn.1:41, 43C'est vrai.\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Pierre, surnom de Simon",
+      "gloss_expanded_fr": "Pierre, surnom de Simon",
+      "summary_fr": "Pierre, surnom de Simon",
+      "definition_fr": "Nom donné à Simon, disciple de Jésus. En Jean 1.42, Jésus l’appelle Céphas, et le texte donne Πέτρος comme équivalent grec. Les passages de Matthieu 4.18 et 10.2 associent le même nom à Simon, frère d’André.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Jean 1.42 et Matthieu 4.18, 10.2",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G4074",
+    "index": 1,
+    "variante": "G4074H =",
+    "avant": {
+      "gloss_fr": "[femme de Peter]",
+      "gloss_expanded_fr": "[femme de Peter]",
+      "summary_fr": "[femme de Peter]",
+      "definition_fr": "Πέτρος, -ου, ὁ (c'est-à-dire une pierre, voir: πέτρα, Κηφᾶς),\nSimon Pierre, l'apôtre: Mat.4:18 10:2, Mrk.3:16, Luk.5:8, Jhn.1:41, 43C'est vrai.\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "épouse de Pierre",
+      "gloss_expanded_fr": "épouse de Pierre",
+      "summary_fr": "épouse de Pierre",
+      "definition_fr": "Variante référentielle réservée à l’épouse de Pierre. En 1 Corinthiens 9.5, Paul évoque le droit d’être accompagné d’une épouse croyante et cite Céphas parmi ses exemples. La femme n’y reçoit aucun nom personnel.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "1 Corinthiens 9.5 et Jean 1.42",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G4074",
+    "index": 2,
+    "variante": "G4074I =",
+    "avant": {
+      "gloss_fr": "[Bonne-mère de Pierre]",
+      "gloss_expanded_fr": "[Bonne-mère de Pierre]",
+      "summary_fr": "[Bonne-mère de Pierre]",
+      "definition_fr": "Πέτρος, -ου, ὁ (c'est-à-dire une pierre, voir: πέτρα, Κηφᾶς),\nSimon Pierre, l'apôtre: Mat.4:18 10:2, Mrk.3:16, Luk.5:8, Jhn.1:41, 43C'est vrai.\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "belle-mère de Pierre",
+      "gloss_expanded_fr": "belle-mère de Pierre",
+      "summary_fr": "belle-mère de Pierre",
+      "definition_fr": "Femme appelée « belle-mère de Simon » en Marc 1.30. Le parallèle de Matthieu 8.14 la situe dans la maison de Pierre où Jésus la trouve fiévreuse. Les deux passages l’identifient par son lien de parenté.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et STEPBible",
+        "id": "Marc 1.29–31 et Matthieu 8.14–15",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  }
+]

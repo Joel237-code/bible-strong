@@ -104,3 +104,7 @@ Les 460 fiches restantes ont été examinées et documentées dans les trois reg
 ## Revue des fiches prioritaires et contrôle global
 
 À partir de `c7290d8`, 207 définitions ont été révisées, 32 translittérations corrigées et les alignements de cinq versets rectifiés. Les 18 224 variantes ont été contrôlées automatiquement. Les preuves et le périmètre de la revue individuelle sont documentés séparément. [Rapport et registres de mission](audit/MISSION-AUDIT.md)
+
+## Suite à partir de `987394f`
+
+Le lot a révisé 267 définitions, corrigé cinq translittérations grecques et rectifié les associations Strong de 26 versets. La file des gloses à accolade initiale a été traitée. G7192 conserve un blocage textuel documenté. [Résultats et point de reprise](audit/MISSION-SUITE-987394F.md)

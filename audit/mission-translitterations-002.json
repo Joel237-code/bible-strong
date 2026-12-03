@@ -1,0 +1,77 @@
+[
+  {
+    "strong": "G2037",
+    "index": 0,
+    "variant": "G2037 =",
+    "lemma": "Ἔραστος",
+    "avant": "erastos",
+    "apres": "Erastos",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt"
+    ],
+    "justification": "Le nom propre grec Ἔραστος porte la majuscule, notamment en Rm 16.23. La translittération applique la même casse."
+  },
+  {
+    "strong": "G2181",
+    "index": 0,
+    "variant": "G2181 =",
+    "lemma": "Ἔφεσος",
+    "avant": "ephesos",
+    "apres": "Ephesos",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "justification": "Le toponyme grec Ἔφεσος porte la majuscule, notamment dans la forme fléchie Ἔφεσον d’Ac 18.19. La translittération applique la même casse."
+  },
+  {
+    "strong": "G4481",
+    "index": 0,
+    "variant": "G4481 =",
+    "lemma": "Ῥεφάν, Ῥαιφάν, Ῥομφά, Ῥεμφάν",
+    "avant": "Rhemphan, Rhaiphan",
+    "apres": "Rhephan, Rhaiphan, Rhompha, Rhemphan",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "justification": "Les quatre graphies affichées Ῥεφάν, Ῥαιφάν, Ῥομφά, Ῥεμφάν reçoivent chacune une translittération dans l’ordre du lemme. Le SBLGNT atteste Ῥαιφάν en Ac 7.43. Abbott–Smith détaille les variantes éditoriales et leur emploi dans ce passage."
+  },
+  {
+    "strong": "G5206",
+    "index": 0,
+    "variant": "G5206 =",
+    "lemma": "υἱοθεσία",
+    "avant": "uhiothesia",
+    "apres": "huiothesia",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt"
+    ],
+    "justification": "L’esprit rude de υἱοθεσία est affiché sur ι mais se translittère h avant υι. Le SBLGNT atteste υἱοθεσίας en Rm 8.15."
+  },
+  {
+    "strong": "G5207",
+    "index": 0,
+    "variant": "G5207 =",
+    "lemma": "υἱός",
+    "avant": "uhios",
+    "apres": "huios",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "justification": "L’esprit rude de υἱός est affiché sur ι mais se translittère h avant υι. Le SBLGNT atteste υἱός en Mt 1.20."
+  }
+]

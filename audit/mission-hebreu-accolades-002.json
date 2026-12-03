@@ -1,0 +1,3973 @@
+[
+  {
+    "strong": "H4468",
+    "variant": "H4468",
+    "lemme": "מַמְלָכוּת",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{dominion",
+      "summary_fr": "{dominion",
+      "definition_fr": "une forme de H4467 (מַמְלָכָה) et équiv. à elle\n{dominion, c'est-à-dire (abstractionnellement) la succession (règle) ou (concrete) le pays (réalité)}\nÉquivalents KJV (traduits) : royaume, règne.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "royaume, royauté",
+      "summary_fr": "royaume, royauté",
+      "definition_fr": "Dans 1 Samuel 15:28, le terme désigne la royauté sur Israël retirée à Saül. En Osée 1:4, il s’applique à la domination qu’exerce la maison d’Israël.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "m.cd.am",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.15.28",
+          "Hos.1.4"
+        ],
+        "formes": {
+          "1Sam.15.28": [
+            {
+              "forme": "מַמְלְכ֧וּת",
+              "lemme_annoté": "4468",
+              "morphologie": "HNcfsc"
+            }
+          ],
+          "Hos.1.4": [
+            {
+              "forme": "מַמְלְכ֖וּת",
+              "lemme_annoté": "4468",
+              "morphologie": "HNcfsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H4481",
+    "variant": "H4481",
+    "lemme": "מִן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{propriété",
+      "summary_fr": "{propriété",
+      "definition_fr": "(araméen) correspondant à H4480 (מִן)\n{propriété, une partie de; donc (prépositionnellement), de ou hors de}\nÉquivalents KJV (traduits) : selon, après, [phrase] parce que, avant, par, pour, depuis, [idiom] lui, [idiome] plus que, (out) de, partie, depuis, (idiom] ceux-ci, à, après, (phrase) quand.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "de, depuis, hors de",
+      "summary_fr": "de, depuis, hors de",
+      "definition_fr": "Préposition araméenne de provenance, de séparation ou d’origine. En Daniel 2:6, elle marque l’origine des récompenses promises.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xm.ak.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.5",
+          "Dan.2.6"
+        ],
+        "formes": {
+          "Dan.2.5": [
+            {
+              "forme": "מִנִּ֣/י",
+              "lemme_annoté": "4481",
+              "morphologie": "AR/Sp1cs"
+            }
+          ],
+          "Dan.2.6": [
+            {
+              "forme": "מִן",
+              "lemme_annoté": "4481",
+              "morphologie": "AR"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H4978",
+    "variant": "H4978",
+    "lemme": "מַתְּנָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un présent",
+      "summary_fr": "{un présent",
+      "definition_fr": "(araméen) correspondant à H4979 (מַתָּנָה)\n{un présent; spécifiquement (dans un bon sens), une offrande sacrificielle, (dans un mauvais sens) un pot-de-vin}\nÉquivalents KJV (traduits) : cadeau.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "don, présent",
+      "summary_fr": "don, présent",
+      "definition_fr": "Nom araméen d’un don. En Daniel 2:6 et 2:48, ce qui est promis puis accordé à Daniel ou aux sages figure parmi des gratifications royales.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.ar.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.6",
+          "Dan.2.48"
+        ],
+        "formes": {
+          "Dan.2.6": [
+            {
+              "forme": "מַתְּנָ֤ן",
+              "lemme_annoté": "4978",
+              "morphologie": "ANcfpa"
+            }
+          ],
+          "Dan.2.48": [
+            {
+              "forme": "וּ/מַתְּנָ֨ן",
+              "lemme_annoté": "c/4978",
+              "morphologie": "AC/Ncfpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5013",
+    "variant": "H5013",
+    "lemme": "נְבָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{prophétie",
+      "summary_fr": "{prophétie",
+      "definition_fr": "(araméen) correspondant à H5012 (נָבָא)\n{prophétie, c'est-à-dire parler (ou chanter) par inspiration (dans la prédiction ou le discours simple) à prophétiser, c' est-à- dire parler (ou chanter) par inspiration, (dans la prévision ou le discours simplement)}\nÉquivalents KJV (traduits) : Prophétie.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "prophétiser",
+      "summary_fr": "prophétiser",
+      "definition_fr": "Verbe araméen qui décrit en Esdras 5:1 l’activité de deux prophètes, Aggée et Zacharie, auprès des Judéens.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.aa.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.5.1"
+        ],
+        "formes": {
+          "Ezra.5.1": [
+            {
+              "forme": "וְ/הִתְנַבִּ֞י",
+              "lemme_annoté": "c/5013",
+              "morphologie": "AC/VMp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5232",
+    "variant": "H5232",
+    "lemme": "נְכַס",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{trésor}",
+      "summary_fr": "{trésor}",
+      "definition_fr": "(araméen) correspondant à H5233 (נֶכֶס)\n{trésor}\nÉquivalents KJV (traduits) : biens.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "biens, richesses",
+      "summary_fr": "biens, richesses",
+      "definition_fr": "Nom araméen des biens matériels. En Esdras 6:8, l’expression vise les ressources du roi. Dans Esdras 7:26, elle s’applique aux biens d’une personne passible de sanction.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.ai.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.6.8",
+          "Ezra.7.26"
+        ],
+        "formes": {
+          "Ezra.6.8": [
+            {
+              "forme": "וּ/מִ/נִּכְסֵ֣י",
+              "lemme_annoté": "c/m/5232",
+              "morphologie": "AC/R/Ncmpc"
+            }
+          ],
+          "Ezra.7.26": [
+            {
+              "forme": "נִכְסִ֖ין",
+              "lemme_annoté": "5232",
+              "morphologie": "ANcmpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5245",
+    "variant": "H5245",
+    "lemme": "נְמַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un léopard (à partir de ses rayures)}",
+      "summary_fr": "{un léopard (à partir de ses rayures)}",
+      "definition_fr": "(araméen) correspondant à H5246 (נָמֵר)\n{un léopard (à partir de ses rayures)}\nLéopard.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "léopard",
+      "summary_fr": "léopard",
+      "definition_fr": "Nom araméen de l’animal auquel est comparée la troisième bête de la vision en Daniel 7:6.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.ai.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.6"
+        ],
+        "formes": {
+          "Dan.7.6": [
+            {
+              "forme": "כִּ/נְמַ֔ר",
+              "lemme_annoté": "k/5245",
+              "morphologie": "AR/Ncmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5256",
+    "variant": "H5256",
+    "lemme": "נְסַח",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour déchirer}",
+      "summary_fr": "{pour déchirer}",
+      "definition_fr": "(araméen) correspondant à H5255 (נָסַח)\n{pour déchirer}\nRetirez-vous.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "arracher, enlever",
+      "summary_fr": "arracher, enlever",
+      "definition_fr": "En Esdras 6:11, le verbe araméen décrit l’enlèvement d’une poutre d’une maison dans la disposition qui sanctionne la modification du décret.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.aj.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.6.11"
+        ],
+        "formes": {
+          "Ezra.6.11": [
+            {
+              "forme": "יִתְנְסַ֥ח",
+              "lemme_annoté": "5256",
+              "morphologie": "AVui3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5267",
+    "variant": "H5267",
+    "lemme": "נְסַק",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour monter}",
+      "summary_fr": "{pour monter}",
+      "definition_fr": "(araméen) correspondant à H5266 (נָסַק)\n{pour monter}\nÉquivalents KJV (traduits) : prendre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "monter, faire monter ou retirer",
+      "summary_fr": "monter, faire monter ou retirer",
+      "definition_fr": "Verbe araméen de mouvement vers le haut. En Daniel 6:24 selon le texte massorétique, les formes causative et passive décrivent l’action de faire remonter Daniel et le fait qu’il soit retiré de la fosse.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xo.ae.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.6.24"
+        ],
+        "formes": {
+          "Dan.6.24": [
+            {
+              "forme": "לְ/הַנְסָקָ֣ה",
+              "lemme_annoté": "l/5267",
+              "morphologie": "AR/Vhc"
+            },
+            {
+              "forme": "וְ/הֻסַּ֨ק",
+              "lemme_annoté": "c/5267",
+              "morphologie": "AC/VHp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5308",
+    "variant": "H5308",
+    "lemme": "נְפַל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{de tomber",
+      "summary_fr": "{de tomber",
+      "definition_fr": "(araméen) correspondant à H5307 (נָפַל)\n{de tomber, dans une grande variété d'applications (intransitives ou causatives, littérales ou figuratives)}\nÉquivalents KJV (traduits) : chutez, prenez l'occasion.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "tomber, se prosterner",
+      "summary_fr": "tomber, se prosterner",
+      "definition_fr": "Verbe araméen du mouvement vers le bas. En Daniel 2:46 et 3:5, il décrit le geste de tomber face à terre ou de se prosterner, dont la valeur dépend de la scène.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.al.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.46",
+          "Dan.3.5"
+        ],
+        "formes": {
+          "Dan.2.46": [
+            {
+              "forme": "נְפַ֣ל",
+              "lemme_annoté": "5308",
+              "morphologie": "AVqp3ms"
+            }
+          ],
+          "Dan.3.5": [
+            {
+              "forme": "תִּפְּל֤וּן",
+              "lemme_annoté": "5308",
+              "morphologie": "AVqi2mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5366",
+    "variant": "H5366",
+    "lemme": "נְקָרָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à aléser (pénétrat, carrière)}",
+      "summary_fr": "{à aléser (pénétrat, carrière)}",
+      "definition_fr": "à partir H5365 (נָקַר ), une fissure\n{à aléser (pénétrat, carrière)}\nÉquivalents KJV (traduits) : fente, lifting.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fente, creux du rocher",
+      "summary_fr": "fente, creux du rocher",
+      "definition_fr": "Nom de l’ouverture dans le rocher où Moïse est placé en Exode 33:22. Le pluriel désigne des anfractuosités rocheuses en Ésaïe 2:21.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "n.fk.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Exod.33.22",
+          "Isa.2.21"
+        ],
+        "formes": {
+          "Exod.33.22": [
+            {
+              "forme": "בְּ/נִקְרַ֣ת",
+              "lemme_annoté": "b/5366",
+              "morphologie": "HR/Ncfsc"
+            }
+          ],
+          "Isa.2.21": [
+            {
+              "forme": "בְּ/נִקְר֣וֹת",
+              "lemme_annoté": "b/5366",
+              "morphologie": "HR/Ncfpc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5376",
+    "variant": "H5376",
+    "lemme": "נְשָׂא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour soulever}",
+      "summary_fr": "{pour soulever}",
+      "definition_fr": "(araméen) correspondant à H5375 (נָשָׂא)\n{pour soulever}\nÉquivalents KJV (traduits) : Éloignez-vous, faites l'insurrection, prenez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "soulever, emporter ou porter",
+      "summary_fr": "soulever, emporter ou porter",
+      "definition_fr": "Verbe araméen de levée et de déplacement. En Daniel 2:35, le vent emporte les débris. En Esdras 5:15, l’impératif ordonne de prendre les objets mentionnés.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.aq.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.35",
+          "Ezra.5.15"
+        ],
+        "formes": {
+          "Dan.2.35": [
+            {
+              "forme": "וּ/נְשָׂ֤א",
+              "lemme_annoté": "c/5376",
+              "morphologie": "AC/Vqp3ms"
+            }
+          ],
+          "Ezra.5.15": [
+            {
+              "forme": "שֵׂ֚א",
+              "lemme_annoté": "5376",
+              "morphologie": "AVqv2ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5407",
+    "variant": "H5407",
+    "lemme": "נִשְׁתְּוָן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une épître}",
+      "summary_fr": "{une épître}",
+      "definition_fr": "(araméen) correspondant à H5406 (נִשְׁתְּוָן)\n{une épître}\nÉquivalents KJV (traduits) : lettre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "lettre, écrit officiel",
+      "summary_fr": "lettre, écrit officiel",
+      "definition_fr": "Nom araméen d’une communication écrite. En Esdras 4:18 et 4:23, il désigne la lettre lue dans le cadre du différend sur la reconstruction.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.aq.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.18",
+          "Ezra.4.23"
+        ],
+        "formes": {
+          "Ezra.4.18": [
+            {
+              "forme": "נִשְׁתְּוָנָ֕/א",
+              "lemme_annoté": "5407",
+              "morphologie": "ANcmsd/Td"
+            }
+          ],
+          "Ezra.4.23": [
+            {
+              "forme": "נִשְׁתְּוָנָ/א֙",
+              "lemme_annoté": "5407",
+              "morphologie": "ANcmsd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5412",
+    "variant": "H5412",
+    "lemme": "נְתִין",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{les Nethinim",
+      "summary_fr": "{les Nethinim",
+      "definition_fr": "(araméen) correspondant à H5411 (נָתִין)\n{les Nethinim, ou les serviteurs du Temple (tel qu'il est donné à ce devoir)}\nÉquivalents KJV (traduits) : Nethinims.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Netinim, serviteurs du temple",
+      "summary_fr": "Netinim, serviteurs du temple",
+      "definition_fr": "Nom collectif araméen d’un groupe lié au service du temple. En Esdras 7:24, ils figurent parmi les groupes exemptés de certains prélèvements.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.aq.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.7.24"
+        ],
+        "formes": {
+          "Ezra.7.24": [
+            {
+              "forme": "נְתִ֣ינַיָּ֔/א",
+              "lemme_annoté": "5412",
+              "morphologie": "ANcmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5426",
+    "variant": "H5426",
+    "lemme": "נְתַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour sauter",
+      "summary_fr": "{pour sauter",
+      "definition_fr": "(araméen) correspondant à H5425 (נָתַר)\n{pour sauter, c'est-à-dire être violemment agité; causativement, pour terrifier, secouer, dénouer}\nSecouez-vous.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "effeuiller, faire tomber le feuillage",
+      "summary_fr": "effeuiller, faire tomber le feuillage",
+      "definition_fr": "En Daniel 4:11 du texte massorétique, une forme causative de ce verbe araméen décrit l’ordre de secouer ou dépouiller le feuillage de l’arbre.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xn.ar.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.11"
+        ],
+        "formes": {
+          "Dan.4.11": [
+            {
+              "forme": "אַתַּ֥רוּ",
+              "lemme_annoté": "5426",
+              "morphologie": "AVav2mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5460",
+    "variant": "H5460",
+    "lemme": "סְגַן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{préfet de la province}",
+      "summary_fr": "{préfet de la province}",
+      "definition_fr": "(araméen) correspondant à H5461 (סָגָן)\n{préfet de la province}\nÉquivalents KJV (traduits) : gouverneur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "préfet, haut officier",
+      "summary_fr": "préfet, haut officier",
+      "definition_fr": "Nom araméen d’un responsable administratif. En Daniel 2:48, Daniel est institué chef des préfets dans le cadre de sa nomination au-dessus des sages. En Daniel 3:2, ils figurent dans une liste de dignitaires.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xo.ac.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.48",
+          "Dan.3.2"
+        ],
+        "formes": {
+          "Dan.2.48": [
+            {
+              "forme": "סִגְנִ֔ין",
+              "lemme_annoté": "5460",
+              "morphologie": "ANcmpa"
+            }
+          ],
+          "Dan.3.2": [
+            {
+              "forme": "סִגְנַיָּ֣/א",
+              "lemme_annoté": "5460",
+              "morphologie": "ANcmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5463",
+    "variant": "H5463",
+    "lemme": "סְגַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour fermer; figurément, pour se rendre}",
+      "summary_fr": "{pour fermer; figurément, pour se rendre}",
+      "definition_fr": "(araméen) correspondant à H5462 (סָגַר)\n{pour fermer; figurément, pour se rendre}\nTais-toi.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fermer",
+      "summary_fr": "fermer",
+      "definition_fr": "Verbe araméen de fermeture. En Daniel 6:23 selon le texte massorétique, il s’emploie avec les gueules des lions pour objet.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xo.ac.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.6.23"
+        ],
+        "formes": {
+          "Dan.6.23": [
+            {
+              "forme": "וּֽ/סֲגַ֛ר",
+              "lemme_annoté": "c/5463",
+              "morphologie": "AC/Vqp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5491",
+    "variant": "H5491",
+    "lemme": "סוֹף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une fin}",
+      "summary_fr": "{une fin}",
+      "definition_fr": "(araméen) correspondant à H5490 (סוֹף)\n{une fin}\nÉquivalents KJV (traduits) : fin.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fin, extrémité",
+      "summary_fr": "fin, extrémité",
+      "definition_fr": "En Daniel 4:8 du texte massorétique, le terme araméen désigne l’extrémité de la terre. En Daniel 6:27, il exprime une fin au sens temporel dans la formule sur la durée du royaume.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xo.ad.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.8",
+          "Dan.6.27"
+        ],
+        "formes": {
+          "Dan.4.8": [
+            {
+              "forme": "לְ/ס֥וֹף",
+              "lemme_annoté": "l/5491",
+              "morphologie": "AR/Ncmsc"
+            }
+          ],
+          "Dan.6.27": [
+            {
+              "forme": "סוֹפָֽ/א",
+              "lemme_annoté": "5491",
+              "morphologie": "ANcmsd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5675",
+    "variant": "H5675",
+    "lemme": "עֲבַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{propriété",
+      "summary_fr": "{propriété",
+      "definition_fr": "(araméen) correspondant à H5676 (עֵבֶר)\n{propriété, une région de l'autre côté; mais utilisé seulement de façon adverbiale (avec ou sans préposition) du côté opposé (surtout du Jourdain; sens usuel de l'est)}\nÉquivalents KJV (traduits) : Au-delà, de ce côté.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "région au-delà, côté opposé",
+      "summary_fr": "région au-delà, côté opposé",
+      "definition_fr": "Nom araméen de l’autre côté d’un obstacle ou d’une limite géographique. Dans Esdras 4:10–16, « au-delà du Fleuve » désigne une région de l’administration impériale.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.aa.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.10",
+          "Ezra.4.16"
+        ],
+        "formes": {
+          "Ezra.4.10": [
+            {
+              "forme": "עֲבַֽר",
+              "lemme_annoté": "5675",
+              "morphologie": "ANp"
+            }
+          ],
+          "Ezra.4.16": [
+            {
+              "forme": "בַּ/עֲבַ֣ר",
+              "lemme_annoté": "b/5675",
+              "morphologie": "AR/Np"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5705",
+    "variant": "H5705",
+    "lemme": "עַד",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{aussi loin que",
+      "summary_fr": "{aussi loin que",
+      "definition_fr": "(araméen) correspondant à H5704 (עַד)\n{aussi loin (ou long, ou beaucoup) que, de l'espace (même à) ou du temps (pendant, pendant, jusqu'à) ou du degré (égal à)}\nÉquivalents KJV (traduits) : [idiom] et, à, pour, (hi-) à, jusqu'à, (un-) à , jusqu' à, à l'intérieur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "jusqu’à, pendant que",
+      "summary_fr": "jusqu’à, pendant que",
+      "definition_fr": "Préposition ou conjonction araméenne de limite temporelle ou spatiale. En Daniel 2:34, elle introduit l’événement marquant la fin de ce que le roi voit d’abord.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ac.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.34"
+        ],
+        "formes": {
+          "Dan.2.34": [
+            {
+              "forme": "עַ֠ד",
+              "lemme_annoté": "5705",
+              "morphologie": "AR"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5709",
+    "variant": "H5709",
+    "lemme": "עֲדָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à avancer",
+      "summary_fr": "{à avancer",
+      "definition_fr": "(araméens) ou עֲדָה; (araméen), correspondant à H5710 (עָדָה)\n{à avancer, c'est-à-dire à passer ou à continuer; en conséquence, à enlever; en particulier, à coucher (c'est- à-dire à apporter un ornement sur)}\nÉquivalents KJV (traduits) : alter, partir, passer, enlever, prendre (away).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "passer, s’éloigner ou ôter",
+      "summary_fr": "passer, s’éloigner ou ôter",
+      "definition_fr": "En Daniel 3:27, le verbe araméen décrit ce qui ne s’est pas communiqué aux hommes sortis du feu. En Daniel 2:21, sa forme causative signifie ôter ou déposer des rois.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ab.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.27",
+          "Dan.2.21"
+        ],
+        "formes": {
+          "Dan.3.27": [
+            {
+              "forme": "עֲדָ֖ת",
+              "lemme_annoté": "5709",
+              "morphologie": "AVqp3fs"
+            }
+          ],
+          "Dan.2.21": [
+            {
+              "forme": "מְהַעְדֵּ֥ה",
+              "lemme_annoté": "5709",
+              "morphologie": "AVhrmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5751",
+    "variant": "H5751",
+    "lemme": "עוֹד",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{propriété",
+      "summary_fr": "{propriété",
+      "definition_fr": "(araméen) correspondant à H5750 (עוֹד)\n{propriété, itération ou prorogation; utilisé uniquement de façon adverbiale (avec ou sans préposition), encore, à plusieurs reprises, toujours, plus}\nÉquivalents KJV (traduits) : pendant ce temps.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "encore, toujours",
+      "summary_fr": "encore, toujours",
+      "definition_fr": "Adverbe araméen de durée. En Daniel 4:28 du texte massorétique, il marque que la parole du roi était encore dans sa bouche quand la voix s’est fait entendre.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ad.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.28"
+        ],
+        "formes": {
+          "Dan.4.28": [
+            {
+              "forme": "ע֗וֹד",
+              "lemme_annoté": "5751",
+              "morphologie": "AD"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5776",
+    "variant": "H5776",
+    "lemme": "עוֹף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un oiseau",
+      "summary_fr": "{un oiseau",
+      "definition_fr": "(araméen) correspondant à H5775 (עוֹף)\n{un oiseau (comme couvert de plumes, ou plutôt comme couvert d'ailes), souvent collectivement}\nÉquivalents KJV (traduits) : volaille.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "oiseau, oiseaux",
+      "summary_fr": "oiseau, oiseaux",
+      "definition_fr": "Nom araméen de l’oiseau ou des oiseaux. Daniel 2:38 les mentionne dans une formule de domination. Daniel 7:6 décrit des ailes d’oiseau dans une vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ad.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.38",
+          "Dan.7.6"
+        ],
+        "formes": {
+          "Dan.2.38": [
+            {
+              "forme": "וְ/עוֹף",
+              "lemme_annoté": "c/5776",
+              "morphologie": "AC/Ncmsc"
+            }
+          ],
+          "Dan.7.6": [
+            {
+              "forme": "ע֖וֹף",
+              "lemme_annoté": "5776",
+              "morphologie": "ANcmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5796",
+    "variant": "H5796",
+    "lemme": "עֵז",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un bouc",
+      "summary_fr": "{un bouc",
+      "definition_fr": "(araméen) correspondant à H5795 (עֵז)\n{un bouc (aussi fort), mais masculin au pluriel (qui est aussi utilisé elliptiquement pour les cheveux de chèvre)}\nÉquivalents KJV (traduits) : chèvre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "chèvre",
+      "summary_fr": "chèvre",
+      "definition_fr": "Nom araméen pour la chèvre. Au pluriel en Esdras 6:17, il figure dans le compte des animaux offerts lors de la dédicace du temple.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ak.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.6.17"
+        ],
+        "formes": {
+          "Ezra.6.17": [
+            {
+              "forme": "עִזִּ֜ין",
+              "lemme_annoté": "5796",
+              "morphologie": "ANcfpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5865",
+    "variant": "H5865",
+    "lemme": "עֵילוֹם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{concelée",
+      "summary_fr": "{concelée",
+      "definition_fr": "pour H5769 (עוֹלָם)\n{concelée, c'est-à-dire le point de disparition; généralement, le temps hors de l'esprit (passé ou futur), c'est à dire (pratiquement) l'éternité; fréquemment, adverbe (surtout avec préfixe prépositionnel) toujours}\nÀ jamais.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "pour toujours, à perpétuité",
+      "summary_fr": "pour toujours, à perpétuité",
+      "definition_fr": "En 2 Chroniques 33:7, l’expression avec ce nom hébreu désigne une durée indéfinie dans la formule relative au nom divin et à Jérusalem.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "p.cz.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Chr.33.7"
+        ],
+        "formes": {
+          "2Chr.33.7": [
+            {
+              "forme": "לְ/עֵילֽוֹם",
+              "lemme_annoté": "l/5865",
+              "morphologie": "HR/Ncmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5972",
+    "variant": "H5972",
+    "lemme": "עַם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un peuple",
+      "summary_fr": "{un peuple",
+      "definition_fr": "(araméen) correspondant à H5971 (עַם)\n{un peuple (en tant qu'unité unifiée); en particulier, une tribu (en tant que peuple d'Israël); d'où (collectivement) des troupes ou des serviteurs; figurément, un troupeau}\nÉquivalents KJV (traduits) : les gens.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "peuple, communauté",
+      "summary_fr": "peuple, communauté",
+      "definition_fr": "Nom araméen d’un peuple. En Daniel 3:4 et 3:7, il apparaît au pluriel dans une adresse aux peuples et aux groupes de langues diverses.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ag.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.4",
+          "Dan.3.7"
+        ],
+        "formes": {
+          "Dan.3.4": [
+            {
+              "forme": "עַֽמְמַיָּ֔/א",
+              "lemme_annoté": "5972",
+              "morphologie": "ANcmpd/Td"
+            }
+          ],
+          "Dan.3.7": [
+            {
+              "forme": "עַמְמַיָּ֡/א",
+              "lemme_annoté": "5972",
+              "morphologie": "ANcmpd/Td"
+            },
+            {
+              "forme": "עַֽמְמַיָּ֜/א",
+              "lemme_annoté": "5972",
+              "morphologie": "ANcmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5974",
+    "variant": "H5974",
+    "lemme": "עִם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{adverbe ou préposition",
+      "summary_fr": "{adverbe ou préposition",
+      "definition_fr": "(araméen) correspondant à H5973 (עִם)\n{adverbe ou préposition, avec (c'est-à-dire en conjonction avec), dans des applications variées; en particulier, également avec; souvent avec préfixe prépositionnel (et alors généralement non représenté en anglais)}\nÉquivalents KJV (traduits) : Par, depuis, comme, vers, avec.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "avec, auprès de",
+      "summary_fr": "avec, auprès de",
+      "definition_fr": "Préposition araméenne d’accompagnement ou d’association. En Daniel 2:18, elle associe Daniel à ses compagnons. En Daniel 2:22, elle marque ce qui demeure auprès de Dieu.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ah.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.18",
+          "Dan.2.22"
+        ],
+        "formes": {
+          "Dan.2.18": [
+            {
+              "forme": "עִם",
+              "lemme_annoté": "5974",
+              "morphologie": "AR"
+            }
+          ],
+          "Dan.2.22": [
+            {
+              "forme": "עִמֵּ֥/הּ",
+              "lemme_annoté": "5974",
+              "morphologie": "AR/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6032",
+    "variant": "H6032",
+    "lemme": "עֲנָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{propriétément",
+      "summary_fr": "{propriétément",
+      "definition_fr": "(araméen) correspondant à H6030 (עָנָה)\n{propriétément, à l'oeil ou (généralement) à l'écoute, c'est-à-dire à prêter attention; par implication, à répondre; par extension à commencer à parler; spécifiquement à chanter, crier, témoigner, annoncer}\nÉquivalents KJV (traduits) : répondez, parlez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "répondre, prendre la parole",
+      "summary_fr": "répondre, prendre la parole",
+      "definition_fr": "Souvent suivi du verbe « dire », ce verbe araméen introduit une réponse ou la prise de parole suivante, comme dans le dialogue de Daniel 2:5–8.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ai.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.5",
+          "Dan.2.7",
+          "Dan.2.8"
+        ],
+        "formes": {
+          "Dan.2.5": [
+            {
+              "forme": "עָנֵ֤ה",
+              "lemme_annoté": "6032",
+              "morphologie": "AVqrmsa"
+            }
+          ],
+          "Dan.2.7": [
+            {
+              "forme": "עֲנ֥וֹ",
+              "lemme_annoté": "6032",
+              "morphologie": "AVqp3mp"
+            }
+          ],
+          "Dan.2.8": [
+            {
+              "forme": "עָנֵ֤ה",
+              "lemme_annoté": "6032",
+              "morphologie": "AVqrmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6033",
+    "variant": "H6033",
+    "lemme": "עֲנָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour déprimer littéralement ou figurativement",
+      "summary_fr": "{pour déprimer littéralement ou figurativement",
+      "definition_fr": "(araméen) correspondant à H6031 (עָנָה)\n{pour déprimer littéralement ou figurativement, transitive ou intransitive (dans diverses applications, comme suit)}\nÉquivalents KJV (traduits) : pauvre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "pauvre, personne dans le besoin",
+      "summary_fr": "pauvre, personne dans le besoin",
+      "definition_fr": "Adjectif substantivé en araméen. Daniel 4:24 dans le texte massorétique l’emploie au pluriel pour les personnes envers lesquelles le roi est appelé à faire preuve de compassion.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.aj.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.24"
+        ],
+        "formes": {
+          "Dan.4.24": [
+            {
+              "forme": "עֲנָ֑יִן",
+              "lemme_annoté": "6033",
+              "morphologie": "ANcmpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6050",
+    "variant": "H6050",
+    "lemme": "עֲנַן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un nuage",
+      "summary_fr": "{un nuage",
+      "definition_fr": "(araméen) correspondant à H6051 (עָנָן)\n{un nuage (comme couvrant le ciel), c'est-à-dire le nimbus ou le nuage de tonnerre}\nÉquivalents KJV (traduits) : nuage.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "nuage, nuée",
+      "summary_fr": "nuage, nuée",
+      "definition_fr": "Nom araméen de la nuée. En Daniel 7:13, le pluriel figure dans la vision avec la mention des cieux.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ak.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.13"
+        ],
+        "formes": {
+          "Dan.7.13": [
+            {
+              "forme": "עֲנָנֵ֣י",
+              "lemme_annoté": "6050",
+              "morphologie": "ANcmpc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6056",
+    "variant": "H6056",
+    "lemme": "עֲנַף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une brindille (comme couvrant les membres)}",
+      "summary_fr": "{une brindille (comme couvrant les membres)}",
+      "definition_fr": "(araméens) ou עֶנֶף; (araméen), correspondant à H6057 (עָנָף)\n{une brindille (comme couvrant les membres)}\nÉquivalents KJV (traduits) : branche, branche.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "branche, rameau",
+      "summary_fr": "branche, rameau",
+      "definition_fr": "Nom araméen de la branche. Dans l’image de l’arbre en Daniel 4:9 et 4:11 selon le texte massorétique, les branches abritent les oiseaux et font l’objet d’un ordre de coupe.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ak.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.9",
+          "Dan.4.11"
+        ],
+        "formes": {
+          "Dan.4.9": [
+            {
+              "forme": "וּ/בְ/עַנְפ֨וֹ/הִי֙",
+              "lemme_annoté": "c/b/6056",
+              "morphologie": "AC/R/Ncmpc/Sp3ms"
+            }
+          ],
+          "Dan.4.11": [
+            {
+              "forme": "עַנְפ֔וֹ/הִי",
+              "lemme_annoté": "6056",
+              "morphologie": "ANcmpc/Sp3ms"
+            },
+            {
+              "forme": "עַנְפֽוֹ/הִי",
+              "lemme_annoté": "6056",
+              "morphologie": "ANcmsc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6132",
+    "variant": "H6132",
+    "lemme": "עֲקַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour arracher",
+      "summary_fr": "{pour arracher",
+      "definition_fr": "(araméen) correspondant à H6131 (עָקַר)\n{pour arracher (en particulier par les racines); en particulier, pour hacher; figurativement, pour exterminer}\nÉquivalents KJV (traduits) : arracher par les racines.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "déraciner, arracher",
+      "summary_fr": "déraciner, arracher",
+      "definition_fr": "Dans Daniel 7:8, la forme passive ou réfléchie de ce verbe araméen décrit trois cornes qui sont arrachées dans la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.an.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.8"
+        ],
+        "formes": {
+          "Dan.7.8": [
+            {
+              "forme": "אתעקרו",
+              "lemme_annoté": "6132",
+              "morphologie": "AVip3mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6146",
+    "variant": "H6146",
+    "lemme": "עָר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un ennemi (qui veille au mal)}",
+      "summary_fr": "{un ennemi (qui veille au mal)}",
+      "definition_fr": "(araméen) correspondant à H6145 (עָר)\n{un ennemi (qui veille au mal)}\nÉquivalents KJV (traduits) : ennemi.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "ennemi, adversaire",
+      "summary_fr": "ennemi, adversaire",
+      "definition_fr": "Nom araméen d’un adversaire. Le pluriel suffixé en Daniel 4:16 selon le texte massorétique renvoie aux ennemis du roi dans le souhait exprimé par Daniel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.ap.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.16"
+        ],
+        "formes": {
+          "Dan.4.16": [
+            {
+              "forme": "ל/ערי/ך",
+              "lemme_annoté": "l/6146",
+              "morphologie": "AR/Ncmpc/Sp2ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6243",
+    "variant": "H6243",
+    "lemme": "עֶשְׂרִין",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{vingt; aussi (ordinaire) vingtième}",
+      "summary_fr": "{vingt; aussi (ordinaire) vingtième}",
+      "definition_fr": "(araméen) correspondant à H6242 (עֶשְׂרִים)\n{vingt; aussi (ordinaire) vingtième}\nÉquivalents KJV (traduits) : vingt.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "vingt",
+      "summary_fr": "vingt",
+      "definition_fr": "Numéral araméen. En Daniel 6:2 dans le texte massorétique, il entre dans le total de cent vingt satrapes.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xp.aq.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.6.2"
+        ],
+        "formes": {
+          "Dan.6.2": [
+            {
+              "forme": "וְ/עֶשְׂרִ֑ין",
+              "lemme_annoté": "c/6243",
+              "morphologie": "AC/Acbpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6347",
+    "variant": "H6347",
+    "lemme": "פֶּחָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un préfet (d'une ville ou d'un petit district)}",
+      "summary_fr": "{un préfet (d'une ville ou d'un petit district)}",
+      "definition_fr": "(araméen) correspondant à H6346 (פֶּחָה)\n{un préfet (d'une ville ou d'un petit district)}\nÉquivalents KJV (traduits) : Capitaine, gouverneur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "gouverneur",
+      "summary_fr": "gouverneur",
+      "definition_fr": "Nom araméen d’un responsable territorial. Le pluriel figure dans les listes de dignitaires de Daniel 3:2–3.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xq.aa.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.2",
+          "Dan.3.3"
+        ],
+        "formes": {
+          "Dan.3.2": [
+            {
+              "forme": "וּֽ/פַחֲוָתָ֡/א",
+              "lemme_annoté": "c/6347",
+              "morphologie": "AC/Ncmpd/Td"
+            }
+          ],
+          "Dan.3.3": [
+            {
+              "forme": "וּֽ/פַחֲוָתָ֡/א",
+              "lemme_annoté": "c/6347",
+              "morphologie": "AC/Ncmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6386",
+    "variant": "H6386",
+    "lemme": "פְּלַג",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à diviser (littéralement ou figurément)}",
+      "summary_fr": "{à diviser (littéralement ou figurément)}",
+      "definition_fr": "(araméen) correspondant à H6385 (פָּלַג)\n{à diviser (littéralement ou figurément)}\nÉquivalents KJV (traduits) : divisé.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "diviser, partager",
+      "summary_fr": "diviser, partager",
+      "definition_fr": "En Daniel 2:41, la forme araméenne est un participe passif féminin qui qualifie le royaume de divisé.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xq.ab.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.41"
+        ],
+        "formes": {
+          "Dan.2.41": [
+            {
+              "forme": "פְלִיגָה֙",
+              "lemme_annoté": "6386",
+              "morphologie": "AVQsfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6392",
+    "variant": "H6392",
+    "lemme": "פְּלֻגָּה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une section}",
+      "summary_fr": "{une section}",
+      "definition_fr": "(araméen) correspondant à H6391 (פְּלֻגָּה)\n{une section}\nÉquivalents KJV (traduits) : division.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "division, groupe organisé",
+      "summary_fr": "division, groupe organisé",
+      "definition_fr": "Nom araméen d’une répartition. En Esdras 6:18, il désigne les groupes ou classes selon lesquels les prêtres et les lévites sont organisés.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xq.ab.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.6.18"
+        ],
+        "formes": {
+          "Ezra.6.18": [
+            {
+              "forme": "בִּ/פְלֻגָּתְ/ה֗וֹן",
+              "lemme_annoté": "b/6392",
+              "morphologie": "AR/Ncfpc/Sp3mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6540",
+    "variant": "H6540",
+    "lemme": "פָּרַס",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{Paras",
+      "summary_fr": "{Paras",
+      "definition_fr": "(araméen) correspondant à H6539 (פָּרַס)\n{Paras (c'est-à-dire Perse), un pays de l'Est, y compris ses habitants}\nÉquivalents KJV (traduits) : Perse, Perse.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Perse",
+      "summary_fr": "Perse",
+      "definition_fr": "Nom araméen de la Perse. En Daniel 5:28, il figure avec la Médie dans la déclaration sur le partage du royaume. Daniel 6:9 le reprend dans une formule juridique.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xq.ae.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.5.28",
+          "Dan.6.9"
+        ],
+        "formes": {
+          "Dan.5.28": [
+            {
+              "forme": "וּ/פָרָֽס",
+              "lemme_annoté": "c/6540",
+              "morphologie": "AC/Ngmsd"
+            }
+          ],
+          "Dan.6.9": [
+            {
+              "forme": "וּ/פָרַ֖ס",
+              "lemme_annoté": "c/6540",
+              "morphologie": "AC/Np"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6543",
+    "variant": "H6543",
+    "lemme": "פַּרְסִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{a Parsite (persan), ou habitant de Peres}",
+      "summary_fr": "{a Parsite (persan), ou habitant de Peres}",
+      "definition_fr": "(araméen) correspondant à H6542 (פַּרְסִי)\n{a Parsite (persan), ou habitant de Peres}\nÉquivalents KJV (traduits) : Perse.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "perse, le Perse",
+      "summary_fr": "perse, le Perse",
+      "definition_fr": "Adjectif de relation ou gentilé araméen. En Daniel 6:29 du texte massorétique, il qualifie Cyrus.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xq.ae.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.6.29"
+        ],
+        "formes": {
+          "Dan.6.29": [
+            {
+              "forme": "פרסי/א",
+              "lemme_annoté": "6543",
+              "morphologie": "ANgmsd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6573",
+    "variant": "H6573",
+    "lemme": "פַּרְשֶׁגֶן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une transcription}",
+      "summary_fr": "{une transcription}",
+      "definition_fr": "(araméen) correspondant à H6572 (פַּרְשֶׁגֶן)\n{une transcription}\nÉquivalents KJV (traduits) : copie.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "copie d’une lettre ou d’un document",
+      "summary_fr": "copie d’une lettre ou d’un document",
+      "definition_fr": "Nom araméen employé dans les formules introduisant la copie d’un écrit, par exemple la lettre adressée au roi en Esdras 4:11 et celle introduite en Esdras 5:6.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xq.ag.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.11",
+          "Ezra.5.6"
+        ],
+        "formes": {
+          "Ezra.4.11": [
+            {
+              "forme": "פַּרְשֶׁ֣גֶן",
+              "lemme_annoté": "6573",
+              "morphologie": "ANcmsc"
+            }
+          ],
+          "Ezra.5.6": [
+            {
+              "forme": "פַּרְשֶׁ֣גֶן",
+              "lemme_annoté": "6573",
+              "morphologie": "ANcmsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6592",
+    "variant": "H6592",
+    "lemme": "פֵּשֶׁר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une interprétation}",
+      "summary_fr": "{une interprétation}",
+      "definition_fr": "correspondant à H6591 (פְּשַׁר)\n{une interprétation}\nÉquivalents KJV (traduits) : interprétation.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "interprétation, explication",
+      "summary_fr": "interprétation, explication",
+      "definition_fr": "En Ecclésiaste 8:1, le terme hébreu vise la capacité de connaître l’explication d’une affaire ou d’un propos.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "q.dy.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Eccl.8.1"
+        ],
+        "formes": {
+          "Eccl.8.1": [
+            {
+              "forme": "פֵּ֣שֶׁר",
+              "lemme_annoté": "6592",
+              "morphologie": "HNcmsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6676",
+    "variant": "H6676",
+    "lemme": "צַוַּאר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{le dos du cou }",
+      "summary_fr": "{le dos du cou }",
+      "definition_fr": "(araméen) correspondant à H6677 (צַוָּאר)\n{le dos du cou (comme celui sur lequel les charges sont liées)}\nLe cou.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "cou",
+      "summary_fr": "cou",
+      "definition_fr": "Nom araméen de la partie du corps. En Daniel 5:7 et 5:29, il désigne le cou sur lequel le collier d’or doit être, puis est placé.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xr.ac.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.5.7",
+          "Dan.5.29"
+        ],
+        "formes": {
+          "Dan.5.7": [
+            {
+              "forme": "צַוְּארֵ֔/הּ",
+              "lemme_annoté": "6676",
+              "morphologie": "ANcmsc/Sp3ms"
+            }
+          ],
+          "Dan.5.29": [
+            {
+              "forme": "צַוְּארֵ֑/הּ",
+              "lemme_annoté": "6676",
+              "morphologie": "ANcmsc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6966",
+    "variant": "H6966",
+    "lemme": "קוּם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour augmenter }",
+      "summary_fr": "{pour augmenter }",
+      "definition_fr": "(araméen) correspondant à H6965 (קוּם)\n{pour augmenter (dans diverses applications, littérale, figurative, intensive et causative)}\nÉquivalents KJV (traduits) : Désignez, établissez, faites, ressuscitez-vous, a-) levez-vous, tenez-vous, installez-vous.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "se lever, subsister, établir",
+      "summary_fr": "se lever, subsister, établir",
+      "definition_fr": "Verbe araméen du fait de se lever ou de se tenir. En Daniel 2:31, la statue est debout. En Daniel 2:21, la forme causative s’applique à l’établissement des rois.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ad.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.31",
+          "Dan.2.21"
+        ],
+        "formes": {
+          "Dan.2.31": [
+            {
+              "forme": "קָאֵ֣ם",
+              "lemme_annoté": "6966",
+              "morphologie": "AVqrmsa"
+            }
+          ],
+          "Dan.2.21": [
+            {
+              "forme": "וּ/מְהָקֵ֣ים",
+              "lemme_annoté": "c/6966",
+              "morphologie": "AC/Vhrmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7032",
+    "variant": "H7032",
+    "lemme": "קָל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une voix ou un son}",
+      "summary_fr": "{une voix ou un son}",
+      "definition_fr": "(araméen) correspondant à H6963 (קוֹל)\n{une voix ou un son}\nÉquivalents KJV (traduits) : son, voix.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "voix, son, bruit",
+      "summary_fr": "voix, son, bruit",
+      "definition_fr": "Nom araméen du son, d’une voix ou d’un bruit. En Daniel 3:5 et 3:7, il désigne le son des instruments qui sert de signal.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ac.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.5",
+          "Dan.3.7"
+        ],
+        "formes": {
+          "Dan.3.5": [
+            {
+              "forme": "קָ֣ל",
+              "lemme_annoté": "7032",
+              "morphologie": "ANcmsc"
+            }
+          ],
+          "Dan.3.7": [
+            {
+              "forme": "קָ֣ל",
+              "lemme_annoté": "7032",
+              "morphologie": "ANcmsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7113",
+    "variant": "H7113",
+    "lemme": "קְצַץ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à couper (littéralement ou figurément)}",
+      "summary_fr": "{à couper (littéralement ou figurément)}",
+      "definition_fr": "(araméen) correspondant à H7112 (קָצַץ)\n{à couper (littéralement ou figurément)}\nÉquivalents KJV (traduits) : coupé.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "couper, retrancher",
+      "summary_fr": "couper, retrancher",
+      "definition_fr": "Verbe araméen attesté à l’impératif en Daniel 4:11 du texte massorétique dans l’ordre de couper les branches de l’arbre de la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ah.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.11"
+        ],
+        "formes": {
+          "Dan.4.11": [
+            {
+              "forme": "וְ/קַצִּ֣צוּ",
+              "lemme_annoté": "c/7113",
+              "morphologie": "AC/Vpv2mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7118",
+    "variant": "H7118",
+    "lemme": "קְצָת",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une terminaison",
+      "summary_fr": "{une terminaison",
+      "definition_fr": "(araméen) correspondant à H7117 (קְצָת)\n{une terminaison (littéralement ou figurativement); aussi (par implication) une portion; adverbialement (avec préfixe prépositionnel) après}\nÉquivalents KJV (traduits) : fin, en partie.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "extrémité, terme ou partie",
+      "summary_fr": "extrémité, terme ou partie",
+      "definition_fr": "Nom araméen. En Daniel 4:26 du texte massorétique, la construction avec une préposition signifie à l’expiration d’une durée. En Daniel 2:42, le terme exprime une partie de l’ensemble.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ah.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.26",
+          "Dan.2.42"
+        ],
+        "formes": {
+          "Dan.4.26": [
+            {
+              "forme": "לִ/קְצָ֥ת",
+              "lemme_annoté": "l/7118",
+              "morphologie": "AR/Ncfsc"
+            }
+          ],
+          "Dan.2.42": [
+            {
+              "forme": "קְצָ֤ת",
+              "lemme_annoté": "7118",
+              "morphologie": "ANcfsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7123",
+    "variant": "H7123",
+    "lemme": "קְרָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour appeler à }",
+      "summary_fr": "{pour appeler à }",
+      "definition_fr": "(araméen) correspondant à H7121 (קָרָא)\n{pour appeler à (c'est-à-dire correctement, adresse par nom, mais utilisé dans une grande variété d'applications)}\nÉquivalents KJV (traduits) : Appel, pleurer, lire.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "appeler, proclamer ou lire",
+      "summary_fr": "appeler, proclamer ou lire",
+      "definition_fr": "Verbe araméen de communication. En Daniel 3:4, un héraut proclame à voix haute. En Daniel 5:7 et 5:8, une forme du verbe concerne la lecture de l’inscription.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.aj.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.4",
+          "Dan.5.7",
+          "Dan.5.8"
+        ],
+        "formes": {
+          "Dan.3.4": [
+            {
+              "forme": "קָרֵ֣א",
+              "lemme_annoté": "7123",
+              "morphologie": "AVqrmsa"
+            }
+          ],
+          "Dan.5.7": [
+            {
+              "forme": "קָרֵ֤א",
+              "lemme_annoté": "7123",
+              "morphologie": "AVqrmsa"
+            },
+            {
+              "forme": "יִקְרֵ֞ה",
+              "lemme_annoté": "7123",
+              "morphologie": "AVqi3ms"
+            }
+          ],
+          "Dan.5.8": [
+            {
+              "forme": "לְ/מִקְרֵ֔א",
+              "lemme_annoté": "l/7123",
+              "morphologie": "AR/Vqc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7127",
+    "variant": "H7127",
+    "lemme": "קְרֵב",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour approcher à quelque fin que ce soit}",
+      "summary_fr": "{pour approcher à quelque fin que ce soit}",
+      "definition_fr": "(araméen) correspondant à H7126 (קָרַב)\n{pour approcher (en conséquence, approcher) à quelque fin que ce soit}\nÉquivalents KJV (traduits) : approchez, approchez (près, près), approchez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "s’approcher, faire approcher",
+      "summary_fr": "s’approcher, faire approcher",
+      "definition_fr": "Verbe araméen de déplacement vers une personne ou un lieu. En Daniel 3:26, le roi s’approche de l’entrée de la fournaise. En Daniel 3:8, certains hommes s’avancent avant de formuler une accusation.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ak.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.26",
+          "Dan.3.8"
+        ],
+        "formes": {
+          "Dan.3.26": [
+            {
+              "forme": "קְרֵ֣ב",
+              "lemme_annoté": "7127",
+              "morphologie": "AVqp3ms"
+            }
+          ],
+          "Dan.3.8": [
+            {
+              "forme": "קְרִ֖בוּ",
+              "lemme_annoté": "7127",
+              "morphologie": "AVqp3mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7129",
+    "variant": "H7129",
+    "lemme": "קְרָב",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{ rencontre hostile}",
+      "summary_fr": "{ rencontre hostile}",
+      "definition_fr": "(araméen) correspondant à H7128 (קְרָב)\n{ rencontre hostile}\nÉquivalents KJV (traduits) : guerre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "guerre, combat",
+      "summary_fr": "guerre, combat",
+      "definition_fr": "Nom araméen attesté en Daniel 7:21, dans la description de la corne qui mène le combat contre les saints de la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ak.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.21"
+        ],
+        "formes": {
+          "Dan.7.21": [
+            {
+              "forme": "קְרָ֖ב",
+              "lemme_annoté": "7129",
+              "morphologie": "ANcmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7149",
+    "variant": "H7149",
+    "lemme": "קִרְיָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{bâtir; une ville}",
+      "summary_fr": "{bâtir; une ville}",
+      "definition_fr": "(araméens) ou קִרְיָה; (araméen), correspondant à H7151 (קִרְיָה)\n{bâtir; une ville}\nÉquivalents KJV (traduits) : ville.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "ville, cité",
+      "summary_fr": "ville, cité",
+      "definition_fr": "Nom araméen employé pour une ville, en particulier Jérusalem dans la correspondance d’Esdras 4:12–13.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xs.ak.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.12",
+          "Ezra.4.13"
+        ],
+        "formes": {
+          "Ezra.4.12": [
+            {
+              "forme": "קִרְיְתָ֨/א",
+              "lemme_annoté": "7149",
+              "morphologie": "ANcfsd/Td"
+            }
+          ],
+          "Ezra.4.13": [
+            {
+              "forme": "קִרְיְתָ֥/א",
+              "lemme_annoté": "7149",
+              "morphologie": "ANcfsd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7229",
+    "variant": "H7229",
+    "lemme": "רַב",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{abondant}",
+      "summary_fr": "{abondant}",
+      "definition_fr": "(araméen) correspondant à H7227 (רַב)\n{abondant}\nÉquivalents KJV (traduits) : Capitaine, chef, grand, seigneur, maître, fort.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "grand, important ou chef",
+      "summary_fr": "grand, important ou chef",
+      "definition_fr": "Adjectif araméen de grandeur. En Daniel 2:31, il qualifie la taille de l’image. Avec un titre, en Daniel 2:14, il désigne la position du chef des gardes.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ab.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.31",
+          "Dan.2.14"
+        ],
+        "formes": {
+          "Dan.2.31": [
+            {
+              "forme": "רַ֛ב",
+              "lemme_annoté": "7229",
+              "morphologie": "AAamsa"
+            }
+          ],
+          "Dan.2.14": [
+            {
+              "forme": "רַב",
+              "lemme_annoté": "7229",
+              "morphologie": "AAamsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7236",
+    "variant": "H7236",
+    "lemme": "רְבָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour augmenter (à tout égard)}",
+      "summary_fr": "{pour augmenter (à tout égard)}",
+      "definition_fr": "(araméen) correspondant à H7235 (רָבָה)\n{pour augmenter (à tout égard)}\nÉquivalents KJV (traduits) : Fais grandir un grand homme.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "grandir, devenir grand ou élever",
+      "summary_fr": "grandir, devenir grand ou élever",
+      "definition_fr": "Verbe araméen de croissance. En Daniel 4:8 du texte massorétique, il s’applique à l’arbre qui grandit. Une autre forme en Daniel 2:48 décrit l’élévation de Daniel à un haut rang.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ac.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.8",
+          "Dan.2.48"
+        ],
+        "formes": {
+          "Dan.4.8": [
+            {
+              "forme": "רְבָ֥ה",
+              "lemme_annoté": "7236",
+              "morphologie": "AVqp3ms"
+            }
+          ],
+          "Dan.2.48": [
+            {
+              "forme": "רַבִּ֗י",
+              "lemme_annoté": "7236",
+              "morphologie": "AVpp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7240",
+    "variant": "H7240",
+    "lemme": "רִבּוֹ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une myriade, c'est-à-dire indéfiniment, un grand nombre}",
+      "summary_fr": "{une myriade, c'est-à-dire indéfiniment, un grand nombre}",
+      "definition_fr": "(araméen) correspondant à H7239 (רִבּוֹ)\n{une myriade, c'est-à-dire indéfiniment, un grand nombre}\nÉquivalents KJV (traduits) : [idiom] dix mille fois dix mille.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "dix mille, myriade",
+      "summary_fr": "dix mille, myriade",
+      "definition_fr": "Numéral araméen. Sa répétition en Daniel 7:10 contribue à représenter le très grand nombre d’êtres présents dans la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ab.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.10"
+        ],
+        "formes": {
+          "Dan.7.10": [
+            {
+              "forme": "וְ/רִבּ֥וֹ",
+              "lemme_annoté": "c/7240",
+              "morphologie": "AC/Acfsc"
+            },
+            {
+              "forme": "רבון",
+              "lemme_annoté": "7240",
+              "morphologie": "AAcfpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7244",
+    "variant": "H7244",
+    "lemme": "רְבִיעַי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{quatrième; aussi (fractionnellement) quatrième}",
+      "summary_fr": "{quatrième; aussi (fractionnellement) quatrième}",
+      "definition_fr": "(araméen) correspondant à H7243 (רְבִיעִי)\n{quatrième; aussi (fractionnellement) quatrième}\nÉquivalents KJV (traduits) : quatrième.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "quatrième",
+      "summary_fr": "quatrième",
+      "definition_fr": "Ordinal araméen. Il qualifie le quatrième royaume en Daniel 2:40 et la quatrième bête en Daniel 7:7.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ad.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.40",
+          "Dan.7.7"
+        ],
+        "formes": {
+          "Dan.2.40": [
+            {
+              "forme": "רביעיה",
+              "lemme_annoté": "7244",
+              "morphologie": "AAobsd"
+            }
+          ],
+          "Dan.7.7": [
+            {
+              "forme": "רביעיה",
+              "lemme_annoté": "7244",
+              "morphologie": "AAofsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7265",
+    "variant": "H7265",
+    "lemme": "רְגַז",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour trembler }",
+      "summary_fr": "{pour trembler }",
+      "definition_fr": "(araméen) correspondant à H7264 (רָגַז)\n{pour trembler (avec toute émotion violente, surtout la colère ou la peur)}\nÉquivalents KJV (traduits) : provoquer à la colère.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "irriter, provoquer la colère",
+      "summary_fr": "irriter, provoquer la colère",
+      "definition_fr": "En Esdras 5:12, la forme causative du verbe araméen exprime le fait d’avoir provoqué la colère de Dieu dans le récit rétrospectif des anciens.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ae.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.5.12"
+        ],
+        "formes": {
+          "Ezra.5.12": [
+            {
+              "forme": "הַרְגִּ֤זוּ",
+              "lemme_annoté": "7265",
+              "morphologie": "AVhp3mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7271",
+    "variant": "H7271",
+    "lemme": "רְגַל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un pied, un pas; par euphémisme les pudendas}",
+      "summary_fr": "{un pied, un pas; par euphémisme les pudendas}",
+      "definition_fr": "(araméen) correspondant à H7272 (רֶגֶל)\n{un pied, un pas; par euphémisme les pudendas}\nÉquivalents KJV (traduits) : pied.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "pied, jambe",
+      "summary_fr": "pied, jambe",
+      "definition_fr": "Nom araméen du pied ou de la jambe. En Daniel 2:33–34, il désigne les pieds de la statue, atteints par la pierre de la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ae.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.33",
+          "Dan.2.34"
+        ],
+        "formes": {
+          "Dan.2.33": [
+            {
+              "forme": "רַגְל֕וֹ/הִי",
+              "lemme_annoté": "7271",
+              "morphologie": "ANcfpc/Sp3ms"
+            }
+          ],
+          "Dan.2.34": [
+            {
+              "forme": "רַגְל֔וֹ/הִי",
+              "lemme_annoté": "7271",
+              "morphologie": "ANcfpc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7313",
+    "variant": "H7313",
+    "lemme": "רוּם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour être élevé activement",
+      "summary_fr": "{pour être élevé activement",
+      "definition_fr": "(araméen) correspondant à H7311 (רוּם);\n{pour être élevé activement, pour monter ou augmenter (dans diverses applications, littéralement ou figurativement)}\nÉquivalents KJV (traduits) : Exalte, lève-toi, installe-toi.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "s’élever, élever ou exalter",
+      "summary_fr": "s’élever, élever ou exalter",
+      "definition_fr": "Verbe araméen de hauteur. En Daniel 4:34 du texte massorétique, il s’emploie au sens de célébrer ou exalter. En Daniel 5:19, une forme causative décrit celui que le roi élève.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ah.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.34",
+          "Dan.5.19"
+        ],
+        "formes": {
+          "Dan.4.34": [
+            {
+              "forme": "וּ/מְרוֹמֵ֤ם",
+              "lemme_annoté": "c/7313",
+              "morphologie": "AC/Vormsa"
+            }
+          ],
+          "Dan.5.19": [
+            {
+              "forme": "מָרִ֔ים",
+              "lemme_annoté": "7313",
+              "morphologie": "AVarmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7352",
+    "variant": "H7352",
+    "lemme": "רַחִיק",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à distance",
+      "summary_fr": "{à distance",
+      "definition_fr": "(araméen) correspondant à H7350 (רָחוֹק)\n{à distance, littéralement ou figurativement, du lieu ou du temps; en particulier, précieux; souvent utilisés adverbialement (avec préposition)}\nÉquivalents KJV (traduits) : loin.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "loin, éloigné",
+      "summary_fr": "loin, éloigné",
+      "definition_fr": "En Esdras 6:6, l’adjectif araméen au pluriel figure dans l’ordre fait aux gouverneurs de rester à distance du chantier.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.aj.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.6.6"
+        ],
+        "formes": {
+          "Ezra.6.6": [
+            {
+              "forme": "רַחִיקִ֥ין",
+              "lemme_annoté": "7352",
+              "morphologie": "AAampa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7382",
+    "variant": "H7382",
+    "lemme": "רֵיחַ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{odeur (comme si elle était soufflée)}",
+      "summary_fr": "{odeur (comme si elle était soufflée)}",
+      "definition_fr": "(araméen) correspondant à H7381 (רֵיחַ)\n{odeur (comme si elle était soufflée)}\nÉquivalents KJV (traduits) : odeur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "odeur",
+      "summary_fr": "odeur",
+      "definition_fr": "Nom araméen de l’odeur. En Daniel 3:27, il désigne l’odeur de feu que les hommes sortis de la fournaise ne portent pas.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ag.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.27"
+        ],
+        "formes": {
+          "Dan.3.27": [
+            {
+              "forme": "וְ/רֵ֣יחַ",
+              "lemme_annoté": "c/7382",
+              "morphologie": "AC/Ncfsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7490",
+    "variant": "H7490",
+    "lemme": "רְעַע",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{propriété",
+      "summary_fr": "{propriété",
+      "definition_fr": "(araméen) correspondant à H7489 (רָעַע)\n{propriété, pour gâter (littéralement, en brisant en morceaux); figuré, pour faire (ou être) bon rien, c'est à dire mauvais (physiquement, socialement ou moralement)}\nÉquivalents KJV (traduits) : casse, meurtrissure.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "briser, broyer",
+      "summary_fr": "briser, broyer",
+      "definition_fr": "Verbe araméen employé en Daniel 2:40 dans l’image du fer qui brise ou écrase d’autres matières.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.am.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.40"
+        ],
+        "formes": {
+          "Dan.2.40": [
+            {
+              "forme": "מְרָעַ֥ע",
+              "lemme_annoté": "7490",
+              "morphologie": "AVqrmsa"
+            },
+            {
+              "forme": "וְ/תֵרֹֽעַ",
+              "lemme_annoté": "c/7490",
+              "morphologie": "AC/Vqi3fs"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7512",
+    "variant": "H7512",
+    "lemme": "רְפַס",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à piétiner, c'est-à-dire à prosterner}",
+      "summary_fr": "{à piétiner, c'est-à-dire à prosterner}",
+      "definition_fr": "(araméen) correspondant à H7511 (רָפַס)\n{à piétiner, c'est-à-dire à prosterner}\nÉquivalents KJV (traduits) : timbre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fouler, piétiner",
+      "summary_fr": "fouler, piétiner",
+      "definition_fr": "Verbe araméen employé pour l’action de la quatrième bête qui foule aux pieds ce qui reste dans la vision de Daniel 7:7.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.an.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.7",
+          "Dan.7.19"
+        ],
+        "formes": {
+          "Dan.7.7": [
+            {
+              "forme": "רָפְסָ֑ה",
+              "lemme_annoté": "7512",
+              "morphologie": "AVqrfsa"
+            }
+          ],
+          "Dan.7.19": [
+            {
+              "forme": "רָֽפְסָֽה",
+              "lemme_annoté": "7512",
+              "morphologie": "AVqrfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7560",
+    "variant": "H7560",
+    "lemme": "רְשַׁם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour enregistrer}",
+      "summary_fr": "{pour enregistrer}",
+      "definition_fr": "(araméen) correspondant à H7559 (רָשַׁם)\n{pour enregistrer}\nÉquivalents KJV (traduits) : signe, écris.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "inscrire, consigner",
+      "summary_fr": "inscrire, consigner",
+      "definition_fr": "Verbe araméen de l’inscription. Dans Daniel 5:24–25, il décrit l’écriture qui est tracée. Dans Daniel 6:9, il s’applique à un écrit ou à un décret formel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xt.ao.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.5.24",
+          "Dan.5.25",
+          "Dan.6.9"
+        ],
+        "formes": {
+          "Dan.5.24": [
+            {
+              "forme": "רְשִֽׁים",
+              "lemme_annoté": "7560",
+              "morphologie": "AVQp3ms"
+            }
+          ],
+          "Dan.5.25": [
+            {
+              "forme": "רְשִׁ֑ים",
+              "lemme_annoté": "7560",
+              "morphologie": "AVQp3ms"
+            }
+          ],
+          "Dan.6.9": [
+            {
+              "forme": "וְ/תִרְשֻׁ֣ם",
+              "lemme_annoté": "c/7560",
+              "morphologie": "AC/Vqi2ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7593",
+    "variant": "H7593",
+    "lemme": "שְׁאֵל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{de demander",
+      "summary_fr": "{de demander",
+      "definition_fr": "(araméen) correspondant à H7592 (שָׁאַל)\n{de demander; par implication, de demander; par extension, de demander}\nÉquivalents KJV (traduits) : Demandez, demandez, exigez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "demander, interroger",
+      "summary_fr": "demander, interroger",
+      "definition_fr": "Verbe araméen de demande. Dans Daniel 2:10–11, les sages l’emploient à propos de ce que le roi exige.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.aa.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.10",
+          "Dan.2.11"
+        ],
+        "formes": {
+          "Dan.2.10": [
+            {
+              "forme": "שְׁאֵ֔ל",
+              "lemme_annoté": "7593",
+              "morphologie": "AVqp3ms"
+            }
+          ],
+          "Dan.2.11": [
+            {
+              "forme": "שָׁאֵל֙",
+              "lemme_annoté": "7593",
+              "morphologie": "AVqrmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7606",
+    "variant": "H7606",
+    "lemme": "שְׁאָר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un reste}",
+      "summary_fr": "{un reste}",
+      "definition_fr": "(araméen) correspondant à H7605 (שְׁאָר)\n{un reste}\nÉquivalents KJV (traduits) : [idiome] quoi que ce soit de plus, résidu, repos.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "reste, restant",
+      "summary_fr": "reste, restant",
+      "definition_fr": "Nom araméen de ce qui reste ou des autres membres d’un groupe. En Daniel 2:18, il désigne les autres sages. En Daniel 7:7, il vise ce qui subsiste après l’action de la bête.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.aa.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.18",
+          "Dan.7.7"
+        ],
+        "formes": {
+          "Dan.2.18": [
+            {
+              "forme": "שְׁאָ֖ר",
+              "lemme_annoté": "7606",
+              "morphologie": "ANcmsc"
+            }
+          ],
+          "Dan.7.7": [
+            {
+              "forme": "וּ/שְׁאָרָ֖/א",
+              "lemme_annoté": "c/7606",
+              "morphologie": "AC/Ncmsd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7631",
+    "variant": "H7631",
+    "lemme": "שְׂבִיב",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{flammation (comme divisée en langues)}",
+      "summary_fr": "{flammation (comme divisée en langues)}",
+      "definition_fr": "(araméen) correspondant à H7632 (שָׁבִיב)\n{flammation (comme divisée en langues)}\nÉquivalents KJV (traduits) : flamme.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "flamme",
+      "summary_fr": "flamme",
+      "definition_fr": "Nom araméen de la flamme. En Daniel 3:22, il se rapporte aux flammes de la fournaise. Au pluriel dans Daniel 7:9, il entre dans la description du trône de la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.ab.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.22",
+          "Dan.7.9"
+        ],
+        "formes": {
+          "Dan.3.22": [
+            {
+              "forme": "שְׁבִיבָ֖/א",
+              "lemme_annoté": "7631",
+              "morphologie": "ANcmsd/Td"
+            }
+          ],
+          "Dan.7.9": [
+            {
+              "forme": "שְׁבִיבִ֣ין",
+              "lemme_annoté": "7631",
+              "morphologie": "ANcmpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7761",
+    "variant": "H7761",
+    "lemme": "שׂוּם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour mettre }",
+      "summary_fr": "{pour mettre }",
+      "definition_fr": "(araméen) correspondant à H7760 (שׂוּם)\n{pour mettre (utilisé dans une grande variété d'applications, littérale, figurative, inferentielle, et elliptique)}\nÉquivalents KJV (traduits) : Ordre, donne, pose, fais, nom, regard, écrit.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "placer, fixer ou établir",
+      "summary_fr": "placer, fixer ou établir",
+      "definition_fr": "Verbe araméen du placement ou de l’établissement. En Daniel 2:5, une forme passive décrit le sort fixé pour les maisons. En Daniel 3:10 et 3:12, le verbe s’applique à l’établissement d’un décret et à la nomination d’hommes.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xu.ac.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.5",
+          "Dan.3.10",
+          "Dan.3.12"
+        ],
+        "formes": {
+          "Dan.2.5": [
+            {
+              "forme": "יִתְּשָׂמֽוּן",
+              "lemme_annoté": "7761",
+              "morphologie": "AVui3mp"
+            }
+          ],
+          "Dan.3.10": [
+            {
+              "forme": "שָׂ֣מְתָּ",
+              "lemme_annoté": "7761",
+              "morphologie": "AVqp2ms"
+            }
+          ],
+          "Dan.3.12": [
+            {
+              "forme": "שָׂ֨מֽוּ",
+              "lemme_annoté": "7761",
+              "morphologie": "AVqp3mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7792",
+    "variant": "H7792",
+    "lemme": "שׁוּר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un mur (comme ça se passe)}",
+      "summary_fr": "{un mur (comme ça se passe)}",
+      "definition_fr": "(araméen) correspondant à H7791 (שׁוּר)\n{un mur (comme ça se passe)}\nÉquivalents KJV (traduits) : mur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "mur, rempart",
+      "summary_fr": "mur, rempart",
+      "definition_fr": "Nom araméen de la muraille. En Esdras 4:12 et 4:13, le pluriel désigne les remparts de Jérusalem dont la reconstruction est dénoncée dans la lettre.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.ak.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.12",
+          "Ezra.4.13"
+        ],
+        "formes": {
+          "Ezra.4.12": [
+            {
+              "forme": "ו/שורי",
+              "lemme_annoté": "c/7792",
+              "morphologie": "AC/Ncmpc"
+            }
+          ],
+          "Ezra.4.13": [
+            {
+              "forme": "וְ/שׁוּרַיָּ֖/ה",
+              "lemme_annoté": "c/7792",
+              "morphologie": "AC/Ncmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7844",
+    "variant": "H7844",
+    "lemme": "שְׁחַת",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à la décomposition",
+      "summary_fr": "{à la décomposition",
+      "definition_fr": "(araméen) correspondant à H7843 (שָׁחַת)\n{à la décomposition, c'est-à-dire (en raison) de la ruine (littéralement ou figurativement)}\nÉquivalents KJV (traduits) : corrompu, faute.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "corrompre, agir mal ou causer du tort",
+      "summary_fr": "corrompre, agir mal ou causer du tort",
+      "definition_fr": "En Daniel 2:9, une forme du verbe araméen qualifie une parole corrompue. En Daniel 6:5 du texte massorétique, des formes du mot font partie d’une recherche de faute dans la conduite de Daniel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.al.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.9",
+          "Dan.6.5"
+        ],
+        "formes": {
+          "Dan.2.9": [
+            {
+              "forme": "וּ/שְׁחִיתָה֙",
+              "lemme_annoté": "c/7844",
+              "morphologie": "AC/VQsfsa"
+            }
+          ],
+          "Dan.6.5": [
+            {
+              "forme": "וּ/שְׁחִיתָ֜ה",
+              "lemme_annoté": "c/7844",
+              "morphologie": "AC/VQsfsa"
+            },
+            {
+              "forme": "וּ/שְׁחִיתָ֔ה",
+              "lemme_annoté": "c/7844",
+              "morphologie": "AC/VQsfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7868",
+    "variant": "H7868",
+    "lemme": "שִׂיב",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{propèrement",
+      "summary_fr": "{propèrement",
+      "definition_fr": "(araméen) correspondant à H7867 (שִׂיב)\n{propèrement, pour vieillir, c'est-à-dire (par implication) pour devenir gris}\nAîné.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "être âgé, avoir les cheveux gris",
+      "summary_fr": "être âgé, avoir les cheveux gris",
+      "definition_fr": "En Esdras 5:5 et 5:9, le participe araméen au pluriel désigne les anciens des Judéens, dans leur rôle de représentants de la communauté.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xu.ad.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.5.5",
+          "Ezra.5.9"
+        ],
+        "formes": {
+          "Ezra.5.5": [
+            {
+              "forme": "שָׂבֵ֣י",
+              "lemme_annoté": "7868",
+              "morphologie": "ANcmpc"
+            }
+          ],
+          "Ezra.5.9": [
+            {
+              "forme": "לְ/שָׂבַיָּ֣/א",
+              "lemme_annoté": "l/7868",
+              "morphologie": "AR/Ncmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7920",
+    "variant": "H7920",
+    "lemme": "שְׂכַל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{être circonspect et donc intelligent}",
+      "summary_fr": "{être circonspect et donc intelligent}",
+      "definition_fr": "(araméen) correspondant à H7919 (שָׂכַל)\n{être (en conséquence, faire ou agir) circonspect et donc intelligent}\nÉquivalents KJV (traduits) : Considérez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "observer, considérer attentivement",
+      "summary_fr": "observer, considérer attentivement",
+      "definition_fr": "En Daniel 7:8, une forme du verbe araméen décrit le regard et l’attention portés aux cornes avant l’apparition d’une corne différente.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xu.ae.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.8"
+        ],
+        "formes": {
+          "Dan.7.8": [
+            {
+              "forme": "מִשְׂתַּכַּ֨ל",
+              "lemme_annoté": "7920",
+              "morphologie": "AVMrmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7932",
+    "variant": "H7932",
+    "lemme": "שְׁכַן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{de résider ou de rester en permanence }",
+      "summary_fr": "{de résider ou de rester en permanence }",
+      "definition_fr": "(araméen) correspondant à H7931 (שָׁכַן)\n{de résider ou de rester en permanence (littéralement ou figurément)}\nÉquivalents KJV (traduits) : Faites habiter, ayez une demeure.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "habiter, demeurer ou faire demeurer",
+      "summary_fr": "habiter, demeurer ou faire demeurer",
+      "definition_fr": "Le verbe araméen décrit le fait de demeurer, comme les oiseaux en Daniel 4:18 selon le texte massorétique. En Esdras 6:12, un causatif exprime le fait de faire résider le nom divin en un lieu.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.ap.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.18",
+          "Ezra.6.12"
+        ],
+        "formes": {
+          "Dan.4.18": [
+            {
+              "forme": "יִשְׁכְּנָ֖ן",
+              "lemme_annoté": "7932",
+              "morphologie": "AVqi3ms"
+            }
+          ],
+          "Ezra.6.12": [
+            {
+              "forme": "שַׁכִּ֧ן",
+              "lemme_annoté": "7932",
+              "morphologie": "AVpp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7972",
+    "variant": "H7972",
+    "lemme": "שְׁלַח",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour envoyer",
+      "summary_fr": "{pour envoyer",
+      "definition_fr": "(araméen) correspondant à H7971 (שָׁלַח)\n{pour envoyer, pour, ou dehors (dans une grande variété d'applications)}\nÉquivalents KJV (traduits) : mettre, envoyer.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "envoyer, dépêcher",
+      "summary_fr": "envoyer, dépêcher",
+      "definition_fr": "Verbe araméen d’envoi. En Daniel 3:2, il introduit une convocation transmise par le roi. En Daniel 3:28, il désigne l’envoi d’un messager divin dans le récit.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.ar.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.2",
+          "Dan.3.28"
+        ],
+        "formes": {
+          "Dan.3.2": [
+            {
+              "forme": "שְׁלַ֡ח",
+              "lemme_annoté": "7972",
+              "morphologie": "AVqp3ms"
+            }
+          ],
+          "Dan.3.28": [
+            {
+              "forme": "שְׁלַ֤ח",
+              "lemme_annoté": "7972",
+              "morphologie": "AVqp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7981",
+    "variant": "H7981",
+    "lemme": "שְׁלֵט",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{de dominer",
+      "summary_fr": "{de dominer",
+      "definition_fr": "(araméen) correspondant à H7980 (שָׁלַט)\n{de dominer, c'est-à-dire de gouverner; par implication, de permettre}\nÉquivalents KJV (traduits) : Ayez la maîtrise, ayez la puissance, portez la domination, soyez le chef.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "dominer, exercer ou conférer l’autorité",
+      "summary_fr": "dominer, exercer ou conférer l’autorité",
+      "definition_fr": "En Daniel 2:39, le verbe araméen présente un royaume qui exercera le pouvoir. Le causatif de Daniel 2:48 exprime le fait de donner une autorité à Daniel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.as.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.39",
+          "Dan.2.48"
+        ],
+        "formes": {
+          "Dan.2.39": [
+            {
+              "forme": "תִשְׁלַ֖ט",
+              "lemme_annoté": "7981",
+              "morphologie": "AVqi3fs"
+            }
+          ],
+          "Dan.2.48": [
+            {
+              "forme": "וְ/הַ֨שְׁלְטֵ֔/הּ",
+              "lemme_annoté": "c/7981",
+              "morphologie": "AC/Vhp3ms/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H7984",
+    "variant": "H7984",
+    "lemme": "שִׁלְטוֹן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{un puissant}",
+      "summary_fr": "{un puissant}",
+      "definition_fr": "(araméens) ou שִׁלְטֹן lemma שִׁלְטן voyelle manquante, corrigée à שִׁלְטֹן; correspondant à H7983 (שִׁלְטוֹן)\n{un puissant}\nÉquivalents KJV (traduits) : chef.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "dirigeant, détenteur d’une autorité",
+      "summary_fr": "dirigeant, détenteur d’une autorité",
+      "definition_fr": "Nom araméen construit sur le vocabulaire du pouvoir. Dans Daniel 3:2–3, sa forme plurielle désigne une catégorie de responsables provinciaux.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.as.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.2",
+          "Dan.3.3"
+        ],
+        "formes": {
+          "Dan.3.2": [
+            {
+              "forme": "שִׁלְטֹנֵ֣י",
+              "lemme_annoté": "7984",
+              "morphologie": "ANcmpc"
+            }
+          ],
+          "Dan.3.3": [
+            {
+              "forme": "שִׁלְטֹנֵ֣י",
+              "lemme_annoté": "7984",
+              "morphologie": "ANcmpc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8036",
+    "variant": "H8036",
+    "lemme": "שֻׁם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{d'une appellation",
+      "summary_fr": "{d'une appellation",
+      "definition_fr": "(araméen) correspondant à H8034 (שֵׁם)\n{d'une appellation, comme marque ou mémorial de l'individualité; par implication l'honneur, l'autorité, le caractère}\nNom.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "nom",
+      "summary_fr": "nom",
+      "definition_fr": "Nom araméen employé pour l’appellation d’une personne, comme Daniel 2:26. En Daniel 2:20, il figure dans la formule de bénédiction du nom divin.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.at.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.26",
+          "Dan.2.20"
+        ],
+        "formes": {
+          "Dan.2.26": [
+            {
+              "forme": "שְׁמֵ֖/הּ",
+              "lemme_annoté": "8036",
+              "morphologie": "ANcmsc/Sp3ms"
+            }
+          ],
+          "Dan.2.20": [
+            {
+              "forme": "שְׁמֵ֤/הּ",
+              "lemme_annoté": "8036",
+              "morphologie": "ANcmsc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8065",
+    "variant": "H8065",
+    "lemme": "שָׁמַיִן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{le ciel }",
+      "summary_fr": "{le ciel }",
+      "definition_fr": "(araméen) correspondant à H8064 (שָׁמַיִם)\n{le ciel (comme l'éloft; le double peut-être faisant allusion à l'arc visible dans lequel les nuages se déplacent, ainsi qu'à l'éther supérieur où les corps célestes tournent)}\nÉquivalents KJV (traduits) : Ciel.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "ciel, cieux",
+      "summary_fr": "ciel, cieux",
+      "definition_fr": "Nom araméen des cieux ou du ciel. Dans Daniel 2:18–19, il figure dans le titre « Dieu des cieux ». En Daniel 2:28, il sert de complément de lieu.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.au.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.18",
+          "Dan.2.19",
+          "Dan.2.28"
+        ],
+        "formes": {
+          "Dan.2.18": [
+            {
+              "forme": "שְׁמַיָּ֔/א",
+              "lemme_annoté": "8065",
+              "morphologie": "ANcmpd/Td"
+            }
+          ],
+          "Dan.2.19": [
+            {
+              "forme": "שְׁמַיָּֽ/א",
+              "lemme_annoté": "8065",
+              "morphologie": "ANcmpd/Td"
+            }
+          ],
+          "Dan.2.28": [
+            {
+              "forme": "בִּ/שְׁמַיָּ/א֙",
+              "lemme_annoté": "b/8065",
+              "morphologie": "AR/Ncmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8075",
+    "variant": "H8075",
+    "lemme": "שְׁמַם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{à stupéfier",
+      "summary_fr": "{à stupéfier",
+      "definition_fr": "(araméen) correspondant à H8074 (שָׁמֵם)\n{à stupéfier (ou intransitivement, se développer engourdissement), c'est-à-dire dévastatrice ou (figurativement) stupéfy (les deux généralement dans un sens passif)}\nÉquivalents KJV (traduits) : soyez étonné.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "être saisi de stupeur",
+      "summary_fr": "être saisi de stupeur",
+      "definition_fr": "En Daniel 4:16 du texte massorétique, la forme du verbe araméen désigne le trouble ou la stupeur de Daniel avant son explication du songe.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.av.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.16"
+        ],
+        "formes": {
+          "Dan.4.16": [
+            {
+              "forme": "אֶשְׁתּוֹמַם֙",
+              "lemme_annoté": "8075",
+              "morphologie": "AVzp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8086",
+    "variant": "H8086",
+    "lemme": "שְׁמַע",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour entendre intelligemment }",
+      "summary_fr": "{pour entendre intelligemment }",
+      "definition_fr": "(araméen) correspondant à H8085 (שָׁמַע)\n{pour entendre intelligemment (souvent avec implication de l'attention, de l'obéissance, etc.; causativement, pour dire, etc.)}\nÉquivalents KJV (traduits) : Écoutez, obéissez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "entendre, écouter",
+      "summary_fr": "entendre, écouter",
+      "definition_fr": "Verbe araméen de perception auditive. En Daniel 3:5, 3:7 et 3:10, il concerne le son des instruments et la réaction attendue de ceux qui l’entendent.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.aw.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.5",
+          "Dan.3.7",
+          "Dan.3.10"
+        ],
+        "formes": {
+          "Dan.3.5": [
+            {
+              "forme": "תִשְׁמְע֡וּן",
+              "lemme_annoté": "8086",
+              "morphologie": "AVqi2mp"
+            }
+          ],
+          "Dan.3.7": [
+            {
+              "forme": "שָֽׁמְעִ֣ין",
+              "lemme_annoté": "8086",
+              "morphologie": "AVqrmpa"
+            }
+          ],
+          "Dan.3.10": [
+            {
+              "forme": "יִשְׁמַ֡ע",
+              "lemme_annoté": "8086",
+              "morphologie": "AVqi3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8133",
+    "variant": "H8133",
+    "lemme": "שְׁנָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour modifier}",
+      "summary_fr": "{pour modifier}",
+      "definition_fr": "(araméen) correspondant à H8132 (שָׁנָא)\n{pour modifier}\nÉquivalents KJV (traduits) : modifier, changer, (être) divers.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "changer, faire changer",
+      "summary_fr": "changer, faire changer",
+      "definition_fr": "Verbe araméen du changement. En Daniel 2:21, un causatif décrit le changement des temps. En Daniel 3:19, une autre forme décrit l’altération de l’expression du visage du roi.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.az.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.21",
+          "Dan.3.19"
+        ],
+        "formes": {
+          "Dan.2.21": [
+            {
+              "forme": "מְהַשְׁנֵ֤א",
+              "lemme_annoté": "8133",
+              "morphologie": "AVhrmsa"
+            }
+          ],
+          "Dan.3.19": [
+            {
+              "forme": "אשתנו",
+              "lemme_annoté": "8133",
+              "morphologie": "AVPp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8139",
+    "variant": "H8139",
+    "lemme": "שְׁנָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{dormez}",
+      "summary_fr": "{dormez}",
+      "definition_fr": "(araméen) correspondant à H8142 (שֵׁנָה)\n{dormez}\nDormez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "sommeil",
+      "summary_fr": "sommeil",
+      "definition_fr": "Nom araméen du sommeil. En Daniel 6:19 selon le texte massorétique, il est dit s’éloigner du roi pendant la nuit.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xj.al.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.6.19"
+        ],
+        "formes": {
+          "Dan.6.19": [
+            {
+              "forme": "וְ/שִׁנְתֵּ֖/הּ",
+              "lemme_annoté": "c/8139",
+              "morphologie": "AC/Ncfsc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8140",
+    "variant": "H8140",
+    "lemme": "שְׁנָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une année (comme une révolution du temps)}",
+      "summary_fr": "{une année (comme une révolution du temps)}",
+      "definition_fr": "(araméen) correspondant à H8141 (שָׁנֶה)\n{une année (comme une révolution du temps)}\nÉquivalents KJV (traduits) : année.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "année, an",
+      "summary_fr": "année, an",
+      "definition_fr": "Nom araméen qui compte les années. Il sert à dater une vision en Daniel 7:1 et la reprise des travaux à l’époque de Darius en Esdras 4:24.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.az.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.7.1",
+          "Ezra.4.24"
+        ],
+        "formes": {
+          "Dan.7.1": [
+            {
+              "forme": "בִּ/שְׁנַ֣ת",
+              "lemme_annoté": "b/8140",
+              "morphologie": "AR/Ncfsc"
+            }
+          ],
+          "Ezra.4.24": [
+            {
+              "forme": "שְׁנַ֣ת",
+              "lemme_annoté": "8140",
+              "morphologie": "ANcfsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8214",
+    "variant": "H8214",
+    "lemme": "שְׁפַל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{de déprimer ou d'évier }",
+      "summary_fr": "{de déprimer ou d'évier }",
+      "definition_fr": "(araméen) correspondant à H8213 (שָׁפֵל)\n{de déprimer ou d'évier (d'attente figurative, d'humilier, d'intransitif ou de transit)}\nÉquivalents KJV (traduits) : Bas, humbles, abaissés, soumis.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "être bas, abaisser, s’humilier",
+      "summary_fr": "être bas, abaisser, s’humilier",
+      "definition_fr": "Verbe araméen de position basse qui s’emploie aussi au figuré. En Daniel 5:19, le pouvoir royal peut abaisser une personne. En Daniel 5:22, le verbe concerne l’humiliation du cœur.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.bc.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.5.19",
+          "Dan.5.22"
+        ],
+        "formes": {
+          "Dan.5.19": [
+            {
+              "forme": "מַשְׁפִּֽיל",
+              "lemme_annoté": "8214",
+              "morphologie": "AVarmsa"
+            }
+          ],
+          "Dan.5.22": [
+            {
+              "forme": "הַשְׁפֵּ֖לְתְּ",
+              "lemme_annoté": "8214",
+              "morphologie": "AVhp2ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8330",
+    "variant": "H8330",
+    "lemme": "שֹׁרֶשׁ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{une racine (littéralement ou figurativement)}",
+      "summary_fr": "{une racine (littéralement ou figurativement)}",
+      "definition_fr": "(araméen) correspondant à H8328 (שֶׁרֶשׁ)\n{une racine (littéralement ou figurativement)}\nÉquivalents KJV (traduits) : racine.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "racine",
+      "summary_fr": "racine",
+      "definition_fr": "Nom araméen de la racine d’une plante. Dans Daniel 4:12 et 4:20 du texte massorétique, les racines appartiennent à la souche laissée en terre dans la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.bg.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.12",
+          "Dan.4.20"
+        ],
+        "formes": {
+          "Dan.4.12": [
+            {
+              "forme": "שָׁרְשׁ֨וֹ/הִי֙",
+              "lemme_annoté": "8330",
+              "morphologie": "ANcmpc/Sp3ms"
+            }
+          ],
+          "Dan.4.20": [
+            {
+              "forme": "שָׁרְשׁ֨וֹ/הִי֙",
+              "lemme_annoté": "8330",
+              "morphologie": "ANcmpc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8353",
+    "variant": "H8353",
+    "lemme": "שֵׁת",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{six}",
+      "summary_fr": "{six}",
+      "definition_fr": "(araméens) ou שִׁת; (araméen), correspondant à H8337 (שֵׁשׁ);\n{six}\nÉquivalents KJV (traduits) : six (-ième).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "six",
+      "summary_fr": "six",
+      "definition_fr": "Numéral araméen utilisé dans l’expression de la largeur de la statue en Daniel 3:1 et du jour du mois en Esdras 6:15.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.ah.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.1",
+          "Ezra.6.15"
+        ],
+        "formes": {
+          "Dan.3.1": [
+            {
+              "forme": "שִׁ֑ת",
+              "lemme_annoté": "8353",
+              "morphologie": "AAcfsa"
+            }
+          ],
+          "Ezra.6.15": [
+            {
+              "forme": "שֵׁ֔ת",
+              "lemme_annoté": "8353",
+              "morphologie": "AAcbsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8355",
+    "variant": "H8355",
+    "lemme": "שְׁתָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{pour imbiber (littéralement ou figurément)}",
+      "summary_fr": "{pour imbiber (littéralement ou figurément)}",
+      "definition_fr": "(araméen) correspondant à H8354 (שָׁתָה)\n{pour imbiber (littéralement ou figurément)}\nÉquivalents KJV (traduits) : buvez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "boire",
+      "summary_fr": "boire",
+      "definition_fr": "Verbe araméen pour l’action de boire. En Daniel 5:1–3, il décrit la consommation de vin au cours du festin.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xv.bh.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.5.1",
+          "Dan.5.2",
+          "Dan.5.3"
+        ],
+        "formes": {
+          "Dan.5.1": [
+            {
+              "forme": "שָׁתֵֽה",
+              "lemme_annoté": "8355",
+              "morphologie": "AVqrmsa"
+            }
+          ],
+          "Dan.5.2": [
+            {
+              "forme": "וְ/יִשְׁתּ֣וֹן",
+              "lemme_annoté": "c/8355",
+              "morphologie": "AC/Vqi3mp"
+            }
+          ],
+          "Dan.5.3": [
+            {
+              "forme": "וְ/אִשְׁתִּ֣יו",
+              "lemme_annoté": "c/8355",
+              "morphologie": "AC/Vqp3mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8479",
+    "variant": "H8479",
+    "lemme": "תַּחַת",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{le bas",
+      "summary_fr": "{le bas",
+      "definition_fr": "(araméen) correspondant à H8478 (תַּחַת)\n{le bas (comme déprimé); seulement adverbialement, en dessous (souvent avec préfixe prépositionnel en dessous), au lieu de, etc.}\n- Sous.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "sous, au-dessous de",
+      "summary_fr": "sous, au-dessous de",
+      "definition_fr": "Préposition araméenne. En Daniel 4:11 selon le texte massorétique, une forme suffixée situe les bêtes qui se trouvent au-dessous de l’arbre de la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xw.ac.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.11"
+        ],
+        "formes": {
+          "Dan.4.11": [
+            {
+              "forme": "תַּחְתּ֔וֹ/הִי",
+              "lemme_annoté": "8479",
+              "morphologie": "AR/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H8624",
+    "variant": "H8624",
+    "lemme": "תַּקִּיף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{puissant}",
+      "summary_fr": "{puissant}",
+      "definition_fr": "(araméen) correspondant à H8623 (תַּקִּיף)\n{puissant}\nÉquivalents KJV (traduits) : puissant, fort.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fort, puissant",
+      "summary_fr": "fort, puissant",
+      "definition_fr": "Adjectif araméen. En Daniel 2:40, il qualifie la force du quatrième royaume comparé au fer. En Daniel 3:33 du texte massorétique, il exprime la puissance des prodiges.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xw.ai.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.40",
+          "Dan.3.33"
+        ],
+        "formes": {
+          "Dan.2.40": [
+            {
+              "forme": "תַקִּיפָ֖ה",
+              "lemme_annoté": "8624",
+              "morphologie": "AAafsa"
+            }
+          ],
+          "Dan.3.33": [
+            {
+              "forme": "תַקִּיפִ֑ין",
+              "lemme_annoté": "8624",
+              "morphologie": "AAampa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  }
+]

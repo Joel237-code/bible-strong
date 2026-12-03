@@ -1,0 +1,236 @@
+[
+  {
+    "strong": "H3068",
+    "index": 0,
+    "variante": "H3068",
+    "avant": {
+      "gloss_fr": "YHWH ; Yahvé ; l’Éternel",
+      "gloss_expanded_fr": "YHWH ; Yahvé ; l’Éternel",
+      "summary_fr": "Nom propre du Dieu d’Israël, écrit avec les quatre consonnes YHWH. « Yahvé » est une restitution usuelle ; la Segond le rend généralement par « l’Éternel ». « Jéhovah » est une forme traditionnelle plus tardive.",
+      "definition_fr": "YHWH (יהוה), nom propre du Dieu d’Israël. Le dictionnaire anglais de Strong emploie la forme traditionnelle « Jehovah » et rattache ce nom à H1961 (הָיָה), « être », avec l’explication « celui qui existe » ou « l’Éternel ». Cette étymologie appartient au dictionnaire source et ne tranche pas à elle seule la question historique de la formation du nom.\nDans la KJV : Jehovah, LORD. Comparer H3050 (יָהּ) et H3069 (יְהֹוִה).",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "YHWH, nom du Dieu d’Israël",
+      "gloss_expanded_fr": "YHWH, nom du Dieu d’Israël",
+      "summary_fr": "YHWH, nom du Dieu d’Israël",
+      "definition_fr": "Nom propre du Dieu d’Israël, écrit avec quatre consonnes. En Exode 3.15, Dieu se présente à Moïse sous ce nom et se désigne comme le Dieu des ancêtres d’Israël. La tradition de lecture hébraïque substitue couramment Adonaï, « Seigneur ». « Yahvé » est une restitution savante et « l’Éternel » la traduction habituelle de la Segond.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB e.az.ae ; WLC, Exode 3.15 et 6.2–3 ; Segond 1910, Exode 3.15",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "H430",
+    "index": 0,
+    "variante": "H430",
+    "avant": {
+      "gloss_fr": "Dieu ; dieux",
+      "gloss_expanded_fr": "Dieu ; dieux",
+      "summary_fr": "Forme plurielle hébraïque employée notamment pour le Dieu d’Israël, avec un accord souvent singulier, ou pour des dieux. Le contexte et la syntaxe déterminent le sens.",
+      "definition_fr": "Pluriel de H433 (אֱלוֹהַּ).\n« Dieux » au sens ordinaire ; employé spécialement, sous cette forme plurielle et en particulier avec l’article, pour désigner le Dieu suprême. Parfois appliqué par déférence à des magistrats ; parfois employé comme superlatif.\nÉquivalents KJV (traduits) : anges ; [idiome] extrêmement ; Dieu, dieux, déesse ; [idiome] très grands ; juges ; [idiome] puissants.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Dieu, dieux ou êtres divins",
+      "gloss_expanded_fr": "Dieu, dieux ou êtres divins",
+      "summary_fr": "Dieu, dieux ou êtres divins",
+      "definition_fr": "Nom de forme plurielle. En Genèse 1.1, le verbe « créa » est au singulier et le mot désigne Dieu. En Exode 20.3, l’adjectif pluriel « autres » accompagne le sens « dieux ». Le Psaume 82.1 et 82.6 met en scène un jugement et laisse ouverte l’identité des êtres appelés ainsi.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB a.dl.ad ; WLC, Genèse 1.1, Exode 20.3, Psaume 82.1 et 82.6",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "H2617",
+    "index": 0,
+    "variante": "H2617",
+    "avant": {
+      "gloss_fr": "bonté",
+      "gloss_expanded_fr": "bonté",
+      "summary_fr": "bonté",
+      "definition_fr": "de H2616 (חָסַד);\nbonté; par implication (vers Dieu) piété; rarement (par opposition) réprimande, ou (subject.) beauté\nÉquivalents KJV (traduits) : faveur, bonne action, bonté, miséricorde, miséricorde, pitié, opprobre, malice.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "bonté, bienveillance fidèle",
+      "gloss_expanded_fr": "bonté, bienveillance fidèle",
+      "summary_fr": "bonté, bienveillance fidèle",
+      "definition_fr": "La générosité ou la bienveillance manifestée dans une relation. En Ruth 1.8, Noémi évoque la bonté de ses belles-filles envers elle et les défunts. En Deutéronome 7.9, le mot accompagne l’alliance que Dieu garde. Le BDB distingue un homonyme, « honte, opprobre », employé en Lévitique 20.17.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB h.ed.ab et h.ee.ab ; WLC, Ruth 1.8, Deutéronome 7.9 et Lévitique 20.17",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "H5315",
+    "index": 0,
+    "variante": "H5315",
+    "avant": {
+      "gloss_fr": "être vivant ; vie ; âme",
+      "gloss_expanded_fr": "être vivant ; vie ; âme",
+      "summary_fr": "Être vivant, personne, vie ou désir selon le contexte ; ne désigne pas toujours une âme séparée du corps.",
+      "definition_fr": "à partir H5314 (נָפַשׁ);\ncorrectement, une créature respirante, c'est-à-dire un animal de vitalité (abstracte) ; utilisé très largement dans un sens littéral, accommodé ou figuratif (maritime ou mental)\nÉquivalents KJV (traduits) : tout, appétit, bête, corps, souffle, créature, [idiome] mort, désir, [idiom] (dis-) contenté, poisson, fantôme, [phrase] avide, lui, cœur, (hath, [idiôme] mise en danger de) vie, luxure, homme, moi, esprit, mortellement, un, propre, personne, plaisir, (elle-même, lui-même, mon-, ton-) eux-mêmes, [phraise] tu, âme, [phraze] tablette, eux, chose, [idiomie] elle, [idiomique] l'aurait.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "être vivant, personne, vie ou désir",
+      "gloss_expanded_fr": "être vivant, personne, vie ou désir",
+      "summary_fr": "être vivant, personne, vie ou désir",
+      "definition_fr": "Le mot peut désigner l’être vivant entier, comme en Genèse 2.7, ou la vie, associée au sang en Lévitique 17.11. Au Psaume 42.3, « mon âme a soif » exprime ce que ressent la personne qui parle. La traduction « âme » prend son sens dans chaque emploi.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB n.en.ab ; WLC, Genèse 2.7, Lévitique 17.11 et Psaume 42.3 ; Segond 1910, Psaume 42.3",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "H7307",
+    "index": 0,
+    "variante": "H7307",
+    "avant": {
+      "gloss_fr": "vent ; souffle ; esprit",
+      "gloss_expanded_fr": "vent ; souffle ; esprit",
+      "summary_fr": "Vent, souffle ou esprit ; le contexte distingue la réalité naturelle, humaine ou divine.",
+      "definition_fr": "de H7306 (רוּחַ);\nvent; par ressemblance souffle, c'est-à-dire une exhalation sensée (ou même violente); figurativement, vie, colère, non-substantialité; par extension, une région du ciel; par esprit de ressemblance, mais seulement d'un être rationnel (y compris son expression et ses fonctions)\nÉquivalents KJV (traduits) : air, colère, souffle, souffle, [idiome] frais, courage, esprit, quart, [idiom] côté, esprit, tempête, [idiôme] vain, (whirl-) vent.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "vent, souffle ou esprit",
+      "gloss_expanded_fr": "vent, souffle ou esprit",
+      "summary_fr": "vent, souffle ou esprit",
+      "definition_fr": "Le mot désigne le vent qui passe sur la terre en Genèse 8.1. En Ézéchiel 37.9, la vision joue sur le vent et le souffle qui rend la vie. En Juges 14.6, l’expression « esprit de YHWH » désigne l’action divine qui saisit Samson.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB t.bk.ab ; WLC, Genèse 8.1, Ézéchiel 37.9 et Juges 14.6",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "H7585",
+    "index": 0,
+    "variante": "H7585",
+    "avant": {
+      "gloss_fr": "Hadès ou le monde des morts",
+      "gloss_expanded_fr": "Hadès ou le monde des morts",
+      "summary_fr": "Hadès ou le monde des morts",
+      "definition_fr": "ou שְׁאֹל; de H7592 (שָׁאַל);\nHadès ou le monde des morts (comme une retraite souterraine), y compris ses accessoires et les détenus\nÉquivalents KJV (traduits) : tombe, enfer, fosse.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Shéol, séjour des morts",
+      "gloss_expanded_fr": "Shéol, séjour des morts",
+      "summary_fr": "Shéol, séjour des morts",
+      "definition_fr": "Nom hébreu du séjour des morts. En Genèse 37.35, Jacob évoque sa descente vers son fils qu’il croit mort. Au Psaume 16.10, le psalmiste dit qu’il ne sera pas abandonné au Shéol. Le BDB signale que l’étymologie du mot est incertaine.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB v.ag.ai ; WLC, Genèse 37.35 et Psaume 16.10",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "H8003",
+    "index": 0,
+    "variante": "H8003",
+    "avant": {
+      "gloss_fr": "complet",
+      "gloss_expanded_fr": "complet",
+      "summary_fr": "complet",
+      "definition_fr": "de H7999 (שָׁלַם);\ncomplet (littéralement ou figurément); particulièrement amical\nÉquivalents KJV (traduits) : plein, juste, prêt, paisible, parfait, calme, Shalem (par erreur pour un nom), entier.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "entier, intact, en paix",
+      "gloss_expanded_fr": "entier, intact, en paix",
+      "summary_fr": "entier, intact, en paix",
+      "definition_fr": "Adjectif qui peut marquer l’intégrité d’une chose ou d’un engagement. En Deutéronome 25.15, il qualifie le poids et la mesure qui doivent être complets. En 1 Rois 8.61, le cœur « entier » envers YHWH exprime un engagement sans partage. Le BDB signale aussi des emplois au sens de « sauf, en paix ».",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "BDB v.ds.ae ; WLC, Deutéronome 25.15 et 1 Rois 8.61",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G3056",
+    "index": 0,
+    "variante": "G3056 =",
+    "avant": {
+      "gloss_fr": "parole ; discours ; raison",
+      "gloss_expanded_fr": "parole ; discours ; raison",
+      "summary_fr": "Parole exprimant une pensée, un discours ou un message ; selon le contexte, le mot peut aussi désigner une raison, un motif ou un compte rendu.",
+      "definition_fr": "λόγος, -ου, ὁ (λέγω)\n[en LXX principalement pour דָּבָר également pour מִלָּה , אֵמֶר, etc. ;]De ce par quoi la pensée intérieure est exprimée, Lat. oratio, sermo, vox, verbum.\n1. un mot, pas dans le sens grammatical d'un simple nom (ἔπος, ὄνομα, ῥῆμα), mais un mot comme incarnant une conception ou une idée :Mat.8:8, Luk.7:7, 1Co.14:9, 19 Heb.12:19, al.\n2. un dicton, déclaration, déclaration:Mat.19:22(T om.),Mrk.5:36 7:29, Luk.1:29, Jhn.2:22 6:60, Act.7:29, al.; avec des attributs génitifs,Act.13:15, Rom.9:9, Heb.7:28, al.; des paroles, des commandements, des promesses, etc., des enseignants,Mat.7:24 10:14, Mrk.8:38, Luk.9:4, Jhn.14:24, al.;λ. κενοί, Eph.5:6; ἀληθινοί, Rev.19:9; πιστοί, Rev.22:6Les préceptes, les décrets et les promesses de Dieu,ὁ λ. τ. θεοῦ, la parole de Dieu :Mrk.7:13, Jhn.10:35, Rom.13:9, 1Co.14:36, Php.1:14, al.; absol.,ὁ λ., Mat.13:21, 22 Mrk.16:[20], Luk.1:2, Act.6:4, Heb.4:12, al.\n3. discours :Act.14:12, 2Co.10:10, Jas.3:2; opposé àἐπιστολή, 2Th.2:15; dissociation, deσοφία, 1Co.2:1; ἀναστροφή, 1Ti.4:12; δύναμις, 1Co.4:19, 1Th.1:5; ἔργον, Rom.15:18; οὐδενὸς λ. τίμιον(pas digne de mention),Act.20:24; de la faculté de parole,Luk.24:19, 2Co.11:6; du style de la parole,Mat.5:37, 1Co.1:5; de l'instruction,Col.4:3, 1Pe.3:1; avec génitif de personne(s),Jhn.5:24 8:52, Act.2:41, al.;ὁ λ. ὁ ἐμός, Jhn.8:31; avec obj génitif. (τ.) ἀληθείας, 2Co.6:7, Col.1:5, Jas.1:18; τ. καταλλαγῆς, 2Co.5:19; τ. σταυροῦ, 1Co.1:18; de la simple conversation,1Co.4:19, 2o, Col.2:23, 1Jn.3:18; du discours qu'on occasionne, par conséquent, la réputation :Col.2:23.\n4. matière, par conséquent, enseignement, doctrine :Act.18:15, 2Ti.2:17, al.; esp. de la doctrine chrétienne:Mat.13:20-23, Mrk.4:14-20 8:32, Luk.1:2, Act.8:4, Gal.6:6, 1Th.1:6, al.; avec génitif de personne(s),τ. θεοῦ, Luk.5:1, Jhn.17:6, Act.4:29, 1Co.14:36, I Jhn.1:10, Rev.6:9, al.;τ. Κυρίου, Act.8:25, 1Th.1:8, al.;τ. Χριστοῦ, Col.3:16, Rev.3:8; avec des appos génitifs,Act.15:7; avec des attributs génitifs.,Heb.5:13.\n\n5. une histoire, un conte, un récit:Mat.28:15, Jhn.21:23, Act.1:111:22; avantπερί, Luk.5:15.\nCe qui est parlé (Plat., al.; V. Kennedy, Sources, 124), matière, affaire, chose:Mat.21:24, Mrk.1:45 11:29, Luk.20:3, Act.8:21; d'une question en litige, comme un cas ou une poursuite en droit,Act.19:38; pl.1Ma.7:33, al.),Luk.1:4.\n\nII. De la pensée intérieure elle-même, Lat. ratio.\n1. raison,\n(a) de la faculté mentale (Hdt., Plat., al.):κατὰ λόγον, Act.18:14;\n\n(b) une raison, une cause :τίνι λόγῳ, Act.10:29; παρεκτὸς λόγου πορνείας, Mat.5:3219:9, WH, mg., R, mg\n2. compte,\n(a) concerne:Act.20:24Rec.;\n(b) calcul:Php.4:15, 17; συναίρειν(qui voit)λ., Mat.18:2325:19; au sens médico-légal,Rom.14:12, Heb.13:17, 1Pe.4:5; avec génitif de chose(s),Luk.16:2; avantπερί, Mat.12:36, Act.19:40, 1Pe.3:15.\n\n3. proportion, analogie:Php.2:16(Field, Notes, 193 f.). III.ὁ λ., le Verbe Divin ou Logos:Jhn.1:1, 14; τ. ζωῆς, 1Jn.1:1; τ. θεοῦ, Rev.19:13(voir Westc, Swete, CGT, in ll.; réf. in Artt., Logos, DB, DCG).(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "parole, discours, message ou compte rendu",
+      "gloss_expanded_fr": "parole, discours, message ou compte rendu",
+      "summary_fr": "parole, discours, message ou compte rendu",
+      "definition_fr": "Le mot désigne une parole prononcée en Matthieu 8.8 et le message proclamé en Actes 8.4. Dans l’expression « rendre compte » en Romains 14.12, il désigne le compte à rendre. Le prologue de Jean (1.1 et 1.14) en fait une désignation particulière, traditionnellement traduite par « la Parole » ou « le Verbe ».",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Matthieu 8.8, Actes 8.4, Romains 14.12 et Jean 1.1, 1.14 ; TBESG G3056",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2316",
+    "index": 0,
+    "variante": "G2316 =",
+    "avant": {
+      "gloss_fr": "Dieu ; dieu ; divinité",
+      "gloss_expanded_fr": "Dieu ; dieu ; divinité",
+      "summary_fr": "Désigne Dieu ou, selon le contexte, un dieu ou une divinité. Le mot seul ne signifie pas « mon Dieu » : cette expression suppose un possessif.",
+      "definition_fr": "θεός, -οῦ, ὁ, ἡ (Act.19:37 seulement; voir M, Pr., 60, 244), fin du voc.,θεέ (Mat.27:46; cf.Deu.3:24, al.),[en LXX principalement pour אֱלֹהִים également pour אֵל et d'autres formes apparentées, יהוה, etc. ;]un dieu ou une divinité, Dieu.\n1. Au sens polythéiste, un dieu ou une divinité :Act.28:6, 1Co.8:4, 2Th.2:4, al.; pl., Ac. 14:11 19:26,Gal.4:8, al.\n2. du seul vrai Dieu;\n(a) anarthrous:Mat.6:24, Luk.20:38, al.; esp. avec prep. (Khner 3, iii, 605),ἀπὸ θ., Jhn.3:2; ἐκ, Act.5:39, 2Co.5:1, Php.3:9; ὑπό, Rom.13:1; παρὰ θεοῦ, Jhn.1:6; παρὰ θεῷ, 2Th.1:6, 1Pe.2:4; κατὰ θεόν, Rom.8:27, 2Co.7:9, 10; également lorsqu'il est en génitif dépendant d'un nom anarth. (Bl., 46, 6),Mat.27:43, Luk.3:2, Rom.1:17, 1Th.2:13; comme pred., Lc 20:38,Jhn.1:1et quand la nature et le caractère plutôt que la personne de Dieu sont signifiés,Act.5:29, Gal.2:6, al. (M, Th, 14);\n(b) plus freq., avec art.:Mat.1:23, Mrk.2:7, al. mult.; avec préparation,ἀπὸ τ. θ., Luk.1:26; ἐκ, Jhn.8:42, al.;παρὰ τοῦ θ., Jhn.8:40; π. τῷ θ., Rom.9:14; ἐν, Col.3:3; ἐπὶ τῷ θ., Luk.1:47; ἐπὶ τὸν θ., Act.15:19; εἰς τ. θ., Act.24:15; πρὸς τ. θ., Jhn.1:2; avec génitif de personne(s),Mat.22:32, Mrk.12:26, 27, Luk.20:37, Jhn.20:17, al.;ὁ θ. μου, Rom.1:8Php 1:3, al.;ὁ θ. καὶ πατήρ κ. τ. λ., Rom.15:6, Eph.1:3, Phi 4:20, al.; avec génitif de chose(s),Rom.15:5, 13, 33, 2Co.1:3, 1Th.5:23; τὰ τ. θεοῦ, Mat.16:23, Mrk.12:17, 1Co.2:11; τὰ πρὸς τὸν θ., Rom.15:17, Heb.2:17 5:1; τ. θεῷ, comme un superl. (LXX,Jos.3:3), Act.7:20, 2Co.10:4; Hébraistiquement, des juges (Psa.81(82):6), Jhn.10:34\" (LXX), 35.(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Dieu, dieu ou divinité",
+      "gloss_expanded_fr": "Dieu, dieu ou divinité",
+      "summary_fr": "Dieu, dieu ou divinité",
+      "definition_fr": "Le nom peut désigner Dieu, comme en Jean 3.2, ou une divinité, comme dans la réaction des habitants de Malte en Actes 28.6. Jean 3.2 emploie le nom avec et sans article pour Dieu. En Matthieu 27.46, « mon Dieu » associe le vocatif θεέ au possessif μου.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Jean 3.2, Actes 28.6 et Matthieu 27.46 ; TBESG G2316",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  }
+]
