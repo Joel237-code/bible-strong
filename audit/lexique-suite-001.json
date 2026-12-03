@@ -4,9 +4,9 @@
   "audit_lsj": 47005684228,
   "source_rahlfs": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/",
   "statuts": {
-    "corrigé": 448,
-    "ambigu": 45,
-    "bloqué": 7
+    "corrigé": 475,
+    "ambigu": 24,
+    "bloqué": 1
   },
   "variantes": [
     {
@@ -566,7 +566,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -581,12 +581,42 @@
       },
       "translitteration_tbesg": "apopiazō",
       "nouvelle_valeur": {
-        "gloss_fr": "presser pour exprimer, sens à recouper",
-        "gloss_expanded_fr": "presser pour exprimer, sens à recouper",
-        "summary_fr": "presser pour exprimer, sens à recouper",
-        "definition_fr": "TBESG donne « faire sortir en pressant ». Le LSJ confirme le sens de presser pour πιέζω et relève la forme πιάζω sous un autre article. La construction et la graphie exactes du composé demandent une attestation."
+        "gloss_fr": "exprimer en pressant",
+        "gloss_expanded_fr": "exprimer en pressant",
+        "summary_fr": "exprimer en pressant",
+        "definition_fr": "En Juges 6.38, texte A, Gédéon presse une toison pour en faire sortir la rosée. La forme ἀπεπίασεν est l’aoriste du verbe. Le texte B emploie ἐξεπίασεν pour la même action.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Juges A et B 6.38 (ἀπεπίασεν / ἐξεπίασεν)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "TBESG donne « faire sortir en pressant ». Le LSJ confirme le sens de presser pour πιέζω et relève la forme πιάζω sous un autre article. La construction et la graphie exactes du composé demandent une attestation."
+      "justification": "En Juges 6.38, texte A, Gédéon presse une toison pour en faire sortir la rosée. La forme ἀπεπίασεν est l’aoriste du verbe. Le texte B emploie ἐξεπίασεν pour la même action.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "presser pour exprimer, sens à recouper",
+            "gloss_expanded_fr": "presser pour exprimer, sens à recouper",
+            "summary_fr": "presser pour exprimer, sens à recouper",
+            "definition_fr": "TBESG donne « faire sortir en pressant ». Le LSJ confirme le sens de presser pour πιέζω et relève la forme πιάζω sous un autre article. La construction et la graphie exactes du composé demandent une attestation.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n83057",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Juges A et B 6.38 (ἀπεπίασεν / ἐξεπίασεν)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6502",
@@ -602,7 +632,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -617,12 +647,42 @@
       },
       "translitteration_tbesg": "apotinnuō",
       "nouvelle_valeur": {
-        "gloss_fr": "payer en retour, payer pour",
-        "gloss_expanded_fr": "payer en retour, payer pour",
-        "summary_fr": "payer en retour, payer pour",
-        "definition_fr": "Le LSJ documente sous ἀποτίνω les sens de rendre un paiement et de subir le prix d’un acte. Le lien avec la graphie αποτιννύω de TBESG est plausible, mais la forme exacte demande une attestation."
+        "gloss_fr": "dédommager, restituer",
+        "gloss_expanded_fr": "dédommager, restituer",
+        "summary_fr": "dédommager, restituer",
+        "definition_fr": "En Genèse 31.39, Jacob prend sur lui la compensation des bêtes dérobées. Dans le Psaume 68.5 (69.4), le locuteur doit rendre ce qu’il n’a pas pris. La forme ἀπετίννυον est l’imparfait dans les deux passages.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Genèse 31.39 et Psaume 68.5 (ἀπετίννυον)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Le LSJ documente sous ἀποτίνω les sens de rendre un paiement et de subir le prix d’un acte. Le lien avec la graphie αποτιννύω de TBESG est plausible, mais la forme exacte demande une attestation."
+      "justification": "En Genèse 31.39, Jacob prend sur lui la compensation des bêtes dérobées. Dans le Psaume 68.5 (69.4), le locuteur doit rendre ce qu’il n’a pas pris. La forme ἀπετίννυον est l’imparfait dans les deux passages.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "payer en retour, payer pour",
+            "gloss_expanded_fr": "payer en retour, payer pour",
+            "summary_fr": "payer en retour, payer pour",
+            "definition_fr": "Le LSJ documente sous ἀποτίνω les sens de rendre un paiement et de subir le prix d’un acte. Le lien avec la graphie αποτιννύω de TBESG est plausible, mais la forme exacte demande une attestation.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n14064",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Genèse 31.39 et Psaume 68.5 (ἀπετίννυον)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6516",
@@ -638,7 +698,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -657,9 +717,39 @@
         "gloss_fr": "à l’écart, dans une résidence séparée",
         "gloss_expanded_fr": "à l’écart, dans une résidence séparée",
         "summary_fr": "à l’écart, dans une résidence séparée",
-        "definition_fr": "La forme voisine αφφουσωθ apparaît en 4 Règnes 15.5 dans l’expression de la maison où le roi réside séparément. Le texte appuie l’idée d’isolement. La glose « pour les malades » et la graphie propre à cette fiche restent à confirmer."
+        "definition_fr": "En 2 Chroniques 26.21, απφουσώθ qualifie la résidence où Ozias vit séparé après son exclusion de la maison du Seigneur. La tradition grecque présente plusieurs graphies, dont αφφουσωθ chez Rahlfs. Le récit précise la maladie du roi et sa mise à l’écart.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Apostolic Bible Polyglot",
+          "id": "2 Chroniques 26.21 (απφουσώθ)",
+          "url": "https://studybible.info/ABP_Strongs-ABP_GRK-LXX_WH-KJV_Strongs-ERV/2%20Chronicles%2026%3A21"
+        }
       },
-      "justification": "La forme voisine αφφουσωθ apparaît en 4 Règnes 15.5 dans l’expression de la maison où le roi réside séparément. Le texte appuie l’idée d’isolement. La glose « pour les malades » et la graphie propre à cette fiche restent à confirmer."
+      "justification": "En 2 Chroniques 26.21, απφουσώθ qualifie la résidence où Ozias vit séparé après son exclusion de la maison du Seigneur. La tradition grecque présente plusieurs graphies, dont αφφουσωθ chez Rahlfs. Le récit précise la maladie du roi et sa mise à l’écart.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "à l’écart, dans une résidence séparée",
+            "gloss_expanded_fr": "à l’écart, dans une résidence séparée",
+            "summary_fr": "à l’écart, dans une résidence séparée",
+            "definition_fr": "La forme voisine αφφουσωθ apparaît en 4 Règnes 15.5 dans l’expression de la maison où le roi réside séparément. Le texte appuie l’idée d’isolement. La glose « pour les malades » et la graphie propre à cette fiche restent à confirmer.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Rahlfs, édition numérique Eliran Wong",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/01_wordlist_unicode/text_accented.csv",
+              "id": "2Kgs.15.5, mot 243555",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Apostolic Bible Polyglot, 2 Chroniques 26.21 (απφουσώθ)",
+            "url": "https://studybible.info/ABP_Strongs-ABP_GRK-LXX_WH-KJV_Strongs-ERV/2%20Chronicles%2026%3A21"
+          }
+        }
+      ]
     },
     {
       "strong": "G6517",
@@ -717,13 +807,44 @@
       },
       "translitteration_tbesg": "saphphōth",
       "nouvelle_valeur": {
-        "gloss_fr": "objet du Temple d’identification incertaine",
-        "gloss_expanded_fr": "objet du Temple d’identification incertaine",
-        "summary_fr": "objet du Temple d’identification incertaine",
-        "definition_fr": "La forme σαφφωθ figure en Jérémie 52.19 dans une liste d’objets en or ou en argent. La liste ne suffit pas à identifier précisément l’objet ni à lui réserver un seul métal. Une autre entrée de même graphie figure dans un contexte alimentaire."
+        "gloss_fr": "récipient du Temple, forme incertaine",
+        "gloss_expanded_fr": "récipient du Temple, forme incertaine",
+        "summary_fr": "récipient du Temple, forme incertaine",
+        "definition_fr": "En Jérémie 52.19, σαφφωθ chez Rahlfs et απφώθ dans l’Apostolic Bible Polyglot désignent un type d’objet dans l’inventaire du Temple. Le rapprochement avec l’hébreu הַסִּפִּים permet de proposer « coupes » ou « bassins ». Le modèle du récipient reste incertain, et l’inventaire mentionne des objets en or et en argent.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Jérémie 52.19 (σαφφωθ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
       "preuve_lsj_retenue": null,
-      "justification": "La forme σαφφωθ figure en Jérémie 52.19 dans une liste d’objets en or ou en argent. La liste ne suffit pas à identifier précisément l’objet ni à lui réserver un seul métal. Une autre entrée de même graphie figure dans un contexte alimentaire."
+      "justification": "En Jérémie 52.19, σαφφωθ chez Rahlfs et απφώθ dans l’Apostolic Bible Polyglot désignent un type d’objet dans l’inventaire du Temple. Le rapprochement avec l’hébreu הַסִּפִּים permet de proposer « coupes » ou « bassins ». Le modèle du récipient reste incertain, et l’inventaire mentionne des objets en or et en argent.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "objet du Temple d’identification incertaine",
+            "gloss_expanded_fr": "objet du Temple d’identification incertaine",
+            "summary_fr": "objet du Temple d’identification incertaine",
+            "definition_fr": "La forme σαφφωθ figure en Jérémie 52.19 dans une liste d’objets en or ou en argent. La liste ne suffit pas à identifier précisément l’objet ni à lui réserver un seul métal. Une autre entrée de même graphie figure dans un contexte alimentaire.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "711586",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Jérémie 52.19 (σαφφωθ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+            "url_complementaire": "https://seethebible.org/bible/jeremiah/52/19"
+          }
+        }
+      ]
     },
     {
       "strong": "G6521",
@@ -842,7 +963,7 @@
         "701740"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -862,12 +983,42 @@
       },
       "translitteration_tbesg": "ariēl",
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le grec de Nombres 26.26 emploie Αριηλ comme nom dans une liste de familles. Cette attestation ne confirme pas le sens « foyer de l’autel » de la fiche. Il faut établir le passage correspondant à ce sens."
+        "gloss_fr": "foyer de l’autel",
+        "gloss_expanded_fr": "foyer de l’autel",
+        "summary_fr": "foyer de l’autel",
+        "definition_fr": "En Ézéchiel 43.15–16, le terme transcrit ἀριήλ désigne la partie supérieure de l’autel, près des cornes. Le verset 16 la décrit comme carrée et en donne les dimensions.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Ézéchiel 43.15–16 (τὸ αριηλ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Le grec de Nombres 26.26 emploie Αριηλ comme nom dans une liste de familles. Cette attestation ne confirme pas le sens « foyer de l’autel » de la fiche. Il faut établir le passage correspondant à ce sens."
+      "justification": "En Ézéchiel 43.15–16, le terme transcrit ἀριήλ désigne la partie supérieure de l’autel, près des cornes. Le verset 16 la décrit comme carrée et en donne les dimensions.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le grec de Nombres 26.26 emploie Αριηλ comme nom dans une liste de familles. Cette attestation ne confirme pas le sens « foyer de l’autel » de la fiche. Il faut établir le passage correspondant à ce sens.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "701739",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Ézéchiel 43.15–16 (τὸ αριηλ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6530",
@@ -934,12 +1085,42 @@
       },
       "translitteration_tbesg": "ariēl",
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Dans la liste de Nombres 26.26, Αριηλ désigne le personnage auquel un groupe familial est rattaché. Le rapprochement graphique ne suffit pas à confirmer le sens descriptif de « personne semblable à un lion »."
+        "gloss_fr": "deux hommes de Moab, titre incertain",
+        "gloss_expanded_fr": "deux hommes de Moab, titre incertain",
+        "summary_fr": "deux hommes de Moab, titre incertain",
+        "definition_fr": "En 1 Chroniques 11.22, Benaïa frappe « les deux ariel de Moab ». Le parallèle de 2 Règnes 23.20, chez Swete, précise « les deux fils d’Ariel de Moab ». La transcription grecque laisse ouverte la valeur de nom propre ou de désignation de guerriers. Le lion tué dans la phrase suivante constitue un autre épisode.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "1 Chroniques 11.22 et 2 Règnes 23.20 (τοὺς δύο αριηλ / τοὺς δύο υἱοὺς Ἀριήλ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Dans la liste de Nombres 26.26, Αριηλ désigne le personnage auquel un groupe familial est rattaché. Le rapprochement graphique ne suffit pas à confirmer le sens descriptif de « personne semblable à un lion »."
+      "justification": "En 1 Chroniques 11.22, Benaïa frappe « les deux ariel de Moab ». Le parallèle de 2 Règnes 23.20, chez Swete, précise « les deux fils d’Ariel de Moab ». La transcription grecque laisse ouverte la valeur de nom propre ou de désignation de guerriers. Le lion tué dans la phrase suivante constitue un autre épisode.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Dans la liste de Nombres 26.26, Αριηλ désigne le personnage auquel un groupe familial est rattaché. Le rapprochement graphique ne suffit pas à confirmer le sens descriptif de « personne semblable à un lion ».",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "701739",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, 1 Chroniques 11.22 et 2 Règnes 23.20 (τοὺς δύο αριηλ / τοὺς δύο υἱοὺς Ἀριήλ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6532",
@@ -1066,16 +1247,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "La glose « collecte » est celle de TBESG. Les rapprochements proposés avec des noms propres dans les éditions grecques consultées ne donnent aucune attestation de ce sens.",
+      "justification": "Transcription grecque du nom donné aux dépôts dans le récit de la répartition des portiers. En 1 Chroniques 26.15, le mot suit « maison ». Au verset 17, deux hommes sont affectés à ces dépôts à chaque relève. Swete donne la graphie ἐσεφείν dans les deux passages.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "dépôts du sanctuaire",
+        "gloss_expanded_fr": "dépôts du sanctuaire",
+        "summary_fr": "dépôts du sanctuaire",
+        "definition_fr": "Transcription grecque du nom donné aux dépôts dans le récit de la répartition des portiers. En 1 Chroniques 26.15, le mot suit « maison ». Au verset 17, deux hommes sont affectés à ces dépôts à chaque relève. Swete donne la graphie ἐσεφείν dans les deux passages.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "1 Chroniques 26.15 et 26.17",
+          "url": "https://biblehub.com/interlinear/apostolic/1_chronicles/26.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "collecte",
+            "gloss_expanded_fr": "collecte",
+            "summary_fr": "collecte",
+            "definition_fr": "collecte"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, 1 Chroniques 26.15 et 26.17",
+            "url": "https://biblehub.com/interlinear/apostolic/1_chronicles/26.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G6573",
@@ -1163,7 +1372,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -1178,12 +1387,42 @@
       },
       "translitteration_tbesg": "asuneteō",
       "nouvelle_valeur": {
-        "gloss_fr": "manquer de discernement, forme à recouper",
-        "gloss_expanded_fr": "manquer de discernement, forme à recouper",
-        "summary_fr": "manquer de discernement, forme à recouper",
-        "definition_fr": "Le LSJ documente l’adjectif apparenté ἀσύνετος pour l’absence de discernement. Le sens verbal donné par TBESG est compatible avec cette famille. L’emploi du verbe sous cette forme reste à localiser."
+        "gloss_fr": "manquer de discernement",
+        "gloss_expanded_fr": "manquer de discernement",
+        "summary_fr": "manquer de discernement",
+        "definition_fr": "Au Psaume 118.158 (119.158), la variante ἀσυνετοῦντας est un participe qui désigne ceux qui manquent de discernement. Rahlfs imprime ἀσυνθετοῦντας, lecture distincte. Le psalmiste rattache sa peine à leur conduite envers les paroles de Dieu.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "CCAT",
+          "id": "apparat des Psaumes, Psaume 118.158 (ἀσυνετοῦντας)",
+          "url": "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxvar/3Poetic/Ps100-151.html"
+        }
       },
-      "justification": "Le LSJ documente l’adjectif apparenté ἀσύνετος pour l’absence de discernement. Le sens verbal donné par TBESG est compatible avec cette famille. L’emploi du verbe sous cette forme reste à localiser."
+      "justification": "Au Psaume 118.158 (119.158), la variante ἀσυνετοῦντας est un participe qui désigne ceux qui manquent de discernement. Rahlfs imprime ἀσυνθετοῦντας, lecture distincte. Le psalmiste rattache sa peine à leur conduite envers les paroles de Dieu.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "manquer de discernement, forme à recouper",
+            "gloss_expanded_fr": "manquer de discernement, forme à recouper",
+            "summary_fr": "manquer de discernement, forme à recouper",
+            "definition_fr": "Le LSJ documente l’adjectif apparenté ἀσύνετος pour l’absence de discernement. Le sens verbal donné par TBESG est compatible avec cette famille. L’emploi du verbe sous cette forme reste à localiser.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n16817",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "CCAT, apparat des Psaumes, Psaume 118.158 (ἀσυνετοῦντας)",
+            "url": "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxvar/3Poetic/Ps100-151.html"
+          }
+        }
+      ]
     },
     {
       "strong": "G6620",
@@ -1435,7 +1674,7 @@
         "702240"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -1455,13 +1694,43 @@
       },
       "translitteration_tbesg": "aphphousōth",
       "nouvelle_valeur": {
-        "gloss_fr": "à part, à l’écart",
-        "gloss_expanded_fr": "à part, à l’écart",
-        "summary_fr": "à part, à l’écart",
-        "definition_fr": "La forme est transcrite dans l’expression « maison αφφουσωθ » en 4 Règnes 15.5. Le récit décrit la résidence séparée du roi. La glose d’exemption donnée par le lexique complémentaire reste une interprétation du terme."
+        "gloss_fr": "à l’écart, dans une résidence séparée",
+        "gloss_expanded_fr": "à l’écart, dans une résidence séparée",
+        "summary_fr": "à l’écart, dans une résidence séparée",
+        "definition_fr": "En 4 Règnes 15.5, αφφουσωθ qualifie la demeure séparée d’Azarias, tandis que son fils administre la maison et rend la justice. Le parallèle de 2 Chroniques 26.21 précise qu’Ozias est tenu à l’écart de la maison du Seigneur.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "4 Règnes 15.5 et 2 Chroniques 26.21 (ἐν οἴκῳ αφφουσωθ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
       "preuve_lsj_retenue": null,
-      "justification": "La forme est transcrite dans l’expression « maison αφφουσωθ » en 4 Règnes 15.5. Le récit décrit la résidence séparée du roi. La glose d’exemption donnée par le lexique complémentaire reste une interprétation du terme."
+      "justification": "En 4 Règnes 15.5, αφφουσωθ qualifie la demeure séparée d’Azarias, tandis que son fils administre la maison et rend la justice. Le parallèle de 2 Chroniques 26.21 précise qu’Ozias est tenu à l’écart de la maison du Seigneur.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "à part, à l’écart",
+            "gloss_expanded_fr": "à part, à l’écart",
+            "summary_fr": "à part, à l’écart",
+            "definition_fr": "La forme est transcrite dans l’expression « maison αφφουσωθ » en 4 Règnes 15.5. Le récit décrit la résidence séparée du roi. La glose d’exemption donnée par le lexique complémentaire reste une interprétation du terme.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "702240",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, 4 Règnes 15.5 et 2 Chroniques 26.21 (ἐν οἴκῳ αφφουσωθ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6634",
@@ -1518,12 +1787,42 @@
       },
       "translitteration_tbesg": "aphphō",
       "nouvelle_valeur": {
-        "gloss_fr": "formule transcrite de sens incertain",
-        "gloss_expanded_fr": "formule transcrite de sens incertain",
-        "summary_fr": "formule transcrite de sens incertain",
-        "definition_fr": "La forme αφφω suit la question sur le Dieu d’Élie en 4 Règnes 2.14. Le lexique de Rahlfs indique plusieurs interprétations, dont « lui-même » ou « alors »."
+        "gloss_fr": "maintenant, formule de sens discuté",
+        "gloss_expanded_fr": "maintenant, formule de sens discuté",
+        "summary_fr": "maintenant, formule de sens discuté",
+        "definition_fr": "Le terme transcrit αφφω suit la mention du Dieu d’Élie en 4 Règnes 2.14. En 4 Règnes 10.10, il suit l’impératif « voyez ». L’emploi après l’impératif appuie le rendu « maintenant ». L’interprétation précise de la formule en 2.14 demeure discutée.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "4 Règnes 2.14 et 10.10 (αφφω)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La forme αφφω suit la question sur le Dieu d’Élie en 4 Règnes 2.14. Le lexique de Rahlfs indique plusieurs interprétations, dont « lui-même » ou « alors »."
+      "justification": "Le terme transcrit αφφω suit la mention du Dieu d’Élie en 4 Règnes 2.14. En 4 Règnes 10.10, il suit l’impératif « voyez ». L’emploi après l’impératif appuie le rendu « maintenant ». L’interprétation précise de la formule en 2.14 demeure discutée.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "formule transcrite de sens incertain",
+            "gloss_expanded_fr": "formule transcrite de sens incertain",
+            "summary_fr": "formule transcrite de sens incertain",
+            "definition_fr": "La forme αφφω suit la question sur le Dieu d’Élie en 4 Règnes 2.14. Le lexique de Rahlfs indique plusieurs interprétations, dont « lui-même » ou « alors ».",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "702241",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, 4 Règnes 2.14 et 10.10 (αφφω)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6637",
@@ -1728,7 +2027,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -1743,12 +2042,42 @@
       },
       "translitteration_tbesg": "baith",
       "nouvelle_valeur": {
-        "gloss_fr": "bath, mesure de capacité",
-        "gloss_expanded_fr": "bath, mesure de capacité",
-        "summary_fr": "bath, mesure de capacité",
-        "definition_fr": "La glose de TBESG correspond à l’unité de mesure des liquides que le LSJ donne sous βάτος, notamment en Luc 16.6. La graphie βαίθ demande une attestation distincte."
+        "gloss_fr": "bath, mesure pour les liquides",
+        "gloss_expanded_fr": "bath, mesure pour les liquides",
+        "summary_fr": "bath, mesure pour les liquides",
+        "definition_fr": "Swete donne βαὶθ en 3 Règnes 5.11 pour la quantité d’huile fournie par Salomon à Hiram. Rahlfs donne βεθ en 5.25 pour le même verset. Le bath est une mesure de capacité attestée ici pour l’huile.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Swete et Rahlfs",
+          "id": "3 Règnes 5.11 (Swete), 5.25 (Rahlfs) (βαὶθ / βεθ)",
+          "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/13.Regnorum_III.txt#L4539-L4566"
+        }
       },
-      "justification": "La glose de TBESG correspond à l’unité de mesure des liquides que le LSJ donne sous βάτος, notamment en Luc 16.6. La graphie βαίθ demande une attestation distincte."
+      "justification": "Swete donne βαὶθ en 3 Règnes 5.11 pour la quantité d’huile fournie par Salomon à Hiram. Rahlfs donne βεθ en 5.25 pour le même verset. Le bath est une mesure de capacité attestée ici pour l’huile.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "bath, mesure de capacité",
+            "gloss_expanded_fr": "bath, mesure de capacité",
+            "summary_fr": "bath, mesure de capacité",
+            "definition_fr": "La glose de TBESG correspond à l’unité de mesure des liquides que le LSJ donne sous βάτος, notamment en Luc 16.6. La graphie βαίθ demande une attestation distincte.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n19630",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng2.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Swete et Rahlfs, 3 Règnes 5.11 (Swete), 5.25 (Rahlfs) (βαὶθ / βεθ)",
+            "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/13.Regnorum_III.txt#L4539-L4566"
+          }
+        }
+      ]
     },
     {
       "strong": "G6663",
@@ -2003,13 +2332,43 @@
       },
       "translitteration_tbesg": "bersechthan",
       "nouvelle_valeur": {
-        "gloss_fr": "récipient d’identification incertaine",
-        "gloss_expanded_fr": "récipient d’identification incertaine",
-        "summary_fr": "récipient d’identification incertaine",
-        "definition_fr": "Dans le récit de 1 Règnes 6.8, la forme βερσεχθαν accompagne la mention du dépôt placé à côté de l’arche. Le lexique de la Septante propose avec réserve un sac. Le type exact de contenant reste à établir."
+        "gloss_fr": "coffret, type de contenant incertain",
+        "gloss_expanded_fr": "coffret, type de contenant incertain",
+        "summary_fr": "coffret, type de contenant incertain",
+        "definition_fr": "En 1 Règnes 6.8, les objets d’or sont déposés dans un contenant à côté de l’arche. La base SAHD rapproche βερσεχθαν du mot hébreu pour le coffre, qualifié en grec par θέμα. Ce contexte indique la fonction du contenant. Sa forme et sa matière restent inconnues.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Semantics of Ancient Hebrew Database",
+          "id": "1 Règnes 6.8 (ἐν θέματι βερσεχθαν)",
+          "url": "https://sahd-online.com/words/2argaz/"
+        }
       },
       "preuve_lsj_retenue": null,
-      "justification": "Dans le récit de 1 Règnes 6.8, la forme βερσεχθαν accompagne la mention du dépôt placé à côté de l’arche. Le lexique de la Septante propose avec réserve un sac. Le type exact de contenant reste à établir."
+      "justification": "En 1 Règnes 6.8, les objets d’or sont déposés dans un contenant à côté de l’arche. La base SAHD rapproche βερσεχθαν du mot hébreu pour le coffre, qualifié en grec par θέμα. Ce contexte indique la fonction du contenant. Sa forme et sa matière restent inconnues.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "récipient d’identification incertaine",
+            "gloss_expanded_fr": "récipient d’identification incertaine",
+            "summary_fr": "récipient d’identification incertaine",
+            "definition_fr": "Dans le récit de 1 Règnes 6.8, la forme βερσεχθαν accompagne la mention du dépôt placé à côté de l’arche. Le lexique de la Septante propose avec réserve un sac. Le type exact de contenant reste à établir.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "702662",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Semantics of Ancient Hebrew Database, 1 Règnes 6.8 (ἐν θέματι βερσεχθαν)",
+            "url": "https://sahd-online.com/words/2argaz/"
+          }
+        }
+      ]
     },
     {
       "strong": "G6674",
@@ -2025,7 +2384,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -2040,12 +2399,42 @@
       },
       "translitteration_tbesg": "bibliophoros",
       "nouvelle_valeur": {
-        "gloss_fr": "courrier porteur d’un écrit, sens à recouper",
-        "gloss_expanded_fr": "courrier porteur d’un écrit, sens à recouper",
-        "summary_fr": "courrier porteur d’un écrit, sens à recouper",
-        "definition_fr": "Le sens de « courrier » donné par TBESG correspond à une analyse du composé comme « porteur de document ». Le LSJ confirme que βιβλίον peut désigner une pièce écrite. La fonction précise du porteur demande une attestation du composé."
+        "gloss_fr": "courrier porteur de lettres",
+        "gloss_expanded_fr": "courrier porteur de lettres",
+        "summary_fr": "courrier porteur de lettres",
+        "definition_fr": "En Esther 3.13 et 8.10, les courriers transmettent des ordres par écrit. Esther 8.10 donne βιβλιοφόρων dans l’édition de l’Église de Grèce, tandis que Rahlfs et Swete ont βιβλιαφόρων. Dans les deux graphies, le mot désigne les porteurs des lettres.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Septante",
+          "id": "Église de Grèce, Esther 8.10 (βιβλιοφόρων)",
+          "url": "https://www.septuagint.bible/-/esther-kephalaio-8"
+        }
       },
-      "justification": "Le sens de « courrier » donné par TBESG correspond à une analyse du composé comme « porteur de document ». Le LSJ confirme que βιβλίον peut désigner une pièce écrite. La fonction précise du porteur demande une attestation du composé."
+      "justification": "En Esther 3.13 et 8.10, les courriers transmettent des ordres par écrit. Esther 8.10 donne βιβλιοφόρων dans l’édition de l’Église de Grèce, tandis que Rahlfs et Swete ont βιβλιαφόρων. Dans les deux graphies, le mot désigne les porteurs des lettres.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "courrier porteur d’un écrit, sens à recouper",
+            "gloss_expanded_fr": "courrier porteur d’un écrit, sens à recouper",
+            "summary_fr": "courrier porteur d’un écrit, sens à recouper",
+            "definition_fr": "Le sens de « courrier » donné par TBESG correspond à une analyse du composé comme « porteur de document ». Le LSJ confirme que βιβλίον peut désigner une pièce écrite. La fonction précise du porteur demande une attestation du composé.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n19916",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng2.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Septante, Église de Grèce, Esther 8.10 (βιβλιοφόρων)",
+            "url": "https://www.septuagint.bible/-/esther-kephalaio-8"
+          }
+        }
+      ]
     },
     {
       "strong": "G6677",
@@ -2303,13 +2692,43 @@
       },
       "translitteration_tbesg": "gabis",
       "nouvelle_valeur": {
-        "gloss_fr": "cristal ou matière précieuse",
-        "gloss_expanded_fr": "cristal ou matière précieuse",
-        "summary_fr": "cristal ou matière précieuse",
-        "definition_fr": "Le lexique de la Septante propose « cristal ». Job 28.18 associe la forme à des matières servant de comparaison pour la valeur de la sagesse. La nature exacte de la matière reste incertaine."
+        "gloss_fr": "cristal, matière précieuse probable",
+        "gloss_expanded_fr": "cristal, matière précieuse probable",
+        "summary_fr": "cristal, matière précieuse probable",
+        "definition_fr": "En Job 28.18, γαβις chez Rahlfs transcrit l’hébreu גָּבִישׁ. Le BDB propose le cristal, mentionné dans une comparaison sur la valeur de la sagesse. Le passage ne donne aucune description de cette matière.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et BDB",
+          "id": "Job 28.18 ; BDB גָּבִישׁ (γαβις)",
+          "url": "https://www.blueletterbible.org/lexicon/h1378/csb/wlc/0-2/"
+        }
       },
       "preuve_lsj_retenue": null,
-      "justification": "Le lexique de la Septante propose « cristal ». Job 28.18 associe la forme à des matières servant de comparaison pour la valeur de la sagesse. La nature exacte de la matière reste incertaine."
+      "justification": "En Job 28.18, γαβις chez Rahlfs transcrit l’hébreu גָּבִישׁ. Le BDB propose le cristal, mentionné dans une comparaison sur la valeur de la sagesse. Le passage ne donne aucune description de cette matière.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "cristal ou matière précieuse",
+            "gloss_expanded_fr": "cristal ou matière précieuse",
+            "summary_fr": "cristal ou matière précieuse",
+            "definition_fr": "Le lexique de la Septante propose « cristal ». Job 28.18 associe la forme à des matières servant de comparaison pour la valeur de la sagesse. La nature exacte de la matière reste incertaine.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "702867",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et BDB, Job 28.18 ; BDB גָּבִישׁ (γαβις)",
+            "url": "https://www.blueletterbible.org/lexicon/h1378/csb/wlc/0-2/"
+          }
+        }
+      ]
     },
     {
       "strong": "G6708",
@@ -2499,13 +2918,43 @@
       },
       "translitteration_tbesg": "garem",
       "nouvelle_valeur": {
-        "gloss_fr": "partie de l’escalier, sens incertain",
-        "gloss_expanded_fr": "partie de l’escalier, sens incertain",
-        "summary_fr": "partie de l’escalier, sens incertain",
-        "definition_fr": "En 4 Règnes 9.13, la forme transcrite γαρεμ est suivie de « des marches ». Le lexique donne « os », mais le rendu contextuel de l’expression de lieu reste à établir."
+        "gloss_fr": "partie de l’escalier, emplacement discuté",
+        "gloss_expanded_fr": "partie de l’escalier, emplacement discuté",
+        "summary_fr": "partie de l’escalier, emplacement discuté",
+        "definition_fr": "En 4 Règnes 9.13, γαρεμ transcrit l’hébreu גֶּרֶם. Les hommes étendent leurs manteaux sur l’escalier pour proclamer Jéhu. L’expression a été rendue par « en haut de l’escalier » ou « sur les marches mêmes ». La construction place la scène sur l’escalier sans préciser quelle marche.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et texte massorétique",
+          "id": "4 Règnes 9.13 (γάρεμ τῶν ἀναβαθμῶν)",
+          "url": "https://en.wikisource.org/wiki/Biblical_commentary_the_Old_Testament/Volume_II._Historical_Books/2_Kings"
+        }
       },
       "preuve_lsj_retenue": null,
-      "justification": "En 4 Règnes 9.13, la forme transcrite γαρεμ est suivie de « des marches ». Le lexique donne « os », mais le rendu contextuel de l’expression de lieu reste à établir."
+      "justification": "En 4 Règnes 9.13, γαρεμ transcrit l’hébreu גֶּרֶם. Les hommes étendent leurs manteaux sur l’escalier pour proclamer Jéhu. L’expression a été rendue par « en haut de l’escalier » ou « sur les marches mêmes ». La construction place la scène sur l’escalier sans préciser quelle marche.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "partie de l’escalier, sens incertain",
+            "gloss_expanded_fr": "partie de l’escalier, sens incertain",
+            "summary_fr": "partie de l’escalier, sens incertain",
+            "definition_fr": "En 4 Règnes 9.13, la forme transcrite γαρεμ est suivie de « des marches ». Le lexique donne « os », mais le rendu contextuel de l’expression de lieu reste à établir.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "702967",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et texte massorétique, 4 Règnes 9.13 (γάρεμ τῶν ἀναβαθμῶν)",
+            "url": "https://en.wikisource.org/wiki/Biblical_commentary_the_Old_Testament/Volume_II._Historical_Books/2_Kings"
+          }
+        }
+      ]
     },
     {
       "strong": "G6718",
@@ -2892,7 +3341,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -2908,17 +3357,47 @@
       },
       "translitteration_tbesg": "dabeir",
       "nouvelle_valeur": {
-        "gloss_fr": "Dabir, lieu ou partie du sanctuaire",
-        "gloss_expanded_fr": "Dabir, lieu ou partie du sanctuaire",
-        "summary_fr": "Dabir, lieu ou partie du sanctuaire",
-        "definition_fr": "Swete donne Δαβείρ comme nom de ville en Josué 10.38. L’apparat de 3 Règnes 6.21 atteste la même graphie dans la description de l’intérieur du Temple. Le référent de la fiche TBESG reste à préciser."
+        "gloss_fr": "sanctuaire intérieur du Temple",
+        "gloss_expanded_fr": "sanctuaire intérieur du Temple",
+        "summary_fr": "sanctuaire intérieur du Temple",
+        "definition_fr": "Dans les passages auxquels renvoie cette fiche, le dabir est la pièce intérieure du Temple. En 3 Règnes 6.16 et 6.19 chez Rahlfs, cet espace est associé au lieu très saint et reçoit l’arche. La forme δαβείρ est attestée chez Swete dans la même description.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "3 Règnes 6.16 et 6.19 (Rahlfs), 6.17 (Swete) (δαβιρ / δαβείρ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Swete donne Δαβείρ comme nom de ville en Josué 10.38. L’apparat de 3 Règnes 6.21 atteste la même graphie dans la description de l’intérieur du Temple. Le référent de la fiche TBESG reste à préciser.",
+      "justification": "Dans les passages auxquels renvoie cette fiche, le dabir est la pièce intérieure du Temple. En 3 Règnes 6.16 et 6.19 chez Rahlfs, cet espace est associé au lieu très saint et reçoit l’arche. La forme δαβείρ est attestée chez Swete dans la même description.",
       "apparat_complementaire": {
         "source": "CCAT, apparat des variantes de 3 Règnes",
         "url": "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxvar/2Historical/11-1Kings06.html",
         "id": "3 Règnes 6.21 (Rahlfs), témoin B"
-      }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "Dabir, lieu ou partie du sanctuaire",
+            "gloss_expanded_fr": "Dabir, lieu ou partie du sanctuaire",
+            "summary_fr": "Dabir, lieu ou partie du sanctuaire",
+            "definition_fr": "Swete donne Δαβείρ comme nom de ville en Josué 10.38. L’apparat de 3 Règnes 6.21 atteste la même graphie dans la description de l’intérieur du Temple. Le référent de la fiche TBESG reste à préciser.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Swete, édition numérique First1KGreek",
+              "url": "https://github.com/nathans/lxx-swete/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/06.Josue.txt",
+              "id": "6.10.38",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, 3 Règnes 6.16 et 6.19 (Rahlfs), 6.17 (Swete) (δαβιρ / δαβείρ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G6794",
@@ -3472,16 +3951,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "ambigu",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "La glose « génisse » est compatible avec l’hébreu עֶגְלָה, H5697. La graphie grecque proche Εγλα en Nombres 26.37 est un nom propre. Il reste à identifier le verset auquel TBESG rattache le nom commun.",
+      "justification": "En Jérémie 48.34, εγγελά transcrit le premier mot de l’expression hébraïque Églath-Shelishiya. Elle peut se comprendre comme « génisse de trois ans » ou comme un nom de lieu de Moab. Swete, en Jérémie 31.34 selon la numérotation grecque, imprime la lecture différente ἀγγελίαν Σαλασειά.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "génisse, dans l’expression Églath-Shelishiya",
+        "gloss_expanded_fr": "génisse, dans l’expression Églath-Shelishiya",
+        "summary_fr": "génisse, dans l’expression Églath-Shelishiya",
+        "definition_fr": "En Jérémie 48.34, εγγελά transcrit le premier mot de l’expression hébraïque Églath-Shelishiya. Elle peut se comprendre comme « génisse de trois ans » ou comme un nom de lieu de Moab. Swete, en Jérémie 31.34 selon la numérotation grecque, imprime la lecture différente ἀγγελίαν Σαλασειά.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "Jérémie 48.34 (1448.1)",
+          "url": "https://biblehub.com/interlinear/apostolic/jeremiah/48.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "une génisse",
+            "gloss_expanded_fr": "une génisse",
+            "summary_fr": "une génisse",
+            "definition_fr": "une génisse"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, Jérémie 48.34 (1448.1)",
+            "url": "https://biblehub.com/interlinear/apostolic/jeremiah/48.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G7005",
@@ -4049,12 +4556,42 @@
       },
       "translitteration_tbesg": "elmōni",
       "nouvelle_valeur": {
-        "gloss_fr": "tel ou tel, sans précision",
-        "gloss_expanded_fr": "tel ou tel, sans précision",
-        "summary_fr": "tel ou tel, sans précision",
-        "definition_fr": "Forme transcrite dans une expression de 4 Règnes 6.8 qui désigne un emplacement indéterminé. Le récit parle d’un lieu choisi pour camper. La forme exacte du terme transcrit demeure difficile à interpréter isolément."
+        "gloss_fr": "tel ou tel, terme transcrit",
+        "gloss_expanded_fr": "tel ou tel, terme transcrit",
+        "summary_fr": "tel ou tel, terme transcrit",
+        "definition_fr": "En 4 Règnes 6.8, Rahlfs donne ελμωνι avec τόνδε τινά dans les paroles du roi de Syrie sur le lieu où camper. Swete donne la formule du lieu indéterminé sans le terme transcrit. L’expression entière permet de rendre « à tel endroit ». La nuance individuelle de ελμωνι demeure discutée.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "4 Règnes 6.8 (ελμωνι)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Forme transcrite dans une expression de 4 Règnes 6.8 qui désigne un emplacement indéterminé. Le récit parle d’un lieu choisi pour camper. La forme exacte du terme transcrit demeure difficile à interpréter isolément."
+      "justification": "En 4 Règnes 6.8, Rahlfs donne ελμωνι avec τόνδε τινά dans les paroles du roi de Syrie sur le lieu où camper. Swete donne la formule du lieu indéterminé sans le terme transcrit. L’expression entière permet de rendre « à tel endroit ». La nuance individuelle de ελμωνι demeure discutée.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "tel ou tel, sans précision",
+            "gloss_expanded_fr": "tel ou tel, sans précision",
+            "summary_fr": "tel ou tel, sans précision",
+            "definition_fr": "Forme transcrite dans une expression de 4 Règnes 6.8 qui désigne un emplacement indéterminé. Le récit parle d’un lieu choisi pour camper. La forme exacte du terme transcrit demeure difficile à interpréter isolément.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "704524",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, 4 Règnes 6.8 (ελμωνι)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7192",
@@ -4079,7 +4616,22 @@
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": null,
+      "revisions_mission": [
+        {
+          "statut": "bloqué",
+          "controleur": "Codex",
+          "sources_consultees": [
+            "https://bruhman.bible/btb/lexicon/lemma/G7192",
+            "https://biblehub.com/interlinear/apostolic/2_kings/6.htm",
+            "https://biblehub.com/hebrew/492.htm",
+            "https://greekdoc.com/DOCUMENTS/lxx-eng/1sam21.html",
+            "https://tmcdaniel.palmerseminary.edu/Brooke%26McLean/LXX_Brooke%26McLean_2-1.pdf#page=89",
+            "https://www.jbtc.org/v27/TC-2022_Tekoniemi.pdf#page=4"
+          ],
+          "justification": "Le BDB, H492, confirme la formule pour un lieu non nommé. En 4 Règnes 6.8, l’interlinéaire ABP présente ελμωνι et en 1 Règnes 21.3 l’édition grecque consultée présente Ἀλεμωνί. L’index Bruhman ne donne aucune occurrence pour G7192. Il reste à trouver un témoin qui donne εμμωνείμ. L’apparat Brooke–McLean de 1 Règnes 21 relève notamment εμμεινι, μεμμενει et le latin Nemomim. Tekoniemi relève φελμουνει dans la tradition antiochienne de 4 Règnes 6.8. Ces variantes ne suffisent pas à établir εμμωνείμ."
+        }
+      ]
     },
     {
       "strong": "G7194",
@@ -5286,12 +5838,42 @@
       },
       "translitteration_tbesg": "ergab",
       "nouvelle_valeur": {
-        "gloss_fr": "contenant de forme incertaine",
-        "gloss_expanded_fr": "contenant de forme incertaine",
-        "summary_fr": "contenant de forme incertaine",
-        "definition_fr": "La forme εργαβ est associée au dépôt placé avec l’arche dans le chariot en 1 Règnes 6.11. Le lexique de Rahlfs propose une sacoche ou un coffre avec réserve."
+        "gloss_fr": "coffret ou sacoche, type incertain",
+        "gloss_expanded_fr": "coffret ou sacoche, type incertain",
+        "summary_fr": "coffret ou sacoche, type incertain",
+        "definition_fr": "En 1 Règnes 6.11 et 6.15, εργαβ est associé au dépôt accompagnant l’arche et les objets d’or. La même forme apparaît en 20.41 avec un emploi de lieu, là où Swete lit ἀργάβ. Le sens de contenant convient au récit de l’arche et sa forme exacte demeure incertaine.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "1 Règnes 6.11, 6.15 et 20.41 (εργαβ / ἀργάβ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La forme εργαβ est associée au dépôt placé avec l’arche dans le chariot en 1 Règnes 6.11. Le lexique de Rahlfs propose une sacoche ou un coffre avec réserve."
+      "justification": "En 1 Règnes 6.11 et 6.15, εργαβ est associé au dépôt accompagnant l’arche et les objets d’or. La même forme apparaît en 20.41 avec un emploi de lieu, là où Swete lit ἀργάβ. Le sens de contenant convient au récit de l’arche et sa forme exacte demeure incertaine.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "contenant de forme incertaine",
+            "gloss_expanded_fr": "contenant de forme incertaine",
+            "summary_fr": "contenant de forme incertaine",
+            "definition_fr": "La forme εργαβ est associée au dépôt placé avec l’arche dans le chariot en 1 Règnes 6.11. Le lexique de Rahlfs propose une sacoche ou un coffre avec réserve.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "705381",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, 1 Règnes 6.11, 6.15 et 20.41 (εργαβ / ἀργάβ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7520",
@@ -5835,7 +6417,7 @@
         "705740"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -5855,12 +6437,42 @@
       },
       "translitteration_tbesg": "Ephadanō",
       "nouvelle_valeur": {
-        "gloss_fr": "tente royale, identification discutée",
-        "gloss_expanded_fr": "tente royale, identification discutée",
-        "summary_fr": "tente royale, identification discutée",
-        "definition_fr": "La forme εφαδανω accompagne « sa tente » en Daniel 11.45 chez Théodotion. Le lexique de Rahlfs propose le sens de tente royale. La fonction précise du terme transcrit reste discutée."
+        "gloss_fr": "pavillon royal, dans « la tente de son palais »",
+        "gloss_expanded_fr": "pavillon royal, dans « la tente de son palais »",
+        "summary_fr": "pavillon royal, dans « la tente de son palais »",
+        "definition_fr": "En Daniel 11.45, Théodotion transcrit l’hébreu אַפַּדְנוֹ, « son palais » ou « son pavillon », après « sa tente ». L’expression entière désigne la tente royale que le personnage dresse.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Théodotion et texte massorétique",
+          "id": "Daniel 11.45 (εφαδανω)",
+          "url": "https://www.studylight.org/interlinear-study-bible/hebrew/daniel/11-45.html"
+        }
       },
-      "justification": "La forme εφαδανω accompagne « sa tente » en Daniel 11.45 chez Théodotion. Le lexique de Rahlfs propose le sens de tente royale. La fonction précise du terme transcrit reste discutée."
+      "justification": "En Daniel 11.45, Théodotion transcrit l’hébreu אַפַּדְנוֹ, « son palais » ou « son pavillon », après « sa tente ». L’expression entière désigne la tente royale que le personnage dresse.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "tente royale, identification discutée",
+            "gloss_expanded_fr": "tente royale, identification discutée",
+            "summary_fr": "tente royale, identification discutée",
+            "definition_fr": "La forme εφαδανω accompagne « sa tente » en Daniel 11.45 chez Théodotion. Le lexique de Rahlfs propose le sens de tente royale. La fonction précise du terme transcrit reste discutée.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "705740",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Théodotion et texte massorétique, Daniel 11.45 (εφαδανω)",
+            "url": "https://www.studylight.org/interlinear-study-bible/hebrew/daniel/11-45.html"
+          }
+        }
+      ]
     },
     {
       "strong": "G7587",
@@ -5926,12 +6538,42 @@
       },
       "translitteration_tbesg": "ephoud",
       "nouvelle_valeur": {
-        "gloss_fr": "éphod",
-        "gloss_expanded_fr": "éphod",
-        "summary_fr": "éphod",
-        "definition_fr": "Nom transcrit d’un objet cultuel. En Juges 8.27, texte A, Gédéon fabrique un éphod et l’installe dans sa ville. La forme de cet objet précis reste discutée."
+        "gloss_fr": "éphod, objet ou vêtement cultuel",
+        "gloss_expanded_fr": "éphod, objet ou vêtement cultuel",
+        "summary_fr": "éphod, objet ou vêtement cultuel",
+        "definition_fr": "En 1 Règnes 2.28, porter l’éphod figure parmi les fonctions sacerdotales. En Juges 8.27, texte A, Gédéon fabrique un éphod et l’installe dans sa ville. La forme et la fonction de cet objet précis restent discutées.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "1 Règnes 2.28 et Juges A 8.27 (εφουδ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Nom transcrit d’un objet cultuel. En Juges 8.27, texte A, Gédéon fabrique un éphod et l’installe dans sa ville. La forme de cet objet précis reste discutée."
+      "justification": "En 1 Règnes 2.28, porter l’éphod figure parmi les fonctions sacerdotales. En Juges 8.27, texte A, Gédéon fabrique un éphod et l’installe dans sa ville. La forme et la fonction de cet objet précis restent discutées.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "éphod",
+            "gloss_expanded_fr": "éphod",
+            "summary_fr": "éphod",
+            "definition_fr": "Nom transcrit d’un objet cultuel. En Juges 8.27, texte A, Gédéon fabrique un éphod et l’installe dans sa ville. La forme de cet objet précis reste discutée.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "705761",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, 1 Règnes 2.28 et Juges A 8.27 (εφουδ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7604",
@@ -6086,12 +6728,42 @@
       },
       "translitteration_tbesg": "Ētham",
       "nouvelle_valeur": {
-        "gloss_fr": "Étham, identification incertaine",
-        "gloss_expanded_fr": "Étham, identification incertaine",
-        "summary_fr": "Étham, identification incertaine",
-        "definition_fr": "Rahlfs donne Ηθαμ après « fleuves » dans le Psaume 73 (74).15. Le lexique traite cette forme comme un nom transcrit. Le rapport précis avec les fleuves demande une comparaison des traditions."
+        "gloss_fr": "Étham, terme associé à des cours d’eau",
+        "gloss_expanded_fr": "Étham, terme associé à des cours d’eau",
+        "summary_fr": "Étham, terme associé à des cours d’eau",
+        "definition_fr": "En Psaume 73.15 (74.15), Ηθαμ suit « fleuves » et reprend l’hébreu אֵיתָן, qui peut qualifier des eaux au débit permanent. La forme grecque se lit aussi comme un nom transcrit, d’où « fleuves d’Étham ». L’existence d’un lieu précis n’est pas établie par le verset.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Takamitsu Muraoka",
+          "id": "Psaume 73.15 (ποταμοὺς Ηθαμ)",
+          "url": "https://bibleproject.huji.ac.il/sites/default/files/he_bible_project/files/muraoka_t.pdf#page=3"
+        }
       },
-      "justification": "Rahlfs donne Ηθαμ après « fleuves » dans le Psaume 73 (74).15. Le lexique traite cette forme comme un nom transcrit. Le rapport précis avec les fleuves demande une comparaison des traditions."
+      "justification": "En Psaume 73.15 (74.15), Ηθαμ suit « fleuves » et reprend l’hébreu אֵיתָן, qui peut qualifier des eaux au débit permanent. La forme grecque se lit aussi comme un nom transcrit, d’où « fleuves d’Étham ». L’existence d’un lieu précis n’est pas établie par le verset.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "Étham, identification incertaine",
+            "gloss_expanded_fr": "Étham, identification incertaine",
+            "summary_fr": "Étham, identification incertaine",
+            "definition_fr": "Rahlfs donne Ηθαμ après « fleuves » dans le Psaume 73 (74).15. Le lexique traite cette forme comme un nom transcrit. Le rapport précis avec les fleuves demande une comparaison des traditions.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "705952",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Takamitsu Muraoka, Psaume 73.15 (ποταμοὺς Ηθαμ)",
+            "url": "https://bibleproject.huji.ac.il/sites/default/files/he_bible_project/files/muraoka_t.pdf#page=3"
+          }
+        }
+      ]
     },
     {
       "strong": "G7640",
@@ -6139,12 +6811,42 @@
       },
       "translitteration_tbesg": "thalpiōth",
       "nouvelle_valeur": {
-        "gloss_fr": "élément de construction, sens discuté",
-        "gloss_expanded_fr": "élément de construction, sens discuté",
-        "summary_fr": "élément de construction, sens discuté",
-        "definition_fr": "Le terme transcrit apparaît dans la description de la tour de David en Cantique 4.4. Le lexique de Rahlfs propose des assises de pierre. Une identification comme arsenal reste dépendante de l’interprétation du passage."
+        "gloss_fr": "Thalpioth, élément d’une tour discuté",
+        "gloss_expanded_fr": "Thalpioth, élément d’une tour discuté",
+        "summary_fr": "Thalpioth, élément d’une tour discuté",
+        "definition_fr": "En Cantique 4.4, la forme transcrite θαλπιωθ accompagne la description de la tour de David. Les boucliers suspendus motivent la proposition « arsenal ». Aquila donne une expression pour des créneaux. La lecture de la Septante laisse incertaine la fonction de l’élément architectural.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Swete et Aquila",
+          "id": "apparat de Field, Cantique 4.4 (εἰς Θαλπιώθ / εἰς ἐπάλξεις)",
+          "url": "https://adfonteslibrary.org/song-of-songs-polyglot"
+        }
       },
-      "justification": "Le terme transcrit apparaît dans la description de la tour de David en Cantique 4.4. Le lexique de Rahlfs propose des assises de pierre. Une identification comme arsenal reste dépendante de l’interprétation du passage."
+      "justification": "En Cantique 4.4, la forme transcrite θαλπιωθ accompagne la description de la tour de David. Les boucliers suspendus motivent la proposition « arsenal ». Aquila donne une expression pour des créneaux. La lecture de la Septante laisse incertaine la fonction de l’élément architectural.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "élément de construction, sens discuté",
+            "gloss_expanded_fr": "élément de construction, sens discuté",
+            "summary_fr": "élément de construction, sens discuté",
+            "definition_fr": "Le terme transcrit apparaît dans la description de la tour de David en Cantique 4.4. Le lexique de Rahlfs propose des assises de pierre. Une identification comme arsenal reste dépendante de l’interprétation du passage.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "706074",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Swete et Aquila, apparat de Field, Cantique 4.4 (εἰς Θαλπιώθ / εἰς ἐπάλξεις)",
+            "url": "https://adfonteslibrary.org/song-of-songs-polyglot"
+          }
+        }
+      ]
     },
     {
       "strong": "G7641",
@@ -6213,12 +6915,42 @@
       },
       "translitteration_tbesg": "tharseis",
       "nouvelle_valeur": {
-        "gloss_fr": "Tharsis",
-        "gloss_expanded_fr": "Tharsis",
-        "summary_fr": "Tharsis",
-        "definition_fr": "Nom transcrit par Θαρσεὶς dans l’édition de Swete en 3 Règnes 10.22. Le nom est lié aux navires et à la provenance de leur cargaison. L’emplacement précis de la destination reste discuté."
+        "gloss_fr": "pierre précieuse, identification incertaine",
+        "gloss_expanded_fr": "pierre précieuse, identification incertaine",
+        "summary_fr": "pierre précieuse, identification incertaine",
+        "definition_fr": "La forme θαρσείς chez Swete sert de comparaison pour les roues en Ézéchiel 1.16 et la figure de Daniel 10.6. Dans le Cantique 5.14, elle désigne la matière associée à l’or. Ces passages appuient le sens de pierre précieuse, souvent rendue par « chrysolithe » ou « béryl », dont l’identification précise reste incertaine.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Swete ; index Bruhman",
+          "id": "Ézéchiel 1.16, Daniel 10.6 (Théodotion), Cantique 5.14 (θαρσείς)",
+          "url": "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+        }
       },
-      "justification": "Nom transcrit par Θαρσεὶς dans l’édition de Swete en 3 Règnes 10.22. Le nom est lié aux navires et à la provenance de leur cargaison. L’emplacement précis de la destination reste discuté."
+      "justification": "La forme θαρσείς chez Swete sert de comparaison pour les roues en Ézéchiel 1.16 et la figure de Daniel 10.6. Dans le Cantique 5.14, elle désigne la matière associée à l’or. Ces passages appuient le sens de pierre précieuse, souvent rendue par « chrysolithe » ou « béryl », dont l’identification précise reste incertaine.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "Tharsis",
+            "gloss_expanded_fr": "Tharsis",
+            "summary_fr": "Tharsis",
+            "definition_fr": "Nom transcrit par Θαρσεὶς dans l’édition de Swete en 3 Règnes 10.22. Le nom est lié aux navires et à la provenance de leur cargaison. L’emplacement précis de la destination reste discuté.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Swete, édition numérique First1KGreek",
+              "url": "https://github.com/nathans/lxx-swete/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/13.Regnorum_III.txt",
+              "id": "13.10.22",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Swete ; index Bruhman, Ézéchiel 1.16, Daniel 10.6 (Théodotion), Cantique 5.14 (θαρσείς)",
+            "url": "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+          }
+        }
+      ]
     },
     {
       "strong": "G7644",
@@ -7332,7 +8064,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -7348,12 +8080,42 @@
       },
       "translitteration_tbesg": "kadēmein",
       "nouvelle_valeur": {
-        "gloss_fr": "torrent ancien, lecture incertaine",
-        "gloss_expanded_fr": "torrent ancien, lecture incertaine",
-        "summary_fr": "torrent ancien, lecture incertaine",
-        "definition_fr": "La graphie voisine καδημιμ suit « torrent » en Juges 5.21, texte A, dans le parallélisme sur le torrent de Qishôn. La valeur de la forme transcrite et le qualificatif « ancien » restent à confirmer."
+        "gloss_fr": "torrent des temps anciens",
+        "gloss_expanded_fr": "torrent des temps anciens",
+        "summary_fr": "torrent des temps anciens",
+        "definition_fr": "Dans Juges 5.21, καδημιμ est transcrit dans le texte A et rendu par ἀρχαίων, « des temps anciens », dans le texte B. Les deux versions décrivent le torrent de Qishôn qui emporte les adversaires.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Juges A et B 5.21 (καδημιμ / ἀρχαίων)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La graphie voisine καδημιμ suit « torrent » en Juges 5.21, texte A, dans le parallélisme sur le torrent de Qishôn. La valeur de la forme transcrite et le qualificatif « ancien » restent à confirmer."
+      "justification": "Dans Juges 5.21, καδημιμ est transcrit dans le texte A et rendu par ἀρχαίων, « des temps anciens », dans le texte B. Les deux versions décrivent le torrent de Qishôn qui emporte les adversaires.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "torrent ancien, lecture incertaine",
+            "gloss_expanded_fr": "torrent ancien, lecture incertaine",
+            "summary_fr": "torrent ancien, lecture incertaine",
+            "definition_fr": "La graphie voisine καδημιμ suit « torrent » en Juges 5.21, texte A, dans le parallélisme sur le torrent de Qishôn. La valeur de la forme transcrite et le qualificatif « ancien » restent à confirmer.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Rahlfs, édition numérique Eliran Wong",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/01_wordlist_unicode/text_accented.csv",
+              "id": "JudgA.5.21, mot 159315",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Juges A et B 5.21 (καδημιμ / ἀρχαίων)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7748",
@@ -7401,12 +8163,42 @@
       },
       "translitteration_tbesg": "kadēsim",
       "nouvelle_valeur": {
-        "gloss_fr": "personnel cultuel de statut discuté",
-        "gloss_expanded_fr": "personnel cultuel de statut discuté",
-        "summary_fr": "personnel cultuel de statut discuté",
-        "definition_fr": "La transcription καδησιμ désigne un groupe associé à une dépendance du Temple en 4 Règnes 23.7. Le lexique de Rahlfs propose une identification liée à la prostitution cultuelle. La fonction exacte reste débattue."
+        "gloss_fr": "personnel cultuel de fonction discutée",
+        "gloss_expanded_fr": "personnel cultuel de fonction discutée",
+        "summary_fr": "personnel cultuel de fonction discutée",
+        "definition_fr": "En 4 Règnes 23.7, καδησιμ transcrit l’hébreu désignant un groupe associé à une dépendance du Temple que Josias fait démolir. Une interprétation les associe à la prostitution cultuelle. La fonction du groupe et les pratiques exactes restent débattues.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Édouard Lipiński",
+          "id": "4 Règnes 23.7 (καδησιμ)",
+          "url": "https://czasopisma.kul.pl/index.php/ba/article/view/553"
+        }
       },
-      "justification": "La transcription καδησιμ désigne un groupe associé à une dépendance du Temple en 4 Règnes 23.7. Le lexique de Rahlfs propose une identification liée à la prostitution cultuelle. La fonction exacte reste débattue."
+      "justification": "En 4 Règnes 23.7, καδησιμ transcrit l’hébreu désignant un groupe associé à une dépendance du Temple que Josias fait démolir. Une interprétation les associe à la prostitution cultuelle. La fonction du groupe et les pratiques exactes restent débattues.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "personnel cultuel de statut discuté",
+            "gloss_expanded_fr": "personnel cultuel de statut discuté",
+            "summary_fr": "personnel cultuel de statut discuté",
+            "definition_fr": "La transcription καδησιμ désigne un groupe associé à une dépendance du Temple en 4 Règnes 23.7. Le lexique de Rahlfs propose une identification liée à la prostitution cultuelle. La fonction exacte reste débattue.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "706974",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Édouard Lipiński, 4 Règnes 23.7 (καδησιμ)",
+            "url": "https://czasopisma.kul.pl/index.php/ba/article/view/553"
+          }
+        }
+      ]
     },
     {
       "strong": "G7749",
@@ -8064,13 +8856,51 @@
         "gloss_fr": "lézard, espèce incertaine",
         "gloss_expanded_fr": "lézard, espèce incertaine",
         "summary_fr": "lézard, espèce incertaine",
-        "definition_fr": "Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Le nom figure parmi les animaux de Lévitique 11.30. Le passage ne permet pas de retenir une espèce moderne avec certitude."
+        "definition_fr": "Le καλαβώτης figure parmi les animaux de Lévitique 11.30. Proverbes 30.28 le décrit s’agrippant et vivant jusque dans les demeures royales. Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Les deux passages laissent ouverte l’identification de l’espèce.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Lévitique 11.30 et Proverbes 30.28 (καλαβώτης)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        },
+        "complement_lsj": {
+          "id": "n52460",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+        }
       },
-      "justification": "Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Le nom figure parmi les animaux de Lévitique 11.30. Le passage ne permet pas de retenir une espèce moderne avec certitude.",
+      "justification": "Le καλαβώτης figure parmi les animaux de Lévitique 11.30. Proverbes 30.28 le décrit s’agrippant et vivant jusque dans les demeures royales. Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Les deux passages laissent ouverte l’identification de l’espèce.",
       "preuve_lsj_retenue": {
         "id": "n52460",
         "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
-      }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "lézard, espèce incertaine",
+            "gloss_expanded_fr": "lézard, espèce incertaine",
+            "summary_fr": "lézard, espèce incertaine",
+            "definition_fr": "Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Le nom figure parmi les animaux de Lévitique 11.30. Le passage ne permet pas de retenir une espèce moderne avec certitude.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "707076",
+              "license": "CC BY-NC-SA 4.0"
+            },
+            "complement_lsj": {
+              "id": "n52460",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Lévitique 11.30 et Proverbes 30.28 (καλαβώτης)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7777",
@@ -8302,7 +9132,7 @@
         "707097"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n52839",
@@ -8335,12 +9165,42 @@
       },
       "translitteration_tbesg": "kalos",
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le rapprochement dans Rahlfs mène à καλόν, « bon », en Genèse 1.4, forme de καλός avec un autre accent que κάλος. Cette attestation ne confirme pas le sens « cordage » de la fiche TBESG."
+        "gloss_fr": "corde, cordage",
+        "gloss_expanded_fr": "corde, cordage",
+        "summary_fr": "corde, cordage",
+        "definition_fr": "En Nombres 3.37 et 4.32, les cordes font partie du matériel de l’enceinte de la Tente. Le grec de Rahlfs emploie κάλους, accusatif pluriel. Le LSJ donne le sens de corde ou de câble sous κάλως et relève la forme κάλος.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et LSJ",
+          "id": "Nombres 3.37 et 4.32, LSJ n52839 et n52908 (κάλους)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Le rapprochement dans Rahlfs mène à καλόν, « bon », en Genèse 1.4, forme de καλός avec un autre accent que κάλος. Cette attestation ne confirme pas le sens « cordage » de la fiche TBESG."
+      "justification": "En Nombres 3.37 et 4.32, les cordes font partie du matériel de l’enceinte de la Tente. Le grec de Rahlfs emploie κάλους, accusatif pluriel. Le LSJ donne le sens de corde ou de câble sous κάλως et relève la forme κάλος.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le rapprochement dans Rahlfs mène à καλόν, « bon », en Genèse 1.4, forme de καλός avec un autre accent que κάλος. Cette attestation ne confirme pas le sens « cordage » de la fiche TBESG.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "707097",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et LSJ, Nombres 3.37 et 4.32, LSJ n52839 et n52908 (κάλους)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7786",
@@ -8847,7 +9707,7 @@
         "707169"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n53442",
@@ -8876,12 +9736,42 @@
       },
       "translitteration_tbesg": "karpos",
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Rahlfs relève καρπόν, « fruit », comme objet de « produire » en Genèse 1.11. Cette correspondance ne permet pas de confirmer le sens anatomique « poignet » donné par TBESG pour la même graphie."
+        "gloss_fr": "poignet",
+        "gloss_expanded_fr": "poignet",
+        "summary_fr": "poignet",
+        "definition_fr": "En 1 Règnes 5.4, le pluriel καρποί désigne les poignets de la statue de Dagon. Proverbes 31.20 l’emploie au singulier dans le geste d’étendre la main. Le LSJ distingue cet emploi anatomique de l’homonyme qui signifie « fruit ».",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et LSJ",
+          "id": "1 Règnes 5.4 et Proverbes 31.20, LSJ n53443 (καρποί / καρπόν)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Rahlfs relève καρπόν, « fruit », comme objet de « produire » en Genèse 1.11. Cette correspondance ne permet pas de confirmer le sens anatomique « poignet » donné par TBESG pour la même graphie."
+      "justification": "En 1 Règnes 5.4, le pluriel καρποί désigne les poignets de la statue de Dagon. Proverbes 31.20 l’emploie au singulier dans le geste d’étendre la main. Le LSJ distingue cet emploi anatomique de l’homonyme qui signifie « fruit ».",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Rahlfs relève καρπόν, « fruit », comme objet de « produire » en Genèse 1.11. Cette correspondance ne permet pas de confirmer le sens anatomique « poignet » donné par TBESG pour la même graphie.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "707169",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et LSJ, 1 Règnes 5.4 et Proverbes 31.20, LSJ n53443 (καρποί / καρπόν)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7806",
@@ -12756,7 +13646,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -12771,12 +13661,42 @@
       },
       "translitteration_tbesg": "katachalaō",
       "nouvelle_valeur": {
-        "gloss_fr": "faire descendre, forme à recouper",
-        "gloss_expanded_fr": "faire descendre, forme à recouper",
-        "summary_fr": "faire descendre, forme à recouper",
-        "definition_fr": "Le lexique TBESG donne « faire descendre ». Le verbe simple χαλάω comporte dans le LSJ l’idée de lâcher ou de laisser descendre. La construction du composé reste à vérifier dans son passage."
+        "gloss_fr": "faire descendre, laisser descendre",
+        "gloss_expanded_fr": "faire descendre, laisser descendre",
+        "summary_fr": "faire descendre, laisser descendre",
+        "definition_fr": "En Josué 2.15, le verbe est à l’aoriste κατεχάλασεν. Rahab fait descendre les hommes par la fenêtre. La phrase décrit un mouvement vers le bas effectué par son intermédiaire.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Swete",
+          "id": "Josué 2.15 (κατεχάλασεν)",
+          "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/06.Josue.txt#L782-L788"
+        }
       },
-      "justification": "Le lexique TBESG donne « faire descendre ». Le verbe simple χαλάω comporte dans le LSJ l’idée de lâcher ou de laisser descendre. La construction du composé reste à vérifier dans son passage."
+      "justification": "En Josué 2.15, le verbe est à l’aoriste κατεχάλασεν. Rahab fait descendre les hommes par la fenêtre. La phrase décrit un mouvement vers le bas effectué par son intermédiaire.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "faire descendre, forme à recouper",
+            "gloss_expanded_fr": "faire descendre, forme à recouper",
+            "summary_fr": "faire descendre, forme à recouper",
+            "definition_fr": "Le lexique TBESG donne « faire descendre ». Le verbe simple χαλάω comporte dans le LSJ l’idée de lâcher ou de laisser descendre. La construction du composé reste à vérifier dans son passage.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n112980",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Swete, Josué 2.15 (κατεχάλασεν)",
+            "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/06.Josue.txt#L782-L788"
+          }
+        }
+      ]
     },
     {
       "strong": "G7956",
@@ -12863,7 +13783,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -12878,12 +13798,42 @@
       },
       "translitteration_tbesg": "katachruseos",
       "nouvelle_valeur": {
-        "gloss_fr": "couvert d’or, riche en or",
-        "gloss_expanded_fr": "couvert d’or, riche en or",
-        "summary_fr": "couvert d’or, riche en or",
-        "definition_fr": "Le LSJ relève sous κατάχρυσος des objets dorés ou plaqués d’or et du sable riche en or. La graphie κατάχρυσεος de la fiche reste à recouper."
+        "gloss_fr": "Dizahab, lieu dit « riche en or »",
+        "gloss_expanded_fr": "Dizahab, lieu dit « riche en or »",
+        "summary_fr": "Dizahab, lieu dit « riche en or »",
+        "definition_fr": "En Deutéronome 1.1, Καταχρύσεα est le rendu grec du nom Dizahab, à la fin de la liste des lieux située au-delà du Jourdain. L’introduction de NETS explique le choix grec par le sens de lieu associé à l’or.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Swete et NETS, Deutéronome 1.1 (Καταχρύσεα)",
+          "url": "https://ccat.sas.upenn.edu/nets/edition/05-deut-nets.pdf"
+        }
       },
-      "justification": "Le LSJ relève sous κατάχρυσος des objets dorés ou plaqués d’or et du sable riche en or. La graphie κατάχρυσεος de la fiche reste à recouper."
+      "justification": "En Deutéronome 1.1, Καταχρύσεα est le rendu grec du nom Dizahab, à la fin de la liste des lieux située au-delà du Jourdain. L’introduction de NETS explique le choix grec par le sens de lieu associé à l’or.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "couvert d’or, riche en or",
+            "gloss_expanded_fr": "couvert d’or, riche en or",
+            "summary_fr": "couvert d’or, riche en or",
+            "definition_fr": "Le LSJ relève sous κατάχρυσος des objets dorés ou plaqués d’or et du sable riche en or. La graphie κατάχρυσεος de la fiche reste à recouper.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n55638",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Swete et NETS, Deutéronome 1.1 (Καταχρύσεα)",
+            "url": "https://ccat.sas.upenn.edu/nets/edition/05-deut-nets.pdf"
+          }
+        }
+      ]
     },
     {
       "strong": "G7959",
@@ -12967,12 +13917,42 @@
       },
       "translitteration_tbesg": "kateidōn",
       "nouvelle_valeur": {
-        "gloss_fr": "regardant d’en haut, apercevant",
-        "gloss_expanded_fr": "regardant d’en haut, apercevant",
-        "summary_fr": "regardant d’en haut, apercevant",
-        "definition_fr": "La forme de la fiche correspond par sa construction à un participe de regard. Le LSJ donne κατιδών sous l’aoriste κατεῖδον, pour regarder d’en haut ou apercevoir. La graphie avec ει reste à recouper."
+        "gloss_fr": "voir, regarder d’en haut",
+        "gloss_expanded_fr": "voir, regarder d’en haut",
+        "summary_fr": "voir, regarder d’en haut",
+        "definition_fr": "Les emplois associés à cette fiche portent sur l’aoriste de « voir » ou « regarder d’en haut ». En Exode 10.5, κατιδεῖν décrit la possibilité de voir le sol. En Deutéronome 26.15, κάτιδε exprime la demande de regarder depuis le ciel. La graphie du participe donnée en vedette reste à confirmer.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et LSJ",
+          "id": "Exode 10.5 et Deutéronome 26.15 (κατιδεῖν / κάτιδε)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La forme de la fiche correspond par sa construction à un participe de regard. Le LSJ donne κατιδών sous l’aoriste κατεῖδον, pour regarder d’en haut ou apercevoir. La graphie avec ει reste à recouper."
+      "justification": "Les emplois associés à cette fiche portent sur l’aoriste de « voir » ou « regarder d’en haut ». En Exode 10.5, κατιδεῖν décrit la possibilité de voir le sol. En Deutéronome 26.15, κάτιδε exprime la demande de regarder depuis le ciel. La graphie du participe donnée en vedette reste à confirmer.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "regardant d’en haut, apercevant",
+            "gloss_expanded_fr": "regardant d’en haut, apercevant",
+            "summary_fr": "regardant d’en haut, apercevant",
+            "definition_fr": "La forme de la fiche correspond par sa construction à un participe de regard. Le LSJ donne κατιδών sous l’aoriste κατεῖδον, pour regarder d’en haut ou apercevoir. La graphie avec ει reste à recouper.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n55714",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et LSJ, Exode 10.5 et Deutéronome 26.15 (κατιδεῖν / κάτιδε)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G7963",
@@ -15004,16 +15984,46 @@
       },
       "translitteration_tbesg": "kolabrizō",
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le LSJ donne le sens d’exécuter une danse thrace. La glose TBESG suggère « écraser ». Les éléments cités ne suffisent pas à établir le sens de l’emploi biblique visé."
+        "gloss_fr": "tourner en dérision, maltraiter",
+        "gloss_expanded_fr": "tourner en dérision, maltraiter",
+        "summary_fr": "tourner en dérision, maltraiter",
+        "definition_fr": "En Job 5.4, κολαβρισθείησαν est un optatif passif au sujet des enfants du personnage imprudent. Le lexique de Rahlfs propose la dérision, tandis que l’hébreu du passage motive le rendu « être écrasés ». Le sens de danse attesté par le LSJ ailleurs ne rend pas directement compte de cet emploi.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "LSJ et texte massorétique, Job 5.4, lxx 707785, LSJ n58538 (κολαβρισθείησαν)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
       "preuve_lsj_retenue": {
         "id": "n58538",
         "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
       },
-      "justification": "Le LSJ donne le sens d’exécuter une danse thrace. La glose TBESG suggère « écraser ». Les éléments cités ne suffisent pas à établir le sens de l’emploi biblique visé."
+      "justification": "En Job 5.4, κολαβρισθείησαν est un optatif passif au sujet des enfants du personnage imprudent. Le lexique de Rahlfs propose la dérision, tandis que l’hébreu du passage motive le rendu « être écrasés ». Le sens de danse attesté par le LSJ ailleurs ne rend pas directement compte de cet emploi.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le LSJ donne le sens d’exécuter une danse thrace. La glose TBESG suggère « écraser ». Les éléments cités ne suffisent pas à établir le sens de l’emploi biblique visé.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n58538",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, LSJ et texte massorétique, Job 5.4, lxx 707785, LSJ n58538 (κολαβρισθείησαν)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8049",
@@ -18913,13 +19923,43 @@
         "gloss_fr": "pierre précieuse d’identification incertaine",
         "gloss_expanded_fr": "pierre précieuse d’identification incertaine",
         "summary_fr": "pierre précieuse d’identification incertaine",
-        "definition_fr": "Nom d’une pierre du pectoral en Exode 28.19 selon le LSJ, qui le rapproche de λίγυρος. L’attestation permet de situer l’objet sans déterminer sa composition."
+        "definition_fr": "Le λιγύριον figure dans la troisième rangée du pectoral en Exode 28.19 et dans la liste des pierres en Ézéchiel 28.13. La tradition lexicographique le rapproche de λίγυρος. Ces listes permettent d’identifier la fonction d’ornement, tandis que la correspondance avec une matière moderne demeure incertaine.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et LSJ",
+          "id": "Exode 28.19 et Ézéchiel 28.13 (λιγύριον)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
       "preuve_lsj_retenue": {
         "id": "n63101",
         "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng12.xml"
       },
-      "justification": "Nom d’une pierre du pectoral en Exode 28.19 selon le LSJ, qui le rapproche de λίγυρος. L’attestation permet de situer l’objet sans déterminer sa composition."
+      "justification": "Le λιγύριον figure dans la troisième rangée du pectoral en Exode 28.19 et dans la liste des pierres en Ézéchiel 28.13. La tradition lexicographique le rapproche de λίγυρος. Ces listes permettent d’identifier la fonction d’ornement, tandis que la correspondance avec une matière moderne demeure incertaine.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "pierre précieuse d’identification incertaine",
+            "gloss_expanded_fr": "pierre précieuse d’identification incertaine",
+            "summary_fr": "pierre précieuse d’identification incertaine",
+            "definition_fr": "Nom d’une pierre du pectoral en Exode 28.19 selon le LSJ, qui le rapproche de λίγυρος. L’attestation permet de situer l’objet sans déterminer sa composition.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n63101",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng12.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et LSJ, Exode 28.19 et Ézéchiel 28.13 (λιγύριον)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8193",
@@ -19448,16 +20488,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "ambigu",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "La glose « nombre » est compatible avec l’hébreu מִסְפָּר, H4557. Swete donne Μασφάρ dans une liste de noms propres, sans fournir une attestation du nom commun de cette fiche.",
+      "justification": "L’interlinéaire grec donne Μαασφάρ dans la liste des personnes qui accompagnent Zorobabel en Néhémie 7.7. Swete y lit Μασφάρ en Esdras B 17.7. Le nom hébreu מִסְפָּר peut aussi signifier « nombre », mais la forme attestée Μαασφάρ se situe dans la série des noms propres, juste avant le début du dénombrement. Le rattachement de la fiche TBESG à cette occurrence reste probable.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "Maasphar, probablement un nom de personne",
+        "gloss_expanded_fr": "Maasphar, probablement un nom de personne",
+        "summary_fr": "Maasphar, probablement un nom de personne",
+        "definition_fr": "L’interlinéaire grec donne Μαασφάρ dans la liste des personnes qui accompagnent Zorobabel en Néhémie 7.7. Swete y lit Μασφάρ en Esdras B 17.7. Le nom hébreu מִסְפָּר peut aussi signifier « nombre », mais la forme attestée Μαασφάρ se situe dans la série des noms propres, juste avant le début du dénombrement. Le rattachement de la fiche TBESG à cette occurrence reste probable.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "Néhémie 7.7",
+          "url": "https://biblehub.com/interlinear/apostolic/nehemiah/7.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "un nombre",
+            "gloss_expanded_fr": "un nombre",
+            "summary_fr": "un nombre",
+            "definition_fr": "un nombre"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, Néhémie 7.7",
+            "url": "https://biblehub.com/interlinear/apostolic/nehemiah/7.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G8220",
@@ -19794,9 +20862,39 @@
         "gloss_fr": "astre ou groupe d’astres, sens discuté",
         "gloss_expanded_fr": "astre ou groupe d’astres, sens discuté",
         "summary_fr": "astre ou groupe d’astres, sens discuté",
-        "definition_fr": "La forme μαζουρωθ figure en 4 Règnes 23.5 dans une liste de destinataires célestes d’offrandes. Le lexique propose « constellation ». L’ensemble exact d’astres reste incertain."
+        "definition_fr": "En 4 Règnes 23.5, les μαζουρωθ figurent après le Soleil et la Lune parmi les destinataires d’offrandes. En Job 38.32, leur apparition est rapportée à un moment fixé. Une constellation ou un ensemble d’astres est plausible, sans identification précise.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "4 Règnes 23.5 et Job 38.32 (μαζουρωθ)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La forme μαζουρωθ figure en 4 Règnes 23.5 dans une liste de destinataires célestes d’offrandes. Le lexique propose « constellation ». L’ensemble exact d’astres reste incertain."
+      "justification": "En 4 Règnes 23.5, les μαζουρωθ figurent après le Soleil et la Lune parmi les destinataires d’offrandes. En Job 38.32, leur apparition est rapportée à un moment fixé. Une constellation ou un ensemble d’astres est plausible, sans identification précise.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "astre ou groupe d’astres, sens discuté",
+            "gloss_expanded_fr": "astre ou groupe d’astres, sens discuté",
+            "summary_fr": "astre ou groupe d’astres, sens discuté",
+            "definition_fr": "La forme μαζουρωθ figure en 4 Règnes 23.5 dans une liste de destinataires célestes d’offrandes. Le lexique propose « constellation ». L’ensemble exact d’astres reste incertain.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "708368",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, 4 Règnes 23.5 et Job 38.32 (μαζουρωθ)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8229",
@@ -20618,7 +21716,7 @@
         "708476"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n64912",
@@ -20634,16 +21732,46 @@
       },
       "translitteration_tbesg": "manē",
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le LSJ relève un rapprochement avec μανία et signale une autre leçon dans le fragment comique qu’il cite. Le sens « crinière » de TBESG n’est pas établi par ces éléments."
+        "gloss_fr": "Mené, « compté »",
+        "gloss_expanded_fr": "Mené, « compté »",
+        "summary_fr": "Mené, « compté »",
+        "definition_fr": "En Daniel 5.25–26 dans la version de Théodotion, μανή transcrit le premier mot de l’inscription. Daniel l’explique par ἐμέτρησεν, « a mesuré » ou « a compté », en parlant de la durée du royaume. Le mot relève de l’inscription araméenne.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Swete et Rahlfs",
+          "id": "Daniel 5.25–26 (Théodotion) (μανή)",
+          "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/57.Daniel_Theodotionis_versio.txt#L5371-L5394"
+        }
       },
       "preuve_lsj_retenue": {
         "id": "n64912",
         "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
       },
-      "justification": "Le LSJ relève un rapprochement avec μανία et signale une autre leçon dans le fragment comique qu’il cite. Le sens « crinière » de TBESG n’est pas établi par ces éléments."
+      "justification": "En Daniel 5.25–26 dans la version de Théodotion, μανή transcrit le premier mot de l’inscription. Daniel l’explique par ἐμέτρησεν, « a mesuré » ou « a compté », en parlant de la durée du royaume. Le mot relève de l’inscription araméenne.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le LSJ relève un rapprochement avec μανία et signale une autre leçon dans le fragment comique qu’il cite. Le sens « crinière » de TBESG n’est pas établi par ces éléments.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n64912",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Swete et Rahlfs, Daniel 5.25–26 (Théodotion) (μανή)",
+            "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/57.Daniel_Theodotionis_versio.txt#L5371-L5394"
+          }
+        }
+      ]
     },
     {
       "strong": "G8256",
@@ -20801,7 +21929,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -20817,12 +21945,42 @@
       },
       "translitteration_tbesg": "masanai",
       "nouvelle_valeur": {
-        "gloss_fr": "second quartier",
-        "gloss_expanded_fr": "second quartier",
-        "summary_fr": "second quartier",
-        "definition_fr": "Nom transcrit d’un quartier de Jérusalem. En 2 Chroniques 34.22, la graphie μαασαναί chez Swete indique le lieu où habite Houlda. La valeur ordinale est celle indiquée par le lexique source."
+        "gloss_fr": "second quartier de Jérusalem",
+        "gloss_expanded_fr": "second quartier de Jérusalem",
+        "summary_fr": "second quartier de Jérusalem",
+        "definition_fr": "En 2 Chroniques 34.22, la forme μασαναί désigne le quartier de Jérusalem où habite la prophétesse Houlda. Elle transcrit l’hébreu מִשְׁנֶה, « second [quartier] ». Rahlfs donne μασανα dans le même passage.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Brooke–McLean et Rahlfs",
+          "id": "2 Chroniques 34.22 (μασαναί / μασανα)",
+          "url": "https://fada.birzeit.edu/bitstream/20.500.11889/4586/1/cu31924012092437.pdf#page=140"
+        }
       },
-      "justification": "Nom transcrit d’un quartier de Jérusalem. En 2 Chroniques 34.22, la graphie μαασαναί chez Swete indique le lieu où habite Houlda. La valeur ordinale est celle indiquée par le lexique source."
+      "justification": "En 2 Chroniques 34.22, la forme μασαναί désigne le quartier de Jérusalem où habite la prophétesse Houlda. Elle transcrit l’hébreu מִשְׁנֶה, « second [quartier] ». Rahlfs donne μασανα dans le même passage.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "second quartier",
+            "gloss_expanded_fr": "second quartier",
+            "summary_fr": "second quartier",
+            "definition_fr": "Nom transcrit d’un quartier de Jérusalem. En 2 Chroniques 34.22, la graphie μαασαναί chez Swete indique le lieu où habite Houlda. La valeur ordinale est celle indiquée par le lexique source.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Swete, édition numérique First1KGreek",
+              "url": "https://github.com/nathans/lxx-swete/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/16.Paralipomenon_II.txt",
+              "id": "16.34.22",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Brooke–McLean et Rahlfs, 2 Chroniques 34.22 (μασαναί / μασανα)",
+            "url": "https://fada.birzeit.edu/bitstream/20.500.11889/4586/1/cu31924012092437.pdf#page=140"
+          }
+        }
+      ]
     },
     {
       "strong": "G8259",
@@ -20870,12 +22028,42 @@
       },
       "translitteration_tbesg": "masmarōth",
       "nouvelle_valeur": {
-        "gloss_fr": "ustensile du Temple de type incertain",
-        "gloss_expanded_fr": "ustensile du Temple de type incertain",
-        "summary_fr": "ustensile du Temple de type incertain",
-        "definition_fr": "La forme μασμαρωθ figure dans la liste des objets emportés du Temple en Jérémie 52.19. Le lexique de Rahlfs hésite entre des mouchettes et des bols."
+        "gloss_fr": "mouchettes ou ustensiles du Temple",
+        "gloss_expanded_fr": "mouchettes ou ustensiles du Temple",
+        "summary_fr": "mouchettes ou ustensiles du Temple",
+        "definition_fr": "En Jérémie 52.19, μασμαρωθ figure parmi les objets du Temple emportés. Le rapprochement avec l’hébreu de Jérémie 52.18 conduit à proposer « mouchettes », instruments servant à moucher les mèches. L’ordre de l’inventaire et les équivalences des termes varient entre les deux textes.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Bulletin of the IOSCS 35",
+          "id": "Jérémie 52.18–19 (τὰ μασμαρωθ)",
+          "url": "https://ccat.sas.upenn.edu/ioscs/journal/volumes/bioscs35.pdf#page=80"
+        }
       },
-      "justification": "La forme μασμαρωθ figure dans la liste des objets emportés du Temple en Jérémie 52.19. Le lexique de Rahlfs hésite entre des mouchettes et des bols."
+      "justification": "En Jérémie 52.19, μασμαρωθ figure parmi les objets du Temple emportés. Le rapprochement avec l’hébreu de Jérémie 52.18 conduit à proposer « mouchettes », instruments servant à moucher les mèches. L’ordre de l’inventaire et les équivalences des termes varient entre les deux textes.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "ustensile du Temple de type incertain",
+            "gloss_expanded_fr": "ustensile du Temple de type incertain",
+            "summary_fr": "ustensile du Temple de type incertain",
+            "definition_fr": "La forme μασμαρωθ figure dans la liste des objets emportés du Temple en Jérémie 52.19. Le lexique de Rahlfs hésite entre des mouchettes et des bols.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "708554",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Bulletin of the IOSCS 35, Jérémie 52.18–19 (τὰ μασμαρωθ)",
+            "url": "https://ccat.sas.upenn.edu/ioscs/journal/volumes/bioscs35.pdf#page=80"
+          }
+        }
+      ]
     },
     {
       "strong": "G8261",
@@ -20891,16 +22079,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "Le rapprochement avec l’hébreu מַכְבֵּר, H4345, suggère une grille. Dans Exode 27.4, Swete donne le vocabulaire du treillis et de la grille sans la forme μαχβάρ. Le français « chiffon » reste à documenter.",
+      "justification": "En 2 Rois 8.15, Hazaël prend cette étoffe, la trempe dans l’eau et l’étend sur le visage de Ben-Hadad. La nature précise du tissu n’est pas donnée par le récit. Swete lit χαββά dans le même passage.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "pièce d’étoffe",
+        "gloss_expanded_fr": "pièce d’étoffe",
+        "summary_fr": "pièce d’étoffe",
+        "definition_fr": "En 2 Rois 8.15, Hazaël prend cette étoffe, la trempe dans l’eau et l’étend sur le visage de Ben-Hadad. La nature précise du tissu n’est pas donnée par le récit. Swete lit χαββά dans le même passage.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "2 Rois 8.15 (3162.1)",
+          "url": "https://biblehub.com/interlinear/apostolic/2_kings/8.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "un chiffon",
+            "gloss_expanded_fr": "un chiffon",
+            "summary_fr": "un chiffon",
+            "definition_fr": "un chiffon"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, 2 Rois 8.15 (3162.1)",
+            "url": "https://biblehub.com/interlinear/apostolic/2_kings/8.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G8262",
@@ -20916,16 +22132,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "L’hébreu מַאֲכָל, H3978, peut désigner la nourriture. Le rapprochement graphique avec le nom propre Ἀχειήλ de 3 Règnes 16.34 ne fournit aucune attestation de ce sens pour la forme grecque μαχεήλ.",
+      "justification": "En 1 Rois 5.11, la forme μαχήλ accompagne la livraison de blé destinée à nourrir la maison de Hiram. Swete lit μαχείρ au même endroit et l’hébreu emploie מַאֲכֹל, « nourriture ». TBESG donne la graphie μαχεήλ comme entrée.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "nourriture, vivres",
+        "gloss_expanded_fr": "nourriture, vivres",
+        "summary_fr": "nourriture, vivres",
+        "definition_fr": "En 1 Rois 5.11, la forme μαχήλ accompagne la livraison de blé destinée à nourrir la maison de Hiram. Swete lit μαχείρ au même endroit et l’hébreu emploie מַאֲכֹל, « nourriture ». TBESG donne la graphie μαχεήλ comme entrée.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "1 Rois 5.11 (3163.1)",
+          "url": "https://biblehub.com/interlinear/apostolic/1_kings/5.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "nourriture",
+            "gloss_expanded_fr": "nourriture",
+            "summary_fr": "nourriture",
+            "definition_fr": "nourriture"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, 1 Rois 5.11 (3163.1)",
+            "url": "https://biblehub.com/interlinear/apostolic/1_kings/5.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G8265",
@@ -20941,7 +22185,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -20957,12 +22201,42 @@
       },
       "translitteration_tbesg": "maōzein",
       "nouvelle_valeur": {
-        "gloss_fr": "forteresses, terme transcrit",
-        "gloss_expanded_fr": "forteresses, terme transcrit",
-        "summary_fr": "forteresses, terme transcrit",
-        "definition_fr": "La forme μαωζεὶν est conservée à côté de « dieu » en Daniel 11.38 chez Théodotion. La glose « forteresse » traduit une interprétation du terme transcrit et le passage laisse ouverte l’identification du culte."
+        "gloss_fr": "forteresses",
+        "gloss_expanded_fr": "forteresses",
+        "summary_fr": "forteresses",
+        "definition_fr": "En Daniel 11.38, Théodotion place μαωζειν après θεόν. Le mot transcrit l’hébreu מָעֻזִּים, « forteresses », d’où « dieu des forteresses ». L’expression qualifie le dieu honoré dans le passage. Son identification historique reste ouverte.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Théodotion et texte massorétique",
+          "id": "Daniel 11.38 (θεὸν μαωζειν)",
+          "url": "https://lemma.gebible.app/v/daniel/11/38"
+        }
       },
-      "justification": "La forme μαωζεὶν est conservée à côté de « dieu » en Daniel 11.38 chez Théodotion. La glose « forteresse » traduit une interprétation du terme transcrit et le passage laisse ouverte l’identification du culte."
+      "justification": "En Daniel 11.38, Théodotion place μαωζειν après θεόν. Le mot transcrit l’hébreu מָעֻזִּים, « forteresses », d’où « dieu des forteresses ». L’expression qualifie le dieu honoré dans le passage. Son identification historique reste ouverte.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "forteresses, terme transcrit",
+            "gloss_expanded_fr": "forteresses, terme transcrit",
+            "summary_fr": "forteresses, terme transcrit",
+            "definition_fr": "La forme μαωζεὶν est conservée à côté de « dieu » en Daniel 11.38 chez Théodotion. La glose « forteresse » traduit une interprétation du terme transcrit et le passage laisse ouverte l’identification du culte.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Swete, édition numérique First1KGreek",
+              "url": "https://github.com/nathans/lxx-swete/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/57.Daniel_Theodotionis_versio.txt",
+              "id": "57.11.38",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Théodotion et texte massorétique, Daniel 11.38 (θεὸν μαωζειν)",
+            "url": "https://lemma.gebible.app/v/daniel/11/38"
+          }
+        }
+      ]
     },
     {
       "strong": "G8267",
@@ -21848,7 +23122,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -21863,12 +23137,42 @@
       },
       "translitteration_tbesg": "mesantion",
       "nouvelle_valeur": {
-        "gloss_fr": "pièce de métier à tisser, forme à recouper",
-        "gloss_expanded_fr": "pièce de métier à tisser, forme à recouper",
-        "summary_fr": "pièce de métier à tisser, forme à recouper",
-        "definition_fr": "TBESG donne le sens de traverse ou d’ensouple. Le rapprochement pertinent est avec ἀντίον, terme de métier à tisser attesté en 2 Règnes 21.19 dans le LSJ. La forme composée et la pièce précise restent à identifier."
+        "gloss_fr": "poutre de métier à tisser",
+        "gloss_expanded_fr": "poutre de métier à tisser",
+        "summary_fr": "poutre de métier à tisser",
+        "definition_fr": "En 1 Règnes 17.7, l’Apostolic Bible Polyglot donne μεσάντιον dans la comparaison avec la hampe de la lance de Goliath. Rahlfs donne μέσακλον au même endroit. Dans les deux lectures, le complément « des tisserands » situe le terme dans le travail du tissage.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Apostolic Bible Polyglot et Rahlfs",
+          "id": "1 Règnes 17.7 (μεσάντιον / μέσακλον)",
+          "url": "https://www.biblehub.com/interlinear/apostolic/1_samuel/17.htm"
+        }
       },
-      "justification": "TBESG donne le sens de traverse ou d’ensouple. Le rapprochement pertinent est avec ἀντίον, terme de métier à tisser attesté en 2 Règnes 21.19 dans le LSJ. La forme composée et la pièce précise restent à identifier."
+      "justification": "En 1 Règnes 17.7, l’Apostolic Bible Polyglot donne μεσάντιον dans la comparaison avec la hampe de la lance de Goliath. Rahlfs donne μέσακλον au même endroit. Dans les deux lectures, le complément « des tisserands » situe le terme dans le travail du tissage.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "pièce de métier à tisser, forme à recouper",
+            "gloss_expanded_fr": "pièce de métier à tisser, forme à recouper",
+            "summary_fr": "pièce de métier à tisser, forme à recouper",
+            "definition_fr": "TBESG donne le sens de traverse ou d’ensouple. Le rapprochement pertinent est avec ἀντίον, terme de métier à tisser attesté en 2 Règnes 21.19 dans le LSJ. La forme composée et la pièce précise restent à identifier.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n10224",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Apostolic Bible Polyglot et Rahlfs, 1 Règnes 17.7 (μεσάντιον / μέσακλον)",
+            "url": "https://www.biblehub.com/interlinear/apostolic/1_samuel/17.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G8291",
@@ -22790,7 +24094,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -22805,12 +24109,42 @@
       },
       "translitteration_tbesg": "mnēmosunos",
       "nouvelle_valeur": {
-        "gloss_fr": "souvenir, objet de mémoire",
-        "gloss_expanded_fr": "souvenir, objet de mémoire",
-        "summary_fr": "souvenir, objet de mémoire",
-        "definition_fr": "Le LSJ documente sous le neutre μνημόσυνον le souvenir, le mémorial et le rappel écrit. TBESG affiche une terminaison en -ος, qu’il faut confirmer dans le texte visé."
+        "gloss_fr": "écrit de rappel, annales",
+        "gloss_expanded_fr": "écrit de rappel, annales",
+        "summary_fr": "écrit de rappel, annales",
+        "definition_fr": "En Esther 6.1, μνημόσυνα qualifie les écrits qu’on apporte au roi pour lui faire la lecture des événements passés. La forme est au neutre pluriel, accordée avec γράμματα. La fiche TBESG présente le lemme avec une terminaison en -ος.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "Esther 6.1 (γράμματα μνημόσυνα)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Le LSJ documente sous le neutre μνημόσυνον le souvenir, le mémorial et le rappel écrit. TBESG affiche une terminaison en -ος, qu’il faut confirmer dans le texte visé."
+      "justification": "En Esther 6.1, μνημόσυνα qualifie les écrits qu’on apporte au roi pour lui faire la lecture des événements passés. La forme est au neutre pluriel, accordée avec γράμματα. La fiche TBESG présente le lemme avec une terminaison en -ος.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "souvenir, objet de mémoire",
+            "gloss_expanded_fr": "souvenir, objet de mémoire",
+            "summary_fr": "souvenir, objet de mémoire",
+            "definition_fr": "Le LSJ documente sous le neutre μνημόσυνον le souvenir, le mémorial et le rappel écrit. TBESG affiche une terminaison en -ος, qu’il faut confirmer dans le texte visé.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n68190",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, Esther 6.1 (γράμματα μνημόσυνα)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8337",
@@ -23359,12 +24693,42 @@
       },
       "translitteration_tbesg": "mosphathaim",
       "nouvelle_valeur": {
-        "gloss_fr": "terme pastoral de sens discuté",
-        "gloss_expanded_fr": "terme pastoral de sens discuté",
-        "summary_fr": "terme pastoral de sens discuté",
-        "definition_fr": "Le contexte de Juges 5.16, texte A, situe la forme dans un tableau pastoral. Le lexique de Rahlfs propose des sacoches ou des enclos. La construction ne suffit pas à trancher."
+        "gloss_fr": "enclos ou autre terme pastoral",
+        "gloss_expanded_fr": "enclos ou autre terme pastoral",
+        "summary_fr": "enclos ou autre terme pastoral",
+        "definition_fr": "En Juges 5.16, texte A, μοσφαθαιμ transcrit l’hébreu désignant un lieu où l’on demeure à écouter les sons liés aux troupeaux. « Enclos » convient à ce contexte. Le même mot hébreu en Genèse 49.14 permet aussi de proposer des sacs de bât, et la base SAHD maintient plusieurs possibilités.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et Semantics of Ancient Hebrew Database",
+          "id": "Juges A 5.16 ; Genèse 49.14 (μοσφαθαιμ)",
+          "url": "https://sahd-online.com/words/mishpthayim/"
+        }
       },
-      "justification": "Le contexte de Juges 5.16, texte A, situe la forme dans un tableau pastoral. Le lexique de Rahlfs propose des sacoches ou des enclos. La construction ne suffit pas à trancher."
+      "justification": "En Juges 5.16, texte A, μοσφαθαιμ transcrit l’hébreu désignant un lieu où l’on demeure à écouter les sons liés aux troupeaux. « Enclos » convient à ce contexte. Le même mot hébreu en Genèse 49.14 permet aussi de proposer des sacs de bât, et la base SAHD maintient plusieurs possibilités.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "terme pastoral de sens discuté",
+            "gloss_expanded_fr": "terme pastoral de sens discuté",
+            "summary_fr": "terme pastoral de sens discuté",
+            "definition_fr": "Le contexte de Juges 5.16, texte A, situe la forme dans un tableau pastoral. Le lexique de Rahlfs propose des sacoches ou des enclos. La construction ne suffit pas à trancher.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "709026",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Semantics of Ancient Hebrew Database, Juges A 5.16 ; Genèse 49.14 (μοσφαθαιμ)",
+            "url": "https://sahd-online.com/words/mishpthayim/"
+          }
+        }
+      ]
     },
     {
       "strong": "G8349",
@@ -24237,7 +25601,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -24253,12 +25617,42 @@
       },
       "translitteration_tbesg": "neelassa",
       "nouvelle_valeur": {
-        "gloss_fr": "oiseaux, identification incertaine",
-        "gloss_expanded_fr": "oiseaux, identification incertaine",
-        "summary_fr": "oiseaux, identification incertaine",
-        "definition_fr": "La graphie voisine νεελασα figure dans un tableau d’oiseaux en Job 39.13. TBESG propose des autruches, mais le mot grec est une transcription et l’identification demande un contrôle des traditions du passage."
+        "gloss_fr": "s’agiter joyeusement, en parlant de l’aile",
+        "gloss_expanded_fr": "s’agiter joyeusement, en parlant de l’aile",
+        "summary_fr": "s’agiter joyeusement, en parlant de l’aile",
+        "definition_fr": "En Job 39.13, le grec νεελασα transcrit l’hébreu נֶעֱלָסָה, verbe exprimant une agitation joyeuse. Le mot se rapporte à l’aile. Le nom de l’oiseau relève d’un autre terme de la phrase.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et Sefarad 77/1 (2017)",
+          "id": "DOI 10.3989/sefarad.017.005, Job 39.13 (νεελασα / נֶעֱלָסָה)",
+          "url": "https://sefarad.revistas.csic.es/index.php/sefarad/article/view/749"
+        }
       },
-      "justification": "La graphie voisine νεελασα figure dans un tableau d’oiseaux en Job 39.13. TBESG propose des autruches, mais le mot grec est une transcription et l’identification demande un contrôle des traditions du passage."
+      "justification": "En Job 39.13, le grec νεελασα transcrit l’hébreu נֶעֱלָסָה, verbe exprimant une agitation joyeuse. Le mot se rapporte à l’aile. Le nom de l’oiseau relève d’un autre terme de la phrase.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "oiseaux, identification incertaine",
+            "gloss_expanded_fr": "oiseaux, identification incertaine",
+            "summary_fr": "oiseaux, identification incertaine",
+            "definition_fr": "La graphie voisine νεελασα figure dans un tableau d’oiseaux en Job 39.13. TBESG propose des autruches, mais le mot grec est une transcription et l’identification demande un contrôle des traditions du passage.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Rahlfs, édition numérique Eliran Wong",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/01_wordlist_unicode/text_accented.csv",
+              "id": "Job.39.13, mot 451668",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Sefarad 77/1 (2017), DOI 10.3989/sefarad.017.005, Job 39.13 (νεελασα / נֶעֱלָסָה)",
+            "url": "https://sefarad.revistas.csic.es/index.php/sefarad/article/view/749"
+          }
+        }
+      ]
     },
     {
       "strong": "G8383",
@@ -24339,7 +25733,7 @@
         "709265"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -24359,12 +25753,42 @@
       },
       "translitteration_tbesg": "nessa",
       "nouvelle_valeur": {
-        "gloss_fr": "oiseau d’identification incertaine",
-        "gloss_expanded_fr": "oiseau d’identification incertaine",
-        "summary_fr": "oiseau d’identification incertaine",
-        "definition_fr": "La forme transcrite νεσσα figure dans une comparaison d’oiseaux en Job 39.13. Le lexique de Rahlfs propose un faucon. L’espèce exacte reste à établir."
+        "gloss_fr": "plumage, plumes",
+        "gloss_expanded_fr": "plumage, plumes",
+        "summary_fr": "plumage, plumes",
+        "definition_fr": "En Job 39.13, νεσσα transcrit l’hébreu נֹצָה, « plumage ». Le mot suit ασιδα dans une comparaison concernant l’aile et le plumage d’oiseaux.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et Sefarad 77/1 (2017)",
+          "id": "DOI 10.3989/sefarad.017.005, Job 39.13 (νεσσα / נֹצָה)",
+          "url": "https://sefarad.revistas.csic.es/index.php/sefarad/article/view/749"
+        }
       },
-      "justification": "La forme transcrite νεσσα figure dans une comparaison d’oiseaux en Job 39.13. Le lexique de Rahlfs propose un faucon. L’espèce exacte reste à établir."
+      "justification": "En Job 39.13, νεσσα transcrit l’hébreu נֹצָה, « plumage ». Le mot suit ασιδα dans une comparaison concernant l’aile et le plumage d’oiseaux.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "oiseau d’identification incertaine",
+            "gloss_expanded_fr": "oiseau d’identification incertaine",
+            "summary_fr": "oiseau d’identification incertaine",
+            "definition_fr": "La forme transcrite νεσσα figure dans une comparaison d’oiseaux en Job 39.13. Le lexique de Rahlfs propose un faucon. L’espèce exacte reste à établir.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "709265",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Sefarad 77/1 (2017), DOI 10.3989/sefarad.017.005, Job 39.13 (νεσσα / נֹצָה)",
+            "url": "https://sefarad.revistas.csic.es/index.php/sefarad/article/view/749"
+          }
+        }
+      ]
     },
     {
       "strong": "G8390",
@@ -24619,16 +26043,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "TBESG donne « faire réussir ». Une analyse des éléments du composé donnerait une hypothèse, mais aucune attestation du verbe sous cette forme n’a été retrouvée dans les éditions consultées.",
+      "justification": "Le verbe apparaît à l’infinitif νικοποιείν dans une lecture d’Esdras 3.8. Les lévites y sont chargés de faire aboutir le travail des ouvriers du sanctuaire. Swete décrit leur affectation aux travaux sans employer ce verbe. Le Lexikon zur byzantinischen Gräzität relève le sens « apporter la victoire » et signale la variante transmise par Georges le Syncelle.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "faire réussir, assurer le succès",
+        "gloss_expanded_fr": "faire réussir, assurer le succès",
+        "summary_fr": "faire réussir, assurer le succès",
+        "definition_fr": "Le verbe apparaît à l’infinitif νικοποιείν dans une lecture d’Esdras 3.8. Les lévites y sont chargés de faire aboutir le travail des ouvriers du sanctuaire. Swete décrit leur affectation aux travaux sans employer ce verbe. Le Lexikon zur byzantinischen Gräzität relève le sens « apporter la victoire » et signale la variante transmise par Georges le Syncelle.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "Esdras 3.8 (3532.1)",
+          "url": "https://biblehub.com/interlinear/apostolic/ezra/3.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "faire réussir",
+            "gloss_expanded_fr": "faire réussir",
+            "summary_fr": "faire réussir",
+            "definition_fr": "faire réussir"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, Esdras 3.8 (3532.1)",
+            "url": "https://biblehub.com/interlinear/apostolic/ezra/3.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G8397",
@@ -26062,7 +27514,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -26080,9 +27532,39 @@
         "gloss_fr": "quatre-vingt-trois",
         "gloss_expanded_fr": "quatre-vingt-trois",
         "summary_fr": "quatre-vingt-trois",
-        "definition_fr": "Numéral additif réunissant ὀγδοήκοντα, « quatre-vingts », et τρεῖς, « trois ». Le LSJ documente les éléments séparément. La graphie soudée fournie par TBESG reste à recouper."
+        "definition_fr": "En Exode 7.7, Aaron a quatre-vingt-trois ans lorsqu’il parle au pharaon. Rahlfs et Swete écrivent le numéral en deux mots, ὀγδοήκοντα τριῶν, avec « trois » au génitif. La vedette TBESG soude les deux éléments.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs et Swete",
+          "id": "Exode 7.7 (ὀγδοήκοντα τριῶν)",
+          "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt#L3316-L3331"
+        }
       },
-      "justification": "Numéral additif réunissant ὀγδοήκοντα, « quatre-vingts », et τρεῖς, « trois ». Le LSJ documente les éléments séparément. La graphie soudée fournie par TBESG reste à recouper."
+      "justification": "En Exode 7.7, Aaron a quatre-vingt-trois ans lorsqu’il parle au pharaon. Rahlfs et Swete écrivent le numéral en deux mots, ὀγδοήκοντα τριῶν, avec « trois » au génitif. La vedette TBESG soude les deux éléments.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "quatre-vingt-trois",
+            "gloss_expanded_fr": "quatre-vingt-trois",
+            "summary_fr": "quatre-vingt-trois",
+            "definition_fr": "Numéral additif réunissant ὀγδοήκοντα, « quatre-vingts », et τρεῖς, « trois ». Le LSJ documente les éléments séparément. La graphie soudée fournie par TBESG reste à recouper.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n71944",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et Swete, Exode 7.7 (ὀγδοήκοντα τριῶν)",
+            "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt#L3316-L3331"
+          }
+        }
+      ]
     },
     {
       "strong": "G8443",
@@ -27417,16 +28899,46 @@
       },
       "translitteration_tbesg": "oluritēs",
       "nouvelle_valeur": {
-        "gloss_fr": "pain d’une céréale appelée olyra",
-        "gloss_expanded_fr": "pain d’une céréale appelée olyra",
-        "summary_fr": "pain d’une céréale appelée olyra",
-        "definition_fr": "Le LSJ explique l’adjectif par « fait d’ὄλυρα » et cite le pain de 3 Règnes 19.6. L’identification précise de la céréale ne découle pas de ce seul renvoi."
+        "gloss_fr": "pain d’olyra, céréale d’espèce discutée",
+        "gloss_expanded_fr": "pain d’olyra, céréale d’espèce discutée",
+        "summary_fr": "pain d’olyra, céréale d’espèce discutée",
+        "definition_fr": "En 3 Règnes 19.6, Élie trouve un pain dont le grec précise la céréale par l’adjectif ὀλυρίτης, « fait d’olyra ». Le récit identifie un aliment cuit. La correspondance avec une espèce moderne de céréale reste discutée.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs et LSJ",
+          "id": "3 Règnes 19.6 (ἐγκρυφίας ὀλυρίτης)",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
       "preuve_lsj_retenue": {
         "id": "n73364",
         "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml"
       },
-      "justification": "Le LSJ explique l’adjectif par « fait d’ὄλυρα » et cite le pain de 3 Règnes 19.6. L’identification précise de la céréale ne découle pas de ce seul renvoi."
+      "justification": "En 3 Règnes 19.6, Élie trouve un pain dont le grec précise la céréale par l’adjectif ὀλυρίτης, « fait d’olyra ». Le récit identifie un aliment cuit. La correspondance avec une espèce moderne de céréale reste discutée.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "pain d’une céréale appelée olyra",
+            "gloss_expanded_fr": "pain d’une céréale appelée olyra",
+            "summary_fr": "pain d’une céréale appelée olyra",
+            "definition_fr": "Le LSJ explique l’adjectif par « fait d’ὄλυρα » et cite le pain de 3 Règnes 19.6. L’identification précise de la céréale ne découle pas de ce seul renvoi.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n73364",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs et LSJ, 3 Règnes 19.6 (ἐγκρυφίας ὀλυρίτης)",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8503",
@@ -27718,16 +29230,46 @@
       },
       "translitteration_tbesg": "onokentauros",
       "nouvelle_valeur": {
-        "gloss_fr": "onocentaure",
-        "gloss_expanded_fr": "onocentaure",
-        "summary_fr": "onocentaure",
-        "definition_fr": "Créature associée aux lieux sauvages dans la Septante d’Ésaïe selon le LSJ. Le même nom reçoit chez Élien une autre identification. Le référent biblique reste discuté."
+        "gloss_fr": "onocentaure, créature des lieux déserts",
+        "gloss_expanded_fr": "onocentaure, créature des lieux déserts",
+        "summary_fr": "onocentaure, créature des lieux déserts",
+        "definition_fr": "En Ésaïe 13.22 et 34.11,14, les onocentaures figurent dans les évocations de lieux abandonnés. La Septante emploie ce terme pour plusieurs référents hébreux, dont Lilith en 34.14. Leur identification zoologique ou mythologique demeure discutée.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs ; étude de Scott A. Bissell",
+          "id": "Ésaïe 13.22 ; 34.11,14 (ὀνοκένταυροι)",
+          "url": "https://www.academia.edu/113338805/The_%CE%9F%CE%9D%CE%9F%CE%9A%CE%95%CE%9D%CE%A4%CE%91%CE%A5%CE%A1%CE%9F%CE%A3_in_Greek_Isaiah_and_the_Nile_Mosaic_of_Praeneste"
+        }
       },
       "preuve_lsj_retenue": {
         "id": "n74118",
         "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml"
       },
-      "justification": "Créature associée aux lieux sauvages dans la Septante d’Ésaïe selon le LSJ. Le même nom reçoit chez Élien une autre identification. Le référent biblique reste discuté."
+      "justification": "En Ésaïe 13.22 et 34.11,14, les onocentaures figurent dans les évocations de lieux abandonnés. La Septante emploie ce terme pour plusieurs référents hébreux, dont Lilith en 34.14. Leur identification zoologique ou mythologique demeure discutée.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "onocentaure",
+            "gloss_expanded_fr": "onocentaure",
+            "summary_fr": "onocentaure",
+            "definition_fr": "Créature associée aux lieux sauvages dans la Septante d’Ésaïe selon le LSJ. Le même nom reçoit chez Élien une autre identification. Le référent biblique reste discuté.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n74118",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs ; étude de Scott A. Bissell, Ésaïe 13.22 ; 34.11,14 (ὀνοκένταυροι)",
+            "url": "https://www.academia.edu/113338805/The_%CE%9F%CE%9D%CE%9F%CE%9A%CE%95%CE%9D%CE%A4%CE%91%CE%A5%CE%A1%CE%9F%CE%A3_in_Greek_Isaiah_and_the_Nile_Mosaic_of_Praeneste"
+          }
+        }
+      ]
     },
     {
       "strong": "G8523",

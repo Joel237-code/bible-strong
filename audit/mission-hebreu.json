@@ -1,0 +1,749 @@
+[
+  {
+    "strong": "H2212",
+    "variant": "H2212",
+    "lemme": "זָקַק",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "affiner, purifier ou filtrer selon le contexte",
+      "summary_fr": "affiner, purifier ou filtrer selon le contexte",
+      "definition_fr": "Pour les métaux, le verbe signifie affiner ou purifier, comme pour l’or en Job 28:1 et l’argent en 1 Chroniques 29:4. En Ésaïe 25:6, le participe qualifie des vins clarifiés. Malachie 3:3 reprend l’image du métal affiné pour la purification des fils de Lévi.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "affiner, purifier ou filtrer selon le contexte",
+      "summary_fr": "affiner, purifier ou filtrer selon le contexte",
+      "definition_fr": "Pour les métaux, le verbe signifie affiner ou purifier, comme pour l’or en Job 28:1 et l’argent en 1 Chroniques 29:4. En Ésaïe 25:6, le participe qualifie des vins clarifiés. Malachie 3:3 reprend l’image du métal affiné pour la purification des fils de Lévi.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.cf.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Job.28.1",
+          "1Chr.29.4",
+          "Isa.25.6",
+          "Mal.3.3"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et ces emplois établissent le sens. Job 36:27 est un autre contexte, météorologique."
+  },
+  {
+    "strong": "H2223",
+    "variant": "H2223",
+    "lemme": "זַרְזִיר",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "animal à l’allure fière (espèce incertaine)",
+      "summary_fr": "animal à l’allure fière (espèce incertaine)",
+      "definition_fr": "En Proverbes 30:31, la forme est liée à « reins » et suggère un être « ceint aux reins ». Le contexte énumère des êtres qui ont belle allure. Les identifications par un lévrier ou un autre animal demeurent hypothétiques.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "animal à l’allure fière (espèce incertaine)",
+      "summary_fr": "animal à l’allure fière (espèce incertaine)",
+      "definition_fr": "En Proverbes 30:31, la forme est liée à « reins » et suggère un être « ceint aux reins ». Le contexte énumère des êtres qui ont belle allure. Les identifications par un lévrier ou un autre animal demeurent hypothétiques.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.ba.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Prov.30.31"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB atteste l’adjectif et le seul passage, le contexte ne fixe pas l’espèce."
+  },
+  {
+    "strong": "H2261",
+    "variant": "H2261",
+    "lemme": "חֲבַצֶּלֶת",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "fleur des champs (espèce incertaine)",
+      "summary_fr": "fleur des champs (espèce incertaine)",
+      "definition_fr": "Nom de plante à fleurs en Cantique 2:1, où elle est dite « du Saron », et en Ésaïe 35:1, dans l’image du désert en fleurs. Le BDB propose le colchique ou le crocus. Le grec de Swete donne « fleur des champs » dans le Cantique et κρίνον, « lis », en Ésaïe. L’espèce reste incertaine.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "fleur des champs (espèce incertaine)",
+      "summary_fr": "fleur des champs (espèce incertaine)",
+      "definition_fr": "Nom de plante à fleurs en Cantique 2:1, où elle est dite « du Saron », et en Ésaïe 35:1, dans l’image du désert en fleurs. Le BDB propose le colchique ou le crocus. Le grec de Swete donne « fleur des champs » dans le Cantique et κρίνον, « lis », en Ésaïe. L’espèce reste incertaine.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.ag.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Song.2.1",
+          "Isa.35.1"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Les deux contextes assurent le sens floral. Les traductions grecques divergent en précision."
+  },
+  {
+    "strong": "H3049",
+    "variant": "H3049",
+    "lemme": "יִדְּעֹנִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "médium ou esprit consulté",
+      "summary_fr": "médium ou esprit consulté",
+      "definition_fr": "Nom associé à אֹוב dans des contextes de divination. Le BDB retient l’esprit familier. Le grec de Lévitique 20:27 dans l’édition de Swete emploie ἐπαοιδός, qui désigne un praticien. Les usages de Lévitique 19:31 et d’Ésaïe 8:19 invitent à distinguer la personne consultée de l’esprit qu’elle prétend consulter.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "médium ou esprit consulté",
+      "summary_fr": "médium ou esprit consulté",
+      "definition_fr": "Nom associé à אֹוב dans des contextes de divination. Le BDB retient l’esprit familier. Le grec de Lévitique 20:27 dans l’édition de Swete emploie ἐπαοιδός, qui désigne un praticien. Les usages de Lévitique 19:31 et d’Ésaïe 8:19 invitent à distinguer la personne consultée de l’esprit qu’elle prétend consulter.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.au.aj",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Lev.19.31",
+          "Lev.20.27",
+          "Isa.8.19"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "La Septante témoigne d’une interprétation ancienne, les emplois hébreux ne tranchent pas uniformément le référent."
+  },
+  {
+    "strong": "H3280",
+    "variant": "H3280",
+    "lemme": "יַעֲלָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "chèvre sauvage",
+      "summary_fr": "chèvre sauvage",
+      "definition_fr": "Nom féminin apparenté à celui du bouquetin ou de la chèvre sauvage en H3277. En Proverbes 5:19, יַעֲלַת חֵן évoque une chèvre sauvage gracieuse et fait image pour l’épouse. Le vers emploie aussi אַיֶּלֶת, « biche », dans le premier membre.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "chèvre sauvage",
+      "summary_fr": "chèvre sauvage",
+      "definition_fr": "Nom féminin apparenté à celui du bouquetin ou de la chèvre sauvage en H3277. En Proverbes 5:19, יַעֲלַת חֵן évoque une chèvre sauvage gracieuse et fait image pour l’épouse. Le vers emploie aussi אַיֶּלֶת, « biche », dans le premier membre.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.cg.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Prov.5.19"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue l’entrée féminine, le mâle j.cg.ab et le nom homographe j.cg.ae. Le texte distingue la chèvre de la biche."
+  },
+  {
+    "strong": "H3284",
+    "variant": "H3284",
+    "lemme": "יַעֲנָה",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "autruche (identification discutée)",
+      "summary_fr": "autruche (identification discutée)",
+      "definition_fr": "Dans les passages bibliques, ce nom d’oiseau est employé avec « fille de » ou « filles de ». Le BDB retient l’autruche. En Lévitique, le grec στρουθός de Swete correspond à l’un des premiers oiseaux de la liste, au verset grec 11:15. Le choix de l’espèce reste discuté.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "autruche (identification discutée)",
+      "summary_fr": "autruche (identification discutée)",
+      "definition_fr": "Dans les passages bibliques, ce nom d’oiseau est employé avec « fille de » ou « filles de ». Le BDB retient l’autruche. En Lévitique, le grec στρουθός de Swete correspond à l’un des premiers oiseaux de la liste, au verset grec 11:15. Le choix de l’espèce reste discuté.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.ch.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Lev.11.16",
+          "Deut.14.15",
+          "Isa.13.21"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "La comparaison confirme le nom d’oiseau, la numérotation grecque et la largeur du mot grec imposent une réserve."
+  },
+  {
+    "strong": "H3415",
+    "variant": "H3415",
+    "lemme": "יָרַע",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "trembler, être saisi de détresse",
+      "summary_fr": "trembler, être saisi de détresse",
+      "definition_fr": "Le BDB isole יָרְעָה en Ésaïe 15:4 et comprend que l’âme de Moab tremble. Strong renvoie d’autres formes à רָעַע (H7489). Les étiquettes du corpus morphologique regroupent plusieurs formes sous H3415 et la répartition des lemmes reste discutée.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "trembler, être saisi de détresse",
+      "summary_fr": "trembler, être saisi de détresse",
+      "definition_fr": "Le BDB isole יָרְעָה en Ésaïe 15:4 et comprend que l’âme de Moab tremble. Strong renvoie d’autres formes à רָעַע (H7489). Les étiquettes du corpus morphologique regroupent plusieurs formes sous H3415 et la répartition des lemmes reste discutée.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.dn.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.15.4",
+          "1Sam.1.8",
+          "2Sam.20.6"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et le contexte d’Ésaïe appuient la glose. Les annotations concurrentes excluent la clôture du rattachement."
+  },
+  {
+    "strong": "H3491",
+    "variant": "H3491",
+    "lemme": "יָתוּר",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "recherche du pâturage (analyse discutée)",
+      "summary_fr": "recherche du pâturage (analyse discutée)",
+      "definition_fr": "En Job 39:8, l’âne sauvage parcourt les montagnes et recherche la verdure. Le BDB lit יְתוּר et envisage un nom d’action, tandis que le corpus morphologique l’annote comme forme verbale. Le grec κατασκέψεται de Swete soutient l’idée d’exploration dans ce verset. Strong propose un rattachement différent.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "recherche du pâturage (analyse discutée)",
+      "summary_fr": "recherche du pâturage (analyse discutée)",
+      "definition_fr": "En Job 39:8, l’âne sauvage parcourt les montagnes et recherche la verdure. Le BDB lit יְתוּר et envisage un nom d’action, tandis que le corpus morphologique l’annote comme forme verbale. Le grec κατασκέψεται de Swete soutient l’idée d’exploration dans ce verset. Strong propose un rattachement différent.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "w.al.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Job.39.8"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Pas de « reste » dans le parallélisme avec rechercher. Analyse grammaticale à maintenir ouverte."
+  },
+  {
+    "strong": "H3594",
+    "variant": "H3594",
+    "lemme": "כִּיּוּן",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "Kiyyoun, nom cultuel associé à un astre",
+      "summary_fr": "Kiyyoun, nom cultuel associé à un astre",
+      "definition_fr": "En Amos 5:26, Kiyyoun figure près des mentions d’images et de l’astre d’une divinité. Le BDB propose un rapprochement avec le nom de Saturne en assyrien. La Septante de Swete porte le nom Ῥαιφάν au même endroit du passage. L’identité précise du nom et son histoire textuelle restent discutées.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "Kiyyoun, nom cultuel associé à un astre",
+      "summary_fr": "Kiyyoun, nom cultuel associé à un astre",
+      "definition_fr": "En Amos 5:26, Kiyyoun figure près des mentions d’images et de l’astre d’une divinité. Le BDB propose un rapprochement avec le nom de Saturne en assyrien. La Septante de Swete porte le nom Ῥαιφάν au même endroit du passage. L’identité précise du nom et son histoire textuelle restent discutées.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.bh.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Amos.5.26"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "BDB et Septante désormais accessibles. Saturne reste une identification proposée."
+  },
+  {
+    "strong": "H3676",
+    "variant": "H3676",
+    "lemme": "כֵּס",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "trône (lecture discutée)",
+      "summary_fr": "trône (lecture discutée)",
+      "definition_fr": "En Exode 17:16, le texte massorétique porte כֵּס devant le nom divin abrégé יָהּ. Le BDB rapproche la forme de כִּסֵּא, « trône ». Strong signale une autre hypothèse textuelle, « étendard », par rapprochement avec le verset précédent. La phrase demeure difficile.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "trône (lecture discutée)",
+      "summary_fr": "trône (lecture discutée)",
+      "definition_fr": "En Exode 17:16, le texte massorétique porte כֵּס devant le nom divin abrégé יָהּ. Le BDB rapproche la forme de כִּסֵּא, « trône ». Strong signale une autre hypothèse textuelle, « étendard », par rapprochement avec le verset précédent. La phrase demeure difficile.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.cf.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Exod.17.16"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le rapprochement BDB est fondé sur la leçon massorétique. « Étendard » est une conjecture rapportée."
+  },
+  {
+    "strong": "H4041",
+    "variant": "H4041",
+    "lemme": "מְגַמָּה",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "élan ou direction (sens incertain)",
+      "summary_fr": "élan ou direction (sens incertain)",
+      "definition_fr": "En Habacuc 1:9, le nom apparaît dans une expression liée aux visages des assaillants. Le BDB en juge le sens incertain. Le grec de Swete décrit une confrontation, avec des mots qui signifient « de face » ou « en face ». Ces éléments éclairent la scène sans déterminer un équivalent exact du nom hébreu.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "élan ou direction (sens incertain)",
+      "summary_fr": "élan ou direction (sens incertain)",
+      "definition_fr": "En Habacuc 1:9, le nom apparaît dans une expression liée aux visages des assaillants. Le BDB en juge le sens incertain. Le grec de Swete décrit une confrontation, avec des mots qui signifient « de face » ou « en face ». Ces éléments éclairent la scène sans déterminer un équivalent exact du nom hébreu.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.ck.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Hab.1.9"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Le contexte confirme le mouvement de l’armée. L’équivalent lexical reste incertain."
+  },
+  {
+    "strong": "H4215",
+    "variant": "H4215",
+    "lemme": "מְזָרֶה",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "vents dispersants, peut-être du nord",
+      "summary_fr": "vents dispersants, peut-être du nord",
+      "definition_fr": "En Job 37:9, le froid vient des מְזָרִים, un pluriel préfixé par « de ». Le lexique de Strong propose les vents du nord, en lien avec l’idée de disperser. Le grec de Swete fait venir le froid des hauteurs. Le texte ne précise pas avec certitude la direction du vent.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "vents dispersants, peut-être du nord",
+      "summary_fr": "vents dispersants, peut-être du nord",
+      "definition_fr": "En Job 37:9, le froid vient des מְזָרִים, un pluriel préfixé par « de ». Le lexique de Strong propose les vents du nord, en lien avec l’idée de disperser. Le grec de Swete fait venir le froid des hauteurs. Le texte ne précise pas avec certitude la direction du vent.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.ci.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Job.37.9"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Le BDB renvoie à la racine du verbe disperser. La direction du nord reste hypothétique."
+  },
+  {
+    "strong": "H4323",
+    "variant": "H4323",
+    "lemme": "מִיכָל",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "cours d’eau (mot rare et discuté)",
+      "summary_fr": "cours d’eau (mot rare et discuté)",
+      "definition_fr": "En 2 Samuel 17:20, la femme dit que les deux hommes ont franchi un endroit lié à l’eau. Le BDB propose « ruisseau » ou « cours d’eau » pour le mot à l’état construit. Le grec de Swete dit qu’ils sont passés un peu au-delà de l’eau. La nature précise du lieu demeure incertaine.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "cours d’eau (mot rare et discuté)",
+      "summary_fr": "cours d’eau (mot rare et discuté)",
+      "definition_fr": "En 2 Samuel 17:20, la femme dit que les deux hommes ont franchi un endroit lié à l’eau. Le BDB propose « ruisseau » ou « cours d’eau » pour le mot à l’état construit. Le grec de Swete dit qu’ils sont passés un peu au-delà de l’eau. La nature précise du lieu demeure incertaine.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "m.bu.ap",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.17.20"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Forme unique dans le WLC. La version ancienne confirme le rôle de l’eau sans fixer le référent exact."
+  },
+  {
+    "strong": "H5219",
+    "variant": "H5219",
+    "lemme": "נְכֹאת",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "substance aromatique (nature incertaine)",
+      "summary_fr": "substance aromatique (nature incertaine)",
+      "definition_fr": "Produit aromatique transporté en Genèse 37:25 et offert en Genèse 43:11. Le BDB parle d’un aromate et Strong propose une gomme, peut-être du styrax. La Septante de Swete emploie un mot de la famille de θυμίαμα, « matière à brûler comme parfum ». L’espèce végétale reste inconnue.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "substance aromatique (nature incertaine)",
+      "summary_fr": "substance aromatique (nature incertaine)",
+      "definition_fr": "Produit aromatique transporté en Genèse 37:25 et offert en Genèse 43:11. Le BDB parle d’un aromate et Strong propose une gomme, peut-être du styrax. La Septante de Swete emploie un mot de la famille de θυμίαμα, « matière à brûler comme parfum ». L’espèce végétale reste inconnue.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "n.di.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Gen.37.25",
+          "Gen.43.11"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Le produit est distinct des deux autres substances dans les listes hébraïques. Les traductions renseignent sa catégorie."
+  },
+  {
+    "strong": "H5303",
+    "variant": "H5303",
+    "lemme": "נְפִיל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "Nephilim, traditionnellement « géants »",
+      "summary_fr": "Nephilim, traditionnellement « géants »",
+      "definition_fr": "Nom pluriel de personnages mentionnés en Genèse 6:4 et dans le rapport des explorateurs en Nombres 13:33. Dans les deux passages, la Septante de Swete emploie γίγαντες, « géants » (Nombres 13:34 dans cette édition). Le récit des explorateurs souligne leur stature. L’étymologie du nom et l’origine de ces personnages restent discutées.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "Nephilim, traditionnellement « géants »",
+      "summary_fr": "Nephilim, traditionnellement « géants »",
+      "definition_fr": "Nom pluriel de personnages mentionnés en Genèse 6:4 et dans le rapport des explorateurs en Nombres 13:33. Dans les deux passages, la Septante de Swete emploie γίγαντες, « géants » (Nombres 13:34 dans cette édition). Le récit des explorateurs souligne leur stature. L’étymologie du nom et l’origine de ces personnages restent discutées.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "n.ek.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Gen.6.4",
+          "Num.13.33"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Désignation textuelle confirmée. L’occurrence de Nombres rapporte le regard des explorateurs. Les récits ne justifient aucune définition doctrinale."
+  },
+  {
+    "strong": "H5458",
+    "variant": "H5458",
+    "lemme": "סְגוֹר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "enveloppe du cœur ou or selon le passage",
+      "summary_fr": "enveloppe du cœur ou or selon le passage",
+      "definition_fr": "Dans Osée 13:8, l’expression désigne ce qui enveloppe le cœur, dans une image de déchirement. En Job 28:15, le parallélisme avec l’argent soutient la traduction « or ». Le grec de Swete emploie le même nom, συνκλεισμός, dans les deux passages. Le lien historique entre les deux emplois hébreux reste incertain.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "enveloppe du cœur ou or selon le passage",
+      "summary_fr": "enveloppe du cœur ou or selon le passage",
+      "definition_fr": "Dans Osée 13:8, l’expression désigne ce qui enveloppe le cœur, dans une image de déchirement. En Job 28:15, le parallélisme avec l’argent soutient la traduction « or ». Le grec de Swete emploie le même nom, συνκλεισμός, dans les deux passages. Le lien historique entre les deux emplois hébreux reste incertain.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "o.ai.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Hos.13.8",
+          "Job.28.15"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Les contextes distinguent les deux sens. La parenté historique et la nature précise de l’or demeurent ouvertes."
+  },
+  {
+    "strong": "H5619",
+    "variant": "H5619",
+    "lemme": "סָקַל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "lapider ou retirer les pierres",
+      "summary_fr": "lapider ou retirer les pierres",
+      "definition_fr": "Le verbe peut désigner l’action de jeter des pierres sur quelqu’un ou de le mettre à mort par lapidation, selon le contexte. Dans l’image de la vigne en Ésaïe 5:2, il signifie enlever les pierres du terrain. Le BDB relève les deux valeurs au piʿel.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "lapider ou retirer les pierres",
+      "summary_fr": "lapider ou retirer les pierres",
+      "definition_fr": "Le verbe peut désigner l’action de jeter des pierres sur quelqu’un ou de le mettre à mort par lapidation, selon le contexte. Dans l’image de la vigne en Ésaïe 5:2, il signifie enlever les pierres du terrain. Le BDB relève les deux valeurs au piʿel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "o.cl.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.21.10",
+          "Isa.5.2",
+          "2Sam.16.6"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte et l’objet distinguent les deux valeurs. Le piʿel ne suffit pas à les départager."
+  },
+  {
+    "strong": "H5961",
+    "variant": "H5961",
+    "lemme": "עֲלָמוֹת",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "Alamoth, indication musicale",
+      "summary_fr": "Alamoth, indication musicale",
+      "definition_fr": "La formule avec עַל figure en 1 Chroniques 15:20 parmi des indications instrumentales et dans le titre du Psaume 46. La forme est celle du pluriel de « jeune femme ». Swete rend la formule du titre par « au sujet des choses cachées » (Psaume 45:1 grec). La fonction musicale précise et un éventuel registre vocal restent incertains.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "Alamoth, indication musicale",
+      "summary_fr": "Alamoth, indication musicale",
+      "definition_fr": "La formule avec עַל figure en 1 Chroniques 15:20 parmi des indications instrumentales et dans le titre du Psaume 46. La forme est celle du pluriel de « jeune femme ». Swete rend la formule du titre par « au sujet des choses cachées » (Psaume 45:1 grec). La fonction musicale précise et un éventuel registre vocal restent incertains.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "p.cy.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.15.20",
+          "Ps.46.1"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "L’accord formel avec « jeunes femmes » est confirmé. La technique musicale exacte ne l’est pas."
+  },
+  {
+    "strong": "H6522",
+    "variant": "H6522",
+    "lemme": "פְּרִזִּי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "Phérézien ou Pérézite",
+      "summary_fr": "Phérézien ou Pérézite",
+      "definition_fr": "Nom d’un groupe cité parmi les populations du pays de Canaan. Le nom peut désigner le groupe collectivement, par exemple dans la liste de Deutéronome 7:1. Les graphies françaises Phérézien et Pérézite renvoient à la même désignation.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "Phérézien ou Pérézite",
+      "summary_fr": "Phérézien ou Pérézite",
+      "definition_fr": "Nom d’un groupe cité parmi les populations du pays de Canaan. Le nom peut désigner le groupe collectivement, par exemple dans la liste de Deutéronome 7:1. Les graphies françaises Phérézien et Pérézite renvoient à la même désignation.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "q.cw.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Gen.13.7",
+          "Deut.7.1"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et les listes massorétiques établissent la fonction de gentilé."
+  },
+  {
+    "strong": "H6945",
+    "variant": "H6945",
+    "lemme": "קָדֵשׁ",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "homme voué au culte (fonction discutée)",
+      "summary_fr": "homme voué au culte (fonction discutée)",
+      "definition_fr": "Le texte situe ces hommes dans un cadre cultuel en 2 Rois 23:7. En Deutéronome 23:18 selon la numérotation massorétique, le terme masculin est mis en parallèle avec une forme féminine. Le BDB l’associe à la prostitution cultuelle. La Septante de Swete donne deux formulations à cet endroit, l’une avec le vocabulaire de la prostitution et l’autre avec celui de l’initiation. La fonction précise reste discutée.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "homme voué au culte (fonction discutée)",
+      "summary_fr": "homme voué au culte (fonction discutée)",
+      "definition_fr": "Le texte situe ces hommes dans un cadre cultuel en 2 Rois 23:7. En Deutéronome 23:18 selon la numérotation massorétique, le terme masculin est mis en parallèle avec une forme féminine. Le BDB l’associe à la prostitution cultuelle. La Septante de Swete donne deux formulations à cet endroit, l’une avec le vocabulaire de la prostitution et l’autre avec celui de l’initiation. La fonction précise reste discutée.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "s.an.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Kgs.23.7",
+          "Deut.23.18"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Les rôles de culte sont attestés. Les équivalents confessionnels ou modernisants ne sont pas imposés et l’usage poétique de Job 36:14 reste à interpréter."
+  },
+  {
+    "strong": "H7496",
+    "variant": "H7496",
+    "lemme": "רָפָא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "ombres des morts",
+      "summary_fr": "ombres des morts",
+      "definition_fr": "Nom pluriel qui désigne les morts ou leurs ombres, notamment dans la représentation poétique du séjour des morts en Ésaïe 14:9. En Psaume 88:11 selon la numérotation massorétique, le mot répond à « morts ». Ce sens se distingue du nom de peuple de même forme.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "ombres des morts",
+      "summary_fr": "ombres des morts",
+      "definition_fr": "Nom pluriel qui désigne les morts ou leurs ombres, notamment dans la représentation poétique du séjour des morts en Ésaïe 14:9. En Psaume 88:11 selon la numérotation massorétique, le mot répond à « morts ». Ce sens se distingue du nom de peuple de même forme.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "t.dx.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.14.9",
+          "Ps.88.11"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le parallélisme établit le sens. La formulation ne déduit aucune doctrine de l’image poétique."
+  },
+  {
+    "strong": "H7692",
+    "variant": "H7692",
+    "lemme": "שִׁגָּיוֹן",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "Shiggayon, indication poétique ou musicale",
+      "summary_fr": "Shiggayon, indication poétique ou musicale",
+      "definition_fr": "Le terme figure au singulier dans le titre du Psaume 7 et au pluriel en Habacuc 3:1. Dans l’édition de Swete, le grec emploie respectivement « psaume » et « avec chant ». Ces témoins soutiennent un emploi lié au chant, tandis que le genre, le rythme et l’étymologie restent incertains.",
+      "review_status": "ambigu"
+    },
+    "après": {
+      "gloss_fr": "Shiggayon, indication poétique ou musicale",
+      "summary_fr": "Shiggayon, indication poétique ou musicale",
+      "definition_fr": "Le terme figure au singulier dans le titre du Psaume 7 et au pluriel en Habacuc 3:1. Dans l’édition de Swete, le grec emploie respectivement « psaume » et « avec chant ». Ces témoins soutiennent un emploi lié au chant, tandis que le genre, le rythme et l’étymologie restent incertains.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "v.bc.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.7.1",
+          "Hab.3.1"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      },
+      "swete": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+    },
+    "justification": "Le BDB présente la reconstruction rythmique comme incertaine. Les versions grecques restent générales."
+  },
+  {
+    "strong": "H7736",
+    "variant": "H7736",
+    "lemme": "שׁוּד",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "ravager, dévaster",
+      "summary_fr": "ravager, dévaster",
+      "definition_fr": "En Psaume 91:6, יָשׁוּד décrit une destruction qui frappe en plein midi. Le BDB rattache cet emploi à la famille verbale de שָׁדַד, « dévaster, dépouiller ». Le contexte établit le sens destructeur tandis que le lemme de classement varie selon les lexiques.",
+      "review_status": "corrigé"
+    },
+    "après": {
+      "gloss_fr": "ravager, dévaster",
+      "summary_fr": "ravager, dévaster",
+      "definition_fr": "En Psaume 91:6, יָשׁוּד décrit une destruction qui frappe en plein midi. Le BDB rattache cet emploi à la famille verbale de שָׁדַד, « dévaster, dépouiller ». Le contexte établit le sens destructeur tandis que le lemme de classement varie selon les lexiques.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "v.bg.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.91.6"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB classe l’emploi sous שָׁדַד et Strong le présente sous שׁוּד. Le sens contextuel concorde."
+  }
+]

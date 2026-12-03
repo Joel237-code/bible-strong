@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Applique les corrections d’alignement français–hébreu vérifiées."""
+"""Applique les corrections d’alignement de la Segond 1910."""
 
 import json
 import subprocess
@@ -9,9 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
 
-# Texte hébreu du Westminster Leningrad Codex, numéros vérifiés dans
-# l’interlinéaire. Les segments français restent identiques après concaténation.
+# Les segments français restent identiques après concaténation.
 CORRECTIONS = {
+    # Texte hébreu du Westminster Leningrad Codex, numéros vérifiés dans l’interlinéaire.
     # https://openbible.com/text/exodus/22-23.htm
     "Exod.22.23": [
         ([("tu", ["H6031"])], [("tu", [])]),
@@ -50,6 +50,37 @@ CORRECTIONS = {
     "Job.5.5": [
         ([("viennent", ["H3947"]), (" l’enlever ", [])],
          [("viennent ", []), ("l’enlever", ["H3947"]), (" ", [])]),
+    ],
+    # MorphGNT/SBLGNT, révision aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d.
+    # Matt.16.13 : αὐτοῦ est possessif, λέγουσιν a pour sujet οἱ ἄνθρωποι.
+    "Matt.16.13": [
+        ([("à", ["G846"]), (" ses ", [])],
+         [("à ", []), ("ses", ["G846"]), (" ", [])]),
+        ([(":", ["G3004"]), (" ", []), ("Qui", ["G5101"]), (" dit-on", []), ("", ["G444"])],
+         [("", ["G3004"]), (": ", []), ("Qui", ["G5101"]), (" ", []),
+          ("dit", ["G3004"]), ("-", []), ("on", ["G444"])]),
+    ],
+    # Matt.18.33 : κἀγώ réunit καί et ἐγώ.
+    "Matt.18.33": [
+        ([(",", ["G2532"]), (" ", []), ("comme", ["G5613"]), (" ", []), ("j’", ["G1473"])],
+         [(", ", []), ("comme", ["G5613"]), (" ", []), ("j’", ["G1473", "G2532"])]),
+    ],
+    # Matt.21.24 : la seconde crase κἀγώ donne le sujet de ἐρῶ.
+    "Matt.21.24": [
+        ([(",", ["G2504"]), (" je ", [])],
+         [(", ", []), ("je", ["G2504"]), (" ", [])]),
+    ],
+    # Marc.4.10 : οἱ est substantivé. Chaque αὐτόν correspond à un « l’ ».
+    "Mark.4.10": [
+        ([(",", ["G846"]), (" ", []), ("ceux", ["G846"]), (" qui l’", [])],
+         [(", ", []), ("ceux", ["G3588"]), (" qui ", []), ("l’", ["G846"])]),
+        ([("douze", ["G1427"]), (" l’", []), ("interrogèrent", ["G2065"])],
+         [("douze", ["G1427"]), (" ", []), ("l’", ["G846"]), ("interrogèrent", ["G2065"])]),
+    ],
+    # 1 Thess.2.6 : ἐξ ἀνθρώπων, puis ἀπ’ ἄλλων.
+    "1Thess.2.6": [
+        ([("vient", ["G1537"]), (" des ", []), ("hommes", ["G444"])],
+         [("vient ", []), ("des", ["G1537"]), (" ", []), ("hommes", ["G444"])]),
     ],
 }
 

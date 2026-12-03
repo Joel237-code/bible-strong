@@ -94,3 +94,7 @@ Run 46989380522 confirme zéro known_bad_phrase, 1640 répétitions, une lacune 
 
 ## Lots 003 et 004 — première passe achevée
 G8474–G9639 : 500 examinées, 251 corrections. G9641–G9841 : 100 examinées, 50 corrections. 600 sources courtes identiques à leur définition. 301 corrections appliquées sur main (10ea967f809d0a4dea2dcc88a20dfd8cbb7c0701), cache renouvelé. Inventaires audit/review-batch-003.json et audit/review-batch-004.json. Cumul initial 1640 examinées : 69 développements éditoriaux, 774 corrections de gloses, 797 sans modification. Les 1571 sources courtes restent à documenter, sans validation contextuelle, transcription ou théologie exhaustive. Audit et déploiement post-commit à confirmer.
+
+## Revue à partir de `c7290d8`
+
+Reprendre les 47 ambiguïtés grecques et les 23 dossiers hébraïques signalés dans le rapport de mission. G7192 reste bloqué, en attente d’un témoin de la graphie exacte. La revue lexicale individuelle hors des lots ciblés reste ouverte. La prochaine passe sur les alignements commence avec les segments du Nouveau Testament balisés sur ponctuation. [État des contrôles et point de reprise](audit/MISSION-AUDIT.md)

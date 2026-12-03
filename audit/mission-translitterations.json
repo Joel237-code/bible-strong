@@ -1,0 +1,454 @@
+[
+  {
+    "strong": "G129",
+    "index": 0,
+    "variant": "G0129G =",
+    "lemma": "αἷμα",
+    "avant": "ahima",
+    "apres": "haima",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G129",
+    "index": 1,
+    "variant": "G0129H =",
+    "lemma": "αἷμα",
+    "avant": "ahima",
+    "apres": "haima",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G130",
+    "index": 0,
+    "variant": "G0130 =",
+    "lemma": "αἱματεκχυσία",
+    "avant": "ahimatekchusia",
+    "apres": "haimatekchusia",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G131",
+    "index": 0,
+    "variant": "G0131 =",
+    "lemma": "αἱμορροέω",
+    "avant": "ahimorroeō",
+    "apres": "haimorroeō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G138",
+    "index": 0,
+    "variant": "G0138 =",
+    "lemma": "αἱρέω",
+    "avant": "ahireō",
+    "apres": "haireō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G139",
+    "index": 0,
+    "variant": "G0139 =",
+    "lemma": "αἵρεσις",
+    "avant": "ahiresis",
+    "apres": "hairesis",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G140",
+    "index": 0,
+    "variant": "G0140 =",
+    "lemma": "αἱρετίζω",
+    "avant": "ahiretizō",
+    "apres": "hairetizō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G141",
+    "index": 0,
+    "variant": "G0141 =",
+    "lemma": "αἱρετικός",
+    "avant": "ahiretikos",
+    "apres": "hairetikos",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G848",
+    "index": 0,
+    "variant": "G0848 = a Form of",
+    "lemma": "αὑτοῦ",
+    "avant": "ahutou",
+    "apres": "hautou",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G962",
+    "index": 0,
+    "variant": "G0962 = the Greek of",
+    "lemma": "Βηθαβαρά,Βηθανία",
+    "avant": "Bēthabara",
+    "apres": "Bēthabara, Bēthania",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/64-Jn-morphgnt.txt"
+    ],
+    "justification": "Le champ des lemmes présente Βηθαβαρά et Βηθανία. La seconde graphie est attestée dans la source grecque à Jn 1.28."
+  },
+  {
+    "strong": "G964",
+    "index": 0,
+    "variant": "G0964 =",
+    "lemma": "Βηθζαθά",
+    "avant": "Bēthesda",
+    "apres": "Bēthzatha",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/64-Jn-morphgnt.txt"
+    ],
+    "justification": "La forme affichée Βηθζαθά donne Bēthzatha. Abbott–Smith documente à Jn 5.2 les variantes Βηθζαθά, Βηθεσδά et Βηθσαϊδά. Le SBLGNT lit Βηθεσδά."
+  },
+  {
+    "strong": "G1507",
+    "index": 0,
+    "variant": "G1507 = a Spelling of",
+    "lemma": "εἱλίσσω",
+    "avant": "ehilissō",
+    "apres": "heilissō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G1520",
+    "index": 0,
+    "variant": "G1520 =",
+    "lemma": "εἷς",
+    "avant": "ehis",
+    "apres": "heis",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G1527",
+    "index": 0,
+    "variant": "G1527 = a Combination of",
+    "lemma": "εἷς καθ᾽ εἷς",
+    "avant": "ehis kath᾽ ehis",
+    "apres": "heis kath᾽ heis",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération. La forme εἷς est présente deux fois dans l’expression."
+  },
+  {
+    "strong": "G1752",
+    "index": 0,
+    "variant": "G1752 =",
+    "lemma": "ἕνεκα",
+    "avant": "heneka, ehineken",
+    "apres": "heneka, heineken",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération. Le second mot correspond à la variante εἵνεκεν explicitement citée par Abbott–Smith."
+  },
+  {
+    "strong": "G2147",
+    "index": 0,
+    "variant": "G2147 =",
+    "lemma": "εὑρίσκω",
+    "avant": "ehuriskō",
+    "apres": "heuriskō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G2411",
+    "index": 0,
+    "variant": "G2411 =",
+    "lemma": "ἱερόν",
+    "avant": "hieros",
+    "apres": "hieron",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "justification": "ἱερόν finit en -ον. La graphie hieros appartient à l’adjectif masculin ἱερός, G2413 dans TBESG. La forme ἱερόν est attestée à Mt 21.12, avec l’article neutre."
+  },
+  {
+    "strong": "G2858",
+    "index": 0,
+    "variant": "G2858 = a Group member of",
+    "lemma": "Κολασσαεύς",
+    "avant": "Kolossaeus",
+    "apres": "Kolassaeus",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Κολασσαεύς donne Kolassaeus. Le o de Kolossaeus correspond à la variante Κολοσσ- distinguée dans la notice Abbott–Smith."
+  },
+  {
+    "strong": "G3634",
+    "index": 0,
+    "variant": "G3634 =",
+    "lemma": "οἷος",
+    "avant": "ohios",
+    "apres": "hoios",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G3757",
+    "index": 0,
+    "variant": "G3757 =",
+    "lemma": "οὗ",
+    "avant": "ohu",
+    "apres": "hou",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G3778",
+    "index": 0,
+    "variant": "G3778 =",
+    "lemma": "οὗτος",
+    "avant": "ohutos",
+    "apres": "houtos",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G3779",
+    "index": 0,
+    "variant": "G3779 =",
+    "lemma": "οὕτως",
+    "avant": "ohutō, ohutōs",
+    "apres": "houtō, houtōs",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération. La graphie οὕτω est aussi donnée dans la notice."
+  },
+  {
+    "strong": "G6025",
+    "index": 0,
+    "variant": "G6025 =",
+    "lemma": "εἵνεκεν",
+    "avant": "ehineken",
+    "apres": "heineken",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G6163",
+    "index": 0,
+    "variant": "G6163 =",
+    "lemma": "αἱμωδιάω",
+    "avant": "ahimōdiaō",
+    "apres": "haimōdiaō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G6170",
+    "index": 0,
+    "variant": "G6170 =",
+    "lemma": "αἱρετός",
+    "avant": "ahiretos",
+    "apres": "hairetos",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G6338",
+    "index": 0,
+    "variant": "G6338 = a Combination of",
+    "lemma": "ἀνθ᾽ οὗ",
+    "avant": "anth᾽ ohu",
+    "apres": "anth᾽ hou",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération. La forme οὗ est le second élément de l’expression."
+  },
+  {
+    "strong": "G7062",
+    "index": 0,
+    "variant": "G7062 =",
+    "lemma": "εἱλέω",
+    "avant": "ehileō",
+    "apres": "heileō",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G7560",
+    "index": 0,
+    "variant": "G7560 =",
+    "lemma": "εὑρετής",
+    "avant": "ehuretēs",
+    "apres": "heuretēs",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G7561",
+    "index": 0,
+    "variant": "G7561 =",
+    "lemma": "εὕρημα",
+    "avant": "ehurēma",
+    "apres": "heurēma",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "Esprit rude sur la seconde voyelle du groupe initial : h placé devant le groupe dans la translittération."
+  },
+  {
+    "strong": "G7724",
+    "index": 0,
+    "variant": "G7724 =",
+    "lemma": "Ιοὐδαϊστί",
+    "avant": "Ioudaistí",
+    "apres": "Ioudaisti",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+    ],
+    "justification": "La translittération conserve les lettres du lemme et omet l’accent tonique, comme dans la série grecque existante. Le tréma grec marque ici la séparation des voyelles α et ι."
+  },
+  {
+    "strong": "G9995",
+    "index": 0,
+    "variant": "G9995 =",
+    "lemma": "ἱερόθυτος",
+    "avant": "eirothuros",
+    "apres": "hierothutos",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt"
+    ],
+    "justification": "ἱερόθυτος comporte un esprit rude initial, la suite ιερ- et la finale -θυτος. Le lemme est attesté par ἱερόθυτόν dans le SBLGNT à 1 Co 10.28."
+  },
+  {
+    "strong": "H1920",
+    "index": 0,
+    "variant": "H1920",
+    "lemma": "הָדַף",
+    "avant": "Hâdaph",
+    "apres": "hâdaph",
+    "statut": "corrigé",
+    "passe": "translittération",
+    "sources": [
+      "https://github.com/openscriptures/strongs/blob/0acd2f251c2d35ff8db2dece4e0593979d3ac223/hebrew/StrongHebrewG.xml"
+    ],
+    "justification": "Translittération exacte du XML Open Scriptures pour הָדַף. Le champ local présentait une capitale initiale absente de la source."
+  }
+]

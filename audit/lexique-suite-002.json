@@ -4,9 +4,8 @@
   "audit_lsj": 47005684228,
   "source_rahlfs": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/",
   "statuts": {
-    "corrigé": 482,
-    "ambigu": 17,
-    "bloqué": 1
+    "corrigé": 486,
+    "ambigu": 14
   },
   "variantes": [
     {
@@ -6234,7 +6233,7 @@
         "710621"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -6254,12 +6253,42 @@
       },
       "translitteration_tbesg": "poluandrion",
       "nouvelle_valeur": {
-        "gloss_fr": "lieu de rassemblement ou de sépulture",
-        "gloss_expanded_fr": "lieu de rassemblement ou de sépulture",
-        "summary_fr": "lieu de rassemblement ou de sépulture",
-        "definition_fr": "Nom d’un espace associé à une multitude. Le lexique de Rahlfs distingue lieu de réunion et lieu de sépulture. La portée du terme dans 2 Maccabées 9 dépend de la menace ou de la promesse qui l’entoure."
+        "gloss_fr": "cimetière, lieu de sépulture",
+        "gloss_expanded_fr": "cimetière, lieu de sépulture",
+        "summary_fr": "cimetière, lieu de sépulture",
+        "definition_fr": "En 2 Maccabées 9.4 et 9.14, Antiochos menace de faire de Jérusalem un cimetière. La mention de la sépulture en 9.15 éclaire la menace. En Ézéchiel 39.11, le terme désigne le lieu de sépulture attribué à Gog.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "2 Maccabées 9.4 et 9.14, Ézéchiel 39.11, lexique 710621 ; Swete, 2 Maccabées 9.4 et 9.14-15",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Nom d’un espace associé à une multitude. Le lexique de Rahlfs distingue lieu de réunion et lieu de sépulture. La portée du terme dans 2 Maccabées 9 dépend de la menace ou de la promesse qui l’entoure."
+      "justification": "En 2 Maccabées 9.4 et 9.14, Antiochos menace de faire de Jérusalem un cimetière. La mention de la sépulture en 9.15 éclaire la menace. En Ézéchiel 39.11, le terme désigne le lieu de sépulture attribué à Gog.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "lieu de rassemblement ou de sépulture",
+            "gloss_expanded_fr": "lieu de rassemblement ou de sépulture",
+            "summary_fr": "lieu de rassemblement ou de sépulture",
+            "definition_fr": "Nom d’un espace associé à une multitude. Le lexique de Rahlfs distingue lieu de réunion et lieu de sépulture. La portée du terme dans 2 Maccabées 9 dépend de la menace ou de la promesse qui l’entoure.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "710621",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, 2 Maccabées 9.4 et 9.14, Ézéchiel 39.11, lexique 710621 ; Swete, 2 Maccabées 9.4 et 9.14-15",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8849",
@@ -8494,7 +8523,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -8509,12 +8538,42 @@
       },
       "translitteration_tbesg": "prosoigō",
       "nouvelle_valeur": {
-        "gloss_fr": "sens et formation discutés",
-        "gloss_expanded_fr": "sens et formation discutés",
-        "summary_fr": "sens et formation discutés",
-        "definition_fr": "TBESG propose « fermer ». Le LSJ documente le verbe apparenté ἀνοίγω au sens d’ouvrir, ce qui ne tranche pas le sens du composé. Une forme attestée en contexte est nécessaire."
+        "gloss_fr": "fermer",
+        "gloss_expanded_fr": "fermer",
+        "summary_fr": "fermer",
+        "definition_fr": "En Genèse 19.6, Lot sort puis ferme la porte derrière lui. La forme προσέῳξεν est l’aoriste que le LSJ et le lexique de Rahlfs rattachent à προσοίγνυμι. Le présent προσοίγω donné par TBESG est une autre lemmatisation.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Genèse 19.6, index 9469, lexique 710941 ; Swete, Genèse 19.6 ; LSJ n89799",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "TBESG propose « fermer ». Le LSJ documente le verbe apparenté ἀνοίγω au sens d’ouvrir, ce qui ne tranche pas le sens du composé. Une forme attestée en contexte est nécessaire."
+      "justification": "En Genèse 19.6, Lot sort puis ferme la porte derrière lui. La forme προσέῳξεν est l’aoriste que le LSJ et le lexique de Rahlfs rattachent à προσοίγνυμι. Le présent προσοίγω donné par TBESG est une autre lemmatisation.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "sens et formation discutés",
+            "gloss_expanded_fr": "sens et formation discutés",
+            "summary_fr": "sens et formation discutés",
+            "definition_fr": "TBESG propose « fermer ». Le LSJ documente le verbe apparenté ἀνοίγω au sens d’ouvrir, ce qui ne tranche pas le sens du composé. Une forme attestée en contexte est nécessaire.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Perseus Digital Library, LSJ 1940",
+              "id": "n9146",
+              "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Genèse 19.6, index 9469, lexique 710941 ; Swete, Genèse 19.6 ; LSJ n89799",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G8938",
@@ -10573,12 +10632,42 @@
       },
       "translitteration_tbesg": "rasim",
       "nouvelle_valeur": {
-        "gloss_fr": "Rasim, identification discutée",
-        "gloss_expanded_fr": "Rasim, identification discutée",
-        "summary_fr": "Rasim, identification discutée",
-        "definition_fr": "La forme est précédée d’un article masculin dans la liste des personnes ou groupes sollicités en 4 Règnes 11.4. Le lexique de Rahlfs la traite comme nom transcrit. Le rôle précis reste à clarifier."
+        "gloss_fr": "Rasim, corps des coureurs",
+        "gloss_expanded_fr": "Rasim, corps des coureurs",
+        "summary_fr": "Rasim, corps des coureurs",
+        "definition_fr": "En 4 Règnes 11.4, Rahlfs donne Ρασιμ et Swete Ῥασείν. La Segond rend le terme correspondant par « coureurs » dans la liste des groupes dont Jehojada convoque les chefs. La forme transcrite peut désigner ce corps de garde, dont l’organisation précise reste incertaine.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "2 Rois 11.4, index 241124 ; Swete, 4 Règnes 11.4 ; Segond 1910, 2 Rois 11.4",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La forme est précédée d’un article masculin dans la liste des personnes ou groupes sollicités en 4 Règnes 11.4. Le lexique de Rahlfs la traite comme nom transcrit. Le rôle précis reste à clarifier."
+      "justification": "En 4 Règnes 11.4, Rahlfs donne Ρασιμ et Swete Ῥασείν. La Segond rend le terme correspondant par « coureurs » dans la liste des groupes dont Jehojada convoque les chefs. La forme transcrite peut désigner ce corps de garde, dont l’organisation précise reste incertaine.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "Rasim, identification discutée",
+            "gloss_expanded_fr": "Rasim, identification discutée",
+            "summary_fr": "Rasim, identification discutée",
+            "definition_fr": "La forme est précédée d’un article masculin dans la liste des personnes ou groupes sollicités en 4 Règnes 11.4. Le lexique de Rahlfs la traite comme nom transcrit. Le rôle précis reste à clarifier.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "711189",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, 2 Rois 11.4, index 241124 ; Swete, 4 Règnes 11.4 ; Segond 1910, 2 Rois 11.4",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G9015",
@@ -11424,7 +11513,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -11440,12 +11529,42 @@
       },
       "translitteration_tbesg": "sabei",
       "nouvelle_valeur": {
-        "gloss_fr": "Sabéi, identification discutée",
-        "gloss_expanded_fr": "Sabéi, identification discutée",
-        "summary_fr": "Sabéi, identification discutée",
-        "definition_fr": "La forme Σαβεί apparaît dans une liste de noms en Esdras B 17.45 chez Swete. Elle y désigne un groupe par filiation et ne confirme pas le sens « gloire » donné par TBESG."
+        "gloss_fr": "Schobaï, ancêtre d’un groupe de portiers",
+        "gloss_expanded_fr": "Schobaï, ancêtre d’un groupe de portiers",
+        "summary_fr": "Schobaï, ancêtre d’un groupe de portiers",
+        "definition_fr": "En Esdras B 17.45 (Néhémie 7.45), Σαβεί apparaît après « fils de » dans la liste des familles de portiers. Le nom correspond à Schobaï dans la Segond. La liste parallèle d’Esdras 2.42 nomme le même groupe.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Swete",
+          "id": "Esdras B 17.45 ; Segond 1910, Néhémie 7.45 et Esdras 2.42",
+          "url": "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+        }
       },
-      "justification": "La forme Σαβεί apparaît dans une liste de noms en Esdras B 17.45 chez Swete. Elle y désigne un groupe par filiation et ne confirme pas le sens « gloire » donné par TBESG."
+      "justification": "En Esdras B 17.45 (Néhémie 7.45), Σαβεί apparaît après « fils de » dans la liste des familles de portiers. Le nom correspond à Schobaï dans la Segond. La liste parallèle d’Esdras 2.42 nomme le même groupe.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "Sabéi, identification discutée",
+            "gloss_expanded_fr": "Sabéi, identification discutée",
+            "summary_fr": "Sabéi, identification discutée",
+            "definition_fr": "La forme Σαβεί apparaît dans une liste de noms en Esdras B 17.45 chez Swete. Elle y désigne un groupe par filiation et ne confirme pas le sens « gloire » donné par TBESG.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Swete, édition numérique First1KGreek",
+              "url": "https://github.com/nathans/lxx-swete/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/18.Esdras_B.txt",
+              "id": "18.17.45",
+              "license": "CC BY-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Swete, Esdras B 17.45 ; Segond 1910, Néhémie 7.45 et Esdras 2.42",
+            "url": "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+          }
+        }
+      ]
     },
     {
       "strong": "G9045",
@@ -11473,7 +11592,7 @@
         "711352"
       ],
       "occurrences_segond": [],
-      "statut": "ambigu",
+      "statut": "corrigé",
       "candidats_lsj": [],
       "controleur": "Codex",
       "ancienne_valeur": {
@@ -11493,12 +11612,42 @@
       },
       "translitteration_tbesg": "sabek",
       "nouvelle_valeur": {
-        "gloss_fr": "fourré, plante de type indéterminé",
-        "gloss_expanded_fr": "fourré, plante de type indéterminé",
-        "summary_fr": "fourré, plante de type indéterminé",
-        "definition_fr": "La forme transcrite σαβεκ accompagne le nom d’une plante en Genèse 22.13. Le récit identifie un végétal auquel le bélier est retenu, sans préciser son espèce."
+        "gloss_fr": "buisson, fourré",
+        "gloss_expanded_fr": "buisson, fourré",
+        "summary_fr": "buisson, fourré",
+        "definition_fr": "En Genèse 22.13, le mot σαβέκ précise où sont retenues les cornes du bélier. Le récit parle d’un buisson ou d’un fourré et n’en précise pas l’espèce.",
+        "review_status": "corrigé",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Genèse 22.13, index 11636, lexique 711352 ; Swete, Genèse 22.13 ; Segond 1910, Genèse 22.13",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "La forme transcrite σαβεκ accompagne le nom d’une plante en Genèse 22.13. Le récit identifie un végétal auquel le bélier est retenu, sans préciser son espèce."
+      "justification": "En Genèse 22.13, le mot σαβέκ précise où sont retenues les cornes du bélier. Le récit parle d’un buisson ou d’un fourré et n’en précise pas l’espèce.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "fourré, plante de type indéterminé",
+            "gloss_expanded_fr": "fourré, plante de type indéterminé",
+            "summary_fr": "fourré, plante de type indéterminé",
+            "definition_fr": "La forme transcrite σαβεκ accompagne le nom d’une plante en Genèse 22.13. Le récit identifie un végétal auquel le bélier est retenu, sans préciser son espèce.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "711352",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Genèse 22.13, index 11636, lexique 711352 ; Swete, Genèse 22.13 ; Segond 1910, Genèse 22.13",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G9048",
@@ -11611,9 +11760,39 @@
         "gloss_fr": "rangs ou zone gardée, sens discuté",
         "gloss_expanded_fr": "rangs ou zone gardée, sens discuté",
         "summary_fr": "rangs ou zone gardée, sens discuté",
-        "definition_fr": "Le terme transcrit indique en 4 Règnes 11.8 où une personne ne doit pas entrer. Le contexte est celui d’un dispositif de garde. La nature précise de ce dispositif reste incertaine."
+        "definition_fr": "En 4 Règnes 11.8, Rahlfs donne σαδηρωθ après la préposition qui marque l’entrée dans une zone gardée. Swete imprime une forme différente, ἀηδώθ. La Segond traduit « dans les rangs ». La nature exacte de l’espace ou du dispositif reste discutée.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "2 Rois 11.8, index 241236 ; Swete, 4 Règnes 11.8 ; Segond 1910, 2 Rois 11.8",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Le terme transcrit indique en 4 Règnes 11.8 où une personne ne doit pas entrer. Le contexte est celui d’un dispositif de garde. La nature précise de ce dispositif reste incertaine."
+      "justification": "En 4 Règnes 11.8, Rahlfs donne σαδηρωθ après la préposition qui marque l’entrée dans une zone gardée. Swete imprime une forme différente, ἀηδώθ. La Segond traduit « dans les rangs ». La nature exacte de l’espace ou du dispositif reste discutée.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "rangs ou zone gardée, sens discuté",
+            "gloss_expanded_fr": "rangs ou zone gardée, sens discuté",
+            "summary_fr": "rangs ou zone gardée, sens discuté",
+            "definition_fr": "Le terme transcrit indique en 4 Règnes 11.8 où une personne ne doit pas entrer. Le contexte est celui d’un dispositif de garde. La nature précise de ce dispositif reste incertaine.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+              "id": "711373",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, 2 Rois 11.8, index 241236 ; Swete, 4 Règnes 11.8 ; Segond 1910, 2 Rois 11.8",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G9051",
@@ -12198,16 +12377,44 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "bloqué",
+      "statut": "ambigu",
       "candidats_lsj": [],
       "controleur": "Codex",
-      "justification": "La glose d’âge de TBESG n’a pas été confirmée. Les rapprochements grecs obtenus avec les graphies Σελιά et Ἐλισά concernent des noms propres. Il faut établir le passage correspondant à la transcription.",
+      "justification": "En Jérémie 48.34, σελισία suit εγγελά dans la transcription de l’expression hébraïque Églath-Shelishiya. La lecture descriptive donne « génisse de trois ans ». L’ensemble peut aussi désigner un lieu de Moab. Swete lit Σαλασειά dans ce passage, numéroté Jérémie 31.34 dans son édition.",
       "sources_consultees": [
         "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
         "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
         "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
       ],
-      "nouvelle_valeur": null
+      "nouvelle_valeur": {
+        "gloss_fr": "de trois ans, dans l’expression Églath-Shelishiya",
+        "gloss_expanded_fr": "de trois ans, dans l’expression Églath-Shelishiya",
+        "summary_fr": "de trois ans, dans l’expression Églath-Shelishiya",
+        "definition_fr": "En Jérémie 48.34, σελισία suit εγγελά dans la transcription de l’expression hébraïque Églath-Shelishiya. La lecture descriptive donne « génisse de trois ans ». L’ensemble peut aussi désigner un lieu de Moab. Swete lit Σαλασειά dans ce passage, numéroté Jérémie 31.34 dans son édition.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "ABP",
+          "id": "Jérémie 48.34 (4583.2)",
+          "url": "https://biblehub.com/interlinear/apostolic/jeremiah/48.htm"
+        }
+      },
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "bloqué",
+          "ancienne_valeur": {
+            "gloss_fr": "de trois ans",
+            "gloss_expanded_fr": "de trois ans",
+            "summary_fr": "de trois ans",
+            "definition_fr": "de trois ans"
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "ABP, Jérémie 48.34 (4583.2)",
+            "url": "https://biblehub.com/interlinear/apostolic/jeremiah/48.htm"
+          }
+        }
+      ]
     },
     {
       "strong": "G9067",
@@ -14208,12 +14415,42 @@
       },
       "translitteration_tbesg": "smuritēs",
       "nouvelle_valeur": {
-        "gloss_fr": "pierre abrasive",
-        "gloss_expanded_fr": "pierre abrasive",
-        "summary_fr": "pierre abrasive",
-        "definition_fr": "Le grec de Job 41.7 donne σμιρίτης avec « pierre » dans une comparaison de solidité. La glose « émeri » désigne une pierre abrasive, tandis que la graphie de la fiche et le minéral précis demandent un recoupement."
+        "gloss_fr": "pierre d’émeri, pierre abrasive",
+        "gloss_expanded_fr": "pierre d’émeri, pierre abrasive",
+        "summary_fr": "pierre d’émeri, pierre abrasive",
+        "definition_fr": "Job compare une partie de l’animal à une pierre dure appelée σμιρίτης. Le LSJ range cette graphie sous σμύρις, nom de l’émeri utilisé comme abrasif. Le texte de Job lu ici donne σμιρίτης, avec un iota, et ne suffit pas à attester la graphie σμυρίτης de TBESG.",
+        "review_status": "ambigu",
+        "lexical_reference": {
+          "source": "Rahlfs",
+          "id": "Job 41.7, index 452286 ; Swete, Job 41.6 ; LSJ n95529 et n95539",
+          "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+        }
       },
-      "justification": "Le grec de Job 41.7 donne σμιρίτης avec « pierre » dans une comparaison de solidité. La glose « émeri » désigne une pierre abrasive, tandis que la graphie de la fiche et le minéral précis demandent un recoupement."
+      "justification": "Job compare une partie de l’animal à une pierre dure appelée σμιρίτης. Le LSJ range cette graphie sous σμύρις, nom de l’émeri utilisé comme abrasif. Le texte de Job lu ici donne σμιρίτης, avec un iota, et ne suffit pas à attester la graphie σμυρίτης de TBESG.",
+      "revisions_mission": [
+        {
+          "commit_base": "c7290d8",
+          "statut_precedent": "ambigu",
+          "ancienne_valeur": {
+            "gloss_fr": "pierre abrasive",
+            "gloss_expanded_fr": "pierre abrasive",
+            "summary_fr": "pierre abrasive",
+            "definition_fr": "Le grec de Job 41.7 donne σμιρίτης avec « pierre » dans une comparaison de solidité. La glose « émeri » désigne une pierre abrasive, tandis que la graphie de la fiche et le minéral précis demandent un recoupement.",
+            "review_status": "ambigu",
+            "lexical_reference": {
+              "source": "Septante de Rahlfs, édition numérique Eliran Wong",
+              "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/01_wordlist_unicode/text_accented.csv",
+              "id": "Job.41.7, mot 452286",
+              "license": "CC BY-NC-SA 4.0"
+            }
+          },
+          "controleur": "Codex",
+          "preuve": {
+            "reference": "Rahlfs, Job 41.7, index 452286 ; Swete, Job 41.6 ; LSJ n95529 et n95539",
+            "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+          }
+        }
+      ]
     },
     {
       "strong": "G9129",

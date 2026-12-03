@@ -66,3 +66,7 @@ Les adaptations françaises portant la référence Perseus s’appuient sur STEP
 ## Comparaison avec le lexique LXX-Rahlfs-1935
 
 Les fiches portant la référence Eliran Wong citent le lexique associé à sa numérisation de la Septante de Rahlfs (CC BY-NC-SA 4.0). Les définitions françaises sont des rédactions éditoriales et la fiche affiche sa source et, lorsqu’il a été utilisé, le renvoi LSJ. [Corpus et lexique consultés](https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c)
+
+## Sources de la révision philologique ciblée
+
+Les fiches citant l’interlinéaire ABP utilisent ses références et ses formes pour identifier le passage. La rédaction française est propre au projet. Les fiches qui citent le BDB s’appuient sur l’édition numérisée d’Open Scriptures et, selon les références du registre, sur le texte massorétique annoté d’Open Scriptures Hebrew Bible. [ABP](https://biblehub.com/interlinear/apostolic/) · [BDB](https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml) · [Texte massorétique annoté](https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc) · [Rapport de révision](https://github.com/Joel237-code/bible-strong/blob/main/audit/MISSION-AUDIT.md)

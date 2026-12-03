@@ -2708,7 +2708,8 @@
         "gloss_fr": "obstination, entêtement",
         "gloss_expanded_fr": "obstination, entêtement",
         "summary_fr": "obstination, entêtement",
-        "definition_fr": "Le LSJ donne au nominatif αὐθαδία les sens d’obstination et d’entêtement. La forme αὐθαδίᾳ fournie par TBESG est un datif singulier. Son emploi et sa traduction en contexte restent à établir."
+        "definition_fr": "Le grec αὐθαδίᾳ est le datif singulier d’αὐθαδία, « obstination, entêtement ». Le LSJ cite cette forme chez Antiphane (fragment 300.4 dans sa numérotation). En Ésaïe 24.8, Swete donne le nominatif αὐθαδία et Rahlfs la graphie αὐθάδεια dans l’annonce de la fin de l’arrogance des impies. L’occurrence biblique de la forme au datif reste à localiser.",
+        "review_status": "ambigu"
       },
       "preuve_lsj": {
         "file": "grc.lsj.perseus-eng1.xml",
@@ -2725,13 +2726,26 @@
       },
       "renvoi_lsj": null,
       "attestation_grecque_relecture": null,
-      "justification": "TBESG affiche αὐθαδίᾳ, forme de datif, alors que le LSJ donne le nominatif αὐθαδία et des sens différents de la glose française. Vérifier la forme et l’occurrence.",
+      "justification": "Le grec αὐθαδίᾳ est le datif singulier d’αὐθαδία, « obstination, entêtement ». Le LSJ cite cette forme chez Antiphane (fragment 300.4 dans sa numérotation). En Ésaïe 24.8, Swete donne le nominatif αὐθαδία et Rahlfs la graphie αὐθάδεια dans l’annonce de la fin de l’arrogance des impies. L’occurrence biblique de la forme au datif reste à localiser.",
       "statut": "ambigu",
       "controleur": "Codex",
       "rahlfs": {
         "occurrences_lemme": 0,
         "attestations": []
-      }
+      },
+      "revisions_mission": [
+        {
+          "controleur": "Codex",
+          "ancienne_valeur": {
+            "gloss_fr": "obstination, entêtement",
+            "gloss_expanded_fr": "obstination, entêtement",
+            "summary_fr": "obstination, entêtement",
+            "definition_fr": "Le LSJ donne au nominatif αὐθαδία les sens d’obstination et d’entêtement. La forme αὐθαδίᾳ fournie par TBESG est un datif singulier. Son emploi et sa traduction en contexte restent à établir.",
+            "review_status": "ambigu"
+          },
+          "preuve": "LSJ n17352, Antiphane 300.4. Swete et Rahlfs, Ésaïe 24.8."
+        }
+      ]
     },
     {
       "strong": "G6600",
@@ -3704,10 +3718,11 @@
         "definition_fr": "Béryl"
       },
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le LSJ donne des noms de plantes sous cette graphie, dont une anémone. TBESG donne « béryl », nom d’une pierre. La graphie seule ne suffit pas à identifier le référent biblique."
+        "gloss_fr": "béryl ou nom de plante, identification discutée",
+        "gloss_expanded_fr": "béryl ou nom de plante, identification discutée",
+        "summary_fr": "béryl ou nom de plante, identification discutée",
+        "definition_fr": "La Septante donne βηρύλλιον pour une pierre en Exode 28.20 et en Ézéchiel 28.13. En Tobit 13.17, la graphie βηρύλλῳ appartient au lemme βήρυλλος, « béryl ». Le LSJ range sous βηρύλλιος, graphie de la présente fiche, deux noms de plantes. La distinction entre ces graphies reste nécessaire pour identifier l’entrée TBESG.",
+        "review_status": "ambigu"
       },
       "preuve_lsj": {
         "file": "grc.lsj.perseus-eng2.xml",
@@ -3724,13 +3739,26 @@
       },
       "renvoi_lsj": null,
       "attestation_grecque_relecture": null,
-      "justification": "Le candidat LSJ désigne des plantes, tandis que TBESG donne une pierre. L’égalité graphique ne permet pas de trancher.",
+      "justification": "La Septante donne βηρύλλιον pour une pierre en Exode 28.20 et en Ézéchiel 28.13. En Tobit 13.17, la graphie βηρύλλῳ appartient au lemme βήρυλλος, « béryl ». Le LSJ range sous βηρύλλιος, graphie de la présente fiche, deux noms de plantes. La distinction entre ces graphies reste nécessaire pour identifier l’entrée TBESG.",
       "statut": "ambigu",
       "controleur": "Codex",
       "rahlfs": {
         "occurrences_lemme": 0,
         "attestations": []
-      }
+      },
+      "revisions_mission": [
+        {
+          "controleur": "Codex",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le LSJ donne des noms de plantes sous cette graphie, dont une anémone. TBESG donne « béryl », nom d’une pierre. La graphie seule ne suffit pas à identifier le référent biblique.",
+            "review_status": "ambigu"
+          },
+          "preuve": "Rahlfs et Swete, Exode 28.20, Ézéchiel 28.13, Tobit 13.17 ; LSJ n19852 et n19853"
+        }
+      ]
     },
     {
       "strong": "G6673",
@@ -3986,10 +4014,11 @@
         "definition_fr": "chevreuil mâle"
       },
       "nouvelle_valeur": {
-        "gloss_fr": "animal d’identification discutée",
-        "gloss_expanded_fr": "animal d’identification discutée",
-        "summary_fr": "animal d’identification discutée",
-        "definition_fr": "Le LSJ rapproche cette forme d’autres noms d’animaux et atteste aussi un sens de buffle chez Agathias. Le référent de l’occurrence biblique reste à établir avant de choisir un équivalent zoologique précis."
+        "gloss_fr": "animal sauvage, espèce incertaine",
+        "gloss_expanded_fr": "animal sauvage, espèce incertaine",
+        "summary_fr": "animal sauvage, espèce incertaine",
+        "definition_fr": "En Deutéronome 14.5, Rahlfs transmet βούβαλον dans une liste d’animaux consommables. La liste imprimée par Swete omet ce nom. Le LSJ relève plusieurs emplois zoologiques, dont « buffle » chez Agathias. Le passage ne permet pas de choisir une espèce moderne.",
+        "review_status": "ambigu"
       },
       "preuve_lsj": {
         "file": "grc.lsj.perseus-eng2.xml",
@@ -4006,7 +4035,7 @@
       },
       "renvoi_lsj": null,
       "attestation_grecque_relecture": null,
-      "justification": "Le candidat LSJ présente plusieurs référents zoologiques. Vérifier le référent de l’occurrence avant de retenir un nom d’espèce en français.",
+      "justification": "En Deutéronome 14.5, Rahlfs transmet βούβαλον dans une liste d’animaux consommables. La liste imprimée par Swete omet ce nom. Le LSJ relève plusieurs emplois zoologiques, dont « buffle » chez Agathias. Le passage ne permet pas de choisir une espèce moderne.",
       "statut": "ambigu",
       "controleur": "Codex",
       "rahlfs": {
@@ -4020,7 +4049,20 @@
             "index_source": 111385
           }
         ]
-      }
+      },
+      "revisions_mission": [
+        {
+          "controleur": "Codex",
+          "ancienne_valeur": {
+            "gloss_fr": "animal d’identification discutée",
+            "gloss_expanded_fr": "animal d’identification discutée",
+            "summary_fr": "animal d’identification discutée",
+            "definition_fr": "Le LSJ rapproche cette forme d’autres noms d’animaux et atteste aussi un sens de buffle chez Agathias. Le référent de l’occurrence biblique reste à établir avant de choisir un équivalent zoologique précis.",
+            "review_status": "ambigu"
+          },
+          "preuve": "Rahlfs, Deutéronome 14.5, index 111385 ; Swete, Deutéronome 14.5 ; LSJ n20479"
+        }
+      ]
     },
     {
       "strong": "G6689",
@@ -21889,10 +21931,11 @@
         "definition_fr": "desquamation de la peau"
       },
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le LSJ relève des emplois pour une tache blanche sur l’œil. En Lévitique 21.20, Rahlfs transmet ἔφηλος dans une liste de particularités physiques. Le nom précis de l’affection demeure incertain dans ce passage."
+        "gloss_fr": "atteinte physique, identification discutée",
+        "gloss_expanded_fr": "atteinte physique, identification discutée",
+        "summary_fr": "atteinte physique, identification discutée",
+        "definition_fr": "La forme ἔφηλος qualifie une personne en Lévitique 21.20, dans une liste concernant l’accès au service cultuel. Le LSJ rapproche l’emploi d’une tache blanche à l’œil. Le lexique TBESG l’interprète comme une atteinte de la peau. Le diagnostic reste incertain.",
+        "review_status": "ambigu"
       },
       "preuve_lsj": {
         "file": "grc.lsj.perseus-eng5.xml",
@@ -21909,7 +21952,7 @@
       },
       "renvoi_lsj": null,
       "attestation_grecque_relecture": null,
-      "justification": "Le LSJ associe cette forme à une tache blanche, notamment sur l’œil. La glose TBESG suggère un autre diagnostic pour le Lévitique. Le référent précis reste incertain.",
+      "justification": "La forme ἔφηλος qualifie une personne en Lévitique 21.20, dans une liste concernant l’accès au service cultuel. Le LSJ rapproche l’emploi d’une tache blanche à l’œil. Le lexique TBESG l’interprète comme une atteinte de la peau. Le diagnostic reste incertain.",
       "statut": "ambigu",
       "controleur": "Codex",
       "rahlfs": {
@@ -21923,7 +21966,20 @@
             "index_source": 71545
           }
         ]
-      }
+      },
+      "revisions_mission": [
+        {
+          "controleur": "Codex",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le LSJ relève des emplois pour une tache blanche sur l’œil. En Lévitique 21.20, Rahlfs transmet ἔφηλος dans une liste de particularités physiques. Le nom précis de l’affection demeure incertain dans ce passage.",
+            "review_status": "ambigu"
+          },
+          "preuve": "Rahlfs, Lévitique 21.20, index 71545 ; Swete, Lévitique 21.20 ; LSJ n45726"
+        }
+      ]
     },
     {
       "strong": "G7585",
@@ -22854,10 +22910,11 @@
         "definition_fr": "léger (en poids)"
       },
       "nouvelle_valeur": {
-        "gloss_fr": "sens discuté",
-        "gloss_expanded_fr": "sens discuté",
-        "summary_fr": "sens discuté",
-        "definition_fr": "Le texte Rahlfs donne ηδω, annoté comme nom, en Job 36.30. Le LSJ renvoie à ἥδομαι pour le verbe de même graphie. Le sens « léger en poids » du lexique TBESG reste sans appui dans ces éléments."
+        "gloss_fr": "sens discuté, arc-en-ciel possible",
+        "gloss_expanded_fr": "sens discuté, arc-en-ciel possible",
+        "summary_fr": "sens discuté, arc-en-ciel possible",
+        "definition_fr": "En Job 36.30, Rahlfs transmet le nom ηδω et Swete donne ἡ ᾠδή, « le chant ». Le LSJ signale à côté du verbe ἥδω une glose d’Hésychius, ἠδώ au sens d’arc-en-ciel. L’accord de la graphie sans diacritiques avec cette glose laisse une piste. La lemmatisation de TBESG et sa glose « léger en poids » restent incertaines.",
+        "review_status": "ambigu"
       },
       "preuve_lsj": {
         "file": "grc.lsj.perseus-eng8.xml",
@@ -22874,7 +22931,7 @@
       },
       "renvoi_lsj": null,
       "attestation_grecque_relecture": null,
-      "justification": "Rahlfs donne ηδω en Job 36.30, annoté comme nom. Le renvoi verbal du LSJ et la glose TBESG ne suffisent pas à établir le sens de cette forme.",
+      "justification": "En Job 36.30, Rahlfs transmet le nom ηδω et Swete donne ἡ ᾠδή, « le chant ». Le LSJ signale à côté du verbe ἥδω une glose d’Hésychius, ἠδώ au sens d’arc-en-ciel. L’accord de la graphie sans diacritiques avec cette glose laisse une piste. La lemmatisation de TBESG et sa glose « léger en poids » restent incertaines.",
       "statut": "ambigu",
       "controleur": "Codex",
       "rahlfs": {
@@ -22888,7 +22945,20 @@
             "index_source": 450746
           }
         ]
-      }
+      },
+      "revisions_mission": [
+        {
+          "controleur": "Codex",
+          "ancienne_valeur": {
+            "gloss_fr": "sens discuté",
+            "gloss_expanded_fr": "sens discuté",
+            "summary_fr": "sens discuté",
+            "definition_fr": "Le texte Rahlfs donne ηδω, annoté comme nom, en Job 36.30. Le LSJ renvoie à ἥδομαι pour le verbe de même graphie. Le sens « léger en poids » du lexique TBESG reste sans appui dans ces éléments.",
+            "review_status": "ambigu"
+          },
+          "preuve": "Rahlfs, Job 36.30, index 450746 ; Swete, Job 36.30 ; LSJ n46732"
+        }
+      ]
     },
     {
       "strong": "G7628",

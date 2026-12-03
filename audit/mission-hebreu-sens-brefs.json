@@ -1,0 +1,1909 @@
+[
+  {
+    "strong": "H6",
+    "variant": "H6",
+    "lemme": "אָבַד",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour errer, c'est-à-dire se perdre; par implication pour périr (causative, détruire)\nÉquivalents KJV (traduits) : Perdre, détruire, ne pas échapper, ne pas perdre, périr, dépenser, dépenser, et certainement, prendre, être défait, complètement, être vide, n'ont aucun moyen de fuir.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "se perdre, périr ou faire périr",
+      "summary_fr": "se perdre, périr ou faire périr",
+      "definition_fr": "Au qal, le verbe signifie se perdre, comme les ânesses en 1 Samuel 9:3, ou périr, comme en 2 Rois 9:8. Dans une forme causative ou intensive, il peut signifier faire périr ou détruire (2 Rois 10:19 et 11:1).",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.ac.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.9.3",
+          "2Kgs.9.8",
+          "2Kgs.10.19",
+          "2Kgs.11.1"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les formes verbales et leurs sujets ou objets distinguent les sens."
+  },
+  {
+    "strong": "H95",
+    "variant": "H95",
+    "lemme": "אֲגוֹרָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "de la même H94 (אָגוּר);\ncorrectement, quelque chose rassemblé, c'est-à-dire peut-être un grain ou une baie; utilisé seulement d'une petite pièce (argent)\nÉquivalents KJV (traduits) : pièce d'argent.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "petite somme d’argent",
+      "summary_fr": "petite somme d’argent",
+      "definition_fr": "Dans l’expression אֲגוֹרַת כֶּסֶף en 1 Samuel 2:36, le terme désigne un paiement en argent. Le texte évoque une petite somme, dont la valeur exacte est inconnue.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.az.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.2.36"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme le sens de paiement."
+  },
+  {
+    "strong": "H178",
+    "variant": "H178",
+    "lemme": "אוֹב",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "de la même H1 (אָב) (apparemment à travers l'idée d'enfreindre le nom d'un père);\ncorrectement, un mumble, c'est-à-dire une peau d'eau (à partir de son son creux); d'où un nécromancer (ventriloque, comme d'un pot)\nÉquivalents KJV (traduits) : bouteille, esprit familier.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "outre ou terme lié à la nécromancie",
+      "summary_fr": "outre ou terme lié à la nécromancie",
+      "definition_fr": "En Job 32:19, le pluriel désigne des outres qui menacent d’éclater. Dans les passages de divination, comme 1 Samuel 28:7–8, le terme peut viser l’esprit consulté, la pratique ou le moyen de consultation. Le référent exact dépend du passage et demeure parfois discuté.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.bp.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Job.32.19",
+          "1Sam.28.7",
+          "1Sam.28.8"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue plusieurs usages. Une explication étymologique commune reste hypothétique."
+  },
+  {
+    "strong": "H330",
+    "variant": "H330",
+    "lemme": "אֵטוּן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, tordus (fils), c'est-à-dire tapisserie",
+      "summary_fr": "correctement, tordus (fils), c'est-à-dire tapisserie",
+      "definition_fr": "d'une racine non utilisée (ce qui signifie probablement lier);\ncorrectement, tordus (fils), c'est-à-dire tapisserie\nÉquivalents KJV (traduits) : Linge de maison fin.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fil textile",
+      "summary_fr": "fil textile",
+      "definition_fr": "Dans Proverbes 7:16, le terme est lié à l’Égypte et figure dans la description des étoffes disposées sur un lit. Le BDB le comprend comme du fil ou du filé.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.cs.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Prov.7.16"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte textile et le BDB soutiennent la glose."
+  },
+  {
+    "strong": "H383",
+    "variant": "H383",
+    "lemme": "אִיתַי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "(araméen) correspondant à H3426 (יֵשׁ);\ncorrectement, entité; utilisé seulement comme aparticule de l'affirmation, il y a\nÉquivalents KJV (traduits) : Es-tu, peux-tu, as-tu, il y a, nous ne le ferons pas.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "il y a, il existe",
+      "summary_fr": "il y a, il existe",
+      "definition_fr": "Particule existentielle de l’araméen biblique. En Daniel 2:10–11, elle sert à dire qu’une personne capable de répondre au roi existe ou n’existe pas.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xa.ak.ai",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.2.10",
+          "Dan.2.11"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et l’emploi avec ou sans négation établissent la fonction."
+  },
+  {
+    "strong": "H422",
+    "variant": "H422",
+    "lemme": "אָלָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, à adjurer, c'est-à-dire (généralement dans un mauvais sens) imprécace\nÉquivalents KJV (traduits) : adjure, malédiction, jure.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "jurer, faire jurer ou maudire",
+      "summary_fr": "jurer, faire jurer ou maudire",
+      "definition_fr": "Au qal, le verbe peut signifier proférer un serment ou maudire. Au hiphil, il peut signifier imposer un serment ou une adjuration, comme en 1 Rois 8:31.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.dm.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.8.31",
+          "Hos.4.2"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue les emplois selon le thème et le contexte."
+  },
+  {
+    "strong": "H520",
+    "variant": "H520",
+    "lemme": "אַמָּה",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "prolongée de H517 (אֵם);\ncorrectement, une mère (c'est-à-dire une unité de mesure, ou l'avant-bras (en bas du coude), c'est- à-dire une coudée, ainsi qu'une base de porte (comme un lien de l'entrée)\nÉquivalents KJV (traduits) : coudée, [phrase] cent (en échange de H3967 (מֵאָה)), mesure, poste.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "coudée ou montant du seuil",
+      "summary_fr": "coudée ou montant du seuil",
+      "definition_fr": "Le nom désigne ordinairement une unité de longueur, comme dans les mesures de l’arche en Genèse 6:15. En Ésaïe 6:4, une forme homographe est liée au seuil. Le BDB traite cet emploi séparément et signale une difficulté de sens.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.dx.ad,a.dx.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Gen.6.15",
+          "Isa.6.4"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les suffixes d’index OSHB 520 a et 520 b distinguent ces deux emplois."
+  },
+  {
+    "strong": "H639",
+    "variant": "H639",
+    "lemme": "אַף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H599 (אָנַף);\ncorrectement, le nez ou la narine; donc, le visage, et parfois une personne; aussi (de la respiration rapide dans la passion)\nÉquivalents KJV (traduits) : la colère, la tête, le visage, la prothèse, le front, la souffrance, le nez, la narration, le museau, l'idiome, la colère.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "nez, visage ou colère",
+      "summary_fr": "nez, visage ou colère",
+      "definition_fr": "Nom désignant le nez ou les narines, et par extension le visage, notamment dans l’expression de prosternation en 1 Rois 1:23. Il peut aussi désigner la colère, comme celle qui s’enflamme en 1 Chroniques 13:10.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.em.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.1.23",
+          "1Chr.13.10"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme les trois valeurs. Le corpus classe diversement la morphologie selon le contexte."
+  },
+  {
+    "strong": "H650",
+    "variant": "H650",
+    "lemme": "אָפִיק",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H622 (אָסַף);\ncorrectement, contenant, c'est-à-dire un tube; aussi un lit ou une vallée d'un courant; aussi une chose forte ou un héros\nÉquivalents KJV (traduits) : ruisseau, canal, puissant, rivière, échelle, ruisseau, fort.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "chenal, lit d’un cours d’eau ou ravin",
+      "summary_fr": "chenal, lit d’un cours d’eau ou ravin",
+      "definition_fr": "Le nom désigne un passage creusé où l’eau peut couler. En Ézéchiel 6:3, les chenaux ou ravins figurent dans une énumération de reliefs. En 2 Samuel 22:16, leurs lits deviennent visibles dans une image poétique.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.ff.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezek.6.3",
+          "2Sam.22.16"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les associations géographiques et le BDB soutiennent le sens."
+  },
+  {
+    "strong": "H659",
+    "variant": "H659",
+    "lemme": "אֵפַע",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement, une respiration, c'est à dire rien.",
+      "summary_fr": "correctement, une respiration, c'est à dire rien.",
+      "definition_fr": "d'une racine inutilisée qui signifie probablement respirer;\ncorrectement, une respiration, c'est à dire rien.\nÉquivalents KJV (traduits) : de néant.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "rien, néant (lecture discutée)",
+      "summary_fr": "rien, néant (lecture discutée)",
+      "definition_fr": "En Ésaïe 41:24, la forme מֵאָפַע qualifie les œuvres dans un parallèle avec « rien ». Le BDB propose d’y voir une leçon altérée du mot signifiant « néant ». L’interprétation du passage est plus sûre que l’analyse de cette forme rare.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "a.fd.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.41.24"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le parallélisme établit l’idée générale. L’analyse lexicale reste ouverte."
+  },
+  {
+    "strong": "H685",
+    "variant": "H685",
+    "lemme": "אֶצְעָדָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, une chaîne de pas; par analogie, un bracelet",
+      "summary_fr": "correctement, une chaîne de pas; par analogie, un bracelet",
+      "definition_fr": "une variation par H6807 (צְעָדָה);\ncorrectement, une chaîne de pas; par analogie, un bracelet\nÉquivalents KJV (traduits) : bracelet, chaîne.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "bracelet ou anneau ornemental",
+      "summary_fr": "bracelet ou anneau ornemental",
+      "definition_fr": "En 2 Samuel 1:10, l’objet prélevé avec le diadème se trouve au bras de Saül. En Nombres 31:50, il figure dans une liste d’objets en or. Le BDB rapproche les usages du nom צְעָדָה.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "r.cy.ac,r.cy.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.1.10",
+          "Num.31.50"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "La partie du corps est explicite au premier passage. La distinction des bijoux du second reste ouverte."
+  },
+  {
+    "strong": "H929",
+    "variant": "H929",
+    "lemme": "בְּהֵמָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir d'une racine non utilisée (ce qui signifie probablement être muette);\ncorrectement, une bête muette; surtout tout grand quadrupède ou animal (souvent collectif)\nÉquivalents KJV (traduits) : bête, bétail.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "bête, animal ou bétail",
+      "summary_fr": "bête, animal ou bétail",
+      "definition_fr": "Nom souvent collectif pour les animaux. Il peut désigner le bétail, par exemple dans une description des réserves en 2 Chroniques 32:28, ou entrer dans une distinction entre différents groupes d’animaux, comme en 1 Rois 5:13 selon le texte massorétique.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.al.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Chr.32.28",
+          "1Kgs.5.13"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme le collectif et la variété du référent."
+  },
+  {
+    "strong": "H954",
+    "variant": "H954",
+    "lemme": "בּוּשׁ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, à pâler, c'est-à-dire par implication pour avoir honte; aussi (par implication) pour être déçu ou retardé\nÉquivalents KJV (traduits) : (veuillez, faites, apportez, causez, mettez à, avec, a-) honte (d), soyez (fait à) confus, devenez sec, retard, soyez long.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "avoir honte, décevoir ou tarder selon la forme",
+      "summary_fr": "avoir honte, décevoir ou tarder selon la forme",
+      "definition_fr": "Le verbe désigne souvent la honte ou la déconvenue, comme dans la réaction évoquée en 2 Rois 2:17. Une forme intensive signifie tarder en Exode 32:1. Certaines formes causatives signifient couvrir de honte.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.ax.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Kgs.2.17",
+          "Exod.32.1"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB sépare les valeurs des thèmes verbaux."
+  },
+  {
+    "strong": "H970",
+    "variant": "H970",
+    "lemme": "בָּחוּר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "ou בָּחֻר; participation passive de H977 (בָּחַר);\ncorrectement, sélectionné, c'est-à-dire un jeune (souvent collectif)\nÉquivalents KJV (traduits) : (choix) jeune (homme), choisi, [idiom] trou.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "jeune homme",
+      "summary_fr": "jeune homme",
+      "definition_fr": "Nom pour un jeune homme, parfois employé collectivement. En 1 Samuel 9:2, il qualifie Saül dans sa description. La fiche de ce nom se distingue de celle du verbe בָּחַר, « choisir ».",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.bg.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.9.2"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et le contexte distinguent le nom et le participe homographe."
+  },
+  {
+    "strong": "H977",
+    "variant": "H977",
+    "lemme": "בָּחַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour essayer, c'est-à-dire (par implication) sélectionner\nÉquivalents KJV (traduits) : acceptable, nommer, choisir (choix), excellent, rejoindre, plutôt, exiger.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "choisir, sélectionner",
+      "summary_fr": "choisir, sélectionner",
+      "definition_fr": "Verbe de choix entre des personnes ou des possibilités. Dans 1 Chroniques 21:10, l’impératif introduit un choix parmi trois possibilités. Des formes passives expriment le fait d’être choisi.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.bg.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.21.10",
+          "1Chr.28.4"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB atteste l’emploi actif et les thèmes passifs."
+  },
+  {
+    "strong": "H1077",
+    "variant": "H1077",
+    "lemme": "בַּל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H1086 (בָּלָה);\ncorrectement, un échec; par implication rien; habituellement (adverbe) pas du tout; aussi de peur\nÉquivalents KJV (traduits) : de peur que ni, ni, ni personne, ni rien.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "ne… pas",
+      "summary_fr": "ne… pas",
+      "definition_fr": "Adverbe de négation, rencontré notamment dans le langage poétique. En Ésaïe 26:10, il nie les verbes par lesquels le texte décrit la conduite de celui qui agit mal.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.bt.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.26.10"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme la valeur négative."
+  },
+  {
+    "strong": "H1079",
+    "variant": "H1079",
+    "lemme": "בָּל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "(Araméen) H1080 (בְּלָא);\ncorrectement, l'anxiété, c'est-à-dire (par implication) le cœur (comme son siège)\nÉquivalents KJV (traduits) : coeur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "esprit, disposition intérieure",
+      "summary_fr": "esprit, disposition intérieure",
+      "definition_fr": "Nom araméen attesté en Daniel 6:15 dans le texte massorétique. Le roi applique son esprit ou son attention à délivrer Daniel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xb.ae.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.6.15"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et la construction du passage établissent le sens."
+  },
+  {
+    "strong": "H1097",
+    "variant": "H1097",
+    "lemme": "בְּלִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H1086 (בָּלָה);\ncorrectement, échec, c'est-à-dire rien ou destruction; habituellement (avec préposition) sans, pas encore, parce que non, aussi longtemps que, etc.\nÉquivalents KJV (traduits) : La corruption, ig, par manque, où n'est pas, de sorte que non, aucun, pas, méconnaissable, sans.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "sans, faute de ou ne… pas",
+      "summary_fr": "sans, faute de ou ne… pas",
+      "definition_fr": "Le mot marque l’absence ou la négation dans plusieurs constructions. En 2 Rois 1:3, la construction avec מִן introduit une question sur l’absence d’un dieu en Israël. Le BDB relève aussi un sens nominal lié à la disparition.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.bt.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Kgs.1.3",
+          "2Sam.1.21"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "La construction avec préposition appuie la traduction par absence."
+  },
+  {
+    "strong": "H1115",
+    "variant": "H1115",
+    "lemme": "בִּלְתִּי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "féminine constructive de H1086 (בָּלָה) (équivalent à H1097 (בְּלִי));\ncorrectement, une défaillance de, c'est-à-dire (utilisée seulement comme particule négative, généralement avec un préfixe prépositionnel) pas, sauf, sans, sauf, en outre, parce que non, jusqu'à, etc.\nÉquivalents KJV (traduits) : parce qu'il est insatiable, à côté, mais [phrase] continuellement, sauf, de peur, ni, plus, ni, ni, rien, sauf, que non, sans.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "sans, excepté ou ne… pas",
+      "summary_fr": "sans, excepté ou ne… pas",
+      "definition_fr": "Particule négative ou exceptive. Dans 1 Rois 11:10, la forme précédée de לְ introduit ce qui est interdit. En 1 Samuel 2:2, une forme suffixée signifie « en dehors de toi ».",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.bt.aj",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.11.10",
+          "1Sam.2.2"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte syntaxique distingue négation et exception."
+  },
+  {
+    "strong": "H1198",
+    "variant": "H1198",
+    "lemme": "בַּעַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "de H1197 (בָּעַר);\ncorrectement, pied (comme consommé); c'est-à-dire (par exten.) de la brutalité du bétail; (concretement) stupide\nÉquivalents KJV (traduits) : brute (personne), stupide.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "stupide, dépourvu de jugement",
+      "summary_fr": "stupide, dépourvu de jugement",
+      "definition_fr": "Terme poétique pour la sottise ou le manque de discernement. En Proverbes 12:1, il qualifie celui qui déteste la réprimande. En Proverbes 30:2, le locuteur l’applique à lui-même.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.cj.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Prov.12.1",
+          "Prov.30.2"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et les prédicats du texte établissent le sens."
+  },
+  {
+    "strong": "H1237",
+    "variant": "H1237",
+    "lemme": "בִּקְעָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "de H1234 (בָּקַע);\ncorrectement, une scission, c'est-à-dire une large vallée de niveau entre les montagnes\nÉquivalents KJV (traduits) : plaine, vallée.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "vallée, plaine ou bassin",
+      "summary_fr": "vallée, plaine ou bassin",
+      "definition_fr": "Nom de relief, parfois inclus dans un nom de lieu. En Deutéronome 8:7, il désigne un fond de vallée, en regard des hauteurs d’où proviennent aussi des sources.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.cr.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Deut.8.7",
+          "Deut.34.3"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB admet vallée et plaine selon le lieu."
+  },
+  {
+    "strong": "H1239",
+    "variant": "H1239",
+    "lemme": "בָּקַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour labourer, ou (généralement) sortir, c'est-à-dire (figurativement) pour inspecter, admirer, prendre soin, considérer\nÉquivalents KJV (traduits) : (make) enquête (ry), (make), recherche, cherche.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "examiner, rechercher ou veiller sur",
+      "summary_fr": "examiner, rechercher ou veiller sur",
+      "definition_fr": "Au piʿel, le verbe peut désigner un examen, comme celui du prêtre en Lévitique 13:36, ou la recherche et la surveillance des brebis dans l’image du berger en Ézéchiel 34:11–12.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.cu.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Lev.13.36",
+          "Ezek.34.11",
+          "Ezek.34.12"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et les objets de ces actions distinguent les contextes."
+  },
+  {
+    "strong": "H1244",
+    "variant": "H1244",
+    "lemme": "בִּקֹּרֶת",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "de H1239 (בָּקַר);\ncorrectement, l'examen, c'est-à-dire (par implication) la peine\nÉquivalents KJV (traduits) : fléaulé.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "mesure judiciaire (sens précis discuté)",
+      "summary_fr": "mesure judiciaire (sens précis discuté)",
+      "definition_fr": "Le terme figure en Lévitique 19:20, dans une disposition judiciaire. Le BDB comprend une sanction à la suite d’un examen. La procédure ou la sanction précise indiquée par le seul nom demeure discutée.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.cu.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Lev.19.20"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le parallèle explique ce qui n’arrive pas, mais ne spécifie pas la mesure."
+  },
+  {
+    "strong": "H1310",
+    "variant": "H1310",
+    "lemme": "בָּשַׁל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour faire bouillir; donc, à faire en cuisine; figurativement à mûrir\nÉquivalents KJV (traduits) : Faire cuire, faire bouillir, faire sortir, rôtir, voir, semoule.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "cuire, faire bouillir ou mûrir",
+      "summary_fr": "cuire, faire bouillir ou mûrir",
+      "definition_fr": "Verbe de cuisson, par exemple pour la viande en 1 Rois 19:21. Il peut aussi désigner la maturation, comme dans la description des grappes en Genèse 40:10. Le thème verbal distingue les emplois transitifs et intransitifs.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.dk.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.19.21",
+          "Gen.40.10"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB atteste les deux domaines d’usage."
+  },
+  {
+    "strong": "H1319",
+    "variant": "H1319",
+    "lemme": "בָּשַׂר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour être frais, c'est-à-dire plein (rosy, (figurativement) gai); pour annoncer (nouvelles glamour)\nÉquivalents KJV (traduits) : Messager, prêcher, publier, annoncer, (porter, porter, prêcher, bien, annoncer la bonne) annonce.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "annoncer une nouvelle",
+      "summary_fr": "annoncer une nouvelle",
+      "definition_fr": "Verbe de transmission d’une nouvelle, souvent heureuse. Le messager en 1 Samuel 4:17 annonce une défaite, tandis que l’impératif de 1 Chroniques 16:23 invite à proclamer le salut.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.dj.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.4.17",
+          "1Chr.16.23"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le premier passage montre que la nouvelle peut être mauvaise."
+  },
+  {
+    "strong": "H1379",
+    "variant": "H1379",
+    "lemme": "גָּבַל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive; aussi comme une dénominative de H1366 (גְּבוּל)\ncorrectement, pour tordre comme une aropie; à lié (comme par une ligne)\nÉquivalents KJV (traduits) : être bordé, réglé (bounds around).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "borner, délimiter ou longer comme frontière",
+      "summary_fr": "borner, délimiter ou longer comme frontière",
+      "definition_fr": "Le verbe désigne le tracé d’une limite en Exode 19:12 ou le fait de constituer une frontière en Josué 18:20.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.aj.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Exod.19.12",
+          "Josh.18.20"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les thèmes causatif et simple soutiennent la distinction."
+  },
+  {
+    "strong": "H1397",
+    "variant": "H1397",
+    "lemme": "גֶּבֶר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H1396 (גָּבַר);\ncorrectement, un homme ou un guerrier vaillant; généralement, une personne simplement\nÉquivalents KJV (traduits) : Chacun, homme, puissant.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "homme, parfois homme vaillant",
+      "summary_fr": "homme, parfois homme vaillant",
+      "definition_fr": "Nom pour un homme, souvent dans un contexte où sa force, sa responsabilité ou son rôle d’adulte peut être saillant. En 2 Samuel 23:1, il fait partie de la présentation de David.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.am.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.23.1",
+          "1Chr.23.3"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme l’emploi courant et les nuances contextuelles."
+  },
+  {
+    "strong": "H1468",
+    "variant": "H1468",
+    "lemme": "גּוּז",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive (comparer H1494 (גַּזָז));\ncorrectement, pour se détacher; mais utilisé seulement dans le sens (figuratif) de passer rapidement\nÉquivalents KJV (traduits) : Apportez, coupez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "passer, s’en aller ou emporter",
+      "summary_fr": "passer, s’en aller ou emporter",
+      "definition_fr": "En Psaume 90:10, le verbe exprime le passage rapide du temps ou de la vie. En Nombres 11:31, il décrit le mouvement des cailles que le vent apporte depuis la mer.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.bb.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.90.10",
+          "Num.11.31"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le sujet et les compléments des deux emplois distinguent les traductions."
+  },
+  {
+    "strong": "H1479",
+    "variant": "H1479",
+    "lemme": "גּוּף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, à creux ou arc, c'est-à-dire (figurativement) fermer; fermer\n- Fermez-la.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "fermer les portes",
+      "summary_fr": "fermer les portes",
+      "definition_fr": "Verbe attesté dans l’instruction de fermer les portes de Jérusalem en Néhémie 7:3.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.be.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Neh.7.3"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB identifie la forme causative et son objet explicite."
+  },
+  {
+    "strong": "H1486",
+    "variant": "H1486",
+    "lemme": "גּוֹרָל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "ou (abréviation) גֹּרָל; d'une racine non utilisée signifiant être rugueuse (comme pierre);\ncorrectement, un cailloux, c'est-à-dire un lot (des petites pierres étant utilisées à cette fin); figurativement, une partie ou un destin (comme déterminé par le lot)\nBeaucoup.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "lot tiré au sort, part attribuée",
+      "summary_fr": "lot tiré au sort, part attribuée",
+      "definition_fr": "Nom désignant le sort utilisé pour une attribution, comme la répartition des fonctions en 1 Chroniques 24:5. Il peut aussi désigner la part reçue, comme dans l’image d’héritage en Psaume 16:5.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.da.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.24.5",
+          "Ps.16.5"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue le procédé et son résultat."
+  },
+  {
+    "strong": "H1523",
+    "variant": "H1523",
+    "lemme": "גִּיל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "ou (par permutation) גּוּל; une racine primitive;\ncorrectement, de tourner autour (sous l'influence de toute émotion violente), c'est-à-dire généralement se réjouir, ou (comme irritant) peur\nÉquivalents KJV (traduits) : Soyez heureux, joie, soyez joyeux, réjouissez-vous.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "se réjouir, exulter",
+      "summary_fr": "se réjouir, exulter",
+      "definition_fr": "Le verbe exprime la joie, par exemple en Habacuc 3:18. Le BDB signale aussi des emplois où une émotion vive peut être comprise comme un tremblement.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.bw.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Hab.3.18",
+          "Hos.10.5"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte détermine la nature de l’émotion."
+  },
+  {
+    "strong": "H1544",
+    "variant": "H1544",
+    "lemme": "גִּלּוּל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "ou (abréviation) גִּלֻּל; à partir H1556 (גָּלַל);\ncorrectement, un log (comme rond); par implication, une idole\nÉquivalents KJV (traduits) : idole.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "idoles, objets de culte condamnés",
+      "summary_fr": "idoles, objets de culte condamnés",
+      "definition_fr": "Nom employé au pluriel pour des objets de culte dénoncés par le texte. En 1 Rois 15:12, les objets sont retirés dans le cadre d’une réforme rapportée par le récit.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.cd.ao",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.15.12",
+          "2Kgs.17.12"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme le pluriel et l’emploi polémique."
+  },
+  {
+    "strong": "H1548",
+    "variant": "H1548",
+    "lemme": "גָּלַח",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, à être chauve, c'est-à-dire (causativement) à raser; figurativement à jeter des déchets\nÉquivalents KJV (traduits) : sondage, rasage (off).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "raser, se raser ou être rasé",
+      "summary_fr": "raser, se raser ou être rasé",
+      "definition_fr": "Verbe qui désigne la coupe des cheveux ou des poils. Il est employé pour la barbe en 2 Samuel 10:4 et pour la chevelure en 2 Samuel 14:26.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.cb.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.10.4",
+          "2Sam.14.26"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue les rôles selon le thème verbal."
+  },
+  {
+    "strong": "H1573",
+    "variant": "H1573",
+    "lemme": "גֹּמֶא",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "de H1572 (גָּמָא);\ncorrectement, un absorbant, c'est-à-dire le bulrush (à partir de sa porosité); spécifiquement le papyrus\nÉquivalents KJV (traduits) : (bul-) Courage.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "papyrus ou roseau des marais",
+      "summary_fr": "papyrus ou roseau des marais",
+      "definition_fr": "Nom d’une plante aquatique, employée pour fabriquer la corbeille en Exode 2:3. Job 8:11 évoque sa croissance en terrain humide.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.ch.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Exod.2.3",
+          "Job.8.11"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les deux contextes étayent la nature et l’usage de la plante."
+  },
+  {
+    "strong": "H1574",
+    "variant": "H1574",
+    "lemme": "גֹּמֶד",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement, une portée",
+      "summary_fr": "correctement, une portée",
+      "definition_fr": "d'une racine non utilisée, apparemment signifiant à saisir;\ncorrectement, une portée\nÉquivalents KJV (traduits) : coudée.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "coudée courte (longueur exacte incertaine)",
+      "summary_fr": "coudée courte (longueur exacte incertaine)",
+      "definition_fr": "Unité de longueur appliquée à l’épée d’Éhud en Juges 3:16. Le BDB propose la distance du coude aux jointures de la main fermée. Strong suggère une autre mesure de la main. Le passage ne donne pas de conversion certaine.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.ci.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Judg.3.16"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les sources concordent sur la fonction métrologique."
+  },
+  {
+    "strong": "H1614",
+    "variant": "H1614",
+    "lemme": "גׇּפְרִית",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "probablement féminine de H1613 (גֹּפֶר);\ncorrectement, cyprès-résine; par analogie, soufre (comme tout aussi inflammable)\nÉquivalents KJV (traduits) : soufre.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "soufre",
+      "summary_fr": "soufre",
+      "definition_fr": "Nom du soufre, associé au feu dans la description de Genèse 19:24. Il fait aussi partie de l’image de désolation en Ésaïe 34:9.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.cu.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Gen.19.24",
+          "Isa.34.9"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB donne le soufre en accord avec le contexte."
+  },
+  {
+    "strong": "H1624",
+    "variant": "H1624",
+    "lemme": "גָּרָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour râper, c'est-à-dire (figurativement) à la colère\nÉquivalents KJV (traduits) : lutte, se mêle, remue, lutte.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "provoquer, engager le combat",
+      "summary_fr": "provoquer, engager le combat",
+      "definition_fr": "Le verbe peut exprimer la provocation, comme en 2 Rois 14:10, ou l’entrée en lutte, comme dans le récit de Daniel 11:10.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.cx.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Kgs.14.10",
+          "Dan.11.10"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue l’action de susciter le conflit et celle d’y entrer."
+  },
+  {
+    "strong": "H1670",
+    "variant": "H1670",
+    "lemme": "דְּאָבָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, picotement; par analogie, peur",
+      "summary_fr": "correctement, picotement; par analogie, peur",
+      "definition_fr": "à partir H1669 (דָּאַב);\ncorrectement, picotement; par analogie, peur\nÉquivalents KJV (traduits) : chagrin.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "effroi, consternation",
+      "summary_fr": "effroi, consternation",
+      "definition_fr": "Nom employé en Job 41:14 dans le texte massorétique, pour l’effroi qui précède le Léviathan. Le BDB le rapproche d’une défaillance sous le choc.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.ab.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Job.41.14"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte de peur justifie la glose."
+  },
+  {
+    "strong": "H1692",
+    "variant": "H1692",
+    "lemme": "דָּבַק",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour empiéter, c'est-à-dire s'accrocher ou adhérer; figurativement, pour attraper par poursuite\nÉquivalents KJV (traduits) : demeurez fermes, attachez-vous, suivez de près (durs après), rejoignez-vous, gardez (rapides), rattrapez, poursuivez fort, bâtonnez, prenez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "s’attacher, adhérer ou suivre de près",
+      "summary_fr": "s’attacher, adhérer ou suivre de près",
+      "definition_fr": "Le verbe peut exprimer un attachement, comme en 1 Rois 11:2, ou une poursuite rapprochée, comme en 1 Samuel 31:2. Selon le thème, il peut désigner un contact physique durable.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.ah.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.11.2",
+          "1Sam.31.2"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et les constructions distinguent les emplois."
+  },
+  {
+    "strong": "H1715",
+    "variant": "H1715",
+    "lemme": "דָּגָן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, augmenter, c'est-à-dire le grain",
+      "summary_fr": "correctement, augmenter, c'est-à-dire le grain",
+      "definition_fr": "à partir H1711 (דָּגָה);\ncorrectement, augmenter, c'est-à-dire le grain\nÉquivalents KJV (traduits) : maïs (sol), blé.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "grain, céréales",
+      "summary_fr": "grain, céréales",
+      "definition_fr": "Nom collectif du grain, mentionné parmi les récoltes avec le vin et l’huile dans Deutéronome 7:13.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.am.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Deut.7.13",
+          "2Chr.31.5"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme une désignation des céréales."
+  },
+  {
+    "strong": "H1752",
+    "variant": "H1752",
+    "lemme": "דּוּר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, de gyrrate (ou de se déplacer dans un cercle), c'est-à-dire de rester\nÉquivalents KJV (traduits) : demeure.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "habiter, demeurer",
+      "summary_fr": "habiter, demeurer",
+      "definition_fr": "Le BDB distingue le verbe employé en Psaume 84:11, dans le texte massorétique, pour habiter sous des tentes, d’un emploi homographe signifiant amonceler.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.az.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.84.11"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le complément « dans les tentes » établit le sens de résidence."
+  },
+  {
+    "strong": "H1798",
+    "variant": "H1798",
+    "lemme": "דְּכַר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, un mâle, c'est-à-dire des moutons",
+      "summary_fr": "correctement, un mâle, c'est-à-dire des moutons",
+      "definition_fr": "(araméen) correspondant à H2145 (זָכָר);\ncorrectement, un mâle, c'est-à-dire des moutons\n- Le bélier.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "bélier",
+      "summary_fr": "bélier",
+      "definition_fr": "Nom araméen employé au pluriel dans les listes d’animaux offerts en Esdras 6:9 et 6:17.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xd.aj.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.6.9",
+          "Ezra.6.17"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et la liste des animaux établissent le référent."
+  },
+  {
+    "strong": "H1802",
+    "variant": "H1802",
+    "lemme": "דָּלָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive (comparer H1809 (דָּלַל));\ncorrectement, pour démêler, c'est-à-dire pour laisser tomber abucket (pour arroser de l'eau); figurativement, pour livrer\nÉquivalents KJV (traduits) : Tirez, [idiom] assez, levez-vous.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "puiser, tirer vers le haut",
+      "summary_fr": "puiser, tirer vers le haut",
+      "definition_fr": "Le verbe signifie puiser de l’eau en Exode 2:16–19. En Psaume 30:2 du texte massorétique, le locuteur est lui-même tiré vers le haut dans une image de délivrance.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.bm.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Exod.2.16",
+          "Exod.2.19",
+          "Ps.30.2"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue le prélèvement d’eau et l’image de délivrance."
+  },
+  {
+    "strong": "H1858",
+    "variant": "H1858",
+    "lemme": "דַּר",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "apparemment de la même H1865 (דְּרוֹר);\ncorrectement, une perle (à partir de son reflet comme rapidement tourné); par analogie, pierre de perles, c'est-à-dire nacre ou albâtre\n[idiom] blanc.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "nacre ou pierre ornementale",
+      "summary_fr": "nacre ou pierre ornementale",
+      "definition_fr": "En Esther 1:6, ce matériau figure dans une liste de matières décoratives. Le BDB propose la perle ou la nacre avec réserve. La nature précise du matériau n’est pas assurée.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.cl.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Esth.1.6"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le cadre décoratif est assuré. Les propositions d’identification divergent."
+  },
+  {
+    "strong": "H1901",
+    "variant": "H1901",
+    "lemme": "הָגִיג",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, un murmure, c'est-à-dire une plainte",
+      "summary_fr": "correctement, un murmure, c'est-à-dire une plainte",
+      "definition_fr": "d'une racine non utilisée H1897 (הָגָה);\ncorrectement, un murmure, c'est-à-dire une plainte\nÉquivalents KJV (traduits) : méditation, muse.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "murmure, méditation intérieure",
+      "summary_fr": "murmure, méditation intérieure",
+      "definition_fr": "Le nom désigne un murmure ou une méditation. En Psaume 5:2 du texte massorétique, il apparaît dans une prière. En Psaume 39:4, la méditation précède la prise de parole.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "e.ai.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.5.2",
+          "Ps.39.4"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et les emplois poétiques établissent la gamme."
+  },
+  {
+    "strong": "H1951",
+    "variant": "H1951",
+    "lemme": "הוּן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour être naught, c'est-à-dire (figurativement) être (causativement, agir) lumière\nÉquivalents KJV (traduits) : Soyez prêt.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "prendre à la légère, s’enhardir",
+      "summary_fr": "prendre à la légère, s’enhardir",
+      "definition_fr": "En Deutéronome 1:41, la forme causative décrit des gens qui s’apprêtent à monter dans la montagne malgré l’interdiction rapportée ensuite. Le BDB comprend cette attitude comme le fait de tenir l’action pour facile.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "e.bc.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Deut.1.41"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le comportement décrit établit le sens d’assurance téméraire plutôt qu’une traduction mécanique."
+  },
+  {
+    "strong": "H1983",
+    "variant": "H1983",
+    "lemme": "הֲלָךְ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "(Araméen) de H1981 (הֲלַךְ);\ncorrectement, un voyage, c'est-à-dire (par implication) péage sur les marchandises à la route\nÉquivalents KJV (traduits) : coutume.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "péage, droit de passage",
+      "summary_fr": "péage, droit de passage",
+      "definition_fr": "Nom araméen d’un prélèvement, distingué d’autres taxes dans Esdras 4:13 et 7:24. Le BDB l’interprète comme un péage.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xe.ag.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.13",
+          "Ezra.7.24"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le texte situe le terme dans le vocabulaire fiscal."
+  },
+  {
+    "strong": "H2000",
+    "variant": "H2000",
+    "lemme": "הָמַם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive (comparer H1949 (הוּם), H1993 (הָמָה));\ncorrectement, pour mettre en commotion; par implication, pour déranger, conduire, détruire\nÉquivalents KJV (traduits) : briser, consommer, écraser, détruire, désemparer, trouble, vex.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "troubler, mettre en déroute",
+      "summary_fr": "troubler, mettre en déroute",
+      "definition_fr": "Dans un contexte de combat, le verbe décrit la confusion qui frappe les adversaires, par exemple en 1 Samuel 7:10. Il peut exprimer un trouble ou une défaite selon le complément.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "e.bv.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.7.10",
+          "Deut.7.23"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB inclut les valeurs de trouble et de déroute."
+  },
+  {
+    "strong": "H2050",
+    "variant": "H2050",
+    "lemme": "הָתַת",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour entrer par effraction, c'est-à-dire à assaillir\nÉquivalents KJV (traduits) : imaginez le mal. w",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "assaillir ou invectiver (analyse discutée)",
+      "summary_fr": "assaillir ou invectiver (analyse discutée)",
+      "definition_fr": "En Psaume 62:4 du texte massorétique, une question vise ceux qui s’en prennent à un homme. Strong propose l’attaque et le BDB envisage une apostrophe hostile, sous un autre lemme. La scène est claire, tandis que le mode précis d’agression et le rattachement restent discutés.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "e.bd.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.62.4"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Les analyses divergent entre attaque et parole violente."
+  },
+  {
+    "strong": "H2077",
+    "variant": "H2077",
+    "lemme": "זֶבַח",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H2076 (זָבַח);\ncorrectement, un abattage, c'est-à-dire la chair d'un animal; par implication, un sacrifice (la victime ou l'acte)\nÉquivalents KJV (traduits) : offre, sacrifice.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "sacrifice, victime offerte",
+      "summary_fr": "sacrifice, victime offerte",
+      "definition_fr": "Nom du sacrifice ou de l’animal offert. En 1 Rois 8:62–63, le récit décrit une série d’offrandes animales dans un cadre cultuel.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.ae.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.8.62",
+          "1Kgs.8.63"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB atteste plusieurs types de sacrifices et permet de garder une glose générale."
+  },
+  {
+    "strong": "H2109",
+    "variant": "H2109",
+    "lemme": "זוּן",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "Peut-être correctement",
+      "summary_fr": "Peut-être correctement",
+      "definition_fr": "une racine primitive;\nPeut-être correctement, pour être plumé, c'est-à-dire (transitivement) pour nourrir\nNourriture.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "bien nourri (analyse du mot discutée)",
+      "summary_fr": "bien nourri (analyse du mot discutée)",
+      "definition_fr": "En Jérémie 5:8, מְיֻזָּנִים qualifie les chevaux dans une comparaison. Une analyse du BDB y reconnaît une forme passive signifiant « bien nourris ». Un autre article du BDB envisage une autre racine et signale l’incertitude.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.aw.aa,j.bc.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Jer.5.8"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le WLC annote cette forme 2109 a. L’analyse du lexème demeure discutée."
+  },
+  {
+    "strong": "H2110",
+    "variant": "H2110",
+    "lemme": "זוּן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "{peut-être correctement",
+      "summary_fr": "{peut-être correctement",
+      "definition_fr": "(araméen) correspondant à H2109 (זוּן)\n{peut-être correctement, pour être plumé, c'est-à-dire (transitivement) pour nourrir}\nNourriture.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "être nourri",
+      "summary_fr": "être nourri",
+      "definition_fr": "Verbe araméen employé au passif en Daniel 4:9 du texte massorétique. Il désigne la nourriture procurée aux êtres vivants par l’arbre de la vision.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xg.ad.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.4.9"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme la valeur passive."
+  },
+  {
+    "strong": "H2111",
+    "variant": "H2111",
+    "lemme": "זוּעַ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour secouer, c'est-à-dire (figurativement) pour agiter (comme avec la peur)\nÉquivalents KJV (traduits) : Bouge, tremble, vex.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "trembler, ébranler",
+      "summary_fr": "trembler, ébranler",
+      "definition_fr": "Le verbe exprime le tremblement en Ecclésiaste 12:3. En Habacuc 2:7, une forme causative ou intensive désigne ceux qui ébranlent la personne visée.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.ax.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Eccl.12.3",
+          "Hab.2.7"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme la différence entre trembler et faire trembler."
+  },
+  {
+    "strong": "H2131",
+    "variant": "H2131",
+    "lemme": "זִיקָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "(Ésaïe 50: (féminine); et זִק; ou זֵק; de H2187 (זָנַק);\ncorrectement, ce qui saute, c'est-à-dire flash de feu, ou une flèche brûlante; aussi (du sens original de la racine) une liaison\nÉquivalents KJV (traduits) : chaîne, fer, marque de feu, étincelle.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "étincelle ou projectile enflammé, entraves",
+      "summary_fr": "étincelle ou projectile enflammé, entraves",
+      "definition_fr": "En Ésaïe 50:11, le mot figure dans une scène de feu et peut désigner des étincelles ou des projectiles allumés. Le BDB classe à part l’emploi homographe pour les entraves de prisonniers.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.cc.af,g.cg.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.50.11",
+          "Ps.149.8"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte du feu et celui des prisonniers imposent deux valeurs distinctes."
+  },
+  {
+    "strong": "H2137",
+    "variant": "H2137",
+    "lemme": "זְכוּכִית",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement, transparence, c'est-à-dire verre",
+      "summary_fr": "correctement, transparence, c'est-à-dire verre",
+      "definition_fr": "à partir H2135 (זָכָה);\ncorrectement, transparence, c'est-à-dire verre\nÉquivalents KJV (traduits) : cristal.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "verre",
+      "summary_fr": "verre",
+      "definition_fr": "Matière vitreuse citée avec l’or parmi les objets précieux en Job 28:17. Le passage les compare à la sagesse.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.bg.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Job.28.17"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB identifie la matière."
+  },
+  {
+    "strong": "H2145",
+    "variant": "H2145",
+    "lemme": "זָכָר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H2142 (זָכַר);\ncorrectement, rappelé, c'est-à-dire un mâle (de l'homme ou des animaux, comme étant le sexe le plus remarquable)\nÉquivalents KJV (traduits) : [idiom] lui, mâle, homme (enfant, espèce).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "mâle, de sexe masculin",
+      "summary_fr": "mâle, de sexe masculin",
+      "definition_fr": "Nom ou adjectif qui désigne les êtres de sexe masculin, humains ou animaux selon le passage. Il peut qualifier par exemple un enfant mâle en Lévitique 12:2.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.bh.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Lev.12.2",
+          "1Kgs.11.15"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB confirme la valeur nominale ou adjectivale."
+  },
+  {
+    "strong": "H2177",
+    "variant": "H2177",
+    "lemme": "זַן",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "à partir H2109 (זוּן);\ncorrectement, nourri (ou complètement développé), c'est-à-dire une forme ou un tri\nÉquivalents KJV (traduits) : les divers, [idiom] toutes sortes de provisions.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "sorte, espèce",
+      "summary_fr": "sorte, espèce",
+      "definition_fr": "Nom désignant une catégorie. Dans le Psaume 144:13, il sert à exprimer la diversité des provisions.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.bs.ah",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ps.144.13",
+          "2Chr.16.14"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et les contextes de variété établissent ce sens."
+  },
+  {
+    "strong": "H2187",
+    "variant": "H2187",
+    "lemme": "זָנַק",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour tirer ensemble les pieds (en tant qu'animal sur le point de flécher sur sa proie), c'est-à-dire de printemps en avant\nÉquivalents KJV (traduits) : sautez.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "bondir, s’élancer",
+      "summary_fr": "bondir, s’élancer",
+      "definition_fr": "Verbe employé en Deutéronome 33:22 dans une comparaison avec un jeune lion qui bondit.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.bx.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Deut.33.22"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB et la comparaison établissent le sens."
+  },
+  {
+    "strong": "H2194",
+    "variant": "H2194",
+    "lemme": "זָעַם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour mousser à la bouche, c'est-à-dire pour être enragé\nÉquivalents KJV (traduits) : Abhor, abominable, irrité, défi, indignation.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "s’indigner, dénoncer ou maudire",
+      "summary_fr": "s’indigner, dénoncer ou maudire",
+      "definition_fr": "Le verbe signifie éprouver ou manifester de l’indignation. Dans la demande adressée à Balaam en Nombres 23:7, il figure en parallèle avec une formule de malédiction.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.bz.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.23.7",
+          "Mal.1.4"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le BDB distingue l’émotion et son expression en paroles."
+  },
+  {
+    "strong": "H2196",
+    "variant": "H2196",
+    "lemme": "זָעַף",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "correctement",
+      "summary_fr": "correctement",
+      "definition_fr": "une racine primitive;\ncorrectement, pour faire bouillir, c'est-à-dire (figurativement) pour être pissé ou en colère\nÉquivalents KJV (traduits) : Frise, triste, plus mauvais goût, soyez irrité.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "être contrarié ou se mettre en colère",
+      "summary_fr": "être contrarié ou se mettre en colère",
+      "definition_fr": "Le verbe décrit la contrariété ou l’irritation. En 2 Chroniques 26:19, il s’applique à Ozias dans une scène de colère. En Daniel 1:10, le participe décrit l’aspect préoccupé du visage.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.ca.aa",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Chr.26.19",
+          "Dan.1.10"
+        ],
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Le contexte précise la force de l’émotion."
+  }
+]

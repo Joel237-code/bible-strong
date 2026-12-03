@@ -100,3 +100,7 @@ Les trois registres existants ont été actualisés par sous-lots. Sur les 1 0
 ## Suite du lexique grec, reprise à partir de `ce66d26`
 
 Les 460 fiches restantes ont été examinées et documentées dans les trois registres. Les données françaises intègrent 399 corrections et 51 rédactions qui signalent une ambiguïté. Dix fiches restent bloquées faute de preuve suffisante et conservent leur définition active. Le cache a été renouvelé et Chromium a contrôlé la consultation avec et sans réseau en local. [Décompte, sources et blocages](audit/LEXIQUE-SUITE.md#reprise-des-460-fiches-à-partir-de-ce66d26)
+
+## Revue des fiches prioritaires et contrôle global
+
+À partir de `c7290d8`, 157 définitions ont été révisées, 32 translittérations corrigées et les alignements de cinq versets rectifiés. Les 18 224 variantes ont été contrôlées automatiquement. Les preuves et le périmètre de la revue individuelle sont documentés séparément. [Rapport et registres de mission](audit/MISSION-AUDIT.md)
