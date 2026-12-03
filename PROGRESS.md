@@ -97,4 +97,4 @@ G8474–G9639 : 500 examinées, 251 corrections. G9641–G9841 : 100 examinées,
 
 ## Revue à partir de `c7290d8`
 
-Reprendre les 47 ambiguïtés grecques et les 23 dossiers hébraïques signalés dans le rapport de mission. G7192 reste bloqué, en attente d’un témoin de la graphie exacte. La revue lexicale individuelle hors des lots ciblés reste ouverte. La prochaine passe sur les alignements commence avec les segments du Nouveau Testament balisés sur ponctuation. [État des contrôles et point de reprise](audit/MISSION-AUDIT.md)
+Reprendre les 52 ambiguïtés grecques et les 23 dossiers hébraïques signalés dans le rapport de mission. G7192 reste bloqué, en attente d’un témoin de la graphie exacte. La revue lexicale individuelle hors des lots ciblés reste ouverte. La prochaine passe sur les alignements commence avec les segments du Nouveau Testament balisés sur ponctuation. [État des contrôles et point de reprise](audit/MISSION-AUDIT.md)

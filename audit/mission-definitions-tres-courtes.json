@@ -1,0 +1,777 @@
+[
+  {
+    "strong": "G6113",
+    "variante": "G6113 =",
+    "avant": {
+      "gloss_fr": "affection",
+      "gloss_expanded_fr": "affection",
+      "summary_fr": "affection",
+      "definition_fr": "affection; amour",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "amour, affection",
+      "gloss_expanded_fr": "amour, affection",
+      "summary_fr": "amour, affection",
+      "definition_fr": "Le nom désigne un attachement. En 2 Règnes 1.26, David déplore la perte de Jonathan en évoquant l’affection qui les unissait. En Osée 11.4, l’image des liens d’amour représente l’attachement de Dieu envers son peuple.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "2 Règnes 1.26 et Osée 11.4 (ἀγάπησις / ἀγαπήσεως)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G6257",
+    "variante": "G6257 =",
+    "avant": {
+      "gloss_fr": "indifféremment",
+      "gloss_expanded_fr": "indifféremment",
+      "summary_fr": "indifféremment",
+      "definition_fr": "indifféremment, négligent",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "avec négligence",
+      "gloss_expanded_fr": "avec négligence",
+      "summary_fr": "avec négligence",
+      "definition_fr": "Adverbe qui caractérise la manière de faire une tâche. En Jérémie 31.10 dans la numérotation grecque, la formule condamne l’accomplissement négligent de l’œuvre mentionnée dans l’oracle.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs et Swete",
+        "id": "Jérémie 31.10 (48.10) (ἀμελῶς)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G6412",
+    "variante": "G6412 =",
+    "avant": {
+      "gloss_fr": "Poirier",
+      "gloss_expanded_fr": "Poirier",
+      "summary_fr": "Poirier",
+      "definition_fr": "Poirier, lointain",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "poirier, identification botanique discutée",
+      "gloss_expanded_fr": "poirier, identification botanique discutée",
+      "summary_fr": "poirier, identification botanique discutée",
+      "definition_fr": "En 1 Chroniques 14.14–15, les ἄπιοι sont les arbres dont les cimes se mettent à bruire avant le combat de David. « Poiriers » rend le terme grec. Le nom de l’arbre donné dans le récit hébreu demeure discuté.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "1 Chroniques 14.14–15 (τῶν ἀπίων)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G6670",
+    "variante": "G6670 =",
+    "avant": {
+      "gloss_fr": "de force",
+      "gloss_expanded_fr": "de force",
+      "summary_fr": "de force",
+      "definition_fr": "force, violente",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "avec force, violemment",
+      "gloss_expanded_fr": "avec force, violemment",
+      "summary_fr": "avec force, violemment",
+      "definition_fr": "Adverbe de manière. En Jérémie 18.14, βιαίως accompagne l’image de l’eau emportée par le vent. Le mot précise la force du mouvement.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Jérémie 18.14 (βιαίως ἀνέμῳ φερόμενον)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G6754",
+    "variante": "G6754 =",
+    "avant": {
+      "gloss_fr": "dim",
+      "gloss_expanded_fr": "dim",
+      "summary_fr": "dim",
+      "definition_fr": "dim; couvert",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sombre, obscur",
+      "gloss_expanded_fr": "sombre, obscur",
+      "summary_fr": "sombre, obscur",
+      "definition_fr": "Adjectif décrivant une faible lumière ou une obscurité épaisse. En Exode 19.16, il qualifie la nuée sur le Sinaï. En Proverbes 7.9, il décrit l’obscurité de la nuit.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Exode 19.16 et Proverbes 7.9 (γνοφώδης)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G6879",
+    "variante": "G6879 =",
+    "avant": {
+      "gloss_fr": "exil",
+      "gloss_expanded_fr": "exil",
+      "summary_fr": "exil",
+      "definition_fr": "exil, dispersion",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "dispersion, dissémination",
+      "gloss_expanded_fr": "dispersion, dissémination",
+      "summary_fr": "dispersion, dissémination",
+      "definition_fr": "Dispersion de personnes à travers plusieurs lieux. En Jérémie 24.9, elle s’étend aux royaumes de la terre. En Ézéchiel 6.8, le texte situe les rescapés au milieu des peuples après leur dispersion.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Jérémie 24.9 et Ézéchiel 6.8 (διασκορπισμόν / διασκορπισμῷ)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7220",
+    "variante": "G7220 =",
+    "avant": {
+      "gloss_fr": "continuellement",
+      "gloss_expanded_fr": "continuellement",
+      "summary_fr": "continuellement",
+      "definition_fr": "continuellement; perpétuellement",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "continuellement, de façon régulière",
+      "gloss_expanded_fr": "continuellement, de façon régulière",
+      "summary_fr": "continuellement, de façon régulière",
+      "definition_fr": "Dans les prescriptions d’Exode 29.38 et de Nombres 28.3, l’adverbe qualifie des offrandes à présenter chaque jour. La continuité prend ici la forme d’un acte répété à intervalles prescrits.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Exode 29.38 et Nombres 28.3 (ἐνδελεχῶς)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7242",
+    "variante": "G7242 =",
+    "avant": {
+      "gloss_fr": "à entrôner",
+      "gloss_expanded_fr": "à entrôner",
+      "summary_fr": "à entrôner",
+      "definition_fr": "entrône",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "introniser, installer sur le trône",
+      "gloss_expanded_fr": "introniser, installer sur le trône",
+      "summary_fr": "introniser, installer sur le trône",
+      "definition_fr": "En Esther 1.2, le verbe est au passif et décrit l’installation du roi à Suse. L’Apostolic Bible Polyglot donne ενεθρονίσθη, tandis que le texte numérisé de Rahlfs présente le verbe simple ἐθρονίσθη.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Apostolic Bible Polyglot et Rahlfs",
+        "id": "Esther 1.2 (ενεθρονίσθη / ἐθρονίσθη)",
+        "url": "https://www.biblehub.com/interlinear/apostolic/esther/1.htm"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7337",
+    "variante": "G7337 =",
+    "avant": {
+      "gloss_fr": "pour tracer",
+      "gloss_expanded_fr": "pour tracer",
+      "summary_fr": "pour tracer",
+      "definition_fr": "trace; piste",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "rechercher, examiner en détail",
+      "gloss_expanded_fr": "rechercher, examiner en détail",
+      "summary_fr": "rechercher, examiner en détail",
+      "definition_fr": "Rechercher avec soin, comme en suivant des traces. En Job 5.27, Élifaz conclut en affirmant avoir examiné la question. En Job 13.9, Job applique le verbe à l’examen auquel ses interlocuteurs pourraient être soumis.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Job 5.27 et 13.9 (ἐξιχνιάσαμεν / ἐξιχνιάσῃ)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7371",
+    "variante": "G7371 =",
+    "avant": {
+      "gloss_fr": "une augmentation",
+      "gloss_expanded_fr": "une augmentation",
+      "summary_fr": "une augmentation",
+      "definition_fr": "une élévation;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "élévation, fierté",
+      "gloss_expanded_fr": "élévation, fierté",
+      "summary_fr": "élévation, fierté",
+      "definition_fr": "Le sens concret apparaît dans le Psaume 140.2 (141.2), pour le geste de lever les mains. En Zacharie 12.7, le nom accompagne la mention de la fierté de la maison de David et des habitants de Jérusalem.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Psaume 140.2 et Zacharie 12.7 (ἔπαρσις)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7543",
+    "variante": "G7543 =",
+    "avant": {
+      "gloss_fr": "droite",
+      "gloss_expanded_fr": "droite",
+      "summary_fr": "droite",
+      "definition_fr": "droit; droit",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "droit, juste, convenable",
+      "gloss_expanded_fr": "droit, juste, convenable",
+      "summary_fr": "droit, juste, convenable",
+      "definition_fr": "Adjectif de rectitude. En 1 Règnes 29.6, Akish dit à David qu’il le juge loyal. En 1 Chroniques 13.4, la proposition paraît juste ou convenable aux yeux du peuple.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "1 Règnes 29.6 et 1 Chroniques 13.4 (εὐθής)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7703",
+    "variante": "G7703 =",
+    "avant": {
+      "gloss_fr": "mules",
+      "gloss_expanded_fr": "mules",
+      "summary_fr": "mules",
+      "definition_fr": "mules; pelles",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "pelles du Temple, ou nom Iamin selon le passage",
+      "gloss_expanded_fr": "pelles du Temple, ou nom Iamin selon le passage",
+      "summary_fr": "pelles du Temple, ou nom Iamin selon le passage",
+      "definition_fr": "En 4 Règnes 25.14, ιαμιν figure dans l’inventaire des ustensiles du Temple, là où le BDB relève en hébreu des pelles. En Genèse 36.24, Ιαμιν est repris comme forme transcrite dans un épisode du désert. Ce second passage pose un problème d’identification distinct.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Rahlfs et BDB",
+        "id": "4 Règnes 25.14 et Genèse 36.24 (ιαμιν / Ιαμιν)",
+        "url": "https://seethebible.org/bible/2kings/25/14"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7704",
+    "variante": "G7704 =",
+    "avant": {
+      "gloss_fr": "guérisseur",
+      "gloss_expanded_fr": "guérisseur",
+      "summary_fr": "guérisseur",
+      "definition_fr": "un guérisseur",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "guérisseur, soignant",
+      "gloss_expanded_fr": "guérisseur, soignant",
+      "summary_fr": "guérisseur, soignant",
+      "definition_fr": "Personne qui cherche à guérir. En Job 13.4, Job appelle ses interlocuteurs ἰαταὶ κακῶν dans une critique de leur manière de le conseiller. Le mot s’insère dans une image de soin.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Job 13.4 (ἰαταί)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7836",
+    "variante": "G7836 =",
+    "avant": {
+      "gloss_fr": "à diviser",
+      "gloss_expanded_fr": "à diviser",
+      "summary_fr": "à diviser",
+      "definition_fr": "diviser; partager",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "diviser, partager en parties",
+      "gloss_expanded_fr": "diviser, partager en parties",
+      "summary_fr": "diviser, partager en parties",
+      "definition_fr": "Séparer un ensemble en plusieurs parties. En Joël 4.2 (3.2), le verbe désigne le partage d’un territoire. Au Psaume 135.13 (136.13), il décrit la division de la mer.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Joël 4.2 et Psaume 135.13 (καταδιείλαντο / καταδιελόντι)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7972",
+    "variante": "G7972 =",
+    "avant": {
+      "gloss_fr": "habitant",
+      "gloss_expanded_fr": "habitant",
+      "summary_fr": "habitant",
+      "definition_fr": "un habitant",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "habitant, résident",
+      "gloss_expanded_fr": "habitant, résident",
+      "summary_fr": "habitant, résident",
+      "definition_fr": "Personne qui demeure dans un lieu. Genèse 50.11 appelle ainsi les habitants du pays de Canaan. En Josué 8.20, texte B, le pluriel désigne les habitants de la ville d’Aï.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Genèse 50.11 et Josué B 8.20 (κάτοικοι)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8181",
+    "variante": "G8181 =",
+    "avant": {
+      "gloss_fr": "pour devenir lépreux",
+      "gloss_expanded_fr": "pour devenir lépreux",
+      "summary_fr": "pour devenir lépreux",
+      "definition_fr": "devenir lépreux",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "être atteint d’une affection de la peau",
+      "gloss_expanded_fr": "être atteint d’une affection de la peau",
+      "summary_fr": "être atteint d’une affection de la peau",
+      "definition_fr": "Le verbe relève du vocabulaire biblique des affections traditionnellement rendues par « lèpre ». Nombres 12.10 décrit ainsi l’apparence de Miriam. Lévitique 22.4 associe l’affection à une restriction cultuelle jusqu’à la purification. L’identification médicale moderne reste indéterminée.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Nombres 12.10 et Lévitique 22.4 (λεπρῶσα / λεπρᾷ)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8299",
+    "variante": "G8299 =",
+    "avant": {
+      "gloss_fr": "regret",
+      "gloss_expanded_fr": "regret",
+      "summary_fr": "regret",
+      "definition_fr": "regret; repentance",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "regret, changement de disposition",
+      "gloss_expanded_fr": "regret, changement de disposition",
+      "summary_fr": "regret, changement de disposition",
+      "definition_fr": "Le mot évoque le regret ou un changement d’attitude. En Proverbes 11.3, il décrit ce que laisse la disparition du juste. En 4 Règnes 3.27, le grec associe un grand μετάμελος au retrait d’Israël. La nuance précise de ce second emploi reste discutée.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Proverbes 11.3 et 4 Règnes 3.27 (μετάμελον / μετάμελος)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8316",
+    "variante": "G8316 =",
+    "avant": {
+      "gloss_fr": "joues",
+      "gloss_expanded_fr": "joues",
+      "summary_fr": "joues",
+      "definition_fr": "joues; pomme",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "pomme ou pommier, joue selon le contexte",
+      "gloss_expanded_fr": "pomme ou pommier, joue selon le contexte",
+      "summary_fr": "pomme ou pommier, joue selon le contexte",
+      "definition_fr": "En Cantique 2.3 et 8.5, le contexte de l’ombre appelle un arbre fruitier. Dans le portrait en Cantique 4.3 et 6.7, la même graphie désigne la joue comparée à une grenade.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Cantique 2.3, 4.3, 6.7 et 8.5 (μῆλον)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8548",
+    "variante": "G8548 =",
+    "avant": {
+      "gloss_fr": "une conjuration",
+      "gloss_expanded_fr": "une conjuration",
+      "summary_fr": "une conjuration",
+      "definition_fr": "un serment;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "serment, adjuration",
+      "gloss_expanded_fr": "serment, adjuration",
+      "summary_fr": "serment, adjuration",
+      "definition_fr": "Engagement solennel ou interpellation imposant de parler sous serment. En Genèse 21.31, Béersheba est le « puits du serment ». En Lévitique 5.1, le témoin entend une adjuration à témoigner.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Genèse 21.31 et Lévitique 5.1 (ὁρκισμοῦ)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8731",
+    "variante": "G8731 =",
+    "avant": {
+      "gloss_fr": "pour assiéger",
+      "gloss_expanded_fr": "pour assiéger",
+      "summary_fr": "pour assiéger",
+      "definition_fr": "assiégé; siège",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "assiéger, mettre le siège devant",
+      "gloss_expanded_fr": "assiéger, mettre le siège devant",
+      "summary_fr": "assiéger, mettre le siège devant",
+      "definition_fr": "Entourer une place avec des troupes pour la prendre. Deutéronome 20.12,19 emploie le verbe dans des instructions sur les sièges. En 4 Règnes 6.24, le roi de Syrie assiège Samarie.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Deutéronome 20.12,19 et 4 Règnes 6.24 (περικαθιεῖς / περικαθίσῃς)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8749",
+    "variante": "G8749 =",
+    "avant": {
+      "gloss_fr": "étincelles",
+      "gloss_expanded_fr": "étincelles",
+      "summary_fr": "étincelles",
+      "definition_fr": "étincelles; tourelles",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "maison à ailes ou tourelles, éclats de feu",
+      "gloss_expanded_fr": "maison à ailes ou tourelles, éclats de feu",
+      "summary_fr": "maison à ailes ou tourelles, éclats de feu",
+      "definition_fr": "En Amos 3.15, l’adjectif qualifie une maison dont la disposition précise reste à établir. En Cantique 8.6, le neutre pluriel accompagne le feu et les flammes, dans une image d’éclats ou d’étincelles. Les deux contextes appellent des rendus distincts.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Amos 3.15 et Cantique 8.6 (περίπτερον / περίπτερα)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9027",
+    "variante": "G9027 =",
+    "avant": {
+      "gloss_fr": "narine",
+      "gloss_expanded_fr": "narine",
+      "summary_fr": "narine",
+      "definition_fr": "nasrine; nez",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "nez, narine",
+      "gloss_expanded_fr": "nez, narine",
+      "summary_fr": "nez, narine",
+      "definition_fr": "Le singulier désigne le nez, par exemple dans la comparaison de l’anneau au nez en Proverbes 11.22. En Job 27.3, le pluriel ῥισίν désigne les narines dans l’image du souffle vital.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Proverbes 11.22 et Job 27.3 (ῥινί / ῥισίν)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9109",
+    "variante": "G9109 =",
+    "avant": {
+      "gloss_fr": "durement",
+      "gloss_expanded_fr": "durement",
+      "summary_fr": "durement",
+      "definition_fr": "durement; obstinément",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "durement, avec difficulté",
+      "gloss_expanded_fr": "durement, avec difficulté",
+      "summary_fr": "durement, avec difficulté",
+      "definition_fr": "Adverbe qui qualifie soit la rudesse d’une action, soit sa difficulté. En 1 Règnes 20.10, il décrit une réponse dure. En Genèse 35.17, il qualifie l’accouchement difficile de Rachel.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "1 Règnes 20.10 et Genèse 35.17 (σκληρῶς)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9111",
+    "variante": "G9111 =",
+    "avant": {
+      "gloss_fr": "à pervers",
+      "gloss_expanded_fr": "à pervers",
+      "summary_fr": "à pervers",
+      "definition_fr": "pervers; tordu",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "agir de travers, tenir des propos retors",
+      "gloss_expanded_fr": "agir de travers, tenir des propos retors",
+      "summary_fr": "agir de travers, tenir des propos retors",
+      "definition_fr": "Verbe employé au figuré pour une conduite ou une parole tortueuse. En Proverbes 14.2, il s’oppose à une marche droite. En Proverbes 10.8, il est associé aux lèvres et concerne la manière de parler.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Proverbes 10.8 et 14.2 (σκολιάζων)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9360",
+    "variante": "G9360 =",
+    "avant": {
+      "gloss_fr": "Recouvrement",
+      "gloss_expanded_fr": "Recouvrement",
+      "summary_fr": "Recouvrement",
+      "definition_fr": "collecte; garnison",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "ensemble, rassemblement, garnison",
+      "gloss_expanded_fr": "ensemble, rassemblement, garnison",
+      "summary_fr": "ensemble, rassemblement, garnison",
+      "definition_fr": "En Genèse 1.10, le pluriel désigne les eaux réunies en ensembles. En 1 Chroniques 11.16, le singulier désigne une troupe philistine stationnée à Bethléem. La nature du groupe se déduit du complément et de la scène.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Genèse 1.10 et 1 Chroniques 11.16 (συστήματα / σύστεμα)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9470",
+    "variante": "G9470 =",
+    "avant": {
+      "gloss_fr": "tués",
+      "gloss_expanded_fr": "tués",
+      "summary_fr": "tués",
+      "definition_fr": "tués; blessés",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "blessé, tué au combat",
+      "gloss_expanded_fr": "blessé, tué au combat",
+      "summary_fr": "blessé, tué au combat",
+      "definition_fr": "Le nom désigne une personne atteinte par une blessure. Le contexte peut indiquer sa mort, comme en 2 Règnes 1.19 dans la lamentation sur ceux qui sont tombés. En Ézéchiel 32.20, il s’agit de victimes de l’épée.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "2 Règnes 1.19 et Ézéchiel 32.20 (τραυματιῶν)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9495",
+    "variante": "G9495 =",
+    "avant": {
+      "gloss_fr": "troisième",
+      "gloss_expanded_fr": "troisième",
+      "summary_fr": "troisième",
+      "definition_fr": "troisième; trois",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "trois fois, selon un rythme triple",
+      "gloss_expanded_fr": "trois fois, selon un rythme triple",
+      "summary_fr": "trois fois, selon un rythme triple",
+      "definition_fr": "Adverbe indiquant une répétition ou une disposition en trois. En Proverbes 22.20, il qualifie le fait de mettre des paroles par écrit. En 1 Règnes 20.12, il figure dans une indication de temps dont le découpage reste discuté.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Proverbes 22.20 et 1 Règnes 20.12 (τρισσῶς)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9742",
+    "variante": "G9742 =",
+    "avant": {
+      "gloss_fr": "hyrax",
+      "gloss_expanded_fr": "hyrax",
+      "summary_fr": "hyrax",
+      "definition_fr": "hyrax; lapin",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "daman, petit mammifère des rochers",
+      "gloss_expanded_fr": "daman, petit mammifère des rochers",
+      "summary_fr": "daman, petit mammifère des rochers",
+      "definition_fr": "Désigne le daman dans la tradition lexicographique de ces passages. Proverbes 30.26 décrit son habitat rocheux. Lévitique 11.6 le classe parmi les animaux interdits à la consommation par des critères alimentaires propres au texte.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Lévitique 11.6 et Proverbes 30.26 (χοιρογρύλλιον / χοιρογρύλλιοι)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9778",
+    "variante": "G9778 =",
+    "avant": {
+      "gloss_fr": "moulés",
+      "gloss_expanded_fr": "moulés",
+      "summary_fr": "moulés",
+      "definition_fr": "moulé; fondu",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "coulé, façonné par fusion",
+      "gloss_expanded_fr": "coulé, façonné par fusion",
+      "summary_fr": "coulé, façonné par fusion",
+      "definition_fr": "Adjectif qualifiant un objet fabriqué en coulant une matière fondue. En Exode 32.4, il s’applique au veau façonné par Aaron. En Deutéronome 27.15, l’image coulée est rapprochée de l’image taillée.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Exode 32.4 et Deutéronome 27.15 (χωνευτόν)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9842",
+    "variante": "G9842 =",
+    "avant": {
+      "gloss_fr": "socket",
+      "gloss_expanded_fr": "socket",
+      "summary_fr": "socket",
+      "definition_fr": "une socket",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "support ou douille de lampe",
+      "gloss_expanded_fr": "support ou douille de lampe",
+      "summary_fr": "support ou douille de lampe",
+      "definition_fr": "En Exode 38.16, dans la numérotation de Rahlfs, les ἐνθέμια sont des pièces du chandelier sur lesquelles sont placées les lampes. Le texte en décrit une en or au sommet de l’ensemble.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Exode 38.16 (ἐνθέμια / ἐνθέμιον)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9845",
+    "variante": "G9845 =",
+    "avant": {
+      "gloss_fr": "fromage",
+      "gloss_expanded_fr": "fromage",
+      "summary_fr": "fromage",
+      "definition_fr": "fromage caillé",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "fromage",
+      "gloss_expanded_fr": "fromage",
+      "summary_fr": "fromage",
+      "definition_fr": "Produit obtenu en faisant cailler du lait. En Job 10.10, Job compare sa formation à l’action de faire cailler le lait en fromage. Le verbe de la même famille figure dans cette comparaison.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Job 10.10 (τυρῷ / ἐτύρωσας)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  }
+]
