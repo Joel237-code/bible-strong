@@ -11,6 +11,15 @@ DATA = ROOT / "docs" / "data"
 
 # Les segments français restent identiques après concaténation.
 CORRECTIONS = {
+    # SBLGNT, Actes 14.10 : ὀρθός, adjectif prédicatif.
+    "Acts.14.10": [
+        ([("droit", ["G3723"])], [("droit", ["G3717"])]),
+    ],
+    # SBLGNT, Actes 17.27 : καί γε rendu par la locution « bien que ».
+    "Acts.17.27": [
+        ([(", bien ", []), ("qu’", ["G2534"])],
+         [(", ", []), ("bien qu’", ["G2534"])]),
+    ],
     # Texte hébreu du Westminster Leningrad Codex, numéros vérifiés dans l’interlinéaire.
     # https://openbible.com/text/exodus/22-23.htm
     "Exod.22.23": [

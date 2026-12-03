@@ -1,0 +1,44 @@
+{
+  "base": "41f9710",
+  "perimetre": "Données actives de la Segond 1910 et occurrences grecques du Nouveau Testament confrontées au SBLGNT. Les variantes d’édition ayant un effet sur les associations contrôlées sont consignées.",
+  "total": 18224,
+  "integralement_verifiees": 3,
+  "restantes": 18221,
+  "source_grecque": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+  "variantes": [
+    {
+      "strong": "G2156",
+      "index": 0,
+      "variante": "G2156 =",
+      "lemme": "εὐσχημόνως",
+      "transcription": "euschēmonōs",
+      "sens_bref": "dignement, d’une manière convenable",
+      "francais_et_definition": "Rédaction de 41f9710 conservée. L’adverbe porte sur la conduite en Romains et 1 Thessaloniciens, et sur la manière de faire les choses dans l’assemblée en 1 Corinthiens.",
+      "philologie_et_theologie": "La bienséance ou la conduite convenable est contextuelle. L’adverbe ne définit aucune règle cultuelle particulière.",
+      "associations": {"Rom.13.13": ["honnêtement"], "1Cor.14.40": ["bienséance"], "1Thess.4.12": ["honnêtement"]}
+    },
+    {
+      "strong": "G3717",
+      "index": 0,
+      "variante": "G3717 =",
+      "lemme": "ὀρθός",
+      "transcription": "orthos",
+      "sens_bref": "droit, debout, rectiligne",
+      "francais_et_definition": "La définition distingue la posture en Actes et le tracé des chemins dans l’image d’Hébreux.",
+      "philologie_et_theologie": "ὀρθός est au nominatif masculin singulier en Actes 14.10. ὀρθάς est à l’accusatif féminin pluriel et qualifie τροχιάς en Hébreux 12.13. Le sens figuré appartient à l’exhortation et ne remplace pas le sens lexical de l’adjectif.",
+      "associations": {"Acts.14.10": ["droit"], "Heb.12.13": ["droites"]}
+    },
+    {
+      "strong": "G3723",
+      "index": 0,
+      "variante": "G3723 =",
+      "lemme": "ὀρθῶς",
+      "transcription": "orthōs",
+      "sens_bref": "bien, correctement, à juste titre",
+      "francais_et_definition": "La définition distingue parole, jugement et réponse. Les quatre occurrences restent associées à leur rendu français.",
+      "philologie_et_theologie": "Adverbe de manière ou de jugement, distinct de ὀρθός. La lecture ὀρθός en Actes 14.10 se retrouve dans le SBLGNT et les éditions comparées dont le Textus Receptus de Scrivener.",
+      "source_complementaire": "https://www.cnbible.com/texts/acts/14-10.htm",
+      "associations": {"Mark.7.35": ["bien"], "Luke.7.43": ["bien"], "Luke.10.28": ["bien"], "Luke.20.21": ["droitement"]}
+    }
+  ]
+}

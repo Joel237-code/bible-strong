@@ -102,3 +102,7 @@ Reprendre les 52 ambiguïtés grecques et les 23 dossiers hébraïques signalés
 ## Suite à partir de `987394f`
 
 La file des gloses hébraïques à accolade initiale est traitée. Les 92 définitions grecques courtes sans statut qui restaient dans le tri ont été révisées. Reprendre les gloses mêlant français et anglais, les définitions plus longues et les incertitudes consignées dans les nouveaux registres. Pour les alignements, poursuivre la revue par occurrence des segments ponctués et des écarts de versification. [Couverture et registres](audit/MISSION-SUITE-987394F.md)
+
+## Vérification intégrale à partir de `41f9710`
+
+Premières clôtures documentées sur tous les axes demandés dans le périmètre de la Segond et du SBLGNT. **3 variantes intégralement vérifiées sur 18 224** (G2156, G3717 et G3723), **18 221 restantes**. Ne pas recompter les trois entrées si leurs données pertinentes sont inchangées. En Actes 14.10, « droit » relève de G3717, adjectif ὀρθός. En Actes 17.27, l’association G2534 couvre « bien qu’ ». La clôture de G2534 reste ouverte au rapprochement de la différence de segmentation et de lecture en Luc 19.42 avec les éditions et les références actives. Les autres priorités de la passe précédente restent ouvertes. [Registre du compteur et preuves par variante](audit/verification-integrale.json)

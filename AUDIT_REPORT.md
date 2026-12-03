@@ -108,3 +108,7 @@ Les 460 fiches restantes ont été examinées et documentées dans les trois reg
 ## Suite à partir de `987394f`
 
 Le lot a révisé 267 définitions, corrigé cinq translittérations grecques et rectifié les associations Strong de 26 versets. La file des gloses à accolade initiale a été traitée. G7192 conserve un blocage textuel documenté. [Résultats et point de reprise](audit/MISSION-SUITE-987394F.md)
+
+## Vérification intégrale et corrections à partir de `41f9710`
+
+Trois variantes clôturées sur le lemme, la transcription, les champs français, les associations présentes et le contexte philologique et théologique. Deux notices françaises ont été révisées. Deux associations ont été rectifiées dans les Actes et le texte Segond est conservé. Les autres contrôles structurels et révisions précédents ne sont pas inclus dans le compteur intégral. [Registre et preuves](audit/verification-integrale.json)
