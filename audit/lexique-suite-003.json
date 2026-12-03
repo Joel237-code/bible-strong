@@ -4,7 +4,9 @@
   "audit_lsj": 47005684228,
   "source_rahlfs": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/",
   "statuts": {
-    "à vérifier": 66
+    "corrigé": 51,
+    "à vérifier": 14,
+    "ambigu": 1
   },
   "variantes": [
     {
@@ -51,9 +53,32 @@
         "713830"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un chérubin",
+        "gloss_expanded_fr": "un chérubin",
+        "summary_fr": "un chérubin",
+        "definition_fr": "un chérubin"
+      },
+      "occurrence_revue": {
+        "index": 1840,
+        "reference": "Gen.3.24",
+        "forme": "χερουβιμ",
+        "lemme": "χερούβ",
+        "accentuation_identique": true,
+        "morphologie": "N.APN",
+        "lexique": "713830"
+      },
+      "translitteration_tbesg": "cheroub",
+      "nouvelle_valeur": {
+        "gloss_fr": "chérubin",
+        "gloss_expanded_fr": "chérubin",
+        "summary_fr": "chérubin",
+        "definition_fr": "Nom d’un être associé à la garde du chemin de l’arbre de vie. Rahlfs transmet la forme transcrite plurielle χερουβιμ avec l’article neutre pluriel en Genèse 3.24."
+      },
+      "justification": "Nom d’un être associé à la garde du chemin de l’arbre de vie. Rahlfs transmet la forme transcrite plurielle χερουβιμ avec l’article neutre pluriel en Genèse 3.24."
     },
     {
       "strong": "G9720",
@@ -81,14 +106,32 @@
         "713835"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n113853",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "rendre stérile",
+        "gloss_expanded_fr": "rendre stérile",
+        "summary_fr": "rendre stérile",
+        "definition_fr": "rendre stérile"
+      },
+      "translitteration_tbesg": "chersoō",
+      "nouvelle_valeur": {
+        "gloss_fr": "assécher, rendre inculte",
+        "gloss_expanded_fr": "assécher, rendre inculte",
+        "summary_fr": "assécher, rendre inculte",
+        "definition_fr": "Transformer en terre sèche ou laisser devenir stérile. Le LSJ donne un passif pour un terrain laissé à l’abandon en Proverbes 24.46 (31)."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n113853",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Transformer en terre sèche ou laisser devenir stérile. Le LSJ donne un passif pour un terrain laissé à l’abandon en Proverbes 24.46 (31)."
     },
     {
       "strong": "G9723",
@@ -125,14 +168,32 @@
         "713849"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n113927",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "veuvage",
+        "gloss_expanded_fr": "veuvage",
+        "summary_fr": "veuvage",
+        "definition_fr": "veuvage"
+      },
+      "translitteration_tbesg": "chēreia",
+      "nouvelle_valeur": {
+        "gloss_fr": "veuvage",
+        "gloss_expanded_fr": "veuvage",
+        "summary_fr": "veuvage",
+        "definition_fr": "État d’une personne qui a perdu son conjoint, surtout d’une femme dans les attestations du LSJ. Chez Philon, le mot peut exprimer au figuré la privation."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n113927",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "État d’une personne qui a perdu son conjoint, surtout d’une femme dans les attestations du LSJ. Chez Philon, le mot peut exprimer au figuré la privation."
     },
     {
       "strong": "G9724",
@@ -178,14 +239,32 @@
         "713851"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n113929",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "veuvage",
+        "gloss_expanded_fr": "veuvage",
+        "summary_fr": "veuvage",
+        "definition_fr": "veuvage"
+      },
+      "translitteration_tbesg": "chēreusis",
+      "nouvelle_valeur": {
+        "gloss_fr": "veuvage, séparation d’avec le mari",
+        "gloss_expanded_fr": "veuvage, séparation d’avec le mari",
+        "summary_fr": "veuvage, séparation d’avec le mari",
+        "definition_fr": "État de veuvage en Genèse 38.14 et Judith 8.5. Le LSJ relève un sens juridique de séparation dans les lois de Gortyne."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n113929",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "État de veuvage en Genèse 38.14 et Judith 8.5. Le LSJ relève un sens juridique de séparation dans les lois de Gortyne."
     },
     {
       "strong": "G9730",
@@ -213,9 +292,32 @@
         "713860"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "mille fois plus",
+        "gloss_expanded_fr": "mille fois plus",
+        "summary_fr": "mille fois plus",
+        "definition_fr": "mille fois plus"
+      },
+      "occurrence_revue": {
+        "index": 101748,
+        "reference": "Deut.1.11",
+        "forme": "χιλιοπλασίως",
+        "lemme": "χιλιοπλασίως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "713860"
+      },
+      "translitteration_tbesg": "chilioplasiōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "mille fois autant",
+        "gloss_expanded_fr": "mille fois autant",
+        "summary_fr": "mille fois autant",
+        "definition_fr": "Adverbe multiplicatif qui signifie « mille fois autant ». En Deutéronome 1.11, il précise l’augmentation souhaitée par Moïse dans sa bénédiction."
+      },
+      "justification": "Adverbe multiplicatif qui signifie « mille fois autant ». En Deutéronome 1.11, il précise l’augmentation souhaitée par Moïse dans sa bénédiction."
     },
     {
       "strong": "G9731",
@@ -252,14 +354,32 @@
         "713861"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114018",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "mille",
+        "gloss_expanded_fr": "mille",
+        "summary_fr": "mille",
+        "definition_fr": "mille"
+      },
+      "translitteration_tbesg": "chilios",
+      "nouvelle_valeur": {
+        "gloss_fr": "mille",
+        "gloss_expanded_fr": "mille",
+        "summary_fr": "mille",
+        "definition_fr": "Numéral désignant dix centaines. Le LSJ renvoie à la forme plurielle χίλιοι, sous laquelle est traité le cardinal."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114018",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Numéral désignant dix centaines. Le LSJ renvoie à la forme plurielle χίλιοι, sous laquelle est traité le cardinal."
     },
     {
       "strong": "G9734",
@@ -287,14 +407,32 @@
         "713867"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114068",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "neiger",
+        "gloss_expanded_fr": "neiger",
+        "summary_fr": "neiger",
+        "definition_fr": "neiger"
+      },
+      "translitteration_tbesg": "chionoomai",
+      "nouvelle_valeur": {
+        "gloss_fr": "devenir blanc comme neige",
+        "gloss_expanded_fr": "devenir blanc comme neige",
+        "summary_fr": "devenir blanc comme neige",
+        "definition_fr": "Verbe donné au passif pour une blancheur neigeuse. Le LSJ relève ce sens en Psaume 67 (68).15."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114068",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Verbe donné au passif pour une blancheur neigeuse. Le LSJ relève ce sens en Psaume 67 (68).15."
     },
     {
       "strong": "G9736",
@@ -322,14 +460,32 @@
         "713874"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114132",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "objet de railleries",
+        "gloss_expanded_fr": "objet de railleries",
+        "summary_fr": "objet de railleries",
+        "definition_fr": "objet de railleries"
+      },
+      "translitteration_tbesg": "chleuasma",
+      "nouvelle_valeur": {
+        "gloss_fr": "raillerie, dérision",
+        "gloss_expanded_fr": "raillerie, dérision",
+        "summary_fr": "raillerie, dérision",
+        "definition_fr": "Moquerie ou traitement qui expose quelqu’un au ridicule. Le LSJ cite Job 12.4 dans une plainte à propos de ce traitement."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114132",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Moquerie ou traitement qui expose quelqu’un au ridicule. Le LSJ cite Job 12.4 dans une plainte à propos de ce traitement."
     },
     {
       "strong": "G9738",
@@ -375,14 +531,32 @@
         "713876"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114156",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "bracelet de bras",
+        "gloss_expanded_fr": "bracelet de bras",
+        "summary_fr": "bracelet de bras",
+        "definition_fr": "bracelet de bras"
+      },
+      "translitteration_tbesg": "chlidōn",
+      "nouvelle_valeur": {
+        "gloss_fr": "bracelet, anneau de parure",
+        "gloss_expanded_fr": "bracelet, anneau de parure",
+        "summary_fr": "bracelet, anneau de parure",
+        "definition_fr": "Ornement porté au bras ou à la cheville selon les attestations du LSJ. Le pluriel figure dans la remise de parures en Nombres 31.50."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114156",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Ornement porté au bras ou à la cheville selon les attestations du LSJ. Le pluriel figure dans la remise de parures en Nombres 31.50."
     },
     {
       "strong": "G9739",
@@ -419,14 +593,32 @@
         "713879"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114218",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "être verdâtre",
+        "gloss_expanded_fr": "être verdâtre",
+        "summary_fr": "être verdâtre",
+        "definition_fr": "être verdâtre"
+      },
+      "translitteration_tbesg": "chlōrizō",
+      "nouvelle_valeur": {
+        "gloss_fr": "tirer sur le vert ou le pâle",
+        "gloss_expanded_fr": "tirer sur le vert ou le pâle",
+        "summary_fr": "tirer sur le vert ou le pâle",
+        "definition_fr": "Présenter une nuance verdâtre ou pâle. Le LSJ cite les marques décrites en Lévitique 13.49 et 14.37."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114218",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Présenter une nuance verdâtre ou pâle. Le LSJ cite les marques décrites en Lévitique 13.49 et 14.37."
     },
     {
       "strong": "G9740",
@@ -454,14 +646,32 @@
         "713881"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114233",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "verdeur",
+        "gloss_expanded_fr": "verdeur",
+        "summary_fr": "verdeur",
+        "definition_fr": "verdeur"
+      },
+      "translitteration_tbesg": "chlōrotēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "teinte verte, jaune ou pâle",
+        "gloss_expanded_fr": "teinte verte, jaune ou pâle",
+        "summary_fr": "teinte verte, jaune ou pâle",
+        "definition_fr": "Nom d’une couleur qui varie selon le support. Le LSJ relève la verdeur de la végétation, la teinte de l’or au Psaume 67 (68).14 et la pâleur du corps."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114233",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Nom d’une couleur qui varie selon le support. Le LSJ relève la verdeur de la végétation, la teinte de l’or au Psaume 67 (68).14 et la pâleur du corps."
     },
     {
       "strong": "G9743",
@@ -507,14 +717,32 @@
         "713899"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114335",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "choléra",
+        "gloss_expanded_fr": "choléra",
+        "summary_fr": "choléra",
+        "definition_fr": "choléra"
+      },
+      "translitteration_tbesg": "cholera",
+      "nouvelle_valeur": {
+        "gloss_fr": "affection à vomissements et diarrhée",
+        "gloss_expanded_fr": "affection à vomissements et diarrhée",
+        "summary_fr": "affection à vomissements et diarrhée",
+        "definition_fr": "Nom médical ancien d’un trouble avec évacuations violentes, dont le LSJ donne plusieurs descriptions. L’emploi historique ne suffit pas à identifier le choléra moderne."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114335",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Nom médical ancien d’un trouble avec évacuations violentes, dont le LSJ donne plusieurs descriptions. L’emploi historique ne suffit pas à identifier le choléra moderne."
     },
     {
       "strong": "G9745",
@@ -542,14 +770,32 @@
         "713905"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114374",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "de grains concassés",
+        "gloss_expanded_fr": "de grains concassés",
+        "summary_fr": "de grains concassés",
+        "definition_fr": "de grains concassés"
+      },
+      "translitteration_tbesg": "chondritēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "de farine grossière",
+        "gloss_expanded_fr": "de farine grossière",
+        "summary_fr": "de farine grossière",
+        "definition_fr": "Qualifie un pain ou un aliment fabriqué avec des grains grossièrement moulus. Le LSJ relève le mot en Genèse 40.16 et dans des descriptions culinaires."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114374",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Qualifie un pain ou un aliment fabriqué avec des grains grossièrement moulus. Le LSJ relève le mot en Genèse 40.16 et dans des descriptions culinaires."
     },
     {
       "strong": "G9750",
@@ -595,9 +841,32 @@
         "713918"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une patrouille",
+        "gloss_expanded_fr": "une patrouille",
+        "summary_fr": "une patrouille",
+        "definition_fr": "une patrouille"
+      },
+      "occurrence_revue": {
+        "index": 22451,
+        "reference": "Gen.36.22",
+        "forme": "Χορρι",
+        "lemme": "Χορρι",
+        "accentuation_identique": false,
+        "morphologie": "N.NSM",
+        "lexique": "713918"
+      },
+      "translitteration_tbesg": "chorri",
+      "nouvelle_valeur": {
+        "gloss_fr": "Chorri",
+        "gloss_expanded_fr": "Chorri",
+        "summary_fr": "Chorri",
+        "definition_fr": "Nom propre transcrit sous la forme Χορρι dans la généalogie de Genèse 36.22. Il désigne l’un des fils de Lotan dans ce verset."
+      },
+      "justification": "Nom propre transcrit sous la forme Χορρι dans la généalogie de Genèse 36.22. Il désigne l’un des fils de Lotan dans ce verset."
     },
     {
       "strong": "G9752",
@@ -625,14 +894,32 @@
         "713922"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114507",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "être envahi par la végétation",
+        "gloss_expanded_fr": "être envahi par la végétation",
+        "summary_fr": "être envahi par la végétation",
+        "definition_fr": "être envahi par la végétation"
+      },
+      "translitteration_tbesg": "chortomaneō",
+      "nouvelle_valeur": {
+        "gloss_fr": "se couvrir d’herbes",
+        "gloss_expanded_fr": "se couvrir d’herbes",
+        "summary_fr": "se couvrir d’herbes",
+        "definition_fr": "Pousser de manière envahissante ou être gagné par la végétation. Le LSJ cite l’image du terrain de Proverbes 24.46 (31)."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114507",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Pousser de manière envahissante ou être gagné par la végétation. Le LSJ cite l’image du terrain de Proverbes 24.46 (31)."
     },
     {
       "strong": "G9758",
@@ -678,14 +965,32 @@
         "713962"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114718",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une onction",
+        "gloss_expanded_fr": "une onction",
+        "summary_fr": "une onction",
+        "definition_fr": "une onction"
+      },
+      "translitteration_tbesg": "chrisis",
+      "nouvelle_valeur": {
+        "gloss_fr": "action d’enduire, onction",
+        "gloss_expanded_fr": "action d’enduire, onction",
+        "summary_fr": "action d’enduire, onction",
+        "definition_fr": "Application d’une substance par frottement ou en l’étalant. Le LSJ distingue les emplois ordinaires ou médicaux de l’onction rituelle en Exode 29.21."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114718",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Application d’une substance par frottement ou en l’étalant. Le LSJ distingue les emplois ordinaires ou médicaux de l’onction rituelle en Exode 29.21."
     },
     {
       "strong": "G9760",
@@ -713,14 +1018,32 @@
         "713970"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114787",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "briller comme l’or",
+        "gloss_expanded_fr": "briller comme l’or",
+        "summary_fr": "briller comme l’or",
+        "definition_fr": "briller comme l’or"
+      },
+      "translitteration_tbesg": "chrusaugeō",
+      "nouvelle_valeur": {
+        "gloss_fr": "briller comme l’or",
+        "gloss_expanded_fr": "briller comme l’or",
+        "summary_fr": "briller comme l’or",
+        "definition_fr": "Émettre un éclat comparable à celui de l’or. Le LSJ relève le verbe dans le tableau de Job 37.22."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114787",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Émettre un éclat comparable à celui de l’or. Le LSJ relève le verbe dans le tableau de Job 37.22."
     },
     {
       "strong": "G9761",
@@ -736,14 +1059,32 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n114994",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "travaillé en or",
+        "gloss_expanded_fr": "travaillé en or",
+        "summary_fr": "travaillé en or",
+        "definition_fr": "travaillé en or"
+      },
+      "translitteration_tbesg": "chrusotoreutos",
+      "nouvelle_valeur": {
+        "gloss_fr": "travaillé en relief dans l’or",
+        "gloss_expanded_fr": "travaillé en relief dans l’or",
+        "summary_fr": "travaillé en relief dans l’or",
+        "definition_fr": "Adjectif appliqué à une pièce d’orfèvrerie en relief. Le LSJ relève le terme dans les instructions d’Exode 25.17 (18)."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n114994",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Adjectif appliqué à une pièce d’orfèvrerie en relief. Le LSJ relève le terme dans les instructions d’Exode 25.17 (18)."
     },
     {
       "strong": "G9763",
@@ -771,14 +1112,32 @@
         "713984"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115074",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "étendue",
+        "gloss_expanded_fr": "étendue",
+        "summary_fr": "étendue",
+        "definition_fr": "étendue"
+      },
+      "translitteration_tbesg": "chudaios",
+      "nouvelle_valeur": {
+        "gloss_fr": "abondant, répandu",
+        "gloss_expanded_fr": "abondant, répandu",
+        "summary_fr": "abondant, répandu",
+        "definition_fr": "Adjectif de ce qui se répand à flots ou existe en abondance. Le LSJ cite l’accroissement décrit en Exode 1.7 et relève aussi le sens de commun ou ordinaire."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115074",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Adjectif de ce qui se répand à flots ou existe en abondance. Le LSJ cite l’accroissement décrit en Exode 1.7 et relève aussi le sens de commun ou ordinaire."
     },
     {
       "strong": "G9764",
@@ -815,14 +1174,32 @@
         "713986"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115095",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une augmentation",
+        "gloss_expanded_fr": "une augmentation",
+        "summary_fr": "une augmentation",
+        "definition_fr": "une augmentation"
+      },
+      "translitteration_tbesg": "chuma",
+      "nouvelle_valeur": {
+        "gloss_fr": "matière versée, liquide",
+        "gloss_expanded_fr": "matière versée, liquide",
+        "summary_fr": "matière versée, liquide",
+        "definition_fr": "Ce qui coule ou a été versé. Le LSJ relève des emplois pour les liquides et, dans des inscriptions, un sens de lingot ou de barre coulée."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115095",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Ce qui coule ou a été versé. Le LSJ relève des emplois pour les liquides et, dans des inscriptions, un sens de lingot ou de barre coulée."
     },
     {
       "strong": "G9767",
@@ -838,14 +1215,32 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115135",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Une casserole",
+        "gloss_expanded_fr": "Une casserole",
+        "summary_fr": "Une casserole",
+        "definition_fr": "Une casserole"
+      },
+      "translitteration_tbesg": "chutrogaulos",
+      "nouvelle_valeur": {
+        "gloss_fr": "pot, récipient de type seau",
+        "gloss_expanded_fr": "pot, récipient de type seau",
+        "summary_fr": "pot, récipient de type seau",
+        "definition_fr": "Récipient que le LSJ décrit comme un pot, probablement comparable à un seau. Il relève le terme en 3 Règnes 7.24 (38) et dans des inventaires."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115135",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Récipient que le LSJ décrit comme un pot, probablement comparable à un seau. Il relève le terme en 3 Règnes 7.24 (38) et dans des inventaires."
     },
     {
       "strong": "G9769",
@@ -927,14 +1322,32 @@
         "714005"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115179",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "objet coulé en métal",
+        "gloss_expanded_fr": "objet coulé en métal",
+        "summary_fr": "objet coulé en métal",
+        "definition_fr": "objet coulé en métal"
+      },
+      "translitteration_tbesg": "chōneuma",
+      "nouvelle_valeur": {
+        "gloss_fr": "ouvrage de métal fondu",
+        "gloss_expanded_fr": "ouvrage de métal fondu",
+        "summary_fr": "ouvrage de métal fondu",
+        "definition_fr": "Objet obtenu en coulant du métal, notamment une image de métal fondu. Le LSJ cite Deutéronome 9.12."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115179",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Objet obtenu en coulant du métal, notamment une image de métal fondu. Le LSJ cite Deutéronome 9.12."
     },
     {
       "strong": "G9775",
@@ -971,14 +1384,32 @@
         "714006"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115180",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "objet coulé en métal",
+        "gloss_expanded_fr": "objet coulé en métal",
+        "summary_fr": "objet coulé en métal",
+        "definition_fr": "objet coulé en métal"
+      },
+      "translitteration_tbesg": "chōneusis",
+      "nouvelle_valeur": {
+        "gloss_fr": "fonte du métal",
+        "gloss_expanded_fr": "fonte du métal",
+        "summary_fr": "fonte du métal",
+        "definition_fr": "Opération de couler ou fondre le métal, rapprochée par le LSJ de χωνεία. Le mot figure en 2 Chroniques 4.3 dans un contexte de fabrication."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115180",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Opération de couler ou fondre le métal, rapprochée par le LSJ de χωνεία. Le mot figure en 2 Chroniques 4.3 dans un contexte de fabrication."
     },
     {
       "strong": "G9776",
@@ -1024,14 +1455,32 @@
         "714007"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115182",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "four de fonderie",
+        "gloss_expanded_fr": "four de fonderie",
+        "summary_fr": "four de fonderie",
+        "definition_fr": "four de fonderie"
+      },
+      "translitteration_tbesg": "chōneutērion",
+      "nouvelle_valeur": {
+        "gloss_fr": "four de fusion",
+        "gloss_expanded_fr": "four de fusion",
+        "summary_fr": "four de fusion",
+        "definition_fr": "Fourneau conçu pour fondre du métal. Le LSJ cite 3 Règnes 8.51, où le fourneau intervient dans une image."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115182",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Fourneau conçu pour fondre du métal. Le LSJ cite 3 Règnes 8.51, où le fourneau intervient dans une image."
     },
     {
       "strong": "G9777",
@@ -1059,14 +1508,32 @@
         "714008"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115183",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "fondeur",
+        "gloss_expanded_fr": "fondeur",
+        "summary_fr": "fondeur",
+        "definition_fr": "fondeur"
+      },
+      "translitteration_tbesg": "chōneutēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "fondeur",
+        "gloss_expanded_fr": "fondeur",
+        "summary_fr": "fondeur",
+        "definition_fr": "Artisan qui fond ou coule le métal. Le LSJ relève le nom de métier en Juges 17.4 dans le manuscrit alexandrin ainsi que dans une inscription."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115183",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Artisan qui fond ou coule le métal. Le LSJ relève le nom de métier en Juges 17.4 dans le manuscrit alexandrin ainsi que dans une inscription."
     },
     {
       "strong": "G9780",
@@ -1112,7 +1579,7 @@
         "714017"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115217",
@@ -1123,7 +1590,34 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "séparation",
+        "gloss_expanded_fr": "séparation",
+        "summary_fr": "séparation",
+        "definition_fr": "séparation"
+      },
+      "occurrence_revue": {
+        "index": 64189,
+        "reference": "Lev.12.2",
+        "forme": "χωρισμοῦ",
+        "lemme": "χωρίσμος",
+        "accentuation_identique": false,
+        "morphologie": "N.GSM",
+        "lexique": "714017"
+      },
+      "translitteration_tbesg": "chōrismos",
+      "nouvelle_valeur": {
+        "gloss_fr": "séparation, mise à part",
+        "gloss_expanded_fr": "séparation, mise à part",
+        "summary_fr": "séparation, mise à part",
+        "definition_fr": "Nom de l’action ou de l’état de séparation. En Lévitique 12.2, le génitif s’inscrit dans l’expression de la période de mise à part. Le cadre rituel vient de la prescription."
+      },
+      "justification": "Nom de l’action ou de l’état de séparation. En Lévitique 12.2, le génitif s’inscrit dans l’expression de la période de mise à part. Le cadre rituel vient de la prescription.",
+      "preuve_lsj_retenue": {
+        "id": "n115217",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      }
     },
     {
       "strong": "G9781",
@@ -1169,14 +1663,32 @@
         "714018"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115224",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "explorer",
+        "gloss_expanded_fr": "explorer",
+        "summary_fr": "explorer",
+        "definition_fr": "explorer"
+      },
+      "translitteration_tbesg": "chōrobateō",
+      "nouvelle_valeur": {
+        "gloss_fr": "arpenter, mesurer un terrain",
+        "gloss_expanded_fr": "arpenter, mesurer un terrain",
+        "summary_fr": "arpenter, mesurer un terrain",
+        "definition_fr": "Mesurer un espace au pas ou par un procédé d’arpentage. Le LSJ cite la reconnaissance du territoire en Josué 18.8 et un sens technique lié au niveau chez Héron."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115224",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "justification": "Mesurer un espace au pas ou par un procédé d’arpentage. Le LSJ cite la reconnaissance du territoire en Josué 18.8 et un sens technique lié au niveau chez Héron."
     },
     {
       "strong": "G9783",
@@ -1222,14 +1734,32 @@
         "714023"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115318",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "psaltérion",
+        "gloss_expanded_fr": "psaltérion",
+        "summary_fr": "psaltérion",
+        "definition_fr": "psaltérion"
+      },
+      "translitteration_tbesg": "psaltērion",
+      "nouvelle_valeur": {
+        "gloss_fr": "psaltérion, instrument à cordes",
+        "gloss_expanded_fr": "psaltérion, instrument à cordes",
+        "summary_fr": "psaltérion, instrument à cordes",
+        "definition_fr": "Instrument à cordes comparable, selon les attestations, à une harpe ou à un psaltérion. Le LSJ cite Genèse 4.21 et des descriptions grecques d’instruments."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115318",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Instrument à cordes comparable, selon les attestations, à une harpe ou à un psaltérion. Le LSJ cite Genèse 4.21 et des descriptions grecques d’instruments."
     },
     {
       "strong": "G9784",
@@ -1257,14 +1787,32 @@
         "714025"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115322",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "accords joués sur des cordes",
+        "gloss_expanded_fr": "accords joués sur des cordes",
+        "summary_fr": "accords joués sur des cordes",
+        "definition_fr": "accords joués sur des cordes"
+      },
+      "translitteration_tbesg": "psaltos",
+      "nouvelle_valeur": {
+        "gloss_fr": "chanté avec accompagnement",
+        "gloss_expanded_fr": "chanté avec accompagnement",
+        "summary_fr": "chanté avec accompagnement",
+        "definition_fr": "Adjectif qui qualifie ce qui est chanté ou chanté avec des cordes. Le LSJ cite l’emploi dans le Psaume 118 (119).54."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115322",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Adjectif qui qualifie ce qui est chanté ou chanté avec des cordes. Le LSJ cite l’emploi dans le Psaume 118 (119).54."
     },
     {
       "strong": "G9785",
@@ -1292,14 +1840,32 @@
         "714026"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115324",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "chanter avec des instruments à cordes",
+        "gloss_expanded_fr": "chanter avec des instruments à cordes",
+        "summary_fr": "chanter avec des instruments à cordes",
+        "definition_fr": "chanter avec des instruments à cordes"
+      },
+      "translitteration_tbesg": "psaltōdeō",
+      "nouvelle_valeur": {
+        "gloss_fr": "chanter au son d’un instrument à cordes",
+        "gloss_expanded_fr": "chanter au son d’un instrument à cordes",
+        "summary_fr": "chanter au son d’un instrument à cordes",
+        "definition_fr": "Exécuter un chant accompagné d’un instrument du type de la harpe. Le LSJ relève ce verbe en 2 Chroniques 5.13."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115324",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Exécuter un chant accompagné d’un instrument du type de la harpe. Le LSJ relève ce verbe en 2 Chroniques 5.13."
     },
     {
       "strong": "G9786",
@@ -1345,14 +1911,32 @@
         "714027"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115325",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "chantre de psaumes",
+        "gloss_expanded_fr": "chantre de psaumes",
+        "summary_fr": "chantre de psaumes",
+        "definition_fr": "chantre de psaumes"
+      },
+      "translitteration_tbesg": "psaltōdos",
+      "nouvelle_valeur": {
+        "gloss_fr": "chantre",
+        "gloss_expanded_fr": "chantre",
+        "summary_fr": "chantre",
+        "definition_fr": "Exécutant de chants, notamment dans le service du sanctuaire. Le LSJ rapproche le mot de ψαλμῳδός et cite 1 Chroniques 9.33 et 2 Chroniques 5.12."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115325",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Exécutant de chants, notamment dans le service du sanctuaire. Le LSJ rapproche le mot de ψαλμῳδός et cite 1 Chroniques 9.33 et 2 Chroniques 5.12."
     },
     {
       "strong": "G9788",
@@ -1389,7 +1973,7 @@
         "714033"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115284",
@@ -1400,7 +1984,34 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "brouillard",
+        "gloss_expanded_fr": "brouillard",
+        "summary_fr": "brouillard",
+        "definition_fr": "brouillard"
+      },
+      "occurrence_revue": {
+        "index": 438527,
+        "reference": "Cant.5.2",
+        "forme": "ψεκάδων",
+        "lemme": "ψεκάς",
+        "accentuation_identique": false,
+        "morphologie": "N.GPF",
+        "lexique": "714033"
+      },
+      "translitteration_tbesg": "psekas",
+      "nouvelle_valeur": {
+        "gloss_fr": "goutte, fine pluie",
+        "gloss_expanded_fr": "goutte, fine pluie",
+        "summary_fr": "goutte, fine pluie",
+        "definition_fr": "Nom de petites gouttes d’eau. Le génitif pluriel ψεκάδων désigne dans le Cantique 5.2 les gouttes nocturnes dont sont mouillés les cheveux."
+      },
+      "justification": "Nom de petites gouttes d’eau. Le génitif pluriel ψεκάδων désigne dans le Cantique 5.2 les gouttes nocturnes dont sont mouillés les cheveux.",
+      "preuve_lsj_retenue": {
+        "id": "n115284",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      }
     },
     {
       "strong": "G9791",
@@ -1446,14 +2057,32 @@
         "714049"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115622",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "tangible",
+        "gloss_expanded_fr": "tangible",
+        "summary_fr": "tangible",
+        "definition_fr": "tangible"
+      },
+      "translitteration_tbesg": "psēlaphētos",
+      "nouvelle_valeur": {
+        "gloss_fr": "palpable",
+        "gloss_expanded_fr": "palpable",
+        "summary_fr": "palpable",
+        "definition_fr": "Que l’on peut sentir au toucher. Le LSJ cite l’image des ténèbres palpables en Exode 10.21."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115622",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Que l’on peut sentir au toucher. Le LSJ cite l’image des ténèbres palpables en Exode 10.21."
     },
     {
       "strong": "G9797",
@@ -1499,14 +2128,32 @@
         "714058"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115786",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un flanc",
+        "gloss_expanded_fr": "un flanc",
+        "summary_fr": "un flanc",
+        "definition_fr": "un flanc"
+      },
+      "translitteration_tbesg": "psoa",
+      "nouvelle_valeur": {
+        "gloss_fr": "muscle des reins, région lombaire",
+        "gloss_expanded_fr": "muscle des reins, région lombaire",
+        "summary_fr": "muscle des reins, région lombaire",
+        "definition_fr": "Nom des parties charnues du bas du dos, souvent au pluriel. Le LSJ cite des emplois anatomiques et leur mention en Lévitique 3.9."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115786",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Nom des parties charnues du bas du dos, souvent au pluriel. Le LSJ cite des emplois anatomiques et leur mention en Lévitique 3.9."
     },
     {
       "strong": "G9801",
@@ -1552,14 +2199,32 @@
         "714066"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115827",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "rafraîchissement",
+        "gloss_expanded_fr": "rafraîchissement",
+        "summary_fr": "rafraîchissement",
+        "definition_fr": "rafraîchissement"
+      },
+      "translitteration_tbesg": "psugmos",
+      "nouvelle_valeur": {
+        "gloss_fr": "refroidissement, frisson",
+        "gloss_expanded_fr": "refroidissement, frisson",
+        "summary_fr": "refroidissement, frisson",
+        "definition_fr": "Nom de la sensation de froid ou d’humidité, parfois d’un frisson médical. Le LSJ distingue un emploi pour un lieu de séchage des filets en Ézéchiel 26.5 et 26.14."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115827",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Nom de la sensation de froid ou d’humidité, parfois d’un frisson médical. Le LSJ distingue un emploi pour un lieu de séchage des filets en Ézéchiel 26.5 et 26.14."
     },
     {
       "strong": "G9803",
@@ -1587,14 +2252,32 @@
         "714068"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n115862",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une puce",
+        "gloss_expanded_fr": "une puce",
+        "summary_fr": "une puce",
+        "definition_fr": "une puce"
+      },
+      "translitteration_tbesg": "psullos",
+      "nouvelle_valeur": {
+        "gloss_fr": "puce",
+        "gloss_expanded_fr": "puce",
+        "summary_fr": "puce",
+        "definition_fr": "Nom d’insecte que le LSJ rapproche de ψύλλα. Il signale aussi des emplois spécialisés avec un qualificatif ou dans des gloses anatomiques."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115862",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Nom d’insecte que le LSJ rapproche de ψύλλα. Il signale aussi des emplois spécialisés avec un qualificatif ou dans des gloses anatomiques."
     },
     {
       "strong": "G9806",
@@ -1622,14 +2305,32 @@
         "714080"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116007",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "souffrir de gale chronique",
+        "gloss_expanded_fr": "souffrir de gale chronique",
+        "summary_fr": "souffrir de gale chronique",
+        "definition_fr": "souffrir de gale chronique"
+      },
+      "translitteration_tbesg": "psōragriaō",
+      "nouvelle_valeur": {
+        "gloss_fr": "avoir de fortes démangeaisons",
+        "gloss_expanded_fr": "avoir de fortes démangeaisons",
+        "summary_fr": "avoir de fortes démangeaisons",
+        "definition_fr": "Être atteint d’une affection qui provoque une démangeaison prononcée. Le LSJ cite Lévitique 22.22. L’expression ancienne ne suffit pas à établir un diagnostic moderne."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116007",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "justification": "Être atteint d’une affection qui provoque une démangeaison prononcée. Le LSJ cite Lévitique 22.22. L’expression ancienne ne suffit pas à établir un diagnostic moderne."
     },
     {
       "strong": "G9807",
@@ -1675,7 +2376,7 @@
         "714082"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116030",
@@ -1686,7 +2387,30 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un bord",
+        "gloss_expanded_fr": "un bord",
+        "summary_fr": "un bord",
+        "definition_fr": "un bord"
+      },
+      "occurrence_revue": {
+        "index": 49630,
+        "reference": "Exod.28.32",
+        "forme": "ᾤαν",
+        "lemme": "ᾤα",
+        "accentuation_identique": true,
+        "morphologie": "N.ASF",
+        "lexique": "714082"
+      },
+      "translitteration_tbesg": "ōa",
+      "nouvelle_valeur": {
+        "gloss_fr": "bordure, lisière",
+        "gloss_expanded_fr": "bordure, lisière",
+        "summary_fr": "bordure, lisière",
+        "definition_fr": "En Exode 28.32, le nom est l’objet du participe « ayant » et se rapporte à ce qui entoure l’ouverture du vêtement pour éviter qu’elle se déchire."
+      },
+      "justification": "En Exode 28.32, le nom est l’objet du participe « ayant » et se rapporte à ce qui entoure l’ouverture du vêtement pour éviter qu’elle se déchire."
     },
     {
       "strong": "G9810",
@@ -1732,14 +2456,32 @@
         "714111"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116181",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "saillie",
+        "gloss_expanded_fr": "saillie",
+        "summary_fr": "saillie",
+        "definition_fr": "saillie"
+      },
+      "translitteration_tbesg": "ōmia",
+      "nouvelle_valeur": {
+        "gloss_fr": "angle ou saillie d’un édifice",
+        "gloss_expanded_fr": "angle ou saillie d’un édifice",
+        "summary_fr": "angle ou saillie d’un édifice",
+        "definition_fr": "Le LSJ rapproche le mot de l’épaule et propose un sens architectural d’angle dans les descriptions de 3 Règnes 6 et 7."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116181",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Le LSJ rapproche le mot de l’épaule et propose un sens architectural d’angle dans les descriptions de 3 Règnes 6 et 7."
     },
     {
       "strong": "G9811",
@@ -1785,7 +2527,7 @@
         "714114"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [
         {
           "id": "n116218",
@@ -1796,7 +2538,34 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "brut",
+        "gloss_expanded_fr": "brut",
+        "summary_fr": "brut",
+        "definition_fr": "brut"
+      },
+      "occurrence_revue": {
+        "index": 10908,
+        "reference": "Gen.21.14",
+        "forme": "ὦμον",
+        "lemme": "ὦμος",
+        "accentuation_identique": false,
+        "morphologie": "N.ASM",
+        "lexique": "714114"
+      },
+      "translitteration_tbesg": "ōmos",
+      "nouvelle_valeur": {
+        "gloss_fr": "sens discuté",
+        "gloss_expanded_fr": "sens discuté",
+        "summary_fr": "sens discuté",
+        "definition_fr": "Le LSJ distingue ὠμός, « cru », et ὦμος, « épaule ». La forme ὦμον attestée en Genèse 21.14 appartient au second. Elle ne confirme pas l’emploi de l’adjectif fourni pour cette fiche."
+      },
+      "justification": "Le LSJ distingue ὠμός, « cru », et ὦμος, « épaule ». La forme ὦμον attestée en Genèse 21.14 appartient au second. Elle ne confirme pas l’emploi de l’adjectif fourni pour cette fiche.",
+      "preuve_lsj_retenue": {
+        "id": "n116219",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      }
     },
     {
       "strong": "G9812",
@@ -1824,14 +2593,32 @@
         "714116"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116225",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "enfanter prématurément",
+        "gloss_expanded_fr": "enfanter prématurément",
+        "summary_fr": "enfanter prématurément",
+        "definition_fr": "enfanter prématurément"
+      },
+      "translitteration_tbesg": "ōmotokeō",
+      "nouvelle_valeur": {
+        "gloss_fr": "mettre bas avant terme",
+        "gloss_expanded_fr": "mettre bas avant terme",
+        "summary_fr": "mettre bas avant terme",
+        "definition_fr": "Donner naissance hors du temps attendu ou avorter, selon le contexte. Le LSJ cite l’image de la mise bas en Job 21.10 et un emploi chez Denys d’Halicarnasse."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116225",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Donner naissance hors du temps attendu ou avorter, selon le contexte. Le LSJ cite l’image de la mise bas en Job 21.10 et un emploi chez Denys d’Halicarnasse."
     },
     {
       "strong": "G9813",
@@ -1847,14 +2634,32 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116299",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "être beau",
+        "gloss_expanded_fr": "être beau",
+        "summary_fr": "être beau",
+        "definition_fr": "être beau"
+      },
+      "translitteration_tbesg": "hōraioomai",
+      "nouvelle_valeur": {
+        "gloss_fr": "être beau, devenir beau",
+        "gloss_expanded_fr": "être beau, devenir beau",
+        "summary_fr": "être beau, devenir beau",
+        "definition_fr": "Verbe de sens passif qui exprime la beauté ou son apparition. Le LSJ relève notamment le mot dans le Cantique et la lamentation de 2 Règnes 1.26."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116299",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Verbe de sens passif qui exprime la beauté ou son apparition. Le LSJ relève notamment le mot dans le Cantique et la lamentation de 2 Règnes 1.26."
     },
     {
       "strong": "G9815",
@@ -1882,14 +2687,32 @@
         "714135"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116305",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "parure",
+        "gloss_expanded_fr": "parure",
+        "summary_fr": "parure",
+        "definition_fr": "parure"
+      },
+      "translitteration_tbesg": "hōraismos",
+      "nouvelle_valeur": {
+        "gloss_fr": "parure, raffinement",
+        "gloss_expanded_fr": "parure, raffinement",
+        "summary_fr": "parure, raffinement",
+        "definition_fr": "Ornement apporté au corps ou à sa présentation. Le LSJ relève aussi un sens figuré d’élégance du style et un emploi associé à l’affectation en Jérémie 4.30."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116305",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Ornement apporté au corps ou à sa présentation. Le LSJ relève aussi un sens figuré d’élégance du style et un emploi associé à l’affectation en Jérémie 4.30."
     },
     {
       "strong": "G9816",
@@ -1926,14 +2749,32 @@
         "714139"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116337",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "en saison",
+        "gloss_expanded_fr": "en saison",
+        "summary_fr": "en saison",
+        "definition_fr": "en saison"
+      },
+      "translitteration_tbesg": "hōrimos",
+      "nouvelle_valeur": {
+        "gloss_fr": "mûr, de saison",
+        "gloss_expanded_fr": "mûr, de saison",
+        "summary_fr": "mûr, de saison",
+        "definition_fr": "Adjectif de ce qui est parvenu à maturité ou paraît au moment habituel. Le LSJ donne des emplois pour les fruits, les céréales et les poissons."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116337",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Adjectif de ce qui est parvenu à maturité ou paraît au moment habituel. Le LSJ donne des emplois pour les fruits, les céréales et les poissons."
     },
     {
       "strong": "G9817",
@@ -1988,14 +2829,32 @@
         "714166"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116466",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "oreilles mutilées",
+        "gloss_expanded_fr": "oreilles mutilées",
+        "summary_fr": "oreilles mutilées",
+        "definition_fr": "oreilles mutilées"
+      },
+      "translitteration_tbesg": "ōtotmētos",
+      "nouvelle_valeur": {
+        "gloss_fr": "aux oreilles entaillées",
+        "gloss_expanded_fr": "aux oreilles entaillées",
+        "summary_fr": "aux oreilles entaillées",
+        "definition_fr": "Adjectif décrivant des oreilles fendues ou coupées. Le LSJ cite les listes de particularités physiques de Lévitique 21.18 et 22.23."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116466",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Adjectif décrivant des oreilles fendues ou coupées. Le LSJ cite les listes de particularités physiques de Lévitique 21.18 et 22.23."
     },
     {
       "strong": "G9821",
@@ -2011,14 +2870,32 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n116482",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "pâleur",
+        "gloss_expanded_fr": "pâleur",
+        "summary_fr": "pâleur",
+        "definition_fr": "pâleur"
+      },
+      "translitteration_tbesg": "ōchra",
+      "nouvelle_valeur": {
+        "gloss_fr": "ocre jaune, atteinte des céréales",
+        "gloss_expanded_fr": "ocre jaune, atteinte des céréales",
+        "summary_fr": "ocre jaune, atteinte des céréales",
+        "definition_fr": "Le LSJ distingue le pigment jaune des textes techniques et, en Deutéronome 28.22, l’emploi pour une maladie qui touche les céréales."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116482",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "justification": "Le LSJ distingue le pigment jaune des textes techniques et, en Deutéronome 28.22, l’emploi pour une maladie qui touche les céréales."
     },
     {
       "strong": "G9822",
@@ -2046,14 +2923,32 @@
         "705680"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n45065",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "étendue",
+        "gloss_expanded_fr": "étendue",
+        "summary_fr": "étendue",
+        "definition_fr": "étendue"
+      },
+      "translitteration_tbesg": "euruchōria",
+      "nouvelle_valeur": {
+        "gloss_fr": "espace ouvert, place libre",
+        "gloss_expanded_fr": "espace ouvert, place libre",
+        "summary_fr": "espace ouvert, place libre",
+        "definition_fr": "Espace disponible pour se déplacer ou s’étendre. Le LSJ relève des emplois concrets et médicaux où le contexte précise ce que cet espace permet."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n45065",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+      },
+      "justification": "Espace disponible pour se déplacer ou s’étendre. Le LSJ relève des emplois concrets et médicaux où le contexte précise ce que cet espace permet."
     },
     {
       "strong": "G9824",
@@ -2099,14 +2994,32 @@
         "706746"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n50491",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng10.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "hin (unité de mesure)",
+        "gloss_expanded_fr": "hin (unité de mesure)",
+        "summary_fr": "hin (unité de mesure)",
+        "definition_fr": "hin (unité de mesure)"
+      },
+      "translitteration_tbesg": "hin",
+      "nouvelle_valeur": {
+        "gloss_fr": "hin, mesure de liquide",
+        "gloss_expanded_fr": "hin, mesure de liquide",
+        "summary_fr": "hin, mesure de liquide",
+        "definition_fr": "Mesure de capacité utilisée pour des liquides dans les textes égyptiens et juifs. Le LSJ cite notamment Exode 29.40, où le nom figure sans déclinaison."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n50491",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng10.xml"
+      },
+      "justification": "Mesure de capacité utilisée pour des liquides dans les textes égyptiens et juifs. Le LSJ cite notamment Exode 29.40, où le nom figure sans déclinaison."
     },
     {
       "strong": "G9825",
@@ -2188,9 +3101,32 @@
         "704027"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Edem",
+        "gloss_expanded_fr": "Edem",
+        "summary_fr": "Edem",
+        "definition_fr": "Edem"
+      },
+      "occurrence_revue": {
+        "index": 902,
+        "reference": "Gen.2.8",
+        "forme": "Εδεμ",
+        "lemme": "Εδεμ",
+        "accentuation_identique": false,
+        "morphologie": "N.DS",
+        "lexique": "704027"
+      },
+      "translitteration_tbesg": "Edem",
+      "nouvelle_valeur": {
+        "gloss_fr": "Éden",
+        "gloss_expanded_fr": "Éden",
+        "summary_fr": "Éden",
+        "definition_fr": "Nom de lieu transcrit Εδεμ. En Genèse 2.8, Dieu y plante un jardin. La graphie grecque figure aussi pour d’autres noms propres et le contexte identifie le lieu."
+      },
+      "justification": "Nom de lieu transcrit Εδεμ. En Genèse 2.8, Dieu y plante un jardin. La graphie grecque figure aussi pour d’autres noms propres et le contexte identifie le lieu."
     },
     {
       "strong": "G9828",
@@ -2353,9 +3289,32 @@
         "711975"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Sutalaam",
+        "gloss_expanded_fr": "Sutalaam",
+        "summary_fr": "Sutalaam",
+        "definition_fr": "Sutalaam"
+      },
+      "occurrence_revue": {
+        "index": 29742,
+        "reference": "Gen.46.20",
+        "forme": "Σουταλααμ",
+        "lemme": "Σουταλααμ",
+        "accentuation_identique": false,
+        "morphologie": "N.NSM",
+        "lexique": "711975"
+      },
+      "translitteration_tbesg": "Soutalaam",
+      "nouvelle_valeur": {
+        "gloss_fr": "Soutalaam",
+        "gloss_expanded_fr": "Soutalaam",
+        "summary_fr": "Soutalaam",
+        "definition_fr": "Nom propre dans l’addition généalogique de la Septante de Genèse 46.20. Le texte le présente parmi les fils d’Éphraïm."
+      },
+      "justification": "Nom propre dans l’addition généalogique de la Septante de Genèse 46.20. Le texte le présente parmi les fils d’Éphraïm."
     },
     {
       "strong": "G9836",
@@ -2383,9 +3342,32 @@
         "712680"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Tam",
+        "gloss_expanded_fr": "Tam",
+        "summary_fr": "Tam",
+        "definition_fr": "Tam"
+      },
+      "occurrence_revue": {
+        "index": 29744,
+        "reference": "Gen.46.20",
+        "forme": "Τααμ",
+        "lemme": "Τααμ",
+        "accentuation_identique": false,
+        "morphologie": "N.NSM",
+        "lexique": "712680"
+      },
+      "translitteration_tbesg": "Taam",
+      "nouvelle_valeur": {
+        "gloss_fr": "Taam",
+        "gloss_expanded_fr": "Taam",
+        "summary_fr": "Taam",
+        "definition_fr": "Nom propre figurant avec Soutalaam dans l’addition généalogique de la Septante à Genèse 46.20, parmi les fils d’Éphraïm."
+      },
+      "justification": "Nom propre figurant avec Soutalaam dans l’addition généalogique de la Septante à Genèse 46.20, parmi les fils d’Éphraïm."
     },
     {
       "strong": "G9840",
@@ -2431,9 +3413,32 @@
         "711962"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Sur",
+        "gloss_expanded_fr": "Sur",
+        "summary_fr": "Sur",
+        "definition_fr": "Sur"
+      },
+      "occurrence_revue": {
+        "index": 7914,
+        "reference": "Gen.16.7",
+        "forme": "Σουρ",
+        "lemme": "Σουρ",
+        "accentuation_identique": true,
+        "morphologie": "N.S",
+        "lexique": "711962"
+      },
+      "translitteration_tbesg": "Sour",
+      "nouvelle_valeur": {
+        "gloss_fr": "Shour",
+        "gloss_expanded_fr": "Shour",
+        "summary_fr": "Shour",
+        "definition_fr": "Nom de lieu transcrit Σουρ dans le grec. En Genèse 16.7, il situe la route près de la source où Agar est rencontrée dans le désert."
+      },
+      "justification": "Nom de lieu transcrit Σουρ dans le grec. En Genèse 16.7, il situe la route près de la source où Agar est rencontrée dans le désert."
     },
     {
       "strong": "G9841",

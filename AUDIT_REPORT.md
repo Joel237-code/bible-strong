@@ -92,3 +92,7 @@ Les 439 fiches restantes parmi les 500 premiers candidats LSJ de l’audit 47005
 ## Suite du lexique grec — état intermédiaire
 
 Le périmètre de 1 066 variantes a été réparti en trois lots de 500, 500 et 66. Les preuves candidates sont indexées. Le premier passage a corrigé 34 fiches et annoté 5 ambiguïtés. Il reste 1 027 définitions identiques à leur résumé. [Rapport et registres de la reprise](audit/LEXIQUE-SUITE.md)
+
+## Suite du lexique grec, reprise à partir de `23c9f25`
+
+Les trois registres existants ont été actualisés par sous-lots. Sur les 1 027 fiches en attente, 557 ont reçu une correction éditoriale et 10 ont reçu une rédaction signalant une ambiguïté. Les 460 autres restent à vérifier. [Décompte et preuves](audit/LEXIQUE-SUITE.md#reprise-à-partir-de-23c9f25)

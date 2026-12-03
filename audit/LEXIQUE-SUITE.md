@@ -29,3 +29,24 @@ G6517, G6633, G6668, G6707 et G6717 exposent un référent, une traduction ou un
 La comparaison avec le commit de départ porte sur toutes les variantes françaises. Le delta attendu comprend exactement les 39 variantes révisées. Les 500 fiches du premier lot LSJ sont préservées. Les caches passent à `logos-shell-fr-v48` et `logos-data-fr-v35`. L’inventaire structurel compte 18 224 variantes, 448 ressources hors ligne et 1 027 définitions encore identiques à leur résumé. La lacune source de lemme déjà documentée subsiste en G2199H.
 
 Chromium a affiché G6368, G6517 et G6305, puis les a rouvertes après le téléchargement des 448 ressources et la coupure du réseau. Les contrôles JavaScript et de diff ont réussi.
+
+## Reprise à partir de `23c9f25`
+
+Les trois registres existants ont servi de file de révision. Le périmètre et les rapprochements déjà consignés ont été conservés. Les lignes ci-dessous comptent uniquement les interventions postérieures à ce commit.
+
+| Lot | À reprendre au départ | Corrigé | Ambigu | Reste à vérifier |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 461 | 324 | 9 | 128 |
+| 2 | 500 | 182 | 0 | 318 |
+| 3 | 66 | 51 | 1 | 14 |
+| Total | 1 027 | 557 | 10 | 460 |
+
+Les 518 rédactions fondées sur les articles LSJ citent l’article retenu et, lorsqu’il a permis d’établir le sens, son renvoi. Les 49 rédactions fondées sur Rahlfs identifient la forme et le passage relus, le numéro du lexique complémentaire et, quand il est pertinent, le rapprochement LSJ. Les 567 lignes modifiées documentent chacune l’ancienne et la nouvelle valeur, le lemme et la transcription TBESG et la raison du choix. Les sources conservent leurs licences telles qu’indiquées dans [SOURCES.md](../docs/SOURCES.md).
+
+En G9118, le LSJ donne une nuit sans lune. En G8900, le contexte de Lévitique 1.16 donne le jabot de l’oiseau. En G9811, Rahlfs atteste ὦμον, « épaule », en Genèse 21.14. Son accentuation et sa construction appuient l’identification nominale dans ce passage. La fiche de ὠμός, « cru », reste ambiguë. Les fiches G7185, G7587, G7785, G7804, G8047, G8191, G8250, G8501, G8519 et G9811 signalent les identifications ou emplois encore incertains.
+
+Le statut « corrigé » porte sur la rédaction et la preuve citée. Une occurrence donnée en exemple ne valide pas toutes les autres. Pour les fiches traitées à partir du LSJ, les références bibliques citées par le lexique demeurent distinctes des contextes grecs directement recoupés. Les données sources, l’alignement Segond, les transcriptions TBESG et les corrections antérieures ont été préservés. Aucune entrée n’est ajoutée au statut « vérifié ». Une validation complète demanderait le contrôle de chaque occurrence pertinente, de la transcription et des variantes, ainsi qu’une revue indépendante.
+
+Les caches sont passés à `logos-shell-fr-v49` et `logos-data-fr-v36`. Le contrôle du delta confirme 567 changements dans les variantes françaises et 25 fichiers préchargés concernés. Les 448 chemins du manifeste sont valides.
+
+Chromium a affiché G9118, G9811 et G6305, puis les a rouvertes après le téléchargement des 448 ressources et la coupure du réseau. Les contrôles JavaScript et de diff ont réussi.
