@@ -7,16 +7,16 @@ Base de travail et dernier commit distant avant la reprise : `c7290d85daad5378ad
 | Contrôle | Résultat |
 | --- | ---: |
 | Variantes contrôlées automatiquement | 18 224 |
-| Définitions françaises révisées | 205 |
-| Sens brefs modifiés | 194 |
-| Résumés modifiés | 196 |
+| Définitions françaises révisées | 207 |
+| Sens brefs modifiés | 196 |
+| Résumés modifiés | 198 |
 | Translittérations corrigées | 32 |
-| Variantes distinctes modifiées dans le lexique | 237 |
+| Variantes distinctes modifiées dans le lexique | 239 |
 | Versets dont les associations Strong ont été corrigées | 5 |
 | Associations segment–Strong retirées / ajoutées | 8 / 10 |
 | Variantes déclarées intégralement vérifiées | 0 |
 
-Les corrections françaises sont des rédactions éditoriales fondées sur les preuves consignées. La comparaison automatique des champs, des translittérations et des index a couvert l’ensemble de la base. La lecture contextuelle a couvert les dix fiches bloquées, les 72 ambiguïtés grecques des quatre registres, 83 entrées hébraïques 20 variantes sensibles et 48 anomalies rédactionnelles grecques supplémentaires. Une revue individuelle des 18 224 entrées et de chaque occurrence reste ouverte.
+Les corrections françaises sont des rédactions éditoriales fondées sur les preuves consignées. La comparaison automatique des champs, des translittérations et des index a couvert l’ensemble de la base. La lecture contextuelle a couvert les dix fiches bloquées, les 72 ambiguïtés grecques des quatre registres, 83 entrées hébraïques 20 variantes sensibles et 48 anomalies rédactionnelles grecques supplémentaires et deux ambiguïtés grecques historiques hors registre. Une revue individuelle des 18 224 entrées et de chaque occurrence reste ouverte.
 
 ### Dix fiches initialement bloquées
 
@@ -44,7 +44,7 @@ Le contrôle des termes sensibles a ciblé notamment le mot « sauver », l’Ha
 
 ## Contrôles techniques et reprise
 
-L’inventaire structurel dénombre 18 224 variantes et 448 ressources hors ligne. Il reste une définition identique à son résumé (G7192) et un lemme absent de la source TBESG (G2199H). Le manifeste existant contient tous les fichiers modifiés. Le cache d’application passe à `logos-shell-fr-v53` et le cache de données à `logos-data-fr-v40`. Chromium a vérifié la recherche par référence et Strong, l’affichage du sens et des sources, la fermeture du glossaire, les notes, les catégories, le surlignage, l’import et l’export, puis la réouverture du passage et des fiches hors ligne à 1280 × 900 et 390 × 844.
+L’inventaire structurel dénombre 18 224 variantes et 448 ressources hors ligne. Il reste une définition identique à son résumé (G7192) et un lemme absent de la source TBESG (G2199H). Le manifeste existant contient tous les fichiers modifiés. Le cache d’application passe à `logos-shell-fr-v54` et le cache de données à `logos-data-fr-v41`. Chromium a vérifié la recherche par référence et Strong, l’affichage du sens et des sources, la fermeture du glossaire, les notes, les catégories, le surlignage, l’import et l’export, puis la réouverture du passage et des fiches hors ligne à 1280 × 900 et 390 × 844.
 
 Le travail de reprise doit conserver G7192 en attente d’un témoin, traiter les ambiguïtés identifiées dans les registres et reprendre les alignements par livre en commençant par les segments du Nouveau Testament balisés sur ponctuation. La revue française et théologique individuelle des variantes hors du périmètre ciblé reste ouverte. Parmi les indicateurs du tri français figurent les gloses mêlant français et anglais et les entrées hébraïques comportant des marqueurs de formatage. Les 13 816 divergences du rapprochement MorphGNT restent des pistes à examiner par occurrence. [Alignements](MISSION-ALIGNEMENTS.md) · [Translittérations](MISSION-TRANSLITTERATIONS.md) · [Règles de validation](../THEOLOGICAL_RULES.md)
 
@@ -53,3 +53,5 @@ La passe des sens brefs a aussi corrigé les 60 gloses hébraïques contenant un
 Après le premier commit `8ccadb0`, une nouvelle passe a réécrit cinq définitions qui répétaient leur sens bref sous une autre ponctuation, puis douze gloses grecques mêlant anglais et français. G7192 affiche désormais un avertissement dans l’application. Les décomptes de ce rapport incluent ces révisions. [Passe des définitions](MISSION-DEFINITIONS.md) · [Registre des cinq répétitions](mission-definitions-breves.json) · [Registre des douze gloses grecques](mission-grec-sens-brefs.json)
 
 Après `c0868ee`, 31 autres définitions très courtes ont été relues à partir de leurs contextes grecs et réécrites. Cinq présentent une incertitude sur le référent ou le sens, ce qui porte à 52 le nombre d’ambiguïtés grecques documentées dans l’ensemble des dossiers repris. [Registre du dernier sous-lot](mission-definitions-tres-courtes.json)
+
+Deux ambiguïtés grecques signalées hors des quatre registres ont été résolues. Le contexte de 1 Règnes 20.7 confirme que l’anglais « fine » signifie « très bien » en G6109. En G6157, les deux articles du LSJ et la forme neutre plurielle d’Ézéchiel 23.20 permettent de distinguer le substantif anatomique et l’adjectif. [Registre historique](mission-ambiguities-historiques.json)

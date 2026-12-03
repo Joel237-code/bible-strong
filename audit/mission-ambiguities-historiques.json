@@ -1,0 +1,52 @@
+[
+  {
+    "strong": "G6109",
+    "variante": "G6109 =",
+    "avant": {
+      "gloss_fr": "amende",
+      "gloss_expanded_fr": "amende",
+      "summary_fr": "amende",
+      "definition_fr": "Sanction pécuniaire ; la glose anglaise fine est ambiguë, cette lecture doit être confirmée par le lemme et le contexte.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "bien, très bien",
+      "gloss_expanded_fr": "bien, très bien",
+      "summary_fr": "bien, très bien",
+      "definition_fr": "En 1 Règnes 20.7, l’interlinéaire grec donne ἀγαθῶς comme réponse favorable possible de Saül, « très bien ». Dans 4 Règnes 11.18 chez Swete, l’adverbe indique que les objets du culte de Baal sont brisés complètement. Le LSJ le rapproche de εὖ, « bien ».",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "ABP, Swete et LSJ",
+        "id": "1 Règnes 20.7, 4 Règnes 11.18 et LSJ n260.14 (ἀγαθῶς)",
+        "url": "https://biblehub.com/interlinear/apostolic/1_samuel/20.htm"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G6157",
+    "variante": "G6157 =",
+    "avant": {
+      "gloss_fr": "vénérable ; digne de respect",
+      "gloss_expanded_fr": "vénérable ; digne de respect",
+      "summary_fr": "Qualifie une personne vénérable ou digne de respect ; la définition source mentionne aussi le sens « pudique, respectueux ».",
+      "definition_fr": "1. des personnes, considérées avec respect, auguste, vénérable, et des femmes, méritant respect, tendre, (Homer)\n2. actif honteux, vénérable, (Odyssée par Homer):—; adverbe -ως(Odyssée par Homer)\n3. comparatifs αἰδοιότερος, (Odyssée par Homer); Sup. αἰδοιέστατος, (Pindar) (ML)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "organes génitaux au neutre, vénérable comme adjectif",
+      "gloss_expanded_fr": "organes génitaux au neutre, vénérable comme adjectif",
+      "summary_fr": "organes génitaux au neutre, vénérable comme adjectif",
+      "definition_fr": "En Ézéchiel 23.20, le neutre pluriel τὰ αἰδοῖα désigne les organes génitaux dans une comparaison. Le LSJ traite cet usage substantivé à l’article αἰδοῖον. L’adjectif αἰδοῖος, affiché par TBESG, peut aussi qualifier une personne vénérable ou respectueuse. Les deux emplois rendent compte de la divergence entre la glose et la définition sources.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "LSJ et Swete",
+        "id": "LSJ n2253 et n2254. Ézéchiel 23.20 (τὰ αἰδοῖα)",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml"
+      }
+    },
+    "controleur": "Codex"
+  }
+]
