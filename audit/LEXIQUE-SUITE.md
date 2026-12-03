@@ -50,3 +50,22 @@ Le statut « corrigé » porte sur la rédaction et la preuve citée. Une occurr
 Les caches sont passés à `logos-shell-fr-v49` et `logos-data-fr-v36`. Le contrôle du delta confirme 567 changements dans les variantes françaises et 25 fichiers préchargés concernés. Les 448 chemins du manifeste sont valides.
 
 Chromium a affiché G9118, G9811 et G6305, puis les a rouvertes après le téléchargement des 448 ressources et la coupure du réseau. Les contrôles JavaScript et de diff ont réussi.
+
+## Reprise des 460 fiches à partir de `ce66d26`
+
+Les trois registres existants ont servi de file de révision. Chaque ligne reprise consigne l’identification retenue ou le motif du blocage, les preuves consultées et, lorsque la définition change, les valeurs avant et après correction.
+
+| Lot | Examinées | Corrigé | Ambigu avec rédaction | Bloqué |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 128 | 90 | 31 | 7 |
+| 2 | 318 | 300 | 17 | 1 |
+| 3 | 14 | 9 | 3 | 2 |
+| Total | 460 | 399 | 51 | 10 |
+
+Les 450 fiches réécrites comportent un sens bref en français et une définition développée. Les 51 fiches ambiguës explicitent une difficulté de référent, de graphie, d’identification ou de traduction. La distinction entre sens lexical et interprétation du passage est conservée. Le statut « corrigé » porte sur la rédaction et la preuve citée. Le statut « vérifié » n’a été attribué à aucune nouvelle fiche. Les transcriptions TBESG et toutes les corrections antérieures sont conservées. Les contextes cités sont ceux qui ont servi à la décision éditoriale.
+
+Le LSJ, son réseau de renvois et la Septante de Rahlfs ont fourni les preuves principales. Lorsque la forme TBESG ne correspondait pas au texte de Rahlfs, la comparaison a porté sur les formes fléchies, les graphies voisines ou les éditions complémentaires. G7604 documente la variante ζιου en 3 Règnes 6.1c. G9833 cite l’apparat de Brooke et McLean pour la graphie du nom de Jéthro. G6780 distingue les attestations du toponyme Dabir et l’emploi lié à l’espace intérieur du sanctuaire. [LSJ](https://github.com/PerseusDL/lexica/tree/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj) · [Rahlfs](https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c) · [Swete](https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d)
+
+Les dix fiches bloquées conservent leur texte actif. Les pistes écartées et les preuves encore nécessaires figurent dans les registres. Il reste sept cas dans le lot 1 (G6565, G6996, G7192, G8217, G8261, G8262, G8396), un dans le lot 2 (G9066) et deux dans le lot 3 (G9825, G9832).
+
+La comparaison avec le commit de départ confirme exactement 450 variantes modifiées dans 34 fichiers français préchargés. Les 448 chemins du manifeste sont valides et 260 références d’article ont été contrôlées dans le XML du LSJ. Les caches passent à `logos-shell-fr-v50` et `logos-data-fr-v37`. Chromium a affiché en local G9635, G6780 et la fiche antérieure G6305, puis les a rouvertes après le téléchargement des 448 ressources et la coupure du réseau. Les contrôles de syntaxe JavaScript et de diff ont réussi.

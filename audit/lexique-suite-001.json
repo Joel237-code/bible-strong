@@ -4,9 +4,9 @@
   "audit_lsj": 47005684228,
   "source_rahlfs": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/",
   "statuts": {
-    "corrigé": 358,
-    "à vérifier": 128,
-    "ambigu": 14
+    "corrigé": 448,
+    "ambigu": 45,
+    "bloqué": 7
   },
   "variantes": [
     {
@@ -566,9 +566,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "exprimer ; presser",
+        "gloss_expanded_fr": "exprimer ; presser",
+        "summary_fr": "exprimer ; presser",
+        "definition_fr": "exprimer ; presser"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n83057",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml"
+      },
+      "translitteration_tbesg": "apopiazō",
+      "nouvelle_valeur": {
+        "gloss_fr": "presser pour exprimer, sens à recouper",
+        "gloss_expanded_fr": "presser pour exprimer, sens à recouper",
+        "summary_fr": "presser pour exprimer, sens à recouper",
+        "definition_fr": "TBESG donne « faire sortir en pressant ». Le LSJ confirme le sens de presser pour πιέζω et relève la forme πιάζω sous un autre article. La construction et la graphie exactes du composé demandent une attestation."
+      },
+      "justification": "TBESG donne « faire sortir en pressant ». Le LSJ confirme le sens de presser pour πιέζω et relève la forme πιάζω sous un autre article. La construction et la graphie exactes du composé demandent une attestation."
     },
     {
       "strong": "G6502",
@@ -584,9 +602,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "payer pour",
+        "gloss_expanded_fr": "payer pour",
+        "summary_fr": "payer pour",
+        "definition_fr": "payer pour"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n14064",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml"
+      },
+      "translitteration_tbesg": "apotinnuō",
+      "nouvelle_valeur": {
+        "gloss_fr": "payer en retour, payer pour",
+        "gloss_expanded_fr": "payer en retour, payer pour",
+        "summary_fr": "payer en retour, payer pour",
+        "definition_fr": "Le LSJ documente sous ἀποτίνω les sens de rendre un paiement et de subir le prix d’un acte. Le lien avec la graphie αποτιννύω de TBESG est plausible, mais la forme exacte demande une attestation."
+      },
+      "justification": "Le LSJ documente sous ἀποτίνω les sens de rendre un paiement et de subir le prix d’un acte. Le lien avec la graphie αποτιννύω de TBESG est plausible, mais la forme exacte demande une attestation."
     },
     {
       "strong": "G6516",
@@ -602,9 +638,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "pour les malades",
+        "gloss_expanded_fr": "pour les malades",
+        "summary_fr": "pour les malades",
+        "definition_fr": "pour les malades"
+      },
+      "occurrence_revue": {
+        "reference": "2Kgs.15.5",
+        "index": 243555,
+        "forme": "αφφουσωθ"
+      },
+      "translitteration_tbesg": "apphousōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "à l’écart, dans une résidence séparée",
+        "gloss_expanded_fr": "à l’écart, dans une résidence séparée",
+        "summary_fr": "à l’écart, dans une résidence séparée",
+        "definition_fr": "La forme voisine αφφουσωθ apparaît en 4 Règnes 15.5 dans l’expression de la maison où le roi réside séparément. Le texte appuie l’idée d’isolement. La glose « pour les malades » et la graphie propre à cette fiche restent à confirmer."
+      },
+      "justification": "La forme voisine αφφουσωθ apparaît en 4 Règnes 15.5 dans l’expression de la maison où le roi réside séparément. Le texte appuie l’idée d’isolement. La glose « pour les malades » et la graphie propre à cette fiche restent à confirmer."
     },
     {
       "strong": "G6517",
@@ -787,9 +842,32 @@
         "701740"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "foyer de l’autel",
+        "gloss_expanded_fr": "foyer de l’autel",
+        "summary_fr": "foyer de l’autel",
+        "definition_fr": "foyer de l’autel"
+      },
+      "occurrence_revue": {
+        "index": 94540,
+        "reference": "Num.26.26",
+        "forme": "Αριηλ",
+        "lemme": "Αριηλ",
+        "accentuation_identique": false,
+        "morphologie": "N.DSM",
+        "lexique": "701739"
+      },
+      "translitteration_tbesg": "ariēl",
+      "nouvelle_valeur": {
+        "gloss_fr": "sens discuté",
+        "gloss_expanded_fr": "sens discuté",
+        "summary_fr": "sens discuté",
+        "definition_fr": "Le grec de Nombres 26.26 emploie Αριηλ comme nom dans une liste de familles. Cette attestation ne confirme pas le sens « foyer de l’autel » de la fiche. Il faut établir le passage correspondant à ce sens."
+      },
+      "justification": "Le grec de Nombres 26.26 emploie Αριηλ comme nom dans une liste de familles. Cette attestation ne confirme pas le sens « foyer de l’autel » de la fiche. Il faut établir le passage correspondant à ce sens."
     },
     {
       "strong": "G6530",
@@ -836,9 +914,32 @@
         "701740"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une personne semblable à un lion",
+        "gloss_expanded_fr": "une personne semblable à un lion",
+        "summary_fr": "une personne semblable à un lion",
+        "definition_fr": "une personne semblable à un lion"
+      },
+      "occurrence_revue": {
+        "index": 94540,
+        "reference": "Num.26.26",
+        "forme": "Αριηλ",
+        "lemme": "Αριηλ",
+        "accentuation_identique": false,
+        "morphologie": "N.DSM",
+        "lexique": "701739"
+      },
+      "translitteration_tbesg": "ariēl",
+      "nouvelle_valeur": {
+        "gloss_fr": "sens discuté",
+        "gloss_expanded_fr": "sens discuté",
+        "summary_fr": "sens discuté",
+        "definition_fr": "Dans la liste de Nombres 26.26, Αριηλ désigne le personnage auquel un groupe familial est rattaché. Le rapprochement graphique ne suffit pas à confirmer le sens descriptif de « personne semblable à un lion »."
+      },
+      "justification": "Dans la liste de Nombres 26.26, Αριηλ désigne le personnage auquel un groupe familial est rattaché. Le rapprochement graphique ne suffit pas à confirmer le sens descriptif de « personne semblable à un lion »."
     },
     {
       "strong": "G6532",
@@ -965,9 +1066,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "La glose « collecte » est celle de TBESG. Les rapprochements proposés avec des noms propres dans les éditions grecques consultées ne donnent aucune attestation de ce sens.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G6573",
@@ -1055,9 +1163,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "manquer de discernement",
+        "gloss_expanded_fr": "manquer de discernement",
+        "summary_fr": "manquer de discernement",
+        "definition_fr": "manquer de discernement"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n16817",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml"
+      },
+      "translitteration_tbesg": "asuneteō",
+      "nouvelle_valeur": {
+        "gloss_fr": "manquer de discernement, forme à recouper",
+        "gloss_expanded_fr": "manquer de discernement, forme à recouper",
+        "summary_fr": "manquer de discernement, forme à recouper",
+        "definition_fr": "Le LSJ documente l’adjectif apparenté ἀσύνετος pour l’absence de discernement. Le sens verbal donné par TBESG est compatible avec cette famille. L’emploi du verbe sous cette forme reste à localiser."
+      },
+      "justification": "Le LSJ documente l’adjectif apparenté ἀσύνετος pour l’absence de discernement. Le sens verbal donné par TBESG est compatible avec cette famille. L’emploi du verbe sous cette forme reste à localiser."
     },
     {
       "strong": "G6620",
@@ -1144,9 +1270,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "simplement",
+        "gloss_expanded_fr": "simplement",
+        "summary_fr": "simplement",
+        "definition_fr": "simplement"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n18195",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml"
+      },
+      "translitteration_tbesg": "aphelōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "simplement, sans affectation",
+        "gloss_expanded_fr": "simplement, sans affectation",
+        "summary_fr": "simplement, sans affectation",
+        "definition_fr": "Adverbe formé sur ἀφελής. Le LSJ donne cette formation pour une manière simple ou sans apprêt et cite notamment Polybe."
+      },
+      "justification": "Adverbe formé sur ἀφελής. Le LSJ donne cette formation pour une manière simple ou sans apprêt et cite notamment Polybe."
     },
     {
       "strong": "G6630",
@@ -1354,9 +1498,32 @@
         "702241"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Maintenant",
+        "gloss_expanded_fr": "Maintenant",
+        "summary_fr": "Maintenant",
+        "definition_fr": "Maintenant"
+      },
+      "occurrence_revue": {
+        "index": 233945,
+        "reference": "2Kgs.2.14",
+        "forme": "αφφω",
+        "lemme": "αφφω",
+        "accentuation_identique": false,
+        "morphologie": "I",
+        "lexique": "702241"
+      },
+      "translitteration_tbesg": "aphphō",
+      "nouvelle_valeur": {
+        "gloss_fr": "formule transcrite de sens incertain",
+        "gloss_expanded_fr": "formule transcrite de sens incertain",
+        "summary_fr": "formule transcrite de sens incertain",
+        "definition_fr": "La forme αφφω suit la question sur le Dieu d’Élie en 4 Règnes 2.14. Le lexique de Rahlfs indique plusieurs interprétations, dont « lui-même » ou « alors »."
+      },
+      "justification": "La forme αφφω suit la question sur le Dieu d’Élie en 4 Règnes 2.14. Le lexique de Rahlfs indique plusieurs interprétations, dont « lui-même » ou « alors »."
     },
     {
       "strong": "G6637",
@@ -1561,9 +1728,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "bath (unité de mesure)",
+        "gloss_expanded_fr": "bath (unité de mesure)",
+        "summary_fr": "bath (unité de mesure)",
+        "definition_fr": "bath (unité de mesure)"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n19630",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng2.xml"
+      },
+      "translitteration_tbesg": "baith",
+      "nouvelle_valeur": {
+        "gloss_fr": "bath, mesure de capacité",
+        "gloss_expanded_fr": "bath, mesure de capacité",
+        "summary_fr": "bath, mesure de capacité",
+        "definition_fr": "La glose de TBESG correspond à l’unité de mesure des liquides que le LSJ donne sous βάτος, notamment en Luc 16.6. La graphie βαίθ demande une attestation distincte."
+      },
+      "justification": "La glose de TBESG correspond à l’unité de mesure des liquides que le LSJ donne sous βάτος, notamment en Luc 16.6. La graphie βαίθ demande une attestation distincte."
     },
     {
       "strong": "G6663",
@@ -1840,9 +2025,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "messager",
+        "gloss_expanded_fr": "messager",
+        "summary_fr": "messager",
+        "definition_fr": "messager"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n19916",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng2.xml"
+      },
+      "translitteration_tbesg": "bibliophoros",
+      "nouvelle_valeur": {
+        "gloss_fr": "courrier porteur d’un écrit, sens à recouper",
+        "gloss_expanded_fr": "courrier porteur d’un écrit, sens à recouper",
+        "summary_fr": "courrier porteur d’un écrit, sens à recouper",
+        "definition_fr": "Le sens de « courrier » donné par TBESG correspond à une analyse du composé comme « porteur de document ». Le LSJ confirme que βιβλίον peut désigner une pièce écrite. La fonction précise du porteur demande une attestation du composé."
+      },
+      "justification": "Le sens de « courrier » donné par TBESG correspond à une analyse du composé comme « porteur de document ». Le LSJ confirme que βιβλίον peut désigner une pièce écrite. La fonction précise du porteur demande une attestation du composé."
     },
     {
       "strong": "G6677",
@@ -2689,9 +2892,33 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Dabir",
+        "gloss_expanded_fr": "Dabir",
+        "summary_fr": "Dabir",
+        "definition_fr": "Dabir"
+      },
+      "occurrence_revue": {
+        "reference": "6.10.38",
+        "file": "06.Josue.txt",
+        "forme": "Δαβείρ,"
+      },
+      "translitteration_tbesg": "dabeir",
+      "nouvelle_valeur": {
+        "gloss_fr": "Dabir, lieu ou partie du sanctuaire",
+        "gloss_expanded_fr": "Dabir, lieu ou partie du sanctuaire",
+        "summary_fr": "Dabir, lieu ou partie du sanctuaire",
+        "definition_fr": "Swete donne Δαβείρ comme nom de ville en Josué 10.38. L’apparat de 3 Règnes 6.21 atteste la même graphie dans la description de l’intérieur du Temple. Le référent de la fiche TBESG reste à préciser."
+      },
+      "justification": "Swete donne Δαβείρ comme nom de ville en Josué 10.38. L’apparat de 3 Règnes 6.21 atteste la même graphie dans la description de l’intérieur du Temple. Le référent de la fiche TBESG reste à préciser.",
+      "apparat_complementaire": {
+        "source": "CCAT, apparat des variantes de 3 Règnes",
+        "url": "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxvar/2Historical/11-1Kings06.html",
+        "id": "3 Règnes 6.21 (Rahlfs), témoin B"
+      }
     },
     {
       "strong": "G6794",
@@ -2707,9 +2934,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "dix-sept",
+        "gloss_expanded_fr": "dix-sept",
+        "summary_fr": "dix-sept",
+        "definition_fr": "dix-sept"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.37.2",
+        "index": 22777,
+        "forme": "δέκα ἑπτὰ"
+      },
+      "translitteration_tbesg": "dekaepta",
+      "nouvelle_valeur": {
+        "gloss_fr": "dix-sept",
+        "gloss_expanded_fr": "dix-sept",
+        "summary_fr": "dix-sept",
+        "definition_fr": "Numéral additif formé de dix et de sept. Le texte grec de Genèse 37.2 écrit δέκα ἑπτά en deux mots dans l’indication de l’âge de Joseph."
+      },
+      "justification": "Numéral additif formé de dix et de sept. Le texte grec de Genèse 37.2 écrit δέκα ἑπτά en deux mots dans l’indication de l’âge de Joseph."
     },
     {
       "strong": "G6797",
@@ -2725,9 +2971,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "chef de dix",
+        "gloss_expanded_fr": "chef de dix",
+        "summary_fr": "chef de dix",
+        "definition_fr": "chef de dix"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n23876",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng4.xml"
+      },
+      "translitteration_tbesg": "dekarchos",
+      "nouvelle_valeur": {
+        "gloss_fr": "décurion, chef de dix",
+        "gloss_expanded_fr": "décurion, chef de dix",
+        "summary_fr": "décurion, chef de dix",
+        "definition_fr": "Nom d’un responsable à la tête d’un groupe de dix. Le LSJ relève la forme δέκαρχος parmi les équivalents grecs du titre latin de décurion."
+      },
+      "justification": "Nom d’un responsable à la tête d’un groupe de dix. Le LSJ relève la forme δέκαρχος parmi les équivalents grecs du titre latin de décurion."
     },
     {
       "strong": "G6837",
@@ -2986,9 +3250,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Deux par deux",
+        "gloss_expanded_fr": "Deux par deux",
+        "summary_fr": "Deux par deux",
+        "definition_fr": "Deux par deux"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.6.19",
+        "index": 3283,
+        "forme": "δύο δύο"
+      },
+      "translitteration_tbesg": "duo duo",
+      "nouvelle_valeur": {
+        "gloss_fr": "deux par deux",
+        "gloss_expanded_fr": "deux par deux",
+        "summary_fr": "deux par deux",
+        "definition_fr": "Répétition distributive du numéral δύο. En Genèse 6.19, le groupe δύο δύο indique que les êtres entrent par paires."
+      },
+      "justification": "Répétition distributive du numéral δύο. En Genèse 6.19, le groupe δύο δύο indique que les êtres entrent par paires."
     },
     {
       "strong": "G6989",
@@ -3004,9 +3287,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-douze",
+        "gloss_expanded_fr": "soixante-douze",
+        "summary_fr": "soixante-douze",
+        "definition_fr": "soixante-douze"
+      },
+      "occurrence_revue": {
+        "reference": "1Esdr.5.9",
+        "index": 293149,
+        "forme": "ἑβδομήκοντα δύο"
+      },
+      "translitteration_tbesg": "ebdomēkontaduo",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-douze",
+        "gloss_expanded_fr": "soixante-douze",
+        "summary_fr": "soixante-douze",
+        "definition_fr": "Numéral additif formé de soixante-dix et de deux. Le grec de 1 Esdras 5.9 écrit les éléments séparément, dans un total qui comprend aussi des centaines et des milliers."
+      },
+      "justification": "Numéral additif formé de soixante-dix et de deux. Le grec de 1 Esdras 5.9 écrit les éléments séparément, dans un total qui comprend aussi des centaines et des milliers."
     },
     {
       "strong": "G6990",
@@ -3022,9 +3324,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-dix-sept",
+        "gloss_expanded_fr": "soixante-dix-sept",
+        "summary_fr": "soixante-dix-sept",
+        "definition_fr": "soixante-dix-sept"
+      },
+      "occurrence_revue": {
+        "reference": "JudgA.8.14",
+        "index": 161709,
+        "forme": "ἑβδομήκοντα ἑπτὰ"
+      },
+      "translitteration_tbesg": "ebdomēkontaepta",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-dix-sept",
+        "gloss_expanded_fr": "soixante-dix-sept",
+        "summary_fr": "soixante-dix-sept",
+        "definition_fr": "Numéral additif formé de soixante-dix et de sept. Le texte A de Juges 8.14 écrit les deux éléments séparément dans un décompte d’hommes."
+      },
+      "justification": "Numéral additif formé de soixante-dix et de sept. Le texte A de Juges 8.14 écrit les deux éléments séparément dans un décompte d’hommes."
     },
     {
       "strong": "G6991",
@@ -3040,9 +3361,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-quinze",
+        "gloss_expanded_fr": "soixante-quinze",
+        "summary_fr": "soixante-quinze",
+        "definition_fr": "soixante-quinze"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.12.4",
+        "index": 6117,
+        "forme": "ἑβδομήκοντα πέντε"
+      },
+      "translitteration_tbesg": "ebdomēkontapente",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-quinze",
+        "gloss_expanded_fr": "soixante-quinze",
+        "summary_fr": "soixante-quinze",
+        "definition_fr": "Numéral additif formé de soixante-dix et de cinq. En Genèse 12.4, la forme en deux mots exprime l’âge d’Abram."
+      },
+      "justification": "Numéral additif formé de soixante-dix et de cinq. En Genèse 12.4, la forme en deux mots exprime l’âge d’Abram."
     },
     {
       "strong": "G6992",
@@ -3058,9 +3398,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-quatorze",
+        "gloss_expanded_fr": "soixante-quatorze",
+        "summary_fr": "soixante-quatorze",
+        "definition_fr": "soixante-quatorze"
+      },
+      "occurrence_revue": {
+        "reference": "1Esdr.5.26",
+        "index": 293380,
+        "forme": "ἑβδομήκοντα τέσσαρες"
+      },
+      "translitteration_tbesg": "ebdomēkontatessares",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-quatorze",
+        "gloss_expanded_fr": "soixante-quatorze",
+        "summary_fr": "soixante-quatorze",
+        "definition_fr": "Numéral formé de soixante-dix et de quatre. Le texte grec de 1 Esdras 5.26 écrit les deux éléments séparément dans une énumération."
+      },
+      "justification": "Numéral formé de soixante-dix et de quatre. Le texte grec de 1 Esdras 5.26 écrit les deux éléments séparément dans une énumération."
     },
     {
       "strong": "G6993",
@@ -3076,9 +3435,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-treize",
+        "gloss_expanded_fr": "soixante-treize",
+        "summary_fr": "soixante-treize",
+        "definition_fr": "soixante-treize"
+      },
+      "occurrence_revue": {
+        "reference": "Ezra.2.36",
+        "index": 298898,
+        "forme": "ἑβδομήκοντα τρεῖς"
+      },
+      "translitteration_tbesg": "ebdomēkontatreis",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-treize",
+        "gloss_expanded_fr": "soixante-treize",
+        "summary_fr": "soixante-treize",
+        "definition_fr": "Numéral formé de soixante-dix et de trois. En Esdras 2.36, l’expression est écrite en deux mots et complète un total de neuf centaines."
+      },
+      "justification": "Numéral formé de soixante-dix et de trois. En Esdras 2.36, l’expression est écrite en deux mots et complète un total de neuf centaines."
     },
     {
       "strong": "G6996",
@@ -3094,9 +3472,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "La glose « génisse » est compatible avec l’hébreu עֶגְלָה, H5697. La graphie grecque proche Εγλα en Nombres 26.37 est un nom propre. Il reste à identifier le verset auquel TBESG rattache le nom commun.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G7005",
@@ -3165,9 +3550,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "les intestins",
+        "gloss_expanded_fr": "les intestins",
+        "summary_fr": "les intestins",
+        "definition_fr": "les intestins"
+      },
+      "occurrence_revue": {
+        "reference": "Lev.1.9",
+        "index": 57548,
+        "forme": "ἐγκοίλια"
+      },
+      "translitteration_tbesg": "egkoilia",
+      "nouvelle_valeur": {
+        "gloss_fr": "entrailles",
+        "gloss_expanded_fr": "entrailles",
+        "summary_fr": "entrailles",
+        "definition_fr": "Nom pluriel des organes internes. En Lévitique 1.9, les entrailles font partie des éléments lavés avec de l’eau dans la préparation du sacrifice."
+      },
+      "justification": "Nom pluriel des organes internes. En Lévitique 1.9, les entrailles font partie des éléments lavés avec de l’eau dans la préparation du sacrifice."
     },
     {
       "strong": "G7035",
@@ -3183,9 +3587,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un gardien",
+        "gloss_expanded_fr": "un gardien",
+        "summary_fr": "un gardien",
+        "definition_fr": "un gardien"
+      },
+      "occurrence_revue": {
+        "reference": "Lam.4.14",
+        "index": 568711,
+        "forme": "ἐγρήγοροι"
+      },
+      "translitteration_tbesg": "egrēgoros",
+      "nouvelle_valeur": {
+        "gloss_fr": "veilleur",
+        "gloss_expanded_fr": "veilleur",
+        "summary_fr": "veilleur",
+        "definition_fr": "Nom de ceux qui veillent. Le pluriel ἐγρήγοροι figure en Lamentations 4.14 dans le tableau de la désorganisation des rues."
+      },
+      "justification": "Nom de ceux qui veillent. Le pluriel ἐγρήγοροι figure en Lamentations 4.14 dans le tableau de la désorganisation des rues."
     },
     {
       "strong": "G7048",
@@ -3201,9 +3624,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "mais si même",
+        "gloss_expanded_fr": "mais si même",
+        "summary_fr": "mais si même",
+        "definition_fr": "mais si même"
+      },
+      "occurrence_revue": {
+        "reference": "4Mac.14.17",
+        "index": 380700,
+        "forme": "εἰ δὲ καὶ"
+      },
+      "translitteration_tbesg": "ei de kai",
+      "nouvelle_valeur": {
+        "gloss_fr": "et même si, mais si aussi",
+        "gloss_expanded_fr": "et même si, mais si aussi",
+        "summary_fr": "et même si, mais si aussi",
+        "definition_fr": "Suite d’une conjonction conditionnelle et de particules qui marquent la liaison et éventuellement la concession. En 4 Maccabées 14.17, la tournure ouvre une hypothèse négative."
+      },
+      "justification": "Suite d’une conjonction conditionnelle et de particules qui marquent la liaison et éventuellement la concession. En 4 Maccabées 14.17, la tournure ouvre une hypothèse négative."
     },
     {
       "strong": "G7049",
@@ -3219,9 +3661,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "N'est-ce pas ?",
+        "gloss_expanded_fr": "N'est-ce pas ?",
+        "summary_fr": "N'est-ce pas ?",
+        "definition_fr": "N'est-ce pas ?"
+      },
+      "occurrence_revue": {
+        "reference": "JudgB.15.7",
+        "index": 151027,
+        "forme": "εἰ μὴν"
+      },
+      "translitteration_tbesg": "ei mēn",
+      "nouvelle_valeur": {
+        "gloss_fr": "certes, assurément",
+        "gloss_expanded_fr": "certes, assurément",
+        "summary_fr": "certes, assurément",
+        "definition_fr": "Formule qui appuie une promesse, un serment ou une affirmation. En Juges 15.7, texte B, elle introduit l’annonce solennelle de ce que Samson entend faire."
+      },
+      "justification": "Formule qui appuie une promesse, un serment ou une affirmation. En Juges 15.7, texte B, elle introduit l’annonce solennelle de ce que Samson entend faire."
     },
     {
       "strong": "G7062",
@@ -3393,9 +3854,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "pour entrer dans",
+        "gloss_expanded_fr": "pour entrer dans",
+        "summary_fr": "pour entrer dans",
+        "definition_fr": "pour entrer dans"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n31328",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+      },
+      "translitteration_tbesg": "eisduō",
+      "nouvelle_valeur": {
+        "gloss_fr": "entrer, s’introduire",
+        "gloss_expanded_fr": "entrer, s’introduire",
+        "summary_fr": "entrer, s’introduire",
+        "definition_fr": "Le LSJ relève les formes voisines εἰσδύνω et εἰσδύομαι pour un mouvement vers l’intérieur, éventuellement en se glissant. Il cite Hérodote et des emplois figurés."
+      },
+      "justification": "Le LSJ relève les formes voisines εἰσδύνω et εἰσδύομαι pour un mouvement vers l’intérieur, éventuellement en se glissant. Il cite Hérodote et des emplois figurés."
     },
     {
       "strong": "G7074",
@@ -3411,9 +3890,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "au centuple",
+        "gloss_expanded_fr": "au centuple",
+        "summary_fr": "au centuple",
+        "definition_fr": "au centuple"
+      },
+      "occurrence_revue": {
+        "reference": "1Chr.21.3",
+        "index": 262847,
+        "forme": "ἑκατονταπλασίως"
+      },
+      "translitteration_tbesg": "hekatontaplasiōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "au centuple",
+        "gloss_expanded_fr": "au centuple",
+        "summary_fr": "au centuple",
+        "definition_fr": "Adverbe multiplicatif exprimant cent fois. En 1 Chroniques 21.3, il précise l’augmentation souhaitée de la population."
+      },
+      "justification": "Adverbe multiplicatif exprimant cent fois. En 1 Chroniques 21.3, il précise l’augmentation souhaitée de la population."
     },
     {
       "strong": "G7105",
@@ -3482,9 +3980,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "racheter",
+        "gloss_expanded_fr": "racheter",
+        "summary_fr": "racheter",
+        "definition_fr": "racheter"
+      },
+      "occurrence_revue": {
+        "reference": "Prov.24.11",
+        "index": 429934,
+        "forme": "ἐκπρίου"
+      },
+      "translitteration_tbesg": "ekprioō",
+      "nouvelle_valeur": {
+        "gloss_fr": "racheter, arracher au danger",
+        "gloss_expanded_fr": "racheter, arracher au danger",
+        "summary_fr": "racheter, arracher au danger",
+        "definition_fr": "L’impératif ἐκπρίου se trouve dans Proverbes 24.11 en parallèle avec « délivre ». Le passage le rapporte aux personnes conduites à la mort et confirme une valeur de délivrance, sans définir un prix."
+      },
+      "justification": "L’impératif ἐκπρίου se trouve dans Proverbes 24.11 en parallèle avec « délivre ». Le passage le rapporte aux personnes conduites à la mort et confirme une valeur de délivrance, sans définir un prix."
     },
     {
       "strong": "G7185",
@@ -3553,9 +4070,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "TBESG donne « tel ou tel lieu ». Le passage de 4 Règnes 6.8 atteste cette construction avec ελμωνι sous G7185, tandis que le rapprochement de graphie dans les Psaumes concerne un nom géographique différent. Il faut une variante attestée propre à G7192.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G7194",
@@ -3766,9 +4290,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "quatre-vingt-dix-huit",
+        "gloss_expanded_fr": "quatre-vingt-dix-huit",
+        "summary_fr": "quatre-vingt-dix-huit",
+        "definition_fr": "quatre-vingt-dix-huit"
+      },
+      "occurrence_revue": {
+        "reference": "Ezra.2.16",
+        "index": 298786,
+        "forme": "ἐνενήκοντα ὀκτώ"
+      },
+      "translitteration_tbesg": "enenēkontaoktō",
+      "nouvelle_valeur": {
+        "gloss_fr": "quatre-vingt-dix-huit",
+        "gloss_expanded_fr": "quatre-vingt-dix-huit",
+        "summary_fr": "quatre-vingt-dix-huit",
+        "definition_fr": "Numéral additif composé de quatre-vingt-dix et de huit. L’énumération grecque d’Esdras 2.16 écrit les deux éléments séparément."
+      },
+      "justification": "Numéral additif composé de quatre-vingt-dix et de huit. L’énumération grecque d’Esdras 2.16 écrit les deux éléments séparément."
     },
     {
       "strong": "G7250",
@@ -3784,9 +4327,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "quatre-vingt-douze",
+        "gloss_expanded_fr": "quatre-vingt-douze",
+        "summary_fr": "quatre-vingt-douze",
+        "definition_fr": "quatre-vingt-douze"
+      },
+      "occurrence_revue": {
+        "reference": "1Esdr.5.15",
+        "index": 293222,
+        "forme": "ἐνενήκοντα δύο"
+      },
+      "translitteration_tbesg": "ennenēkontaduo",
+      "nouvelle_valeur": {
+        "gloss_fr": "quatre-vingt-douze",
+        "gloss_expanded_fr": "quatre-vingt-douze",
+        "summary_fr": "quatre-vingt-douze",
+        "definition_fr": "Numéral formé de quatre-vingt-dix et de deux. Le grec de 1 Esdras 5.15 écrit les deux éléments séparément et donne un seul ν avant η."
+      },
+      "justification": "Numéral formé de quatre-vingt-dix et de deux. Le grec de 1 Esdras 5.15 écrit les deux éléments séparément et donne un seul ν avant η."
     },
     {
       "strong": "G7251",
@@ -3802,9 +4364,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "quatre-vingt-seize",
+        "gloss_expanded_fr": "quatre-vingt-seize",
+        "summary_fr": "quatre-vingt-seize",
+        "definition_fr": "quatre-vingt-seize"
+      },
+      "occurrence_revue": {
+        "reference": "1Esdr.8.63",
+        "index": 296789,
+        "forme": "ἐνενήκοντα ἕξ"
+      },
+      "translitteration_tbesg": "ennenēkontaex",
+      "nouvelle_valeur": {
+        "gloss_fr": "quatre-vingt-seize",
+        "gloss_expanded_fr": "quatre-vingt-seize",
+        "summary_fr": "quatre-vingt-seize",
+        "definition_fr": "Numéral formé de quatre-vingt-dix et de six. En 1 Esdras 8.63, il dénombre des animaux. Le grec écrit la forme en deux mots avec un seul ν avant η."
+      },
+      "justification": "Numéral formé de quatre-vingt-dix et de six. En 1 Esdras 8.63, il dénombre des animaux. Le grec écrit la forme en deux mots avec un seul ν avant η."
     },
     {
       "strong": "G7270",
@@ -3891,9 +4472,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "juste en face",
+        "gloss_expanded_fr": "juste en face",
+        "summary_fr": "juste en face",
+        "definition_fr": "juste en face"
+      },
+      "occurrence_revue": {
+        "reference": "Exod.14.2",
+        "index": 40750,
+        "forme": "ἐξ ἐναντίας"
+      },
+      "translitteration_tbesg": "exenantias",
+      "nouvelle_valeur": {
+        "gloss_fr": "en face de",
+        "gloss_expanded_fr": "en face de",
+        "summary_fr": "en face de",
+        "definition_fr": "Locution de position qui se construit avec le terme servant de repère. En Exode 14.2, ἐξ ἐναντίας situe le campement en face de Baal-Tsephon."
+      },
+      "justification": "Locution de position qui se construit avec le terme servant de repère. En Exode 14.2, ἐξ ἐναντίας situe le campement en face de Baal-Tsephon."
     },
     {
       "strong": "G7324",
@@ -3909,9 +4509,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-six",
+        "gloss_expanded_fr": "soixante-six",
+        "summary_fr": "soixante-six",
+        "definition_fr": "soixante-six"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.46.26",
+        "index": 29842,
+        "forme": "ἑξήκοντα ἕξ"
+      },
+      "translitteration_tbesg": "exēkontaex",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-six",
+        "gloss_expanded_fr": "soixante-six",
+        "summary_fr": "soixante-six",
+        "definition_fr": "Numéral formé de soixante et de six. En Genèse 46.26, les deux mots indiquent le nombre total de personnes du groupe décrit."
+      },
+      "justification": "Numéral formé de soixante et de six. En Genèse 46.26, les deux mots indiquent le nombre total de personnes du groupe décrit."
     },
     {
       "strong": "G7325",
@@ -3927,9 +4546,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Soixante-sept",
+        "gloss_expanded_fr": "Soixante-sept",
+        "summary_fr": "Soixante-sept",
+        "definition_fr": "Soixante-sept"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.5.25",
+        "index": 2740,
+        "forme": "ἑξήκοντα ἑπτὰ"
+      },
+      "translitteration_tbesg": "exēkontaepta",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-sept",
+        "gloss_expanded_fr": "soixante-sept",
+        "summary_fr": "soixante-sept",
+        "definition_fr": "Numéral formé de soixante et de sept. Dans Genèse 5.25, l’expression grecque en deux mots s’ajoute à une centaine dans une indication d’âge."
+      },
+      "justification": "Numéral formé de soixante et de sept. Dans Genèse 5.25, l’expression grecque en deux mots s’ajoute à une centaine dans une indication d’âge."
     },
     {
       "strong": "G7327",
@@ -3945,9 +4583,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-huit",
+        "gloss_expanded_fr": "soixante-huit",
+        "summary_fr": "soixante-huit",
+        "definition_fr": "soixante-huit"
+      },
+      "occurrence_revue": {
+        "reference": "Neh.21.6",
+        "index": 309981,
+        "forme": "ἑξήκοντα ὀκτὼ"
+      },
+      "translitteration_tbesg": "exēkontaoktō",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-huit",
+        "gloss_expanded_fr": "soixante-huit",
+        "summary_fr": "soixante-huit",
+        "definition_fr": "Numéral additif formé de soixante et de huit. Le Corpus de Rahlfs l’écrit en deux mots dans le décompte des hommes de Néhémie 21.6 selon sa numérotation."
+      },
+      "justification": "Numéral additif formé de soixante et de huit. Le Corpus de Rahlfs l’écrit en deux mots dans le décompte des hommes de Néhémie 21.6 selon sa numérotation."
     },
     {
       "strong": "G7328",
@@ -3963,9 +4620,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "soixante-cinq",
+        "gloss_expanded_fr": "soixante-cinq",
+        "summary_fr": "soixante-cinq",
+        "definition_fr": "soixante-cinq"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.5.15",
+        "index": 2603,
+        "forme": "ἑξήκοντα πέντε"
+      },
+      "translitteration_tbesg": "exēkontapente",
+      "nouvelle_valeur": {
+        "gloss_fr": "soixante-cinq",
+        "gloss_expanded_fr": "soixante-cinq",
+        "summary_fr": "soixante-cinq",
+        "definition_fr": "Numéral formé de soixante et de cinq. En Genèse 5.15, la locution écrite en deux mots complète une centaine dans le nombre d’années."
+      },
+      "justification": "Numéral formé de soixante et de cinq. En Genèse 5.15, la locution écrite en deux mots complète une centaine dans le nombre d’années."
     },
     {
       "strong": "G7346",
@@ -3981,9 +4657,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Dévastation",
+        "gloss_expanded_fr": "Dévastation",
+        "summary_fr": "Dévastation",
+        "definition_fr": "Dévastation"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n37516",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+      },
+      "translitteration_tbesg": "exolothreusis",
+      "nouvelle_valeur": {
+        "gloss_fr": "destruction",
+        "gloss_expanded_fr": "destruction",
+        "summary_fr": "destruction",
+        "definition_fr": "Nom d’action désignant la destruction. Le LSJ donne la graphie ἐξολέθρευσις et cite Juges 1.17. Sous le verbe, il signale la variante orthographique en -ολοθρ- dans des textes tardifs."
+      },
+      "justification": "Nom d’action désignant la destruction. Le LSJ donne la graphie ἐξολέθρευσις et cite Juges 1.17. Sous le verbe, il signale la variante orthographique en -ολοθρ- dans des textes tardifs."
     },
     {
       "strong": "G7359",
@@ -4318,9 +5012,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "rouler sur",
+        "gloss_expanded_fr": "rouler sur",
+        "summary_fr": "rouler sur",
+        "definition_fr": "rouler sur"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n39940",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+      },
+      "translitteration_tbesg": "epikuliō",
+      "nouvelle_valeur": {
+        "gloss_fr": "faire rouler sur",
+        "gloss_expanded_fr": "faire rouler sur",
+        "summary_fr": "faire rouler sur",
+        "definition_fr": "Faire rouler un objet vers un point ou sur quelqu’un. Le LSJ relève plusieurs variantes de la formation, notamment dans les exemples concernant des pierres."
+      },
+      "justification": "Faire rouler un objet vers un point ou sur quelqu’un. Le LSJ relève plusieurs variantes de la formation, notamment dans les exemples concernant des pierres."
     },
     {
       "strong": "G7464",
@@ -4336,9 +5048,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "ensemble",
+        "gloss_expanded_fr": "ensemble",
+        "summary_fr": "ensemble",
+        "definition_fr": "ensemble"
+      },
+      "occurrence_revue": {
+        "reference": "Exod.26.9",
+        "index": 48059,
+        "forme": "ἐπὶ τὸ αὐτὸ"
+      },
+      "translitteration_tbesg": "epitoauto",
+      "nouvelle_valeur": {
+        "gloss_fr": "ensemble, au même endroit",
+        "gloss_expanded_fr": "ensemble, au même endroit",
+        "summary_fr": "ensemble, au même endroit",
+        "definition_fr": "Locution adverbiale ἐπὶ τὸ αὐτό, écrite en trois mots. En Exode 26.9, elle précise que plusieurs couvertures sont réunies."
+      },
+      "justification": "Locution adverbiale ἐπὶ τὸ αὐτό, écrite en trois mots. En Exode 26.9, elle précise que plusieurs couvertures sont réunies."
     },
     {
       "strong": "G7489",
@@ -4535,9 +5266,32 @@
         "705381"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "coffre",
+        "gloss_expanded_fr": "coffre",
+        "summary_fr": "coffre",
+        "definition_fr": "coffre"
+      },
+      "occurrence_revue": {
+        "index": 177425,
+        "reference": "1Sam.6.11",
+        "forme": "εργαβ",
+        "lemme": "εργαβ",
+        "accentuation_identique": false,
+        "morphologie": "N.G",
+        "lexique": "705381"
+      },
+      "translitteration_tbesg": "ergab",
+      "nouvelle_valeur": {
+        "gloss_fr": "contenant de forme incertaine",
+        "gloss_expanded_fr": "contenant de forme incertaine",
+        "summary_fr": "contenant de forme incertaine",
+        "definition_fr": "La forme εργαβ est associée au dépôt placé avec l’arche dans le chariot en 1 Règnes 6.11. Le lexique de Rahlfs propose une sacoche ou un coffre avec réserve."
+      },
+      "justification": "La forme εργαβ est associée au dépôt placé avec l’arche dans le chariot en 1 Règnes 6.11. Le lexique de Rahlfs propose une sacoche ou un coffre avec réserve."
     },
     {
       "strong": "G7520",
@@ -4553,9 +5307,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "à l'intérieur",
+        "gloss_expanded_fr": "à l'intérieur",
+        "summary_fr": "à l'intérieur",
+        "definition_fr": "à l'intérieur"
+      },
+      "occurrence_revue": {
+        "reference": "Exod.26.33",
+        "index": 48541,
+        "forme": "ἐσώτερον"
+      },
+      "translitteration_tbesg": "esōteron",
+      "nouvelle_valeur": {
+        "gloss_fr": "plus à l’intérieur",
+        "gloss_expanded_fr": "plus à l’intérieur",
+        "summary_fr": "plus à l’intérieur",
+        "definition_fr": "Neutre comparatif employé comme adverbe ou en construction avec un génitif. En Exode 26.33, la locution situe l’arche à l’intérieur, au-delà du voile."
+      },
+      "justification": "Neutre comparatif employé comme adverbe ou en construction avec un génitif. En Exode 26.33, la locution situe l’arche à l’intérieur, au-delà du voile."
     },
     {
       "strong": "G7523",
@@ -4571,7 +5344,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n43072",
@@ -4582,7 +5355,25 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "l'amitié",
+        "gloss_expanded_fr": "l'amitié",
+        "summary_fr": "l'amitié",
+        "definition_fr": "l'amitié"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n43072",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+      },
+      "translitteration_tbesg": "hetairia",
+      "nouvelle_valeur": {
+        "gloss_fr": "association, compagnie",
+        "gloss_expanded_fr": "association, compagnie",
+        "summary_fr": "association, compagnie",
+        "definition_fr": "Nom d’un groupe formé par des compagnons ou liés par une activité. Le LSJ donne cette graphie à côté de ἑταιρεία et relève notamment des associations de personnes du même âge ou des groupements constitués."
+      },
+      "justification": "Nom d’un groupe formé par des compagnons ou liés par une activité. Le LSJ donne cette graphie à côté de ἑταιρεία et relève notamment des associations de personnes du même âge ou des groupements constitués."
     },
     {
       "strong": "G7544",
@@ -4628,9 +5419,32 @@
         "705607"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "rendre propice",
+        "gloss_expanded_fr": "rendre propice",
+        "summary_fr": "rendre propice",
+        "definition_fr": "rendre propice"
+      },
+      "occurrence_revue": {
+        "index": 120987,
+        "reference": "Deut.29.19",
+        "forme": "εὐιλατεῦσαι",
+        "lemme": "εὐιλατεύω",
+        "accentuation_identique": true,
+        "morphologie": "V.AAN",
+        "lexique": "705607"
+      },
+      "translitteration_tbesg": "euilateuō",
+      "nouvelle_valeur": {
+        "gloss_fr": "se montrer miséricordieux",
+        "gloss_expanded_fr": "se montrer miséricordieux",
+        "summary_fr": "se montrer miséricordieux",
+        "definition_fr": "Se montrer favorable ou accorder son pardon. En Deutéronome 29.19, le datif indique le bénéficiaire et la phrase présente ce pardon comme refusé."
+      },
+      "justification": "Se montrer favorable ou accorder son pardon. En Deutéronome 29.19, le datif indique le bénéficiaire et la phrase présente ce pardon comme refusé."
     },
     {
       "strong": "G7555",
@@ -4773,9 +5587,32 @@
         "705698"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "conciliant",
+        "gloss_expanded_fr": "conciliant",
+        "summary_fr": "conciliant",
+        "definition_fr": "conciliant"
+      },
+      "occurrence_revue": {
+        "index": 431016,
+        "reference": "Prov.32.10a",
+        "forme": "εὐσυναλλάκτως",
+        "lemme": "εὐσυναλλάκτως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "705698"
+      },
+      "translitteration_tbesg": "eusunallaktōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "paisiblement",
+        "gloss_expanded_fr": "paisiblement",
+        "summary_fr": "paisiblement",
+        "definition_fr": "Adverbe qui décrit une conduite dans laquelle on s’entend avec les autres. Dans cet ajout grec de Proverbes, il qualifie la manière de garder ses voies."
+      },
+      "justification": "Adverbe qui décrit une conduite dans laquelle on s’entend avec les autres. Dans cet ajout grec de Proverbes, il qualifie la manière de garder ses voies."
     },
     {
       "strong": "G7571",
@@ -4812,9 +5649,32 @@
         "705702"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "ordonné",
+        "gloss_expanded_fr": "ordonné",
+        "summary_fr": "ordonné",
+        "definition_fr": "ordonné"
+      },
+      "occurrence_revue": {
+        "index": 370270,
+        "reference": "3Mac.2.1",
+        "forme": "εὐτάκτως",
+        "lemme": "εὐτάκτως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "705702"
+      },
+      "translitteration_tbesg": "eutaktōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "avec ordre ou convenance",
+        "gloss_expanded_fr": "avec ordre ou convenance",
+        "summary_fr": "avec ordre ou convenance",
+        "definition_fr": "Adverbe qui exprime une manière ordonnée ou convenable. En 3 Maccabées 2.1, il accompagne la description du grand prêtre qui étend les mains et prie."
+      },
+      "justification": "Adverbe qui exprime une manière ordonnée ou convenable. En 3 Maccabées 2.1, il accompagne la description du grand prêtre qui étend les mains et prie."
     },
     {
       "strong": "G7573",
@@ -4860,9 +5720,32 @@
         "705725"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "facilement",
+        "gloss_expanded_fr": "facilement",
+        "summary_fr": "facilement",
+        "definition_fr": "facilement"
+      },
+      "occurrence_revue": {
+        "index": 319019,
+        "reference": "Jdt.4.7",
+        "forme": "εὐχερῶς",
+        "lemme": "εὐχερῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "705725"
+      },
+      "translitteration_tbesg": "eucherōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "facilement",
+        "gloss_expanded_fr": "facilement",
+        "summary_fr": "facilement",
+        "definition_fr": "Adverbe exprimant l’absence de grande difficulté. En Judith 4.7, il qualifie la possibilité d’arrêter des assaillants dans un passage étroit."
+      },
+      "justification": "Adverbe exprimant l’absence de grande difficulté. En Judith 4.7, il qualifie la possibilité d’arrêter des assaillants dans un passage étroit."
     },
     {
       "strong": "G7574",
@@ -4952,9 +5835,32 @@
         "705740"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un pavillon royal",
+        "gloss_expanded_fr": "un pavillon royal",
+        "summary_fr": "un pavillon royal",
+        "definition_fr": "un pavillon royal"
+      },
+      "occurrence_revue": {
+        "index": 621445,
+        "reference": "DanTh.11.45",
+        "forme": "εφαδανω",
+        "lemme": "ἐφαδανώ",
+        "accentuation_identique": true,
+        "morphologie": "N.GS",
+        "lexique": "705740"
+      },
+      "translitteration_tbesg": "Ephadanō",
+      "nouvelle_valeur": {
+        "gloss_fr": "tente royale, identification discutée",
+        "gloss_expanded_fr": "tente royale, identification discutée",
+        "summary_fr": "tente royale, identification discutée",
+        "definition_fr": "La forme εφαδανω accompagne « sa tente » en Daniel 11.45 chez Théodotion. Le lexique de Rahlfs propose le sens de tente royale. La fonction précise du terme transcrit reste discutée."
+      },
+      "justification": "La forme εφαδανω accompagne « sa tente » en Daniel 11.45 chez Théodotion. Le lexique de Rahlfs propose le sens de tente royale. La fonction précise du terme transcrit reste discutée."
     },
     {
       "strong": "G7587",
@@ -5041,9 +5947,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Zif",
+        "gloss_expanded_fr": "Zif",
+        "summary_fr": "Zif",
+        "definition_fr": "Zif"
+      },
+      "occurrence_revue": {
+        "id": "3 Règnes 6.1c (Rahlfs), témoin o",
+        "forme": "ζιου"
+      },
+      "translitteration_tbesg": "ziou",
+      "nouvelle_valeur": {
+        "gloss_fr": "Ziv, nom de mois",
+        "gloss_expanded_fr": "Ziv, nom de mois",
+        "summary_fr": "Ziv, nom de mois",
+        "definition_fr": "L’apparat de 3 Règnes 6.1c donne la variante ζιου pour le nom du mois dans le témoin o. La mention du mois et le parallèle hébreu permettent de retenir Ziv."
+      },
+      "justification": "L’apparat de 3 Règnes 6.1c donne la variante ζιου pour le nom du mois dans le témoin o. La mention du mois et le parallèle hébreu permettent de retenir Ziv."
     },
     {
       "strong": "G7613",
@@ -5142,9 +6066,32 @@
         "705952"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "poursuite",
+        "gloss_expanded_fr": "poursuite",
+        "summary_fr": "poursuite",
+        "definition_fr": "poursuite"
+      },
+      "occurrence_revue": {
+        "index": 399675,
+        "reference": "Ps.73.15",
+        "forme": "Ηθαμ",
+        "lemme": "Ηθαμ",
+        "accentuation_identique": false,
+        "morphologie": "N.GS",
+        "lexique": "705952"
+      },
+      "translitteration_tbesg": "Ētham",
+      "nouvelle_valeur": {
+        "gloss_fr": "Étham, identification incertaine",
+        "gloss_expanded_fr": "Étham, identification incertaine",
+        "summary_fr": "Étham, identification incertaine",
+        "definition_fr": "Rahlfs donne Ηθαμ après « fleuves » dans le Psaume 73 (74).15. Le lexique traite cette forme comme un nom transcrit. Le rapport précis avec les fleuves demande une comparaison des traditions."
+      },
+      "justification": "Rahlfs donne Ηθαμ après « fleuves » dans le Psaume 73 (74).15. Le lexique traite cette forme comme un nom transcrit. Le rapport précis avec les fleuves demande une comparaison des traditions."
     },
     {
       "strong": "G7640",
@@ -5172,9 +6119,32 @@
         "706074"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "arsenal",
+        "gloss_expanded_fr": "arsenal",
+        "summary_fr": "arsenal",
+        "definition_fr": "arsenal"
+      },
+      "occurrence_revue": {
+        "index": 438255,
+        "reference": "Cant.4.4",
+        "forme": "θαλπιωθ",
+        "lemme": "θαλπιωθ",
+        "accentuation_identique": false,
+        "morphologie": "N.A",
+        "lexique": "706074"
+      },
+      "translitteration_tbesg": "thalpiōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "élément de construction, sens discuté",
+        "gloss_expanded_fr": "élément de construction, sens discuté",
+        "summary_fr": "élément de construction, sens discuté",
+        "definition_fr": "Le terme transcrit apparaît dans la description de la tour de David en Cantique 4.4. Le lexique de Rahlfs propose des assises de pierre. Une identification comme arsenal reste dépendante de l’interprétation du passage."
+      },
+      "justification": "Le terme transcrit apparaît dans la description de la tour de David en Cantique 4.4. Le lexique de Rahlfs propose des assises de pierre. Une identification comme arsenal reste dépendante de l’interprétation du passage."
     },
     {
       "strong": "G7641",
@@ -5190,9 +6160,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un four",
+        "gloss_expanded_fr": "un four",
+        "summary_fr": "un four",
+        "definition_fr": "un four"
+      },
+      "occurrence_revue": {
+        "reference": "Neh.13.11",
+        "index": 305064,
+        "forme": "θαννουριμ"
+      },
+      "translitteration_tbesg": "thanourim",
+      "nouvelle_valeur": {
+        "gloss_fr": "fours",
+        "gloss_expanded_fr": "fours",
+        "summary_fr": "fours",
+        "definition_fr": "Forme transcrite dont une graphie voisine figure dans la désignation de la tour des Fours en Néhémie 13.11 selon la numérotation du corpus grec."
+      },
+      "justification": "Forme transcrite dont une graphie voisine figure dans la désignation de la tour des Fours en Néhémie 13.11 selon la numérotation du corpus grec."
     },
     {
       "strong": "G7642",
@@ -5208,9 +6197,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Tharsis",
+        "gloss_expanded_fr": "Tharsis",
+        "summary_fr": "Tharsis",
+        "definition_fr": "Tharsis"
+      },
+      "occurrence_revue": {
+        "reference": "13.10.22",
+        "file": "13.Regnorum_III.txt",
+        "forme": "Θαρσεὶς"
+      },
+      "translitteration_tbesg": "tharseis",
+      "nouvelle_valeur": {
+        "gloss_fr": "Tharsis",
+        "gloss_expanded_fr": "Tharsis",
+        "summary_fr": "Tharsis",
+        "definition_fr": "Nom transcrit par Θαρσεὶς dans l’édition de Swete en 3 Règnes 10.22. Le nom est lié aux navires et à la provenance de leur cargaison. L’emplacement précis de la destination reste discuté."
+      },
+      "justification": "Nom transcrit par Θαρσεὶς dans l’édition de Swete en 3 Règnes 10.22. Le nom est lié aux navires et à la provenance de leur cargaison. L’emplacement précis de la destination reste discuté."
     },
     {
       "strong": "G7644",
@@ -5327,9 +6335,32 @@
         "706148"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un vestibule",
+        "gloss_expanded_fr": "un vestibule",
+        "summary_fr": "un vestibule",
+        "definition_fr": "un vestibule"
+      },
+      "occurrence_revue": {
+        "index": 225792,
+        "reference": "1Kgs.14.28",
+        "forme": "θεε",
+        "lemme": "θεε",
+        "accentuation_identique": false,
+        "morphologie": "N.ASN",
+        "lexique": "706148"
+      },
+      "translitteration_tbesg": "thee",
+      "nouvelle_valeur": {
+        "gloss_fr": "local, chambre",
+        "gloss_expanded_fr": "local, chambre",
+        "summary_fr": "local, chambre",
+        "definition_fr": "Nom transcrit d’un local. En 3 Règnes 14.28, le texte indique que les objets sont rapportés dans le local des gardes."
+      },
+      "justification": "Nom transcrit d’un local. En 3 Règnes 14.28, le texte indique que les objets sont rapportés dans le local des gardes."
     },
     {
       "strong": "G7646",
@@ -5357,9 +6388,32 @@
         "706149"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "règle",
+        "gloss_expanded_fr": "règle",
+        "summary_fr": "règle",
+        "definition_fr": "règle"
+      },
+      "occurrence_revue": {
+        "index": 450917,
+        "reference": "Job.37.12",
+        "forme": "θεεβουλαθω",
+        "lemme": "θεεβουλαθωθ",
+        "accentuation_identique": false,
+        "morphologie": "N.DP",
+        "lexique": "706149"
+      },
+      "translitteration_tbesg": "theeboulathōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "direction, conduite",
+        "gloss_expanded_fr": "direction, conduite",
+        "summary_fr": "direction, conduite",
+        "definition_fr": "Le lexique de Rahlfs comprend la forme transcrite de Job 37.12 comme « sa direction ». Elle intervient dans une tournure décrivant un mouvement dirigé vers l’accomplissement d’ordres."
+      },
+      "justification": "Le lexique de Rahlfs comprend la forme transcrite de Job 37.12 comme « sa direction ». Elle intervient dans une tournure décrivant un mouvement dirigé vers l’accomplissement d’ordres."
     },
     {
       "strong": "G7648",
@@ -5405,9 +6459,32 @@
         "706156"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Tekel",
+        "gloss_expanded_fr": "Tekel",
+        "summary_fr": "Tekel",
+        "definition_fr": "Tekel"
+      },
+      "occurrence_revue": {
+        "index": 605764,
+        "reference": "DanOG.5.0",
+        "forme": "θεκελ",
+        "lemme": "θεκελ",
+        "accentuation_identique": false,
+        "morphologie": "N.AS",
+        "lexique": "706156"
+      },
+      "translitteration_tbesg": "thekel",
+      "nouvelle_valeur": {
+        "gloss_fr": "Tékel",
+        "gloss_expanded_fr": "Tékel",
+        "summary_fr": "Tékel",
+        "definition_fr": "Forme transcrite de l’inscription figurant dans le récit de Daniel 5. Le lexique de Rahlfs identifie le mot comme l’un des termes de l’inscription. La numérotation DanOG.5.0 correspond à la section grecque préliminaire du corpus."
+      },
+      "justification": "Forme transcrite de l’inscription figurant dans le récit de Daniel 5. Le lexique de Rahlfs identifie le mot comme l’un des termes de l’inscription. La numérotation DanOG.5.0 correspond à la section grecque préliminaire du corpus."
     },
     {
       "strong": "G7653",
@@ -5435,9 +6512,32 @@
         "706188"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un four",
+        "gloss_expanded_fr": "un four",
+        "summary_fr": "un four",
+        "definition_fr": "un four"
+      },
+      "occurrence_revue": {
+        "index": 310655,
+        "reference": "Neh.22.38",
+        "forme": "θεννουριμ",
+        "lemme": "θεννουριμ",
+        "accentuation_identique": false,
+        "morphologie": "N.GSM",
+        "lexique": "706188"
+      },
+      "translitteration_tbesg": "thennourim",
+      "nouvelle_valeur": {
+        "gloss_fr": "fours",
+        "gloss_expanded_fr": "fours",
+        "summary_fr": "fours",
+        "definition_fr": "Nom transcrit au pluriel dans la désignation de la tour des Fours. Le corpus indexe le passage en Néhémie 22.38, correspondant à Néhémie 12.38."
+      },
+      "justification": "Nom transcrit au pluriel dans la désignation de la tour des Fours. Le corpus indexe le passage en Néhémie 22.38, correspondant à Néhémie 12.38."
     },
     {
       "strong": "G7655",
@@ -5453,9 +6553,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "téraphim",
+        "gloss_expanded_fr": "téraphim",
+        "summary_fr": "téraphim",
+        "definition_fr": "téraphim"
+      },
+      "occurrence_revue": {
+        "reference": "JudgB.18.14",
+        "index": 153013,
+        "forme": "θεραφιν"
+      },
+      "translitteration_tbesg": "theraphein",
+      "nouvelle_valeur": {
+        "gloss_fr": "téraphim",
+        "gloss_expanded_fr": "téraphim",
+        "summary_fr": "téraphim",
+        "definition_fr": "Nom transcrit d’un objet cultuel. En Juges 18.14, texte B, la forme θεραφιν figure dans l’inventaire d’une maison avec l’éphod et des images."
+      },
+      "justification": "Nom transcrit d’un objet cultuel. En Juges 18.14, texte B, la forme θεραφιν figure dans l’inventaire d’une maison avec l’éphod et des images."
     },
     {
       "strong": "G7693",
@@ -5471,9 +6590,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un sujet commun",
+        "gloss_expanded_fr": "un sujet commun",
+        "summary_fr": "un sujet commun",
+        "definition_fr": "un sujet commun"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n49218",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng9.xml"
+      },
+      "translitteration_tbesg": "thrullēma",
+      "nouvelle_valeur": {
+        "gloss_fr": "sujet de propos répétés",
+        "gloss_expanded_fr": "sujet de propos répétés",
+        "summary_fr": "sujet de propos répétés",
+        "definition_fr": "Chose dont on parle souvent, pouvant donner matière à raillerie. Le LSJ donne la graphie θρύλημα et cite Job 17.6."
+      },
+      "justification": "Chose dont on parle souvent, pouvant donner matière à raillerie. Le LSJ donne la graphie θρύλημα et cite Job 17.6."
     },
     {
       "strong": "G7698",
@@ -5519,7 +6656,7 @@
         "706336"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n49424",
@@ -5530,7 +6667,30 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng9.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "enclin à la colère",
+        "gloss_expanded_fr": "enclin à la colère",
+        "summary_fr": "enclin à la colère",
+        "definition_fr": "enclin à la colère"
+      },
+      "occurrence_revue": {
+        "index": 425588,
+        "reference": "Prov.11.25",
+        "forme": "θυμώδης",
+        "lemme": "θυμώδης",
+        "accentuation_identique": true,
+        "morphologie": "A.NSM",
+        "lexique": "706336"
+      },
+      "translitteration_tbesg": "thumōdēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "colérique, emporté",
+        "gloss_expanded_fr": "colérique, emporté",
+        "summary_fr": "colérique, emporté",
+        "definition_fr": "Adjectif caractérisant une personne prompte à la colère. Dans la Septante de Proverbes 11.25, il se rapporte à « homme »."
+      },
+      "justification": "Adjectif caractérisant une personne prompte à la colère. Dans la Septante de Proverbes 11.25, il se rapporte à « homme »."
     },
     {
       "strong": "G7713",
@@ -5567,9 +6727,32 @@
         "706712"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "comme il se doit",
+        "gloss_expanded_fr": "comme il se doit",
+        "summary_fr": "comme il se doit",
+        "definition_fr": "comme il se doit"
+      },
+      "occurrence_revue": {
+        "index": 369718,
+        "reference": "3Mac.1.4",
+        "forme": "ἱκανῶς",
+        "lemme": "ἱκανῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "706712"
+      },
+      "translitteration_tbesg": "hikanōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "suffisamment, largement",
+        "gloss_expanded_fr": "suffisamment, largement",
+        "summary_fr": "suffisamment, largement",
+        "definition_fr": "Adverbe de quantité ou d’intensité qui indique un degré suffisant ou important. En 3 Maccabées 1.4, il s’inscrit dans la description de l’évolution du combat."
+      },
+      "justification": "Adverbe de quantité ou d’intensité qui indique un degré suffisant ou important. En 3 Maccabées 1.4, il s’inscrit dans la description de l’évolution du combat."
     },
     {
       "strong": "G7717",
@@ -6149,9 +7332,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "torrent ancien",
+        "gloss_expanded_fr": "torrent ancien",
+        "summary_fr": "torrent ancien",
+        "definition_fr": "torrent ancien"
+      },
+      "occurrence_revue": {
+        "reference": "JudgA.5.21",
+        "index": 159315,
+        "forme": "καδημιμ"
+      },
+      "translitteration_tbesg": "kadēmein",
+      "nouvelle_valeur": {
+        "gloss_fr": "torrent ancien, lecture incertaine",
+        "gloss_expanded_fr": "torrent ancien, lecture incertaine",
+        "summary_fr": "torrent ancien, lecture incertaine",
+        "definition_fr": "La graphie voisine καδημιμ suit « torrent » en Juges 5.21, texte A, dans le parallélisme sur le torrent de Qishôn. La valeur de la forme transcrite et le qualificatif « ancien » restent à confirmer."
+      },
+      "justification": "La graphie voisine καδημιμ suit « torrent » en Juges 5.21, texte A, dans le parallélisme sur le torrent de Qishôn. La valeur de la forme transcrite et le qualificatif « ancien » restent à confirmer."
     },
     {
       "strong": "G7748",
@@ -6179,9 +7381,32 @@
         "706974"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "prostitués masculins",
+        "gloss_expanded_fr": "prostitués masculins",
+        "summary_fr": "prostitués masculins",
+        "definition_fr": "prostitués masculins"
+      },
+      "occurrence_revue": {
+        "index": 249601,
+        "reference": "2Kgs.23.7",
+        "forme": "καδησιμ",
+        "lemme": "καδησιμ",
+        "accentuation_identique": false,
+        "morphologie": "N.GPM",
+        "lexique": "706974"
+      },
+      "translitteration_tbesg": "kadēsim",
+      "nouvelle_valeur": {
+        "gloss_fr": "personnel cultuel de statut discuté",
+        "gloss_expanded_fr": "personnel cultuel de statut discuté",
+        "summary_fr": "personnel cultuel de statut discuté",
+        "definition_fr": "La transcription καδησιμ désigne un groupe associé à une dépendance du Temple en 4 Règnes 23.7. Le lexique de Rahlfs propose une identification liée à la prostitution cultuelle. La fonction exacte reste débattue."
+      },
+      "justification": "La transcription καδησιμ désigne un groupe associé à une dépendance du Temple en 4 Règnes 23.7. Le lexique de Rahlfs propose une identification liée à la prostitution cultuelle. La fonction exacte reste débattue."
     },
     {
       "strong": "G7749",
@@ -6811,14 +8036,41 @@
         "707076"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [
         {
           "id": "n52460",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "triton (amphibien)",
+        "gloss_expanded_fr": "triton (amphibien)",
+        "summary_fr": "triton (amphibien)",
+        "definition_fr": "triton (amphibien)"
+      },
+      "occurrence_revue": {
+        "index": 63745,
+        "reference": "Lev.11.30",
+        "forme": "καλαβώτης",
+        "lemme": "καλαβώτης",
+        "accentuation_identique": true,
+        "morphologie": "N.NSM",
+        "lexique": "707076"
+      },
+      "translitteration_tbesg": "kalabōtēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "lézard, espèce incertaine",
+        "gloss_expanded_fr": "lézard, espèce incertaine",
+        "summary_fr": "lézard, espèce incertaine",
+        "definition_fr": "Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Le nom figure parmi les animaux de Lévitique 11.30. Le passage ne permet pas de retenir une espèce moderne avec certitude."
+      },
+      "justification": "Le lexique de Rahlfs propose un gecko ou un lézard tacheté. Le nom figure parmi les animaux de Lévitique 11.30. Le passage ne permet pas de retenir une espèce moderne avec certitude.",
+      "preuve_lsj_retenue": {
+        "id": "n52460",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      }
     },
     {
       "strong": "G7777",
@@ -8300,9 +9552,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "dévorer",
+        "gloss_expanded_fr": "dévorer",
+        "summary_fr": "dévorer",
+        "definition_fr": "dévorer"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n53689",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      },
+      "translitteration_tbesg": "katabrōskō",
+      "nouvelle_valeur": {
+        "gloss_fr": "dévorer, consommer entièrement",
+        "gloss_expanded_fr": "dévorer, consommer entièrement",
+        "summary_fr": "dévorer, consommer entièrement",
+        "definition_fr": "Le LSJ traite la famille du verbe sous καταβιβρώσκω, dont il donne surtout des formes d’autres temps. Il relève aussi l’emploi figuré pour des biens que l’on dilapide."
+      },
+      "justification": "Le LSJ traite la famille du verbe sous καταβιβρώσκω, dont il donne surtout des formes d’autres temps. Il relève aussi l’emploi figuré pour des biens que l’on dilapide."
     },
     {
       "strong": "G7828",
@@ -8844,9 +10114,32 @@
         "707263"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "avec fécondité",
+        "gloss_expanded_fr": "avec fécondité",
+        "summary_fr": "avec fécondité",
+        "definition_fr": "avec fécondité"
+      },
+      "occurrence_revue": {
+        "index": 501003,
+        "reference": "Zech.2.8",
+        "forme": "κατακάρπως",
+        "lemme": "κατακάρπως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "707263"
+      },
+      "translitteration_tbesg": "katakarpōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "en abondance",
+        "gloss_expanded_fr": "en abondance",
+        "summary_fr": "en abondance",
+        "definition_fr": "Adverbe qui exprime l’abondance. En Zacharie 2.8, il qualifie la manière dont Jérusalem sera habitée dans une annonce portant sur sa population."
+      },
+      "justification": "Adverbe qui exprime l’abondance. En Zacharie 2.8, il qualifie la manière dont Jérusalem sera habitée dans une annonce portant sur sa population."
     },
     {
       "strong": "G7849",
@@ -9949,14 +11242,32 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n54719",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "agir avec perfidie",
+        "gloss_expanded_fr": "agir avec perfidie",
+        "summary_fr": "agir avec perfidie",
+        "definition_fr": "agir avec perfidie"
+      },
+      "translitteration_tbesg": "katapanourgeuō",
+      "nouvelle_valeur": {
+        "gloss_fr": "agir avec perfidie",
+        "gloss_expanded_fr": "agir avec perfidie",
+        "summary_fr": "agir avec perfidie",
+        "definition_fr": "Se conduire avec ruse ou déloyauté, selon la glose de la Souda relevée par le LSJ. La graphie de la fiche TBESG et celle de l’article présentent une différence d’accentuation."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n54719",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      },
+      "justification": "Se conduire avec ruse ou déloyauté, selon la glose de la Souda relevée par le LSJ. La graphie de la fiche TBESG et celle de l’article présentent une différence d’accentuation."
     },
     {
       "strong": "G7888",
@@ -10638,9 +11949,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "éteindre",
+        "gloss_expanded_fr": "éteindre",
+        "summary_fr": "éteindre",
+        "definition_fr": "éteindre"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n55091",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      },
+      "translitteration_tbesg": "katasbennuō",
+      "nouvelle_valeur": {
+        "gloss_fr": "éteindre, étouffer",
+        "gloss_expanded_fr": "éteindre, étouffer",
+        "summary_fr": "éteindre, étouffer",
+        "definition_fr": "Mettre fin à un feu ou à ce qui brûle. Le renvoi LSJ traite la graphie sous κατασβέννυμι et relève également un emploi figuré pour le fait d’assécher la mer."
+      },
+      "justification": "Mettre fin à un feu ou à ce qui brûle. Le renvoi LSJ traite la graphie sous κατασβέννυμι et relève également un emploi figuré pour le fait d’assécher la mer."
     },
     {
       "strong": "G7916",
@@ -11427,9 +12756,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "faire descendre",
+        "gloss_expanded_fr": "faire descendre",
+        "summary_fr": "faire descendre",
+        "definition_fr": "faire descendre"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n112980",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+      },
+      "translitteration_tbesg": "katachalaō",
+      "nouvelle_valeur": {
+        "gloss_fr": "faire descendre, forme à recouper",
+        "gloss_expanded_fr": "faire descendre, forme à recouper",
+        "summary_fr": "faire descendre, forme à recouper",
+        "definition_fr": "Le lexique TBESG donne « faire descendre ». Le verbe simple χαλάω comporte dans le LSJ l’idée de lâcher ou de laisser descendre. La construction du composé reste à vérifier dans son passage."
+      },
+      "justification": "Le lexique TBESG donne « faire descendre ». Le verbe simple χαλάω comporte dans le LSJ l’idée de lâcher ou de laisser descendre. La construction du composé reste à vérifier dans son passage."
     },
     {
       "strong": "G7956",
@@ -11516,9 +12863,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "abondant en or",
+        "gloss_expanded_fr": "abondant en or",
+        "summary_fr": "abondant en or",
+        "definition_fr": "abondant en or"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n55638",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      },
+      "translitteration_tbesg": "katachruseos",
+      "nouvelle_valeur": {
+        "gloss_fr": "couvert d’or, riche en or",
+        "gloss_expanded_fr": "couvert d’or, riche en or",
+        "summary_fr": "couvert d’or, riche en or",
+        "definition_fr": "Le LSJ relève sous κατάχρυσος des objets dorés ou plaqués d’or et du sable riche en or. La graphie κατάχρυσεος de la fiche reste à recouper."
+      },
+      "justification": "Le LSJ relève sous κατάχρυσος des objets dorés ou plaqués d’or et du sable riche en or. La graphie κατάχρυσεος de la fiche reste à recouper."
     },
     {
       "strong": "G7959",
@@ -11587,9 +12952,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "regarder vers le bas",
+        "gloss_expanded_fr": "regarder vers le bas",
+        "summary_fr": "regarder vers le bas",
+        "definition_fr": "regarder vers le bas"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n55714",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      },
+      "translitteration_tbesg": "kateidōn",
+      "nouvelle_valeur": {
+        "gloss_fr": "regardant d’en haut, apercevant",
+        "gloss_expanded_fr": "regardant d’en haut, apercevant",
+        "summary_fr": "regardant d’en haut, apercevant",
+        "definition_fr": "La forme de la fiche correspond par sa construction à un participe de regard. Le LSJ donne κατιδών sous l’aoriste κατεῖδον, pour regarder d’en haut ou apercevoir. La graphie avec ει reste à recouper."
+      },
+      "justification": "La forme de la fiche correspond par sa construction à un participe de regard. Le LSJ donne κατιδών sous l’aoriste κατεῖδον, pour regarder d’en haut ou apercevoir. La graphie avec ει reste à recouper."
     },
     {
       "strong": "G7963",
@@ -11835,7 +13218,7 @@
         "707533"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n55995",
@@ -11846,7 +13229,30 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Habitation",
+        "gloss_expanded_fr": "Habitation",
+        "summary_fr": "Habitation",
+        "definition_fr": "Habitation"
+      },
+      "occurrence_revue": {
+        "index": 408760,
+        "reference": "Ps.106.36",
+        "forme": "κατοικεσίας",
+        "lemme": "κατοικεσία",
+        "accentuation_identique": true,
+        "morphologie": "N.GSF",
+        "lexique": "707533"
+      },
+      "translitteration_tbesg": "katoikesia",
+      "nouvelle_valeur": {
+        "gloss_fr": "habitation, lieu de séjour",
+        "gloss_expanded_fr": "habitation, lieu de séjour",
+        "summary_fr": "habitation, lieu de séjour",
+        "definition_fr": "Nom de l’établissement ou du séjour dans un lieu. Le Psaume 106 (107).36 l’emploie au génitif dans une expression désignant une ville où l’on s’établit."
+      },
+      "justification": "Nom de l’établissement ou du séjour dans un lieu. Le Psaume 106 (107).36 l’emploie au génitif dans une expression désignant une ville où l’on s’établit."
     },
     {
       "strong": "G7973",
@@ -12009,9 +13415,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "affliger gravement",
+        "gloss_expanded_fr": "affliger gravement",
+        "summary_fr": "affliger gravement",
+        "definition_fr": "affliger gravement"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n55986",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      },
+      "translitteration_tbesg": "katōdunaō",
+      "nouvelle_valeur": {
+        "gloss_fr": "affliger gravement",
+        "gloss_expanded_fr": "affliger gravement",
+        "summary_fr": "affliger gravement",
+        "definition_fr": "Causer une forte souffrance ou rendre la vie pénible. Le LSJ cite la servitude en Exode 1.14 et une forme passive en Ézéchiel 9.4."
+      },
+      "justification": "Causer une forte souffrance ou rendre la vie pénible. Le LSJ cite la servitude en Exode 1.14 et une forme passive en Ézéchiel 9.4."
     },
     {
       "strong": "G7984",
@@ -12128,14 +13552,41 @@
         "707577"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n56319",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un pot",
+        "gloss_expanded_fr": "un pot",
+        "summary_fr": "un pot",
+        "definition_fr": "un pot"
+      },
+      "occurrence_revue": {
+        "index": 227815,
+        "reference": "1Kgs.17.12",
+        "forme": "καψάκῃ",
+        "lemme": "καψάκης",
+        "accentuation_identique": true,
+        "morphologie": "N.DSM",
+        "lexique": "707577"
+      },
+      "translitteration_tbesg": "kapsakēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "cruche, jarre",
+        "gloss_expanded_fr": "cruche, jarre",
+        "summary_fr": "cruche, jarre",
+        "definition_fr": "Récipient pour un liquide. En 3 Règnes 17.12, il contient le peu d’huile qui reste à la femme du récit."
+      },
+      "justification": "Récipient pour un liquide. En 3 Règnes 17.12, il contient le peu d’huile qui reste à la femme du récit.",
+      "preuve_lsj_retenue": {
+        "id": "n56319",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+      }
     },
     {
       "strong": "G7990",
@@ -12204,9 +13655,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "facilement entraîné",
+        "gloss_expanded_fr": "facilement entraîné",
+        "summary_fr": "facilement entraîné",
+        "definition_fr": "facilement entraîné"
+      },
+      "occurrence_revue": {
+        "reference": "Prov.7.22",
+        "index": 424235,
+        "forme": "κεπφωθείς"
+      },
+      "translitteration_tbesg": "kepphōtheis",
+      "nouvelle_valeur": {
+        "gloss_fr": "égaré, entraîné sans discernement",
+        "gloss_expanded_fr": "égaré, entraîné sans discernement",
+        "summary_fr": "égaré, entraîné sans discernement",
+        "definition_fr": "Participe passif qui décrit quelqu’un emporté ou abusé dans son jugement. En Proverbes 7.22, il se rapporte à celui qui suit la femme et précède la comparaison avec un bœuf mené à l’abattoir."
+      },
+      "justification": "Participe passif qui décrit quelqu’un emporté ou abusé dans son jugement. En Proverbes 7.22, il se rapporte à celui qui suit la femme et précède la comparaison avec un bœuf mené à l’abattoir."
     },
     {
       "strong": "G7995",
@@ -12417,9 +13887,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un bassin",
+        "gloss_expanded_fr": "un bassin",
+        "summary_fr": "un bassin",
+        "definition_fr": "un bassin"
+      },
+      "occurrence_revue": {
+        "reference": "1Chr.28.17",
+        "index": 267168,
+        "forme": "κεφφουρε"
+      },
+      "translitteration_tbesg": "kephoure",
+      "nouvelle_valeur": {
+        "gloss_fr": "bassin ou coupe",
+        "gloss_expanded_fr": "bassin ou coupe",
+        "summary_fr": "bassin ou coupe",
+        "definition_fr": "Forme transcrite associée à des objets d’or et d’argent dans l’inventaire de 1 Chroniques 28.17. Le corpus écrit κεφφουρε. L’inventaire ne fixe pas précisément la forme du récipient."
+      },
+      "justification": "Forme transcrite associée à des objets d’or et d’argent dans l’inventaire de 1 Chroniques 28.17. Le corpus écrit κεφφουρε. L’inventaire ne fixe pas précisément la forme du récipient."
     },
     {
       "strong": "G8005",
@@ -12435,9 +13924,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un bassin",
+        "gloss_expanded_fr": "un bassin",
+        "summary_fr": "un bassin",
+        "definition_fr": "un bassin"
+      },
+      "occurrence_revue": {
+        "reference": "Ezra.1.10",
+        "index": 298629,
+        "forme": "κεφφουρη"
+      },
+      "translitteration_tbesg": "kephourēs",
+      "nouvelle_valeur": {
+        "gloss_fr": "bassin ou coupe",
+        "gloss_expanded_fr": "bassin ou coupe",
+        "summary_fr": "bassin ou coupe",
+        "definition_fr": "Forme transcrite dans la liste de récipients d’or et d’argent en Esdras 1.10. Le corpus donne κεφφουρη, graphie à consonne double."
+      },
+      "justification": "Forme transcrite dans la liste de récipients d’or et d’argent en Esdras 1.10. Le corpus donne κεφφουρη, graphie à consonne double."
     },
     {
       "strong": "G8010",
@@ -13872,9 +15380,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "à bouche fendue",
+        "gloss_expanded_fr": "à bouche fendue",
+        "summary_fr": "à bouche fendue",
+        "definition_fr": "à bouche fendue"
+      },
+      "occurrence_revue": {
+        "reference": "Lev.21.18",
+        "index": 71528,
+        "forme": "κολοβόρριν"
+      },
+      "translitteration_tbesg": "koloborrin",
+      "nouvelle_valeur": {
+        "gloss_fr": "au nez mutilé",
+        "gloss_expanded_fr": "au nez mutilé",
+        "summary_fr": "au nez mutilé",
+        "definition_fr": "Adjectif composé qui porte sur le nez. En Lévitique 21.18, il figure dans une liste de particularités physiques, à côté de la mention des oreilles entaillées."
+      },
+      "justification": "Adjectif composé qui porte sur le nez. En Lévitique 21.18, il figure dans une liste de particularités physiques, à côté de la mention des oreilles entaillées."
     },
     {
       "strong": "G8057",
@@ -14643,9 +16170,32 @@
         "707864"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "avec agilité",
+        "gloss_expanded_fr": "avec agilité",
+        "summary_fr": "avec agilité",
+        "definition_fr": "avec agilité"
+      },
+      "occurrence_revue": {
+        "index": 509024,
+        "reference": "Isa.5.26",
+        "forme": "κούφως",
+        "lemme": "κούφως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "707864"
+      },
+      "translitteration_tbesg": "kouphōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "avec légèreté, prestement",
+        "gloss_expanded_fr": "avec légèreté, prestement",
+        "summary_fr": "avec légèreté, prestement",
+        "definition_fr": "Adverbe de mouvement allègre ou agile. En Ésaïe 5.26, il accompagne l’arrivée rapide de ceux qui répondent au signal."
+      },
+      "justification": "Adverbe de mouvement allègre ou agile. En Ésaïe 5.26, il accompagne l’arrivée rapide de ceux qui répondent au signal."
     },
     {
       "strong": "G8082",
@@ -14930,9 +16480,32 @@
         "707877"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "avec force",
+        "gloss_expanded_fr": "avec force",
+        "summary_fr": "avec force",
+        "definition_fr": "avec force"
+      },
+      "occurrence_revue": {
+        "index": 161410,
+        "reference": "JudgA.8.1",
+        "forme": "κραταιῶς",
+        "lemme": "κραταιῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "707877"
+      },
+      "translitteration_tbesg": "krataiōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "avec vigueur",
+        "gloss_expanded_fr": "avec vigueur",
+        "summary_fr": "avec vigueur",
+        "definition_fr": "Adverbe d’intensité. Dans le texte A de Juges 8.1, il qualifie la vigueur de la contestation adressée à Gédéon."
+      },
+      "justification": "Adverbe d’intensité. Dans le texte A de Juges 8.1, il qualifie la vigueur de la contestation adressée à Gédéon."
     },
     {
       "strong": "G8088",
@@ -15072,9 +16645,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "bordure ; frontière",
+        "gloss_expanded_fr": "bordure ; frontière",
+        "summary_fr": "bordure ; frontière",
+        "definition_fr": "bordure ; frontière"
+      },
+      "occurrence_revue": {
+        "reference": "Exod.28.22",
+        "index": 49515,
+        "forme": "κροσσοὺς"
+      },
+      "translitteration_tbesg": "krossos",
+      "nouvelle_valeur": {
+        "gloss_fr": "frange, garniture tressée",
+        "gloss_expanded_fr": "frange, garniture tressée",
+        "summary_fr": "frange, garniture tressée",
+        "definition_fr": "Nom de pièces qui garnissent ou bordent un ouvrage. En Exode 28.22, l’accusatif pluriel est décrit comme tressé, travaillé en chaîne et fait d’or."
+      },
+      "justification": "Nom de pièces qui garnissent ou bordent un ouvrage. En Exode 28.22, l’accusatif pluriel est décrit comme tressé, travaillé en chaîne et fait d’or."
     },
     {
       "strong": "G8102",
@@ -15223,9 +16815,32 @@
         "707928"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "secrètement",
+        "gloss_expanded_fr": "secrètement",
+        "summary_fr": "secrètement",
+        "definition_fr": "secrètement"
+      },
+      "occurrence_revue": {
+        "index": 558555,
+        "reference": "Jer.44.17",
+        "forme": "κρυφαίως",
+        "lemme": "κρυφαίως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "707928"
+      },
+      "translitteration_tbesg": "kruphaiōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "en secret",
+        "gloss_expanded_fr": "en secret",
+        "summary_fr": "en secret",
+        "definition_fr": "Adverbe qui indique qu’une démarche est tenue hors du regard d’autrui. Dans Jérémie 44.17 selon la numérotation grecque, il qualifie la consultation du prophète par le roi."
+      },
+      "justification": "Adverbe qui indique qu’une démarche est tenue hors du regard d’autrui. Dans Jérémie 44.17 selon la numérotation grecque, il qualifie la consultation du prophète par le roi."
     },
     {
       "strong": "G8109",
@@ -17833,9 +19448,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "La glose « nombre » est compatible avec l’hébreu מִסְפָּר, H4557. Swete donne Μασφάρ dans une liste de noms propres, sans fournir une attestation du nom commun de cette fiche.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G8220",
@@ -17966,9 +19588,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "aux cheveux dénoués",
+        "gloss_expanded_fr": "aux cheveux dénoués",
+        "summary_fr": "aux cheveux dénoués",
+        "definition_fr": "aux cheveux dénoués"
+      },
+      "occurrence_revue": {
+        "reference": "3.13.40",
+        "file": "03.Leviticus.txt",
+        "forme": "μαδήσῃ"
+      },
+      "translitteration_tbesg": "madēsē",
+      "nouvelle_valeur": {
+        "gloss_fr": "perdre ses cheveux",
+        "gloss_expanded_fr": "perdre ses cheveux",
+        "summary_fr": "perdre ses cheveux",
+        "definition_fr": "Forme fléchie du verbe qui décrit la perte de cheveux. En Lévitique 13.40, elle a « tête » pour sujet et conduit à constater la calvitie."
+      },
+      "justification": "Forme fléchie du verbe qui décrit la perte de cheveux. En Lévitique 13.40, elle a « tête » pour sujet et conduit à constater la calvitie."
     },
     {
       "strong": "G8224",
@@ -18068,9 +19709,32 @@
         "708364"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une harpe",
+        "gloss_expanded_fr": "une harpe",
+        "summary_fr": "une harpe",
+        "definition_fr": "une harpe"
+      },
+      "occurrence_revue": {
+        "index": 16434,
+        "reference": "Gen.28.9",
+        "forme": "Μαελεθ",
+        "lemme": "Μαελεθ",
+        "accentuation_identique": false,
+        "morphologie": "N.ASF",
+        "lexique": "708363"
+      },
+      "translitteration_tbesg": "maeleth",
+      "nouvelle_valeur": {
+        "gloss_fr": "Mahalath",
+        "gloss_expanded_fr": "Mahalath",
+        "summary_fr": "Mahalath",
+        "definition_fr": "Nom propre transcrit Μαελεθ en Genèse 28.9, où il désigne une fille d’Ismaël. La même graphie figure dans un titre de psaume mais les deux emplois demandent une lecture distincte."
+      },
+      "justification": "Nom propre transcrit Μαελεθ en Genèse 28.9, où il désigne une fille d’Ismaël. La même graphie figure dans un titre de psaume mais les deux emplois demandent une lecture distincte."
     },
     {
       "strong": "G8226",
@@ -18107,9 +19771,32 @@
         "708368"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "mazuroth",
+        "gloss_expanded_fr": "mazuroth",
+        "summary_fr": "mazuroth",
+        "definition_fr": "mazuroth"
+      },
+      "occurrence_revue": {
+        "index": 249553,
+        "reference": "2Kgs.23.5",
+        "forme": "μαζουρωθ",
+        "lemme": "μαζουρωθ",
+        "accentuation_identique": false,
+        "morphologie": "N.DPM",
+        "lexique": "708368"
+      },
+      "translitteration_tbesg": "mazourōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "astre ou groupe d’astres, sens discuté",
+        "gloss_expanded_fr": "astre ou groupe d’astres, sens discuté",
+        "summary_fr": "astre ou groupe d’astres, sens discuté",
+        "definition_fr": "La forme μαζουρωθ figure en 4 Règnes 23.5 dans une liste de destinataires célestes d’offrandes. Le lexique propose « constellation ». L’ensemble exact d’astres reste incertain."
+      },
+      "justification": "La forme μαζουρωθ figure en 4 Règnes 23.5 dans une liste de destinataires célestes d’offrandes. Le lexique propose « constellation ». L’ensemble exact d’astres reste incertain."
     },
     {
       "strong": "G8229",
@@ -18146,14 +19833,32 @@
         "708387"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n64550",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "être entraîné irrésistiblement",
+        "gloss_expanded_fr": "être entraîné irrésistiblement",
+        "summary_fr": "être entraîné irrésistiblement",
+        "definition_fr": "être entraîné irrésistiblement"
+      },
+      "translitteration_tbesg": "maimassō",
+      "nouvelle_valeur": {
+        "gloss_fr": "s’agiter avec impétuosité",
+        "gloss_expanded_fr": "s’agiter avec impétuosité",
+        "summary_fr": "s’agiter avec impétuosité",
+        "definition_fr": "Forme rapprochée par le LSJ de μαιμάω, qui peut exprimer l’agitation ou un vif élan. Job 38.8 fournit une image de surgissement hors du sein."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n64550",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
+      },
+      "justification": "Forme rapprochée par le LSJ de μαιμάω, qui peut exprimer l’agitation ou un vif élan. Job 38.8 fournit une image de surgissement hors du sein."
     },
     {
       "strong": "G8233",
@@ -18199,9 +19904,32 @@
         "708415"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "prolonger ses jours",
+        "gloss_expanded_fr": "prolonger ses jours",
+        "summary_fr": "prolonger ses jours",
+        "definition_fr": "prolonger ses jours"
+      },
+      "occurrence_revue": {
+        "index": 106041,
+        "reference": "Deut.5.33",
+        "forme": "μακροημερεύσητε",
+        "lemme": "μακροημερεύω",
+        "accentuation_identique": true,
+        "morphologie": "V.AAS2P",
+        "lexique": "708415"
+      },
+      "translitteration_tbesg": "makroēmereuō",
+      "nouvelle_valeur": {
+        "gloss_fr": "vivre longtemps",
+        "gloss_expanded_fr": "vivre longtemps",
+        "summary_fr": "vivre longtemps",
+        "definition_fr": "Prolonger la durée de sa vie ou de son séjour. En Deutéronome 5.33, la forme au pluriel se rapporte à la durée de vie dans le pays."
+      },
+      "justification": "Prolonger la durée de sa vie ou de son séjour. En Deutéronome 5.33, la forme au pluriel se rapporte à la durée de vie dans le pays."
     },
     {
       "strong": "G8234",
@@ -18580,9 +20308,32 @@
         "708441"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Doucement",
+        "gloss_expanded_fr": "Doucement",
+        "summary_fr": "Doucement",
+        "definition_fr": "Doucement"
+      },
+      "occurrence_revue": {
+        "index": 452148,
+        "reference": "Job.40.27",
+        "forme": "μαλακῶς",
+        "lemme": "μαλακῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "708441"
+      },
+      "translitteration_tbesg": "malakōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "doucement",
+        "gloss_expanded_fr": "doucement",
+        "summary_fr": "doucement",
+        "definition_fr": "Adverbe de manière indiquant la douceur. En Job 40.27, il se rapporte à une parole de supplication."
+      },
+      "justification": "Adverbe de manière indiquant la douceur. En Job 40.27, il se rapporte à une parole de supplication."
     },
     {
       "strong": "G8245",
@@ -18629,7 +20380,7 @@
         "708462"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n64894",
@@ -18656,7 +20407,30 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Manne",
+        "gloss_expanded_fr": "Manne",
+        "summary_fr": "Manne",
+        "definition_fr": "Manne"
+      },
+      "occurrence_revue": {
+        "index": 42700,
+        "reference": "Exod.16.31",
+        "forme": "Μαν",
+        "lemme": "Μαν",
+        "accentuation_identique": false,
+        "morphologie": "N.ASN",
+        "lexique": "708461"
+      },
+      "translitteration_tbesg": "man",
+      "nouvelle_valeur": {
+        "gloss_fr": "manne",
+        "gloss_expanded_fr": "manne",
+        "summary_fr": "manne",
+        "definition_fr": "Nom donné par les Israélites à l’aliment du désert. En Exode 16.31, Rahlfs transmet la forme transcrite Μαν et le récit décrit l’aspect et le goût de cet aliment."
+      },
+      "justification": "Nom donné par les Israélites à l’aliment du désert. En Exode 16.31, Rahlfs transmet la forme transcrite Μαν et le récit décrit l’aspect et le goût de cet aliment."
     },
     {
       "strong": "G8246",
@@ -18702,9 +20476,32 @@
         "708463"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un cadeau",
+        "gloss_expanded_fr": "un cadeau",
+        "summary_fr": "un cadeau",
+        "definition_fr": "un cadeau"
+      },
+      "occurrence_revue": {
+        "index": 238413,
+        "reference": "2Kgs.8.8",
+        "forme": "μαναα",
+        "lemme": "μαναα",
+        "accentuation_identique": false,
+        "morphologie": "N.ASN",
+        "lexique": "708463"
+      },
+      "translitteration_tbesg": "manaa",
+      "nouvelle_valeur": {
+        "gloss_fr": "présent, don",
+        "gloss_expanded_fr": "présent, don",
+        "summary_fr": "présent, don",
+        "definition_fr": "Nom transcrit qui désigne un présent à apporter lors d’une visite. En 4 Règnes 8.8, le roi charge Hazaël de le prendre avant de consulter l’homme de Dieu."
+      },
+      "justification": "Nom transcrit qui désigne un présent à apporter lors d’une visite. En 4 Règnes 8.8, le roi charge Hazaël de le prendre avant de consulter l’homme de Dieu."
     },
     {
       "strong": "G8249",
@@ -18892,9 +20689,32 @@
         "708521"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "bourse",
+        "gloss_expanded_fr": "bourse",
+        "summary_fr": "bourse",
+        "definition_fr": "bourse"
+      },
+      "occurrence_revue": {
+        "index": 421889,
+        "reference": "Prov.1.14",
+        "forme": "μαρσίππιον",
+        "lemme": "μαρσίππιον",
+        "accentuation_identique": true,
+        "morphologie": "N.ASN",
+        "lexique": "708521"
+      },
+      "translitteration_tbesg": "marsippion",
+      "nouvelle_valeur": {
+        "gloss_fr": "petite bourse",
+        "gloss_expanded_fr": "petite bourse",
+        "summary_fr": "petite bourse",
+        "definition_fr": "Petit sac destiné à transporter ou mettre en commun des biens. En Proverbes 1.14, le nom apparaît en parallèle avec une autre désignation de bourse."
+      },
+      "justification": "Petit sac destiné à transporter ou mettre en commun des biens. En Proverbes 1.14, le nom apparaît en parallèle avec une autre désignation de bourse."
     },
     {
       "strong": "G8257",
@@ -18981,9 +20801,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "deuxième section",
+        "gloss_expanded_fr": "deuxième section",
+        "summary_fr": "deuxième section",
+        "definition_fr": "deuxième section"
+      },
+      "occurrence_revue": {
+        "reference": "16.34.22",
+        "file": "16.Paralipomenon_II.txt",
+        "forme": "μαασαναί"
+      },
+      "translitteration_tbesg": "masanai",
+      "nouvelle_valeur": {
+        "gloss_fr": "second quartier",
+        "gloss_expanded_fr": "second quartier",
+        "summary_fr": "second quartier",
+        "definition_fr": "Nom transcrit d’un quartier de Jérusalem. En 2 Chroniques 34.22, la graphie μαασαναί chez Swete indique le lieu où habite Houlda. La valeur ordinale est celle indiquée par le lexique source."
+      },
+      "justification": "Nom transcrit d’un quartier de Jérusalem. En 2 Chroniques 34.22, la graphie μαασαναί chez Swete indique le lieu où habite Houlda. La valeur ordinale est celle indiquée par le lexique source."
     },
     {
       "strong": "G8259",
@@ -19011,9 +20850,32 @@
         "708554"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "mouchette",
+        "gloss_expanded_fr": "mouchette",
+        "summary_fr": "mouchette",
+        "definition_fr": "mouchette"
+      },
+      "occurrence_revue": {
+        "index": 562486,
+        "reference": "Jer.52.19",
+        "forme": "μασμαρωθ",
+        "lemme": "μασμαρωθ",
+        "accentuation_identique": false,
+        "morphologie": "N.APN",
+        "lexique": "708554"
+      },
+      "translitteration_tbesg": "masmarōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "ustensile du Temple de type incertain",
+        "gloss_expanded_fr": "ustensile du Temple de type incertain",
+        "summary_fr": "ustensile du Temple de type incertain",
+        "definition_fr": "La forme μασμαρωθ figure dans la liste des objets emportés du Temple en Jérémie 52.19. Le lexique de Rahlfs hésite entre des mouchettes et des bols."
+      },
+      "justification": "La forme μασμαρωθ figure dans la liste des objets emportés du Temple en Jérémie 52.19. Le lexique de Rahlfs hésite entre des mouchettes et des bols."
     },
     {
       "strong": "G8261",
@@ -19029,9 +20891,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "Le rapprochement avec l’hébreu מַכְבֵּר, H4345, suggère une grille. Dans Exode 27.4, Swete donne le vocabulaire du treillis et de la grille sans la forme μαχβάρ. Le français « chiffon » reste à documenter.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G8262",
@@ -19047,9 +20916,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "L’hébreu מַאֲכָל, H3978, peut désigner la nourriture. Le rapprochement graphique avec le nom propre Ἀχειήλ de 3 Règnes 16.34 ne fournit aucune attestation de ce sens pour la forme grecque μαχεήλ.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G8265",
@@ -19065,9 +20941,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une forteresse",
+        "gloss_expanded_fr": "une forteresse",
+        "summary_fr": "une forteresse",
+        "definition_fr": "une forteresse"
+      },
+      "occurrence_revue": {
+        "reference": "57.11.38",
+        "file": "57.Daniel_Theodotionis_versio.txt",
+        "forme": "μαωζεὶν"
+      },
+      "translitteration_tbesg": "maōzein",
+      "nouvelle_valeur": {
+        "gloss_fr": "forteresses, terme transcrit",
+        "gloss_expanded_fr": "forteresses, terme transcrit",
+        "summary_fr": "forteresses, terme transcrit",
+        "definition_fr": "La forme μαωζεὶν est conservée à côté de « dieu » en Daniel 11.38 chez Théodotion. La glose « forteresse » traduit une interprétation du terme transcrit et le passage laisse ouverte l’identification du culte."
+      },
+      "justification": "La forme μαωζεὶν est conservée à côté de « dieu » en Daniel 11.38 chez Théodotion. La glose « forteresse » traduit une interprétation du terme transcrit et le passage laisse ouverte l’identification du culte."
     },
     {
       "strong": "G8267",
@@ -19529,9 +21424,32 @@
         "708677"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un registre généalogique",
+        "gloss_expanded_fr": "un registre généalogique",
+        "summary_fr": "un registre généalogique",
+        "definition_fr": "un registre généalogique"
+      },
+      "occurrence_revue": {
+        "index": 299124,
+        "reference": "Ezra.2.62",
+        "forme": "μεθωεσιμ",
+        "lemme": "μεθωεσιμ",
+        "accentuation_identique": false,
+        "morphologie": "N.NPM",
+        "lexique": "708677"
+      },
+      "translitteration_tbesg": "methōesim",
+      "nouvelle_valeur": {
+        "gloss_fr": "inscrits à un registre généalogique",
+        "gloss_expanded_fr": "inscrits à un registre généalogique",
+        "summary_fr": "inscrits à un registre généalogique",
+        "definition_fr": "La forme transcrite est précédée d’un article pluriel et désigne un groupe en Esdras 2.62. Le récit présente des personnes qui cherchent leurs inscriptions généalogiques."
+      },
+      "justification": "La forme transcrite est précédée d’un article pluriel et désigne un groupe en Esdras 2.62. Le récit présente des personnes qui cherchent leurs inscriptions généalogiques."
     },
     {
       "strong": "G8278",
@@ -19807,9 +21725,32 @@
         "708735"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Cependant",
+        "gloss_expanded_fr": "Cependant",
+        "summary_fr": "Cependant",
+        "definition_fr": "Cependant"
+      },
+      "occurrence_revue": {
+        "index": 391273,
+        "reference": "Ps.38.7",
+        "forme": "μέντοιγε",
+        "lemme": "μέντοιγε",
+        "accentuation_identique": true,
+        "morphologie": "X",
+        "lexique": "708735"
+      },
+      "translitteration_tbesg": "mentoige",
+      "nouvelle_valeur": {
+        "gloss_fr": "cependant, du moins",
+        "gloss_expanded_fr": "cependant, du moins",
+        "summary_fr": "cependant, du moins",
+        "definition_fr": "Particule qui nuance ou oppose ce qui suit. Dans le Psaume 38 (39).7, elle ouvre la remarque sur la condition humaine."
+      },
+      "justification": "Particule qui nuance ou oppose ce qui suit. Dans le Psaume 38 (39).7, elle ouvre la remarque sur la condition humaine."
     },
     {
       "strong": "G8287",
@@ -19907,9 +21848,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "ensouple de tisserand",
+        "gloss_expanded_fr": "ensouple de tisserand",
+        "summary_fr": "ensouple de tisserand",
+        "definition_fr": "ensouple de tisserand"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n10224",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml"
+      },
+      "translitteration_tbesg": "mesantion",
+      "nouvelle_valeur": {
+        "gloss_fr": "pièce de métier à tisser, forme à recouper",
+        "gloss_expanded_fr": "pièce de métier à tisser, forme à recouper",
+        "summary_fr": "pièce de métier à tisser, forme à recouper",
+        "definition_fr": "TBESG donne le sens de traverse ou d’ensouple. Le rapprochement pertinent est avec ἀντίον, terme de métier à tisser attesté en 2 Règnes 21.19 dans le LSJ. La forme composée et la pièce précise restent à identifier."
+      },
+      "justification": "TBESG donne le sens de traverse ou d’ensouple. Le rapprochement pertinent est avec ἀντίον, terme de métier à tisser attesté en 2 Règnes 21.19 dans le LSJ. La forme composée et la pièce précise restent à identifier."
     },
     {
       "strong": "G8291",
@@ -19937,9 +21896,32 @@
         "708760"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une armoire",
+        "gloss_expanded_fr": "une armoire",
+        "summary_fr": "une armoire",
+        "definition_fr": "une armoire"
+      },
+      "occurrence_revue": {
+        "index": 240666,
+        "reference": "2Kgs.10.22",
+        "forme": "μεσθααλ",
+        "lemme": "μεσθααλ",
+        "accentuation_identique": false,
+        "morphologie": "N.GS",
+        "lexique": "708760"
+      },
+      "translitteration_tbesg": "mesthaal",
+      "nouvelle_valeur": {
+        "gloss_fr": "vestiaire",
+        "gloss_expanded_fr": "vestiaire",
+        "summary_fr": "vestiaire",
+        "definition_fr": "Forme transcrite associée à un local d’où un préposé fait sortir des vêtements. Le récit de 4 Règnes 10.22 situe ainsi le rôle du lieu."
+      },
+      "justification": "Forme transcrite associée à un local d’où un préposé fait sortir des vêtements. Le récit de 4 Règnes 10.22 situe ainsi le rôle du lieu."
     },
     {
       "strong": "G8292",
@@ -20047,9 +22029,32 @@
         "708774"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une garnison",
+        "gloss_expanded_fr": "une garnison",
+        "summary_fr": "une garnison",
+        "definition_fr": "une garnison"
+      },
+      "occurrence_revue": {
+        "index": 181753,
+        "reference": "1Sam.14.1",
+        "forme": "μεσσαβ",
+        "lemme": "μεσσαβ",
+        "accentuation_identique": false,
+        "morphologie": "N.ASF",
+        "lexique": "708774"
+      },
+      "translitteration_tbesg": "messab",
+      "nouvelle_valeur": {
+        "gloss_fr": "poste, avant-poste",
+        "gloss_expanded_fr": "poste, avant-poste",
+        "summary_fr": "poste, avant-poste",
+        "definition_fr": "Nom transcrit d’une position occupée par un groupe. En 1 Règnes 14.1, il désigne le poste des Philistins situé de l’autre côté."
+      },
+      "justification": "Nom transcrit d’une position occupée par un groupe. En 1 Règnes 14.1, il désigne le poste des Philistins situé de l’autre côté."
     },
     {
       "strong": "G8295",
@@ -20340,9 +22345,32 @@
         "708850"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "une base",
+        "gloss_expanded_fr": "une base",
+        "summary_fr": "une base",
+        "definition_fr": "une base"
+      },
+      "occurrence_revue": {
+        "index": 217938,
+        "reference": "1Kgs.7.14",
+        "forme": "μεχωνωθ",
+        "lemme": "μεχωνωθ",
+        "accentuation_identique": false,
+        "morphologie": "N.APF",
+        "lexique": "708850"
+      },
+      "translitteration_tbesg": "mechōnōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "socle, support",
+        "gloss_expanded_fr": "socle, support",
+        "summary_fr": "socle, support",
+        "definition_fr": "Nom transcrit de supports de bronze. En 3 Règnes 7.14 selon le corpus, le passage donne le nombre et les dimensions de ces éléments."
+      },
+      "justification": "Nom transcrit de supports de bronze. En 3 Règnes 7.14 selon le corpus, le passage donne le nombre et les dimensions de ces éléments."
     },
     {
       "strong": "G8315",
@@ -20494,9 +22522,32 @@
         "708886"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "ruminer",
+        "gloss_expanded_fr": "ruminer",
+        "summary_fr": "ruminer",
+        "definition_fr": "ruminer"
+      },
+      "occurrence_revue": {
+        "index": 63660,
+        "reference": "Lev.11.26",
+        "forme": "μαρυκᾶται",
+        "lemme": "μηρυκάομαι",
+        "accentuation_identique": true,
+        "morphologie": "V.PMI3S",
+        "lexique": "708886"
+      },
+      "translitteration_tbesg": "mērukaomai",
+      "nouvelle_valeur": {
+        "gloss_fr": "ruminer",
+        "gloss_expanded_fr": "ruminer",
+        "summary_fr": "ruminer",
+        "definition_fr": "Remâcher des aliments régurgités. En Lévitique 11.26, le verbe est associé au nom « rumination » dans une description des animaux. Le corpus donne la graphie μαρυκᾶται."
+      },
+      "justification": "Remâcher des aliments régurgités. En Lévitique 11.26, le verbe est associé au nom « rumination » dans une description des animaux. Le corpus donne la graphie μαρυκᾶται."
     },
     {
       "strong": "G8323",
@@ -20698,9 +22749,32 @@
         "708934"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "mélanger",
+        "gloss_expanded_fr": "mélanger",
+        "summary_fr": "mélanger",
+        "definition_fr": "mélanger"
+      },
+      "occurrence_revue": {
+        "index": 484555,
+        "reference": "Hos.4.2",
+        "forme": "μίσγουσιν",
+        "lemme": "μίσγω",
+        "accentuation_identique": true,
+        "morphologie": "V.PAI3P",
+        "lexique": "708934"
+      },
+      "translitteration_tbesg": "misgō",
+      "nouvelle_valeur": {
+        "gloss_fr": "mêler, combiner",
+        "gloss_expanded_fr": "mêler, combiner",
+        "summary_fr": "mêler, combiner",
+        "definition_fr": "Faire se mêler des substances ou éléments. Le grec d’Osée 4.2 emploie le verbe avec les effusions de sang dans une dénonciation."
+      },
+      "justification": "Faire se mêler des substances ou éléments. Le grec d’Osée 4.2 emploie le verbe avec les effusions de sang dans une dénonciation."
     },
     {
       "strong": "G8334",
@@ -20716,9 +22790,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un mémorandum",
+        "gloss_expanded_fr": "un mémorandum",
+        "summary_fr": "un mémorandum",
+        "definition_fr": "un mémorandum"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n68190",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
+      },
+      "translitteration_tbesg": "mnēmosunos",
+      "nouvelle_valeur": {
+        "gloss_fr": "souvenir, objet de mémoire",
+        "gloss_expanded_fr": "souvenir, objet de mémoire",
+        "summary_fr": "souvenir, objet de mémoire",
+        "definition_fr": "Le LSJ documente sous le neutre μνημόσυνον le souvenir, le mémorial et le rappel écrit. TBESG affiche une terminaison en -ος, qu’il faut confirmer dans le texte visé."
+      },
+      "justification": "Le LSJ documente sous le neutre μνημόσυνον le souvenir, le mémorial et le rappel écrit. TBESG affiche une terminaison en -ος, qu’il faut confirmer dans le texte visé."
     },
     {
       "strong": "G8337",
@@ -21247,9 +23339,32 @@
         "709026"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "bergeries ; enclos à moutons",
+        "gloss_expanded_fr": "bergeries ; enclos à moutons",
+        "summary_fr": "bergeries ; enclos à moutons",
+        "definition_fr": "bergeries ; enclos à moutons"
+      },
+      "occurrence_revue": {
+        "index": 159231,
+        "reference": "JudgA.5.16",
+        "forme": "μοσφαθαιμ",
+        "lemme": "μοσφαθαιμ",
+        "accentuation_identique": false,
+        "morphologie": "N.GPM",
+        "lexique": "709026"
+      },
+      "translitteration_tbesg": "mosphathaim",
+      "nouvelle_valeur": {
+        "gloss_fr": "terme pastoral de sens discuté",
+        "gloss_expanded_fr": "terme pastoral de sens discuté",
+        "summary_fr": "terme pastoral de sens discuté",
+        "definition_fr": "Le contexte de Juges 5.16, texte A, situe la forme dans un tableau pastoral. Le lexique de Rahlfs propose des sacoches ou des enclos. La construction ne suffit pas à trancher."
+      },
+      "justification": "Le contexte de Juges 5.16, texte A, situe la forme dans un tableau pastoral. Le lexique de Rahlfs propose des sacoches ou des enclos. La construction ne suffit pas à trancher."
     },
     {
       "strong": "G8349",
@@ -22081,9 +24196,32 @@
         "709233"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "outre en peau",
+        "gloss_expanded_fr": "outre en peau",
+        "summary_fr": "outre en peau",
+        "definition_fr": "outre en peau"
+      },
+      "occurrence_revue": {
+        "index": 174713,
+        "reference": "1Sam.1.24",
+        "forme": "νεβελ",
+        "lemme": "νεβελ",
+        "accentuation_identique": false,
+        "morphologie": "N.DSN",
+        "lexique": "709234"
+      },
+      "translitteration_tbesg": "nebel",
+      "nouvelle_valeur": {
+        "gloss_fr": "récipient à vin",
+        "gloss_expanded_fr": "récipient à vin",
+        "summary_fr": "récipient à vin",
+        "definition_fr": "Forme transcrite qui désigne un récipient contenant du vin en 1 Règnes 1.24. Le passage identifie le contenu et laisse ouverte la matière du récipient."
+      },
+      "justification": "Forme transcrite qui désigne un récipient contenant du vin en 1 Règnes 1.24. Le passage identifie le contenu et laisse ouverte la matière du récipient."
     },
     {
       "strong": "G8382",
@@ -22099,9 +24237,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "autruches",
+        "gloss_expanded_fr": "autruches",
+        "summary_fr": "autruches",
+        "definition_fr": "autruches"
+      },
+      "occurrence_revue": {
+        "reference": "Job.39.13",
+        "index": 451668,
+        "forme": "νεελασα"
+      },
+      "translitteration_tbesg": "neelassa",
+      "nouvelle_valeur": {
+        "gloss_fr": "oiseaux, identification incertaine",
+        "gloss_expanded_fr": "oiseaux, identification incertaine",
+        "summary_fr": "oiseaux, identification incertaine",
+        "definition_fr": "La graphie voisine νεελασα figure dans un tableau d’oiseaux en Job 39.13. TBESG propose des autruches, mais le mot grec est une transcription et l’identification demande un contrôle des traditions du passage."
+      },
+      "justification": "La graphie voisine νεελασα figure dans un tableau d’oiseaux en Job 39.13. TBESG propose des autruches, mais le mot grec est une transcription et l’identification demande un contrôle des traditions du passage."
     },
     {
       "strong": "G8383",
@@ -22182,9 +24339,32 @@
         "709265"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "plumes",
+        "gloss_expanded_fr": "plumes",
+        "summary_fr": "plumes",
+        "definition_fr": "plumes"
+      },
+      "occurrence_revue": {
+        "index": 451673,
+        "reference": "Job.39.13",
+        "forme": "νεσσα",
+        "lemme": "νεσσα",
+        "accentuation_identique": false,
+        "morphologie": "N.NSF",
+        "lexique": "709265"
+      },
+      "translitteration_tbesg": "nessa",
+      "nouvelle_valeur": {
+        "gloss_fr": "oiseau d’identification incertaine",
+        "gloss_expanded_fr": "oiseau d’identification incertaine",
+        "summary_fr": "oiseau d’identification incertaine",
+        "definition_fr": "La forme transcrite νεσσα figure dans une comparaison d’oiseaux en Job 39.13. Le lexique de Rahlfs propose un faucon. L’espèce exacte reste à établir."
+      },
+      "justification": "La forme transcrite νεσσα figure dans une comparaison d’oiseaux en Job 39.13. Le lexique de Rahlfs propose un faucon. L’espèce exacte reste à établir."
     },
     {
       "strong": "G8390",
@@ -22292,9 +24472,32 @@
         "709285"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "épices",
+        "gloss_expanded_fr": "épices",
+        "summary_fr": "épices",
+        "definition_fr": "épices"
+      },
+      "occurrence_revue": {
+        "index": 247911,
+        "reference": "2Kgs.20.13",
+        "forme": "νεχωθα",
+        "lemme": "νεχωθα",
+        "accentuation_identique": false,
+        "morphologie": "N.GSN",
+        "lexique": "709285"
+      },
+      "translitteration_tbesg": "nechōtha",
+      "nouvelle_valeur": {
+        "gloss_fr": "trésor, réserve de biens",
+        "gloss_expanded_fr": "trésor, réserve de biens",
+        "summary_fr": "trésor, réserve de biens",
+        "definition_fr": "Le terme transcrit accompagne « maison » en 4 Règnes 20.13. Le récit énumère l’argent, l’or et les biens montrés par Ézéchias dans ce lieu."
+      },
+      "justification": "Le terme transcrit accompagne « maison » en 4 Règnes 20.13. Le récit énumère l’argent, l’or et les biens montrés par Ézéchias dans ce lieu."
     },
     {
       "strong": "G8393",
@@ -22416,9 +24619,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "TBESG donne « faire réussir ». Une analyse des éléments du composé donnerait une hypothèse, mais aucune attestation du verbe sous cette forme n’a été retrouvée dans les éditions consultées.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G8397",
@@ -22455,9 +24665,32 @@
         "709316"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Nisan",
+        "gloss_expanded_fr": "Nisan",
+        "summary_fr": "Nisan",
+        "definition_fr": "Nisan"
+      },
+      "occurrence_revue": {
+        "index": 293078,
+        "reference": "1Esdr.5.6",
+        "forme": "Νισαν",
+        "lemme": "Νισαν",
+        "accentuation_identique": false,
+        "morphologie": "N.GS",
+        "lexique": "709316"
+      },
+      "translitteration_tbesg": "Nisan",
+      "nouvelle_valeur": {
+        "gloss_fr": "Nisan",
+        "gloss_expanded_fr": "Nisan",
+        "summary_fr": "Nisan",
+        "definition_fr": "Nom du premier mois dans la datation de 1 Esdras 5.6. La graphie transcrite Νισαν est en apposition à « mois »."
+      },
+      "justification": "Nom du premier mois dans la datation de 1 Esdras 5.6. La graphie transcrite Νισαν est en apposition à « mois »."
     },
     {
       "strong": "G8401",
@@ -22485,9 +24718,32 @@
         "709330"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "intelligible",
+        "gloss_expanded_fr": "intelligible",
+        "summary_fr": "intelligible",
+        "definition_fr": "intelligible"
+      },
+      "occurrence_revue": {
+        "index": 429381,
+        "reference": "Prov.23.1",
+        "forme": "νοητῶς",
+        "lemme": "νοητῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "709330"
+      },
+      "translitteration_tbesg": "noētōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "attentivement",
+        "gloss_expanded_fr": "attentivement",
+        "summary_fr": "attentivement",
+        "definition_fr": "Adverbe qui invite à examiner avec soin. En Proverbes 23.1, il renforce le verbe de même famille dans une mise en garde à table."
+      },
+      "justification": "Adverbe qui invite à examiner avec soin. En Proverbes 23.1, il renforce le verbe de même famille dans une mise en garde à table."
     },
     {
       "strong": "G8404",
@@ -22586,7 +24842,7 @@
         "709359"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n70378",
@@ -22597,7 +24853,30 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng14.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "nicher",
+        "gloss_expanded_fr": "nicher",
+        "summary_fr": "nicher",
+        "definition_fr": "nicher"
+      },
+      "occurrence_revue": {
+        "index": 460337,
+        "reference": "Sir.1.15",
+        "forme": "ἐνόσσευσεν",
+        "lemme": "νοσσεύω",
+        "accentuation_identique": true,
+        "morphologie": "V.AAI3S",
+        "lexique": "709359"
+      },
+      "translitteration_tbesg": "nosseuō",
+      "nouvelle_valeur": {
+        "gloss_fr": "nicher, établir son nid",
+        "gloss_expanded_fr": "nicher, établir son nid",
+        "summary_fr": "nicher, établir son nid",
+        "definition_fr": "Construire un nid ou s’installer pour y demeurer. Le Siracide 1.15 emploie le verbe figurativement à propos de la sagesse parmi les humains."
+      },
+      "justification": "Construire un nid ou s’installer pour y demeurer. Le Siracide 1.15 emploie le verbe figurativement à propos de la sagesse parmi les humains."
     },
     {
       "strong": "G8408",
@@ -22625,14 +24904,32 @@
         "709362"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n71071",
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng14.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "construire un nid",
+        "gloss_expanded_fr": "construire un nid",
+        "summary_fr": "construire un nid",
+        "definition_fr": "construire un nid"
+      },
+      "translitteration_tbesg": "nossopoieō",
+      "nouvelle_valeur": {
+        "gloss_fr": "faire son nid",
+        "gloss_expanded_fr": "faire son nid",
+        "summary_fr": "faire son nid",
+        "definition_fr": "Construire un nid ou y installer ses petits. Le LSJ renvoie à νεοσσοποιέω, dont il donne la graphie tardive et cite Ésaïe 13.22."
+      },
+      "preuve_lsj_retenue": {
+        "id": "n71071",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng14.xml"
+      },
+      "justification": "Construire un nid ou y installer ses petits. Le LSJ renvoie à νεοσσοποιέω, dont il donne la graphie tardive et cite Ésaïe 13.22."
     },
     {
       "strong": "G8414",
@@ -23032,9 +25329,32 @@
         "709400"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un berger",
+        "gloss_expanded_fr": "un berger",
+        "summary_fr": "un berger",
+        "definition_fr": "un berger"
+      },
+      "occurrence_revue": {
+        "index": 234294,
+        "reference": "2Kgs.3.4",
+        "forme": "νωκηδ",
+        "lemme": "νωκηδ",
+        "accentuation_identique": false,
+        "morphologie": "N.NSM",
+        "lexique": "709400"
+      },
+      "translitteration_tbesg": "nōkēd",
+      "nouvelle_valeur": {
+        "gloss_fr": "propriétaire de troupeaux",
+        "gloss_expanded_fr": "propriétaire de troupeaux",
+        "summary_fr": "propriétaire de troupeaux",
+        "definition_fr": "La forme transcrite qualifie Mésha, roi de Moab, en 4 Règnes 3.4. Les animaux livrés dans le récit éclairent le lien avec la possession de troupeaux."
+      },
+      "justification": "La forme transcrite qualifie Mésha, roi de Moab, en 4 Règnes 3.4. Les animaux livrés dans le récit éclairent le lien avec la possession de troupeaux."
     },
     {
       "strong": "G8421",
@@ -23050,7 +25370,7 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n71426",
@@ -23061,7 +25381,25 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng15.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "60",
+        "gloss_expanded_fr": "60",
+        "summary_fr": "60",
+        "definition_fr": "60"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n71426",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng15.xml"
+      },
+      "translitteration_tbesg": "x",
+      "nouvelle_valeur": {
+        "gloss_fr": "xi, soixante en numération",
+        "gloss_expanded_fr": "xi, soixante en numération",
+        "summary_fr": "xi, soixante en numération",
+        "definition_fr": "Lettre grecque xi. Dans la numération alphabétique, elle peut représenter soixante. Le contexte distingue l’emploi comme lettre de l’emploi comme chiffre."
+      },
+      "justification": "Lettre grecque xi. Dans la numération alphabétique, elle peut représenter soixante. Le contexte distingue l’emploi comme lettre de l’emploi comme chiffre."
     },
     {
       "strong": "G8424",
@@ -23559,7 +25897,7 @@
         "709434"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [
         {
           "id": "n71864",
@@ -23570,7 +25908,30 @@
           "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng15.xml"
         }
       ],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "raboté",
+        "gloss_expanded_fr": "raboté",
+        "summary_fr": "raboté",
+        "definition_fr": "raboté"
+      },
+      "occurrence_revue": {
+        "index": 263582,
+        "reference": "1Chr.22.2",
+        "forme": "ξυστοὺς",
+        "lemme": "ξυστός",
+        "accentuation_identique": true,
+        "morphologie": "A.APM",
+        "lexique": "709434"
+      },
+      "translitteration_tbesg": "xustos",
+      "nouvelle_valeur": {
+        "gloss_fr": "taillé, poli",
+        "gloss_expanded_fr": "taillé, poli",
+        "summary_fr": "taillé, poli",
+        "definition_fr": "Adjectif qui qualifie ce qui a été façonné ou lissé. En 1 Chroniques 22.2, il s’applique aux pierres préparées pour la construction."
+      },
+      "justification": "Adjectif qui qualifie ce qui a été façonné ou lissé. En 1 Chroniques 22.2, il s’applique aux pierres préparées pour la construction."
     },
     {
       "strong": "G8439",
@@ -23586,9 +25947,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "quatre-vingt-six",
+        "gloss_expanded_fr": "quatre-vingt-six",
+        "summary_fr": "quatre-vingt-six",
+        "definition_fr": "quatre-vingt-six"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.16.16",
+        "index": 8085,
+        "forme": "ὀγδοήκοντα ἓξ"
+      },
+      "translitteration_tbesg": "ogdoēkontaex",
+      "nouvelle_valeur": {
+        "gloss_fr": "quatre-vingt-six",
+        "gloss_expanded_fr": "quatre-vingt-six",
+        "summary_fr": "quatre-vingt-six",
+        "definition_fr": "Numéral formé de quatre-vingts et de six. En Genèse 16.16, les deux éléments écrits séparément indiquent l’âge d’Abram."
+      },
+      "justification": "Numéral formé de quatre-vingts et de six. En Genèse 16.16, les deux éléments écrits séparément indiquent l’âge d’Abram."
     },
     {
       "strong": "G8440",
@@ -23604,9 +25984,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Quatre-vingt-cinq",
+        "gloss_expanded_fr": "Quatre-vingt-cinq",
+        "summary_fr": "Quatre-vingt-cinq",
+        "definition_fr": "Quatre-vingt-cinq"
+      },
+      "occurrence_revue": {
+        "reference": "2Kgs.19.35",
+        "index": 247561,
+        "forme": "ὀγδοήκοντα πέντε"
+      },
+      "translitteration_tbesg": "ogdoēkontapente",
+      "nouvelle_valeur": {
+        "gloss_fr": "quatre-vingt-cinq",
+        "gloss_expanded_fr": "quatre-vingt-cinq",
+        "summary_fr": "quatre-vingt-cinq",
+        "definition_fr": "Numéral composé de quatre-vingts et de cinq. Dans 4 Règnes 19.35, l’expression écrite en deux mots entre dans un total de milliers."
+      },
+      "justification": "Numéral composé de quatre-vingts et de cinq. Dans 4 Règnes 19.35, l’expression écrite en deux mots entre dans un total de milliers."
     },
     {
       "strong": "G8441",
@@ -23663,9 +26062,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Quatre-vingt-trois",
+        "gloss_expanded_fr": "Quatre-vingt-trois",
+        "summary_fr": "Quatre-vingt-trois",
+        "definition_fr": "Quatre-vingt-trois"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n71944",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml"
+      },
+      "translitteration_tbesg": "ogdoēkontatreis",
+      "nouvelle_valeur": {
+        "gloss_fr": "quatre-vingt-trois",
+        "gloss_expanded_fr": "quatre-vingt-trois",
+        "summary_fr": "quatre-vingt-trois",
+        "definition_fr": "Numéral additif réunissant ὀγδοήκοντα, « quatre-vingts », et τρεῖς, « trois ». Le LSJ documente les éléments séparément. La graphie soudée fournie par TBESG reste à recouper."
+      },
+      "justification": "Numéral additif réunissant ὀγδοήκοντα, « quatre-vingts », et τρεῖς, « trois ». Le LSJ documente les éléments séparément. La graphie soudée fournie par TBESG reste à recouper."
     },
     {
       "strong": "G8443",
@@ -24931,9 +27348,32 @@
         "709600"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "sainement",
+        "gloss_expanded_fr": "sainement",
+        "summary_fr": "sainement",
+        "definition_fr": "sainement"
+      },
+      "occurrence_revue": {
+        "index": 295048,
+        "reference": "1Esdr.6.27",
+        "forme": "ὁλοσχερῶς",
+        "lemme": "ὁλοσχερῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "709600"
+      },
+      "translitteration_tbesg": "holoscherōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "entièrement, pleinement",
+        "gloss_expanded_fr": "entièrement, pleinement",
+        "summary_fr": "entièrement, pleinement",
+        "definition_fr": "Adverbe qui exprime l’exécution complète. En 1 Esdras 6.27, il se rapporte à l’ordre de mener les travaux du Temple jusqu’à leur terme."
+      },
+      "justification": "Adverbe qui exprime l’exécution complète. En 1 Esdras 6.27, il se rapporte à l’ordre de mener les travaux du Temple jusqu’à leur terme."
     },
     {
       "strong": "G8501",
@@ -25138,9 +27578,32 @@
         "709636"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "de l’aveu même",
+        "gloss_expanded_fr": "de l’aveu même",
+        "summary_fr": "de l’aveu même",
+        "definition_fr": "de l’aveu même"
+      },
+      "occurrence_revue": {
+        "index": 487375,
+        "reference": "Hos.14.5",
+        "forme": "ὁμολόγως",
+        "lemme": "ὁμολόγως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "709636"
+      },
+      "translitteration_tbesg": "homologōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "librement, de bon gré",
+        "gloss_expanded_fr": "librement, de bon gré",
+        "summary_fr": "librement, de bon gré",
+        "definition_fr": "Adverbe de manière qui peut indiquer une conduite ouverte ou volontaire. En Osée 14.5, il qualifie la manière d’aimer dans une promesse de restauration."
+      },
+      "justification": "Adverbe de manière qui peut indiquer une conduite ouverte ou volontaire. En Osée 14.5, il qualifie la manière d’aimer dans une promesse de restauration."
     },
     {
       "strong": "G8513",
@@ -25452,9 +27915,32 @@
         "709677"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "rapidement",
+        "gloss_expanded_fr": "rapidement",
+        "summary_fr": "rapidement",
+        "definition_fr": "rapidement"
+      },
+      "occurrence_revue": {
+        "index": 453897,
+        "reference": "Wis.3.18",
+        "forme": "ὀξέως",
+        "lemme": "ὀξέως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "709677"
+      },
+      "translitteration_tbesg": "oxeōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "rapidement, bientôt",
+        "gloss_expanded_fr": "rapidement, bientôt",
+        "summary_fr": "rapidement, bientôt",
+        "definition_fr": "Adverbe de rapidité ou de proximité dans le temps. En Sagesse 3.18, il accompagne le verbe « mourir » dans une hypothèse."
+      },
+      "justification": "Adverbe de rapidité ou de proximité dans le temps. En Sagesse 3.18, il accompagne le verbe « mourir » dans une hypothèse."
     },
     {
       "strong": "G8526",
@@ -25544,9 +28030,32 @@
         "709690"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "alêne de cordonnier",
+        "gloss_expanded_fr": "alêne de cordonnier",
+        "summary_fr": "alêne de cordonnier",
+        "definition_fr": "alêne de cordonnier"
+      },
+      "occurrence_revue": {
+        "index": 44976,
+        "reference": "Exod.21.6",
+        "forme": "ὀπητίῳ",
+        "lemme": "ὀπήτιον",
+        "accentuation_identique": true,
+        "morphologie": "N.DSN",
+        "lexique": "709690"
+      },
+      "translitteration_tbesg": "opētion",
+      "nouvelle_valeur": {
+        "gloss_fr": "petite alêne",
+        "gloss_expanded_fr": "petite alêne",
+        "summary_fr": "petite alêne",
+        "definition_fr": "Instrument pointu destiné à percer. En Exode 21.6, le datif instrumental se rapporte à l’objet qui perce l’oreille dans la procédure décrite."
+      },
+      "justification": "Instrument pointu destiné à percer. En Exode 21.6, le datif instrumental se rapporte à l’objet qui perce l’oreille dans la procédure décrite."
     },
     {
       "strong": "G8532",
@@ -25574,9 +28083,32 @@
         "709693"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "en arrière",
+        "gloss_expanded_fr": "en arrière",
+        "summary_fr": "en arrière",
+        "definition_fr": "en arrière"
+      },
+      "occurrence_revue": {
+        "index": 176609,
+        "reference": "1Sam.4.18",
+        "forme": "ὀπισθίως",
+        "lemme": "ὀπισθίως",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "709693"
+      },
+      "translitteration_tbesg": "opisthiōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "en arrière",
+        "gloss_expanded_fr": "en arrière",
+        "summary_fr": "en arrière",
+        "definition_fr": "Adverbe indiquant une orientation vers l’arrière. En 1 Règnes 4.18, il précise la direction dans laquelle Éli tombe de son siège."
+      },
+      "justification": "Adverbe indiquant une orientation vers l’arrière. En 1 Règnes 4.18, il précise la direction dans laquelle Éli tombe de son siège."
     },
     {
       "strong": "G8533",
@@ -25666,9 +28198,32 @@
         "709696"
       ],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "vers l'arrière",
+        "gloss_expanded_fr": "vers l'arrière",
+        "summary_fr": "vers l'arrière",
+        "definition_fr": "vers l'arrière"
+      },
+      "occurrence_revue": {
+        "index": 4884,
+        "reference": "Gen.9.23",
+        "forme": "ὀπισθοφανῶς",
+        "lemme": "ὀπισθοφανῶς",
+        "accentuation_identique": true,
+        "morphologie": "D",
+        "lexique": "709696"
+      },
+      "translitteration_tbesg": "opisthophanōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "à reculons",
+        "gloss_expanded_fr": "à reculons",
+        "summary_fr": "à reculons",
+        "definition_fr": "Adverbe de mouvement vers l’arrière. En Genèse 9.23, il décrit la marche des deux frères qui portent le vêtement tout en détournant le regard."
+      },
+      "justification": "Adverbe de mouvement vers l’arrière. En Genèse 9.23, il décrit la marche des deux frères qui portent le vêtement tout en détournant le regard."
     },
     {
       "strong": "G8537",

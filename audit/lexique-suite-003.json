@@ -4,9 +4,9 @@
   "audit_lsj": 47005684228,
   "source_rahlfs": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/",
   "statuts": {
-    "corrigé": 51,
-    "à vérifier": 14,
-    "ambigu": 1
+    "corrigé": 60,
+    "ambigu": 4,
+    "bloqué": 2
   },
   "variantes": [
     {
@@ -1256,9 +1256,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "chapiteau ; capitale",
+        "gloss_expanded_fr": "chapiteau ; capitale",
+        "summary_fr": "chapiteau ; capitale",
+        "definition_fr": "chapiteau ; capitale"
+      },
+      "occurrence_revue": {
+        "reference": "2Chr.4.12",
+        "index": 269662,
+        "forme": "χωθαρεθ"
+      },
+      "translitteration_tbesg": "chōtharōth",
+      "nouvelle_valeur": {
+        "gloss_fr": "chapiteau de colonne",
+        "gloss_expanded_fr": "chapiteau de colonne",
+        "summary_fr": "chapiteau de colonne",
+        "definition_fr": "Partie supérieure d’une colonne. Dans 2 Chroniques 4.12, la graphie proche χωθαρεθ apparaît dans la description des ornements au sommet des colonnes."
+      },
+      "justification": "Partie supérieure d’une colonne. Dans 2 Chroniques 4.12, la graphie proche χωθαρεθ apparaît dans la description des ornements au sommet des colonnes."
     },
     {
       "strong": "G9772",
@@ -1274,9 +1293,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "prêtres idolâtres",
+        "gloss_expanded_fr": "prêtres idolâtres",
+        "summary_fr": "prêtres idolâtres",
+        "definition_fr": "prêtres idolâtres"
+      },
+      "occurrence_revue": {
+        "reference": "2Kgs.23.5",
+        "index": 249521,
+        "forme": "χωμαριμ"
+      },
+      "translitteration_tbesg": "chōmareim",
+      "nouvelle_valeur": {
+        "gloss_fr": "prêtres affectés à des cultes réprouvés",
+        "gloss_expanded_fr": "prêtres affectés à des cultes réprouvés",
+        "summary_fr": "prêtres affectés à des cultes réprouvés",
+        "definition_fr": "La forme χωμαριμ désigne en 4 Règnes 23.5 des officiants installés par les rois de Juda et écartés dans le cadre de la réforme de Josias. La graphie de la fiche comporte un ε supplémentaire."
+      },
+      "justification": "La forme χωμαριμ désigne en 4 Règnes 23.5 des officiants installés par les rois de Juda et écartés dans le cadre de la réforme de Josias. La graphie de la fiche comporte un ε supplémentaire."
     },
     {
       "strong": "G9774",
@@ -2027,9 +2065,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "faussement",
+        "gloss_expanded_fr": "faussement",
+        "summary_fr": "faussement",
+        "definition_fr": "faussement"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n115471",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+      },
+      "translitteration_tbesg": "pseudōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "faussement, de manière mensongère",
+        "gloss_expanded_fr": "faussement, de manière mensongère",
+        "summary_fr": "faussement, de manière mensongère",
+        "definition_fr": "Adverbe formé sur ψευδής, « faux, mensonger », dont le LSJ donne les emplois et l’opposition avec « vrai ». L’adverbe qualifie la manière d’affirmer ou d’agir."
+      },
+      "justification": "Adverbe formé sur ψευδής, « faux, mensonger », dont le LSJ donne les emplois et l’opposition avec « vrai ». L’adverbe qualifie la manière d’affirmer ou d’agir."
     },
     {
       "strong": "G9792",
@@ -2790,9 +2846,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "un rugissement",
+        "gloss_expanded_fr": "un rugissement",
+        "summary_fr": "un rugissement",
+        "definition_fr": "un rugissement"
+      },
+      "preuve_lsj_retenue": {
+        "id": "n116396",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+      },
+      "translitteration_tbesg": "ōruōma",
+      "nouvelle_valeur": {
+        "gloss_fr": "rugissement, hurlement",
+        "gloss_expanded_fr": "rugissement, hurlement",
+        "summary_fr": "rugissement, hurlement",
+        "definition_fr": "Nom d’un cri d’animal, rapproché de ὤρυμα attesté en Ézéchiel 19.7 selon le LSJ. La graphie particulière ὠρύωμα de la fiche reste à confirmer."
+      },
+      "justification": "Nom d’un cri d’animal, rapproché de ὤρυμα attesté en Ézéchiel 19.7 selon le LSJ. La graphie particulière ὠρύωμα de la fiche reste à confirmer."
     },
     {
       "strong": "G9819",
@@ -3035,9 +3109,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "La forme Ἀσενά figure dans une liste de familles chez Swete, mais sa ressemblance avec Ἀσέν ne suffit pas à identifier le porteur du nom.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G9826",
@@ -3053,9 +3134,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Bougean",
+        "gloss_expanded_fr": "Bougean",
+        "summary_fr": "Bougean",
+        "definition_fr": "Bougean"
+      },
+      "occurrence_revue": {
+        "reference": "Esth.9.10",
+        "index": 316693,
+        "forme": "Βουγαίου"
+      },
+      "translitteration_tbesg": "Bougaiou",
+      "nouvelle_valeur": {
+        "gloss_fr": "Bougaïos, désignation d’Aman",
+        "gloss_expanded_fr": "Bougaïos, désignation d’Aman",
+        "summary_fr": "Bougaïos, désignation d’Aman",
+        "definition_fr": "Forme du génitif Βουγαίου dans Esther 9.10. Elle appartient à la désignation d’Aman dans le récit. Le grec transmis conserve un qualificatif dont la valeur historique demande une autre source."
+      },
+      "justification": "Forme du génitif Βουγαίου dans Esther 9.10. Elle appartient à la désignation d’Aman dans le récit. Le grec transmis conserve un qualificatif dont la valeur historique demande une autre source."
     },
     {
       "strong": "G9827",
@@ -3142,9 +3242,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Guirgasiens",
+        "gloss_expanded_fr": "Guirgasiens",
+        "summary_fr": "Guirgasiens",
+        "definition_fr": "Guirgasiens"
+      },
+      "occurrence_revue": {
+        "reference": "JoshB.9.1",
+        "index": 128879,
+        "forme": "Γεργεσαῖοι"
+      },
+      "translitteration_tbesg": "Gergesaioi",
+      "nouvelle_valeur": {
+        "gloss_fr": "Guirgasiens",
+        "gloss_expanded_fr": "Guirgasiens",
+        "summary_fr": "Guirgasiens",
+        "definition_fr": "Nom d’un peuple, masculin pluriel sous la forme Γεργεσαῖοι. Dans Josué 9.1, texte B, il figure dans une liste de peuples."
+      },
+      "justification": "Nom d’un peuple, masculin pluriel sous la forme Γεργεσαῖοι. Dans Josué 9.1, texte B, il figure dans une liste de peuples."
     },
     {
       "strong": "G9829",
@@ -3160,9 +3279,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Héliopolis",
+        "gloss_expanded_fr": "Héliopolis",
+        "summary_fr": "Héliopolis",
+        "definition_fr": "Héliopolis"
+      },
+      "occurrence_revue": {
+        "reference": "Gen.41.45",
+        "index": 26125,
+        "forme": "Ἡλίου πόλεως"
+      },
+      "translitteration_tbesg": "Hēlioupoleōs",
+      "nouvelle_valeur": {
+        "gloss_fr": "d’Héliopolis",
+        "gloss_expanded_fr": "d’Héliopolis",
+        "summary_fr": "d’Héliopolis",
+        "definition_fr": "Le groupe Ἡλίου πόλεως, « de la ville du Soleil », est écrit en deux mots. En Genèse 41.45, le génitif indique la ville où exerce le prêtre mentionné."
+      },
+      "justification": "Le groupe Ἡλίου πόλεως, « de la ville du Soleil », est écrit en deux mots. En Genèse 41.45, le génitif indique la ville où exerce le prêtre mentionné."
     },
     {
       "strong": "G9830",
@@ -3178,9 +3316,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "ambigu",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Hodijah",
+        "gloss_expanded_fr": "Hodijah",
+        "summary_fr": "Hodijah",
+        "definition_fr": "Hodijah"
+      },
+      "occurrence_revue": {
+        "reference": "1Chr.5.24",
+        "index": 254337,
+        "forme": "Ωδουια"
+      },
+      "translitteration_tbesg": "Hōdoua",
+      "nouvelle_valeur": {
+        "gloss_fr": "Hodiya",
+        "gloss_expanded_fr": "Hodiya",
+        "summary_fr": "Hodiya",
+        "definition_fr": "Nom propre transcrit Ωδουια dans la liste de 1 Chroniques 5.24. La graphie Ὡδουά de TBESG reste à confirmer dans le témoin visé."
+      },
+      "justification": "Nom propre transcrit Ωδουια dans la liste de 1 Chroniques 5.24. La graphie Ὡδουά de TBESG reste à confirmer dans le témoin visé."
     },
     {
       "strong": "G9831",
@@ -3196,9 +3353,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Janen",
+        "gloss_expanded_fr": "Janen",
+        "summary_fr": "Janen",
+        "definition_fr": "Janen"
+      },
+      "occurrence_revue": {
+        "reference": "4.21.20",
+        "file": "04.Numeri.txt",
+        "forme": "Ἰανήν,"
+      },
+      "translitteration_tbesg": "Ianēn",
+      "nouvelle_valeur": {
+        "gloss_fr": "Ianên, étape de voyage",
+        "gloss_expanded_fr": "Ianên, étape de voyage",
+        "summary_fr": "Ianên, étape de voyage",
+        "definition_fr": "Nom de lieu attesté sous la forme Ἰανήν chez Swete en Nombres 21.20, dans la succession des étapes depuis Bamoth."
+      },
+      "justification": "Nom de lieu attesté sous la forme Ἰανήν chez Swete en Nombres 21.20, dans la succession des étapes depuis Bamoth."
     },
     {
       "strong": "G9832",
@@ -3214,9 +3390,16 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "bloqué",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "justification": "Swete donne Ἰεμάθ comme toponyme en 2 Chroniques 36.2c. Rahlfs présente notamment Ιεμνα comme nom dans Genèse 46.17. Les deux rapprochements ne permettent pas d’identifier la forme Ιεμνάθ de TBESG.",
+      "sources_consultees": [
+        "https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data",
+        "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c",
+        "https://github.com/STEPBible/STEPBible-Data/tree/master/Lexicons"
+      ],
+      "nouvelle_valeur": null
     },
     {
       "strong": "G9833",
@@ -3232,9 +3415,27 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Jothor",
+        "gloss_expanded_fr": "Jothor",
+        "summary_fr": "Jothor",
+        "definition_fr": "Jothor"
+      },
+      "occurrence_revue": {
+        "id": "Exode 18, variante ιωθωρ",
+        "forme": "ιωθωρ"
+      },
+      "translitteration_tbesg": "Iōthōr",
+      "nouvelle_valeur": {
+        "gloss_fr": "Jéthro, variante grecque du nom",
+        "gloss_expanded_fr": "Jéthro, variante grecque du nom",
+        "summary_fr": "Jéthro, variante grecque du nom",
+        "definition_fr": "Le nom grec de Jéthro, beau-père de Moïse, varie selon les témoins. L’apparat de Brooke et McLean relève ιωθωρ dans Exode 18. Le texte de Swete donne la graphie Ἰοθόρ en Juges 1.16."
+      },
+      "justification": "Le nom grec de Jéthro, beau-père de Moïse, varie selon les témoins. L’apparat de Brooke et McLean relève ιωθωρ dans Exode 18. Le texte de Swete donne la graphie Ἰοθόρ en Juges 1.16."
     },
     {
       "strong": "G9834",
@@ -3250,9 +3451,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Parian",
+        "gloss_expanded_fr": "Parian",
+        "summary_fr": "Parian",
+        "definition_fr": "Parian"
+      },
+      "occurrence_revue": {
+        "reference": "Esth.1.6",
+        "index": 312066,
+        "forme": "παρίνοις"
+      },
+      "translitteration_tbesg": "Parinois",
+      "nouvelle_valeur": {
+        "gloss_fr": "de Paros, en pierre de Paros",
+        "gloss_expanded_fr": "de Paros, en pierre de Paros",
+        "summary_fr": "de Paros, en pierre de Paros",
+        "definition_fr": "Forme au datif pluriel appliquée à des colonnes en Esther 1.6. Dans la description du matériau, le qualificatif renvoie à Paros."
+      },
+      "justification": "Forme au datif pluriel appliquée à des colonnes en Esther 1.6. Dans la description du matériau, le qualificatif renvoie à Paros."
     },
     {
       "strong": "G9835",
@@ -3454,9 +3674,28 @@
       "candidats_rahlfs": [],
       "entrees_lexique_rahlfs": [],
       "occurrences_segond": [],
-      "statut": "à vérifier",
+      "statut": "corrigé",
       "candidats_lsj": [],
-      "controleur": null
+      "controleur": "Codex",
+      "ancienne_valeur": {
+        "gloss_fr": "Ausis",
+        "gloss_expanded_fr": "Ausis",
+        "summary_fr": "Ausis",
+        "definition_fr": "Ausis"
+      },
+      "occurrence_revue": {
+        "reference": "Job.32.2",
+        "index": 449104,
+        "forme": "Αυσίτιδος"
+      },
+      "translitteration_tbesg": "Ausitidos",
+      "nouvelle_valeur": {
+        "gloss_fr": "du pays d’Ausitide",
+        "gloss_expanded_fr": "du pays d’Ausitide",
+        "summary_fr": "du pays d’Ausitide",
+        "definition_fr": "Nom de région au génitif. Job 32.2 l’associe à « pays » dans la présentation de l’origine familiale du personnage."
+      },
+      "justification": "Nom de région au génitif. Job 32.2 l’associe à « pays » dans la présentation de l’origine familiale du personnage."
     }
   ]
 }

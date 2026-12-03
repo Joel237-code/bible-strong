@@ -54,7 +54,7 @@ function frenchDefinitionCredit(entry){
   const source=entry.lexical_reference;
   if(!source)return "Traduction automatique de l’anglais — non révisée. Des erreurs de sens sont possibles ; comparez avec la source anglaise.";
   const review=entry.review_status==="ambigu"?"Sens ou identification en contexte à confirmer.":"Alignements et revue philologique complète à confirmer.";
-  return "Adaptation française d’après "+esc(source.source)+", "+esc(source.id)+" · "+esc(source.license)+(entry.complement_lsj?" · LSJ "+esc(entry.complement_lsj.id):"")+". "+review;
+  return "Adaptation française d’après "+esc(source.source)+", "+esc(source.id)+(source.license?" · "+esc(source.license):"")+(entry.complement_lsj?" · LSJ "+esc(entry.complement_lsj.id):"")+". "+review;
 }
 function verseContext(context,id){
   if(!context?.ref)return "";

@@ -96,3 +96,7 @@ Le périmètre de 1 066 variantes a été réparti en trois lots de 500, 500 e
 ## Suite du lexique grec, reprise à partir de `23c9f25`
 
 Les trois registres existants ont été actualisés par sous-lots. Sur les 1 027 fiches en attente, 557 ont reçu une correction éditoriale et 10 ont reçu une rédaction signalant une ambiguïté. Les 460 autres restent à vérifier. [Décompte et preuves](audit/LEXIQUE-SUITE.md#reprise-à-partir-de-23c9f25)
+
+## Suite du lexique grec, reprise à partir de `ce66d26`
+
+Les 460 fiches restantes ont été examinées et documentées dans les trois registres. Les données françaises intègrent 399 corrections et 51 rédactions qui signalent une ambiguïté. Dix fiches restent bloquées faute de preuve suffisante et conservent leur définition active. Le cache a été renouvelé et Chromium a contrôlé la consultation avec et sans réseau en local. [Décompte, sources et blocages](audit/LEXIQUE-SUITE.md#reprise-des-460-fiches-à-partir-de-ce66d26)
