@@ -1,0 +1,127 @@
+[
+  {
+    "strong": "G6745",
+    "variante": "G6745 =",
+    "avant": {
+      "gloss_fr": "une sculpture",
+      "gloss_expanded_fr": "une sculpture",
+      "summary_fr": "une sculpture",
+      "definition_fr": "une sculpture;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sculpté, image taillée",
+      "gloss_expanded_fr": "sculpté, image taillée",
+      "summary_fr": "sculpté, image taillée",
+      "definition_fr": "Adjectif substantivé pour un ouvrage sculpté. En Juges 18.14, γλυπτόν désigne une image taillée et voisine avec χωνευτόν, un objet obtenu par fonte. En Juges 3.19, le pluriel désigne les sculptures près de Guilgal.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Juges A et B 3.19 et 18.14 (γλυπτόν / γλυπτῶν)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7278",
+    "variante": "G7278 =",
+    "avant": {
+      "gloss_fr": "une bague",
+      "gloss_expanded_fr": "une bague",
+      "summary_fr": "une bague",
+      "definition_fr": "une bague;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "anneau d’oreille ou de nez",
+      "gloss_expanded_fr": "anneau d’oreille ou de nez",
+      "summary_fr": "anneau d’oreille ou de nez",
+      "definition_fr": "Bijou porté sur l’oreille ou au nez selon le contexte. Dans Exode 32.2, le pluriel ἐνώτια désigne des anneaux d’or aux oreilles. En Ézéchiel 16.12, la parure au nez est distinguée de celle des oreilles.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Exode 32.2 et Ézéchiel 16.12 (ἐνώτια / ἐνώτιον)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7302",
+    "variante": "G7302 =",
+    "avant": {
+      "gloss_fr": "un départ",
+      "gloss_expanded_fr": "un départ",
+      "summary_fr": "un départ",
+      "definition_fr": "un départ;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "départ, enlèvement",
+      "gloss_expanded_fr": "départ, enlèvement",
+      "summary_fr": "départ, enlèvement",
+      "definition_fr": "En Nombres 10.6, ἔξαρσις désigne le départ des camps, signalé par la trompette. En Jérémie 12.17, le mot reprend le verbe « arracher » et accompagne l’annonce de la disparition du peuple.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Nombres 10.6 et Jérémie 12.17 (ἐν τῇ ἐξάρσει / ἐξάρσει καὶ ἀπωλείᾳ)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8554",
+    "variante": "G8554 =",
+    "avant": {
+      "gloss_fr": "une confirmation",
+      "gloss_expanded_fr": "une confirmation",
+      "summary_fr": "une confirmation",
+      "definition_fr": "une confirmation;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "limite, terme fixé",
+      "gloss_expanded_fr": "limite, terme fixé",
+      "summary_fr": "limite, terme fixé",
+      "definition_fr": "Dans Exode 9.5, ὅρος est une échéance, fixée au lendemain. Néhémie 2.6 emploie le même mot pour le terme donné au roi pour le retour du voyage. Le mot peut également désigner une limite spatiale.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs et Swete",
+        "id": "Exode 9.5 ; Néhémie 2.6 (Esdras B 12.6 chez Swete) (ὅρον)",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/blob/26bad3eb42bba98471d154c954e36a6f30a0279d/data/18.Esdras_B.txt#L5793-L5823"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9137",
+    "variante": "G9137 =",
+    "avant": {
+      "gloss_fr": "un cordon",
+      "gloss_expanded_fr": "un cordon",
+      "summary_fr": "un cordon",
+      "definition_fr": "un cordon;",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "cordelette, cordeau",
+      "gloss_expanded_fr": "cordelette, cordeau",
+      "summary_fr": "cordelette, cordeau",
+      "definition_fr": "Corde de petit calibre dont la fonction dépend du contexte. Dans Genèse 14.23, le mot figure dans l’énumération de biens qu’Abram refuse de prendre. En Job 38.5 et Ézéchiel 40.3, il désigne un cordeau servant à mesurer.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "Rahlfs",
+        "id": "Genèse 14.23 ; Job 38.5 ; Ézéchiel 40.3 (σπαρτίου / σπαρτίον)",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c"
+      }
+    },
+    "controleur": "Codex"
+  }
+]

@@ -103,4 +103,4 @@ Les 460 fiches restantes ont été examinées et documentées dans les trois reg
 
 ## Revue des fiches prioritaires et contrôle global
 
-À partir de `c7290d8`, 157 définitions ont été révisées, 32 translittérations corrigées et les alignements de cinq versets rectifiés. Les 18 224 variantes ont été contrôlées automatiquement. Les preuves et le périmètre de la revue individuelle sont documentés séparément. [Rapport et registres de mission](audit/MISSION-AUDIT.md)
+À partir de `c7290d8`, 174 définitions ont été révisées, 32 translittérations corrigées et les alignements de cinq versets rectifiés. Les 18 224 variantes ont été contrôlées automatiquement. Les preuves et le périmètre de la revue individuelle sont documentés séparément. [Rapport et registres de mission](audit/MISSION-AUDIT.md)

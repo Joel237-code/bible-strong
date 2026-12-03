@@ -1,0 +1,346 @@
+[
+  {
+    "strong": "G8609",
+    "variant": "G8609 =",
+    "lemme": "παραδρομή",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Passage",
+      "summary_fr": "a Passage",
+      "definition_fr": "une course à côté ou au-dessus, parcourant, (Plutarque); ἐν παραδρομῇ rapidement, (Aristote Philosophe) (ML)"
+    },
+    "après": {
+      "gloss_fr": "passage rapide, ou escorte",
+      "summary_fr": "passage rapide, ou escorte",
+      "definition_fr": "Nom du passage en courant ou du déplacement auprès de quelqu’un. Dans une expression adverbiale, le LSJ donne le sens « en passant, sommairement ». En 2 Maccabées 3:28, παραδρομῆς désigne l’escorte qui accompagnait Héliodore."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n77962",
+        "file": "grc.lsj.perseus-eng17.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml"
+      },
+      "swete": {
+        "référence": "2 Maccabées 3:28",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Swete porte παραδρομῆς, associé au mot de l’escorte armée. L’emploi contextuel diffère du mouvement individuel."
+  },
+  {
+    "strong": "G6575",
+    "variant": "G6575 =",
+    "lemme": "ἀστράγαλος",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a vertèbres",
+      "summary_fr": "a vertèbres",
+      "definition_fr": "1. l'un des vertèbres du cou, (Homer)\n2. la balle de l'articulation de la cheville, Lat. talus, (Herdotus Historicus)\n3. pluriel ἀστράγαλοι, dés ou un jeu joué avec des dés , (Iliad par Homer):—; ils ont été au début faits d'os de la mèche, et n'ont jamais eu plus de quatre côtés plats, alors que le κύβοι Ils ont joué avec quatre : le meilleur lancer ( βόλος), quand chaque mort est venue différemment, a été appelé Ἀφροδίτη, Lat. jactus Veneris; le pire, quand tout est venu comme, κύων, Lat. canis. (ML)"
+    },
+    "après": {
+      "gloss_fr": "vertèbre, osselet ou poignet selon le contexte",
+      "summary_fr": "vertèbre, osselet ou poignet selon le contexte",
+      "definition_fr": "Le mot peut désigner une vertèbre cervicale, une partie de la cheville ou un osselet de jeu. En Daniel 5:5, dans la version de Théodotion, l’expression « les ἀστράγαλοι de la main » désigne la région du poignet de la main qui écrit."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n16591",
+        "file": "grc.lsj.perseus-eng1.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml"
+      },
+      "swete": {
+        "référence": "Daniel 5:5 (Théodotion)",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "La forme ἀστραγάλους est attestée chez Swete dans la version de Théodotion. L’autre traduction grecque porte simplement « main » au même endroit."
+  },
+  {
+    "strong": "G6810",
+    "variant": "G6810 =",
+    "lemme": "διάβασις",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a gué",
+      "summary_fr": "a gué",
+      "definition_fr": "1. une traversée, passage, δ. ποιεῖσθαι (Herdotus Historicus)\n2. un moyen ou un lieu de passage, (Herdotus Historicus): δ. ποταμοῦ a gué , (Thucydides): un pont , (Xénophon Historicus) (ML)"
+    },
+    "après": {
+      "gloss_fr": "traversée, passage ou gué",
+      "summary_fr": "traversée, passage ou gué",
+      "definition_fr": "Nom de l’action de traverser ou du moyen de franchir un obstacle, par exemple un gué ou un pont. Dans le récit grec de 2 Règnes 19:18, le contexte est celui du passage du Jourdain. Le LSJ y propose un bac."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n24529",
+        "file": "grc.lsj.perseus-eng4.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng4.xml"
+      },
+      "swete": {
+        "référence": "2 Règnes 19:18",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Le texte de Swete porte διάβασις dans le passage du Jourdain. La glose générale conserve la portée du nom."
+  },
+  {
+    "strong": "G6849",
+    "variant": "G6849 =",
+    "lemme": "διαμέτρησις",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a mesure",
+      "summary_fr": "a mesure",
+      "definition_fr": "a mesure; diamètre"
+    },
+    "après": {
+      "gloss_fr": "mesure, mesurage",
+      "summary_fr": "mesure, mesurage",
+      "definition_fr": "Action de mesurer ou mesure obtenue. Dans 2 Chroniques 3:3, le terme intervient dans la description des dimensions de la construction, données en coudées."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n25259",
+        "file": "grc.lsj.perseus-eng4.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng4.xml"
+      },
+      "swete": {
+        "référence": "2 Chroniques 3:3",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Le mot διαμέτρησις est présent avec les mesures de longueur et de largeur. « Diamètre » ne convient pas à ce passage."
+  },
+  {
+    "strong": "G9233",
+    "variant": "G9233 =",
+    "lemme": "συγκλεισμός",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Détention",
+      "summary_fr": "a Détention",
+      "definition_fr": "a confinement; enceinte; investissement; siège"
+    },
+    "après": {
+      "gloss_fr": "enfermement, confinement ou enveloppe",
+      "summary_fr": "enfermement, confinement ou enveloppe",
+      "definition_fr": "Le LSJ relève l’enfermement ou le confinement. En Osée 13:8, l’image évoque ce qui entoure le cœur et peut être déchiré. En Job 28:15, le même nom grec apparaît dans un contexte de paiement, face au mot « argent ». Le texte hébreu du passage motive la traduction traditionnelle « or »."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n97810",
+        "file": "grc.lsj.perseus-eng21.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng21.xml"
+      },
+      "swete": {
+        "référence": "Osée 13:8 et Job 28:15",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Swete porte la graphie συνκλεισμός avec des flexions différentes. Le contexte de Job est distinct du sens attesté en Osée."
+  },
+  {
+    "strong": "G9249",
+    "variant": "G9249 =",
+    "lemme": "σύλληψις",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Saisie",
+      "summary_fr": "a Saisie",
+      "definition_fr": "1. une prise en charge: une saisie, l'arrestation, ποιεῖσθαι ξύλληψιν pour arrêter, (Thucydides)\n2. conception , (Plutarch) (ML)"
+    },
+    "après": {
+      "gloss_fr": "saisie, arrestation ou conception",
+      "summary_fr": "saisie, arrestation ou conception",
+      "definition_fr": "Le nom peut désigner l’action de saisir ou d’arrêter une personne. Il s’emploie aussi pour la conception d’un enfant. Le LSJ relève également des emplois techniques où il s’agit de réunir ou d’inclure des éléments."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n98203",
+        "file": "grc.lsj.perseus-eng21.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng21.xml"
+      }
+    },
+    "justification": "Les sens de saisie et de conception sont attestés dans l’article du LSJ et distingués par les contextes."
+  },
+  {
+    "strong": "G7672",
+    "variant": "G7672 =",
+    "lemme": "θησαύρισμα",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Trésorerie",
+      "summary_fr": "a Trésorerie",
+      "definition_fr": "un magasin, trésor, (Sophocles Tragicus)\nà partir θησαυρίζω (ML)"
+    },
+    "après": {
+      "gloss_fr": "réserve, trésor accumulé",
+      "summary_fr": "réserve, trésor accumulé",
+      "definition_fr": "Nom de ce qui a été mis en réserve, d’un bien accumulé ou d’un trésor. Le LSJ relève aussi un emploi figuré pour une accumulation de maux."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n48817",
+        "file": "grc.lsj.perseus-eng9.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng9.xml"
+      }
+    },
+    "justification": "Le LSJ et le contexte classique distinguent le contenu accumulé du lieu où des biens sont déposés."
+  },
+  {
+    "strong": "G9385",
+    "variant": "G9385 =",
+    "lemme": "σχοίνισμα",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a ligne extérieure mesurée",
+      "summary_fr": "a ligne extérieure mesurée",
+      "definition_fr": "une ligne de sortie mesurée; un morceau de terrain mesuré"
+    },
+    "après": {
+      "gloss_fr": "part de terrain mesurée, lot attribué",
+      "summary_fr": "part de terrain mesurée, lot attribué",
+      "definition_fr": "Nom d’une parcelle mesurée ou d’une part attribuée. Dans Deutéronome 32:9, le terme entre dans une image de partage ou d’héritage et s’applique à Israël."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n101919",
+        "file": "grc.lsj.perseus-eng21.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng21.xml"
+      },
+      "swete": {
+        "référence": "Deutéronome 32:9",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Swete atteste σχοίνισμα devant le génitif « de son héritage », en parallèle avec « part »."
+  },
+  {
+    "strong": "G7318",
+    "variant": "G7318 =",
+    "lemme": "ἐξεύρεσις",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a A la recherche",
+      "summary_fr": "a A la recherche",
+      "definition_fr": "1. une recherche, recherche, (Herdotus Historicus)\n2. une découverte, invention, (Herdotus Historicus)\nde ἐξευρίσκω (ML)"
+    },
+    "après": {
+      "gloss_fr": "recherche, découverte ou invention",
+      "summary_fr": "recherche, découverte ou invention",
+      "definition_fr": "Le nom peut désigner la démarche de recherche ou son résultat, comme une découverte ou une invention. Le LSJ distingue ces emplois avec des exemples chez Hérodote et Platon."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n37240",
+        "file": "grc.lsj.perseus-eng5.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+      }
+    },
+    "justification": "L’article du LSJ sépare la recherche et la découverte."
+  },
+  {
+    "strong": "G8312",
+    "variant": "G8312 =",
+    "lemme": "μέτρησις",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Mesure",
+      "summary_fr": "a Mesure",
+      "definition_fr": "mesure, mesure, (Herdotus Historicus) (ML)"
+    },
+    "après": {
+      "gloss_fr": "mesurage, mesure",
+      "summary_fr": "mesurage, mesure",
+      "definition_fr": "Action de mesurer une quantité ou une étendue. Dans certains documents cités par le LSJ, le nom désigne aussi le mesurage qui accompagne une distribution de grain ou une livraison en nature."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n67230",
+        "file": "grc.lsj.perseus-eng13.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
+      }
+    },
+    "justification": "L’article du LSJ atteste les emplois généraux et les emplois administratifs."
+  },
+  {
+    "strong": "G8341",
+    "variant": "G8341 =",
+    "lemme": "μόνιμος",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a stable",
+      "summary_fr": "a stable",
+      "definition_fr": "1. rester à sa place, stable, ferme, (Sophocles Tragicus); des soldats, Lat. statarius, (Xénophon Historicus)\n2. de choses, conditions et similaires, endurcissant, stable, Lat. stabilis, (Euripides), etc. (ML)"
+    },
+    "après": {
+      "gloss_fr": "stable, ferme, durable",
+      "summary_fr": "stable, ferme, durable",
+      "definition_fr": "Adjectif employé pour ce qui reste en place, pour une personne ferme ou pour une situation qui dure. Employé comme nom dans Jérémie 38:17 selon Swete, il évoque un lieu où demeurer."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n68483",
+        "file": "grc.lsj.perseus-eng13.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml"
+      },
+      "swete": {
+        "référence": "Jérémie 38:17 grec (31:17 massorétique)",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Swete atteste μόνιμον rapporté aux enfants. Le LSJ cite ce passage pour le sens de demeure fixe."
+  },
+  {
+    "strong": "G9176",
+    "variant": "G9176 =",
+    "lemme": "στήριγμα",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Dépendance",
+      "summary_fr": "a Dépendance",
+      "definition_fr": "1. un soutien, (Euripides)\n2. = στῆριγξ 2, (Plutarque) (ML)"
+    },
+    "après": {
+      "gloss_fr": "appui, soutien ou fondement",
+      "summary_fr": "appui, soutien ou fondement",
+      "definition_fr": "Nom de ce qui soutient, d’un appui concret ou d’un fondement. Le LSJ relève un emploi collectif dans 4 Règnes 25:11, où le nom figure dans une expression désignant le reste de la population déportée."
+    },
+    "preuve": {
+      "lsj": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n96741",
+        "file": "grc.lsj.perseus-eng21.xml",
+        "license": "CC BY-SA 4.0",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng21.xml"
+      },
+      "swete": {
+        "référence": "4 Règnes 25:11",
+        "url": "https://github.com/eliranwong/LXX-Swete-1930/tree/26bad3eb42bba98471d154c954e36a6f30a0279d/data"
+      }
+    },
+    "justification": "Swete porte τοῦ στηρίγματος dans l’expression « le reste de… ». Le contexte collectif justifie une définition séparée."
+  }
+]
