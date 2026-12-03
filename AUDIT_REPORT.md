@@ -84,3 +84,7 @@ Run 46989380522 confirme zéro known_bad_phrase, 1640 répétitions, une lacune 
 
 ## Lots 003 et 004 — première passe achevée
 G8474–G9639 : 500 examinées, 251 corrections. G9641–G9841 : 100 examinées, 50 corrections. 600 sources courtes identiques à leur définition. 301 corrections appliquées sur main (10ea967f809d0a4dea2dcc88a20dfd8cbb7c0701), cache renouvelé. Inventaires audit/review-batch-003.json et audit/review-batch-004.json. Cumul initial 1640 examinées : 69 développements éditoriaux, 774 corrections de gloses, 797 sans modification. Les 1571 sources courtes restent à documenter, sans validation contextuelle, transcription ou théologie exhaustive. Audit et déploiement post-commit à confirmer.
+
+## Premier lot LSJ — 3 décembre 2026
+
+Les 439 fiches restantes parmi les 500 premiers candidats LSJ de l’audit 47005684228 ont reçu une rédaction. Le lot compte 433 corrections éditoriales, 6 ambiguïtés explicites et 61 fiches antérieures conservées. Les preuves, anciennes et nouvelles valeurs, contrôles et limites figurent dans [le rapport du lot](audit/LSJ-LOT-001.md) et [le registre par variante](audit/lsj-lot-001-registre.json).
