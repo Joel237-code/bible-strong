@@ -31,3 +31,11 @@ for r in rows:
     r['lsj_status']='unique_candidate' if len(r['lsj_candidates'])==1 else 'ambiguous' if r['lsj_candidates'] else 'unmatched'
 (root/'audit/lsj-matches.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
 print(json.dumps(dict(files=len(files),total=len(rows),statuses=Counter(r['lsj_status'] for r in rows),modified=0),ensure_ascii=False))
+
+# Compact review queue in deterministic Strong order; evidence remains in artifact.
+rows.sort(key=lambda r:(r['strong'][0],int(r['strong'][1:]),r['index']))
+for status in ('unique_candidate','ambiguous','unmatched'):
+    group=[r for r in rows if r['lsj_status']==status]
+    (root/'audit'/('lsj-'+status+'.json')).write_text(json.dumps(group,ensure_ascii=False,indent=2))
+for r in [r for r in rows if r['lsj_status']=='unique_candidate'][:500]:
+    print('LSJ_REVIEW '+json.dumps(dict(strong=r['strong'],index=r['index'],lemma=r['lemma'],source_gloss=r['source_gloss'],french_gloss=r['french_gloss'],evidence=r['lsj_candidates']),ensure_ascii=False))
