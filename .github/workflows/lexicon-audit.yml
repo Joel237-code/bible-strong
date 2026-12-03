@@ -9,6 +9,7 @@ on:
       - 'docs/offline-assets.json'
       - 'scripts/build_audit_inventory.py'
       - 'scripts/prepare_lexical_enrichment.py'
+      - 'scripts/match_lsj.py'
       - '.github/workflows/lexicon-audit.yml'
 permissions:
   contents: read
@@ -22,6 +23,11 @@ jobs:
         run: python3 scripts/build_audit_inventory.py
       - name: Match remaining lexical candidates
         run: python3 scripts/prepare_lexical_enrichment.py
+      - name: Fetch Perseus LSJ for comparison
+        run: |
+          git clone --depth 1 https://github.com/PerseusDL/lexica.git "$RUNNER_TEMP/perseus-lexica"
+          git -C "$RUNNER_TEMP/perseus-lexica" rev-parse HEAD > audit/lsj-source-revision.txt
+          python3 scripts/match_lsj.py "$RUNNER_TEMP/perseus-lexica/CTS_XML_TEI/perseus/pdllex/grc/lsj"
       - name: Publish summary
         run: |
           echo '## Structural inventory (not philological validation)' >> "$GITHUB_STEP_SUMMARY"
@@ -34,4 +40,5 @@ jobs:
           path: |
             audit/*.json
             audit/*.csv
+            audit/lsj-source-revision.txt
           retention-days: 30
