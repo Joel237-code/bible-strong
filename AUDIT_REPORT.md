@@ -88,3 +88,7 @@ G8474–G9639 : 500 examinées, 251 corrections. G9641–G9841 : 100 examinées,
 ## Premier lot LSJ — 3 décembre 2026
 
 Les 439 fiches restantes parmi les 500 premiers candidats LSJ de l’audit 47005684228 ont reçu une rédaction. Le lot compte 433 corrections éditoriales, 6 ambiguïtés explicites et 61 fiches antérieures conservées. Les preuves, anciennes et nouvelles valeurs, contrôles et limites figurent dans [le rapport du lot](audit/LSJ-LOT-001.md) et [le registre par variante](audit/lsj-lot-001-registre.json).
+
+## Suite du lexique grec — état intermédiaire
+
+Le périmètre de 1 066 variantes a été réparti en trois lots de 500, 500 et 66. Les preuves candidates sont indexées. Le premier passage a corrigé 34 fiches et annoté 5 ambiguïtés. Il reste 1 027 définitions identiques à leur résumé. [Rapport et registres de la reprise](audit/LEXIQUE-SUITE.md)

@@ -1,0 +1,2457 @@
+{
+  "lot": 3,
+  "base": "ad9c8bfbd422b499e069068a48519b3be8199488",
+  "audit_lsj": 47005684228,
+  "source_rahlfs": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/",
+  "statuts": {
+    "à vérifier": 66
+  },
+  "variantes": [
+    {
+      "strong": "G9717",
+      "index": 0,
+      "variant": "G9717 =",
+      "lemma": "χερούβ",
+      "source_gloss": "a cherub",
+      "source_definition": "a cherub",
+      "gloss_fr": "un chérubin",
+      "definition_fr": "un chérubin",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 1840,
+          "reference": "Gen.3.24",
+          "forme": "χερουβιμ",
+          "lemme": "χερούβ",
+          "accentuation_identique": true,
+          "morphologie": "N.APN",
+          "lexique": "713830"
+        },
+        {
+          "index": 47452,
+          "reference": "Exod.25.18",
+          "forme": "χερουβιμ",
+          "lemme": "χερούβ",
+          "accentuation_identique": true,
+          "morphologie": "N.APN",
+          "lexique": "713830"
+        },
+        {
+          "index": 47465,
+          "reference": "Exod.25.19",
+          "forme": "χερουβ",
+          "lemme": "χερούβ",
+          "accentuation_identique": true,
+          "morphologie": "N.NSM",
+          "lexique": "713830"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713830"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9720",
+      "index": 0,
+      "variant": "G9720 =",
+      "lemma": "χερσόω",
+      "source_gloss": "to make barren",
+      "source_definition": "to make barren",
+      "gloss_fr": "rendre stérile",
+      "definition_fr": "rendre stérile",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 496375,
+          "reference": "Nah.1.10",
+          "forme": "χερσωθήσεται",
+          "lemme": "χερσόω",
+          "accentuation_identique": true,
+          "morphologie": "V.FPI3S",
+          "lexique": "713835"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713835"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n113853",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9723",
+      "index": 0,
+      "variant": "G9723 =",
+      "lemma": "χηρεία",
+      "source_gloss": "widowhood",
+      "source_definition": "widowhood",
+      "gloss_fr": "veuvage",
+      "definition_fr": "veuvage",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 487802,
+          "reference": "Mic.1.16",
+          "forme": "χηρείαν",
+          "lemme": "χηρεία",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "713849"
+        },
+        {
+          "index": 526198,
+          "reference": "Isa.47.9",
+          "forme": "χηρεία",
+          "lemme": "χηρεία",
+          "accentuation_identique": true,
+          "morphologie": "N.NSF",
+          "lexique": "713849"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713849"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n113927",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9724",
+      "index": 0,
+      "variant": "G9724 =",
+      "lemma": "χήρευσις",
+      "source_gloss": "widowhood",
+      "source_definition": "widowhood",
+      "gloss_fr": "veuvage",
+      "definition_fr": "veuvage",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 23787,
+          "reference": "Gen.38.14",
+          "forme": "χηρεύσεως",
+          "lemme": "χήρευσις",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713851"
+        },
+        {
+          "index": 23940,
+          "reference": "Gen.38.19",
+          "forme": "χηρεύσεως",
+          "lemme": "χήρευσις",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713851"
+        },
+        {
+          "index": 321518,
+          "reference": "Jdt.8.5",
+          "forme": "χηρεύσεως",
+          "lemme": "χήρευσις",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713851"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713851"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n113929",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9730",
+      "index": 0,
+      "variant": "G9730 =",
+      "lemma": "χιλιοπλασίως",
+      "source_gloss": "a thousand times more",
+      "source_definition": "a thousand times more",
+      "gloss_fr": "mille fois plus",
+      "definition_fr": "mille fois plus",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 101748,
+          "reference": "Deut.1.11",
+          "forme": "χιλιοπλασίως",
+          "lemme": "χιλιοπλασίως",
+          "accentuation_identique": true,
+          "morphologie": "D",
+          "lexique": "713860"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713860"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9731",
+      "index": 0,
+      "variant": "G9731 =",
+      "lemma": "χίλιος",
+      "source_gloss": "a thousand",
+      "source_definition": "a thousand",
+      "gloss_fr": "mille",
+      "definition_fr": "mille",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 342749,
+          "reference": "1Mac.4.1",
+          "forme": "χιλίαν",
+          "lemme": "χίλιος",
+          "accentuation_identique": true,
+          "morphologie": "A.ASF",
+          "lexique": "713861"
+        },
+        {
+          "index": 351353,
+          "reference": "1Mac.10.79",
+          "forme": "χιλίαν",
+          "lemme": "χίλιος",
+          "accentuation_identique": true,
+          "morphologie": "A.ASF",
+          "lexique": "713861"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713861"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114018",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9734",
+      "index": 0,
+      "variant": "G9734 =",
+      "lemma": "χιονόομαι",
+      "source_gloss": "to snow",
+      "source_definition": "to snow",
+      "gloss_fr": "neiger",
+      "definition_fr": "neiger",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 397464,
+          "reference": "Ps.67.15",
+          "forme": "χιονωθήσονται",
+          "lemme": "χιονόομαι",
+          "accentuation_identique": true,
+          "morphologie": "V.FPI3P",
+          "lexique": "713867"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713867"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114068",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9736",
+      "index": 0,
+      "variant": "G9736 =",
+      "lemma": "χλεύασμα",
+      "source_gloss": "an object of taunts",
+      "source_definition": "an object of taunts",
+      "gloss_fr": "objet de railleries",
+      "definition_fr": "objet de railleries",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 443237,
+          "reference": "Job.12.4",
+          "forme": "χλεύασμα",
+          "lemme": "χλεύασμα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "713874"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713874"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114132",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9738",
+      "index": 0,
+      "variant": "G9738 =",
+      "lemma": "χλίδων",
+      "source_gloss": "an armlet",
+      "source_definition": "an armlet",
+      "gloss_fr": "bracelet de bras",
+      "definition_fr": "bracelet de bras",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 98302,
+          "reference": "Num.31.50",
+          "forme": "χλιδῶνα",
+          "lemme": "χλίδων",
+          "accentuation_identique": true,
+          "morphologie": "N.ASM",
+          "lexique": "713876"
+        },
+        {
+          "index": 194447,
+          "reference": "2Sam.1.10",
+          "forme": "χλιδῶνα",
+          "lemme": "χλίδων",
+          "accentuation_identique": true,
+          "morphologie": "N.ASM",
+          "lexique": "713876"
+        },
+        {
+          "index": 198950,
+          "reference": "2Sam.8.7",
+          "forme": "χλιδῶνας",
+          "lemme": "χλίδων",
+          "accentuation_identique": true,
+          "morphologie": "N.APM",
+          "lexique": "713876"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713876"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114156",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9739",
+      "index": 0,
+      "variant": "G9739 =",
+      "lemma": "χλωρίζω",
+      "source_gloss": "be greenish",
+      "source_definition": "be greenish",
+      "gloss_fr": "être verdâtre",
+      "definition_fr": "être verdâtre",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 65516,
+          "reference": "Lev.13.49",
+          "forme": "χλωρίζουσα",
+          "lemme": "χλωρίζω",
+          "accentuation_identique": true,
+          "morphologie": "V.PAPNSF",
+          "lexique": "713879"
+        },
+        {
+          "index": 66764,
+          "reference": "Lev.14.37",
+          "forme": "χλωριζούσας",
+          "lemme": "χλωρίζω",
+          "accentuation_identique": true,
+          "morphologie": "V.PAPAPF",
+          "lexique": "713879"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713879"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114218",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9740",
+      "index": 0,
+      "variant": "G9740 =",
+      "lemma": "χλωρότης",
+      "source_gloss": "greenness",
+      "source_definition": "greenness",
+      "gloss_fr": "verdeur",
+      "definition_fr": "verdeur",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 397453,
+          "reference": "Ps.67.14",
+          "forme": "χλωρότητι",
+          "lemme": "χλωρότης",
+          "accentuation_identique": true,
+          "morphologie": "N.DSF",
+          "lexique": "713881"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713881"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114233",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9743",
+      "index": 0,
+      "variant": "G9743 =",
+      "lemma": "χολέρα",
+      "source_gloss": "cholera",
+      "source_definition": "cholera",
+      "gloss_fr": "choléra",
+      "definition_fr": "choléra",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 84761,
+          "reference": "Num.11.20",
+          "forme": "χολέραν",
+          "lemme": "χολέρα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "713899"
+        },
+        {
+          "index": 470779,
+          "reference": "Sir.31.20",
+          "forme": "χολέρας",
+          "lemme": "χολέρα",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713899"
+        },
+        {
+          "index": 472932,
+          "reference": "Sir.37.30",
+          "forme": "χολέρας",
+          "lemme": "χολέρα",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713899"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713899"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114335",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9745",
+      "index": 0,
+      "variant": "G9745 =",
+      "lemma": "χονδρίτης",
+      "source_gloss": "of groats",
+      "source_definition": "of groats",
+      "gloss_fr": "de grains concassés",
+      "definition_fr": "de grains concassés",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 25095,
+          "reference": "Gen.40.16",
+          "forme": "χονδριτῶν",
+          "lemme": "χονδρίτης",
+          "accentuation_identique": true,
+          "morphologie": "N.GPM",
+          "lexique": "713905"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713905"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114374",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9750",
+      "index": 0,
+      "variant": "G9750 =",
+      "lemma": "χορρί",
+      "source_gloss": "a patrol",
+      "source_definition": "a patrol",
+      "gloss_fr": "une patrouille",
+      "definition_fr": "une patrouille",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 22451,
+          "reference": "Gen.36.22",
+          "forme": "Χορρι",
+          "lemme": "Χορρι",
+          "accentuation_identique": false,
+          "morphologie": "N.NSM",
+          "lexique": "713918"
+        },
+        {
+          "index": 22536,
+          "reference": "Gen.36.29",
+          "forme": "Χορρι",
+          "lemme": "Χορρι",
+          "accentuation_identique": false,
+          "morphologie": "N.GSM",
+          "lexique": "713918"
+        },
+        {
+          "index": 22553,
+          "reference": "Gen.36.30",
+          "forme": "Χορρι",
+          "lemme": "Χορρι",
+          "accentuation_identique": false,
+          "morphologie": "N.GSM",
+          "lexique": "713918"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713918"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9752",
+      "index": 0,
+      "variant": "G9752 =",
+      "lemma": "χορτομανέω",
+      "source_gloss": "be overgrown",
+      "source_definition": "be overgrown",
+      "gloss_fr": "être envahi par la végétation",
+      "definition_fr": "être envahi par la végétation",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 430461,
+          "reference": "Prov.24.31",
+          "forme": "χορτομανήσει",
+          "lemme": "χορτομανέω",
+          "accentuation_identique": true,
+          "morphologie": "V.FAI3S",
+          "lexique": "713922"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713922"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114507",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9758",
+      "index": 0,
+      "variant": "G9758 =",
+      "lemma": "χρῖσις",
+      "source_gloss": "an anointing",
+      "source_definition": "an anointing",
+      "gloss_fr": "une onction",
+      "definition_fr": "une onction",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 50367,
+          "reference": "Exod.29.21",
+          "forme": "χρίσεως",
+          "lemme": "χρῖσις",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713962"
+        },
+        {
+          "index": 51543,
+          "reference": "Exod.30.31",
+          "forme": "χρίσεως",
+          "lemme": "χρῖσις",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713962"
+        },
+        {
+          "index": 51837,
+          "reference": "Exod.31.11",
+          "forme": "χρίσεως",
+          "lemme": "χρῖσις",
+          "accentuation_identique": true,
+          "morphologie": "N.GSF",
+          "lexique": "713962"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713962"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114718",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9760",
+      "index": 0,
+      "variant": "G9760 =",
+      "lemma": "χρυσαυγέω",
+      "source_gloss": "to shine like gold",
+      "source_definition": "to shine like gold",
+      "gloss_fr": "briller comme l’or",
+      "definition_fr": "briller comme l’or",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 451032,
+          "reference": "Job.37.22",
+          "forme": "χρυσαυγοῦντα",
+          "lemme": "χρυσαυγέω",
+          "accentuation_identique": true,
+          "morphologie": "V.PAPNPN",
+          "lexique": "713970"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713970"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114787",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9761",
+      "index": 0,
+      "variant": "G9761 =",
+      "lemma": "χρυσοτόρευτος",
+      "source_gloss": "wrought in gold",
+      "source_definition": "wrought in gold",
+      "gloss_fr": "travaillé en or",
+      "definition_fr": "travaillé en or",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n114994",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9763",
+      "index": 0,
+      "variant": "G9763 =",
+      "lemma": "χυδαῖος",
+      "source_gloss": "extensive",
+      "source_definition": "extensive",
+      "gloss_fr": "étendue",
+      "definition_fr": "étendue",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 32635,
+          "reference": "Exod.1.7",
+          "forme": "χυδαῖοι",
+          "lemme": "χυδαῖος",
+          "accentuation_identique": true,
+          "morphologie": "A.NPM",
+          "lexique": "713984"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713984"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115074",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9764",
+      "index": 0,
+      "variant": "G9764 =",
+      "lemma": "χύμα",
+      "source_gloss": "an increase",
+      "source_definition": "an increase",
+      "gloss_fr": "une augmentation",
+      "definition_fr": "une augmentation",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 216333,
+          "reference": "1Kgs.5.9",
+          "forme": "χύμα",
+          "lemme": "χύμα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "713986"
+        },
+        {
+          "index": 358915,
+          "reference": "2Mac.2.24",
+          "forme": "χύμα",
+          "lemme": "χύμα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "713986"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "713986"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115095",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9767",
+      "index": 0,
+      "variant": "G9767 =",
+      "lemma": "χυτρόγαυλος",
+      "source_gloss": "a pot",
+      "source_definition": "a pot",
+      "gloss_fr": "Une casserole",
+      "definition_fr": "Une casserole",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115135",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9769",
+      "index": 0,
+      "variant": "G9769 =",
+      "lemma": "χωθαρώθ",
+      "source_gloss": "a capital",
+      "source_definition": "a capital",
+      "gloss_fr": "chapiteau ; capitale",
+      "definition_fr": "chapiteau ; capitale",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9772",
+      "index": 0,
+      "variant": "G9772 =",
+      "lemma": "χωμαρείμ",
+      "source_gloss": "idolatrous priests",
+      "source_definition": "idolatrous priests",
+      "gloss_fr": "prêtres idolâtres",
+      "definition_fr": "prêtres idolâtres",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9774",
+      "index": 0,
+      "variant": "G9774 =",
+      "lemma": "χώνευμα",
+      "source_gloss": "a molten casting",
+      "source_definition": "a molten casting",
+      "gloss_fr": "objet coulé en métal",
+      "definition_fr": "objet coulé en métal",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 108136,
+          "reference": "Deut.9.12",
+          "forme": "χώνευμα",
+          "lemme": "χώνευμα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "714005"
+        },
+        {
+          "index": 245190,
+          "reference": "2Kgs.17.16",
+          "forme": "χώνευμα",
+          "lemme": "χώνευμα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "714005"
+        },
+        {
+          "index": 487010,
+          "reference": "Hos.13.2",
+          "forme": "χώνευμα",
+          "lemme": "χώνευμα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "714005"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714005"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115179",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9775",
+      "index": 0,
+      "variant": "G9775 =",
+      "lemma": "χώνευσις",
+      "source_gloss": "a molten casting",
+      "source_definition": "a molten casting",
+      "gloss_fr": "objet coulé en métal",
+      "definition_fr": "objet coulé en métal",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 56499,
+          "reference": "Exod.39.4",
+          "forme": "χώνευσιν",
+          "lemme": "χώνευσις",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714006"
+        },
+        {
+          "index": 269448,
+          "reference": "2Chr.4.3",
+          "forme": "χωνεύσει",
+          "lemme": "χώνευσις",
+          "accentuation_identique": true,
+          "morphologie": "N.DSF",
+          "lexique": "714006"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714006"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115180",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9776",
+      "index": 0,
+      "variant": "G9776 =",
+      "lemma": "χωνευτήριον",
+      "source_gloss": "a foundry furnace",
+      "source_definition": "a foundry furnace",
+      "gloss_fr": "four de fonderie",
+      "definition_fr": "four de fonderie",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 220003,
+          "reference": "1Kgs.8.51",
+          "forme": "χωνευτηρίου",
+          "lemme": "χωνευτήριον",
+          "accentuation_identique": true,
+          "morphologie": "N.GSN",
+          "lexique": "714007"
+        },
+        {
+          "index": 453713,
+          "reference": "Wis.3.6",
+          "forme": "χωνευτηρίῳ",
+          "lemme": "χωνευτήριον",
+          "accentuation_identique": true,
+          "morphologie": "N.DSN",
+          "lexique": "714007"
+        },
+        {
+          "index": 504033,
+          "reference": "Zech.11.13",
+          "forme": "χωνευτήριον",
+          "lemme": "χωνευτήριον",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "714007"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714007"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115182",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9777",
+      "index": 0,
+      "variant": "G9777 =",
+      "lemma": "χωνευτής",
+      "source_gloss": "a smelterer",
+      "source_definition": "a smelterer",
+      "gloss_fr": "fondeur",
+      "definition_fr": "fondeur",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 168242,
+          "reference": "JudgA.17.4",
+          "forme": "χωνευτῇ",
+          "lemme": "χωνευτής",
+          "accentuation_identique": true,
+          "morphologie": "N.DSM",
+          "lexique": "714008"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714008"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115183",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9780",
+      "index": 0,
+      "variant": "G9780 =",
+      "lemma": "χωρισμός",
+      "source_gloss": "separation",
+      "source_definition": "separation",
+      "gloss_fr": "séparation",
+      "definition_fr": "séparation",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "ambiguous",
+      "candidats_rahlfs": [
+        {
+          "index": 64189,
+          "reference": "Lev.12.2",
+          "forme": "χωρισμοῦ",
+          "lemme": "χωρίσμος",
+          "accentuation_identique": false,
+          "morphologie": "N.GSM",
+          "lexique": "714017"
+        },
+        {
+          "index": 69650,
+          "reference": "Lev.18.19",
+          "forme": "χωρισμῷ",
+          "lemme": "χωρίσμος",
+          "accentuation_identique": false,
+          "morphologie": "N.DSM",
+          "lexique": "714017"
+        },
+        {
+          "index": 371045,
+          "reference": "3Mac.3.4",
+          "forme": "χωρισμὸν",
+          "lemme": "χωρίσμος",
+          "accentuation_identique": false,
+          "morphologie": "N.ASM",
+          "lexique": "714017"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714017"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115217",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        },
+        {
+          "id": "n52015",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9781",
+      "index": 0,
+      "variant": "G9781 =",
+      "lemma": "χωροβατέω",
+      "source_gloss": "to explore",
+      "source_definition": "to explore",
+      "gloss_fr": "explorer",
+      "definition_fr": "explorer",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 134563,
+          "reference": "JoshB.18.8",
+          "forme": "χωροβατῆσαι",
+          "lemme": "χωροβατέω",
+          "accentuation_identique": true,
+          "morphologie": "V.AAN",
+          "lexique": "714018"
+        },
+        {
+          "index": 134569,
+          "reference": "JoshB.18.8",
+          "forme": "χωροβατήσατε",
+          "lemme": "χωροβατέω",
+          "accentuation_identique": true,
+          "morphologie": "V.AAD2P",
+          "lexique": "714018"
+        },
+        {
+          "index": 134588,
+          "reference": "JoshB.18.9",
+          "forme": "ἐχωροβάτησαν",
+          "lemme": "χωροβατέω",
+          "accentuation_identique": true,
+          "morphologie": "V.AAI3P",
+          "lexique": "714018"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714018"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115224",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9783",
+      "index": 0,
+      "variant": "G9783 =",
+      "lemma": "ψαλτήριον",
+      "source_gloss": "a psaltery",
+      "source_definition": "a psaltery",
+      "gloss_fr": "psaltérion",
+      "definition_fr": "psaltérion",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 2275,
+          "reference": "Gen.4.21",
+          "forme": "ψαλτήριον",
+          "lemme": "ψαλτήριον",
+          "accentuation_identique": true,
+          "morphologie": "N.ASN",
+          "lexique": "714023"
+        },
+        {
+          "index": 310475,
+          "reference": "Neh.22.27",
+          "forme": "ψαλτήρια",
+          "lemme": "ψαλτήριον",
+          "accentuation_identique": true,
+          "morphologie": "N.NPN",
+          "lexique": "714023"
+        },
+        {
+          "index": 389207,
+          "reference": "Ps.32.2",
+          "forme": "ψαλτηρίῳ",
+          "lemme": "ψαλτήριον",
+          "accentuation_identique": true,
+          "morphologie": "N.DSN",
+          "lexique": "714023"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714023"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115318",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9784",
+      "index": 0,
+      "variant": "G9784 =",
+      "lemma": "ψαλτός",
+      "source_gloss": "strummed chords of music",
+      "source_definition": "strummed chords of music",
+      "gloss_fr": "accords joués sur des cordes",
+      "definition_fr": "accords joués sur des cordes",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 411347,
+          "reference": "Ps.118.54",
+          "forme": "ψαλτὰ",
+          "lemme": "ψαλτός",
+          "accentuation_identique": true,
+          "morphologie": "A.NPN",
+          "lexique": "714025"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714025"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115322",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9785",
+      "index": 0,
+      "variant": "G9785 =",
+      "lemma": "ψαλτῳδέω",
+      "source_gloss": "to sing along with stringed instruments",
+      "source_definition": "to sing along with stringed instruments",
+      "gloss_fr": "chanter avec des instruments à cordes",
+      "definition_fr": "chanter avec des instruments à cordes",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 270214,
+          "reference": "2Chr.5.13",
+          "forme": "ψαλτῳδεῖν",
+          "lemme": "ψαλτῳδέω",
+          "accentuation_identique": true,
+          "morphologie": "V.PAN",
+          "lexique": "714026"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714026"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115324",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9786",
+      "index": 0,
+      "variant": "G9786 =",
+      "lemma": "ψαλτῳδός",
+      "source_gloss": "a psalm singer",
+      "source_definition": "a psalm singer",
+      "gloss_fr": "chantre de psaumes",
+      "definition_fr": "chantre de psaumes",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 254775,
+          "reference": "1Chr.6.18",
+          "forme": "ψαλτῳδὸς",
+          "lemme": "ψαλτῳδός",
+          "accentuation_identique": true,
+          "morphologie": "A.NSM",
+          "lexique": "714027"
+        },
+        {
+          "index": 257242,
+          "reference": "1Chr.9.33",
+          "forme": "ψαλτῳδοὶ",
+          "lemme": "ψαλτῳδός",
+          "accentuation_identique": true,
+          "morphologie": "A.NPM",
+          "lexique": "714027"
+        },
+        {
+          "index": 259449,
+          "reference": "1Chr.13.8",
+          "forme": "ψαλτῳδοῖς",
+          "lemme": "ψαλτῳδός",
+          "accentuation_identique": true,
+          "morphologie": "A.DPM",
+          "lexique": "714027"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714027"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115325",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9788",
+      "index": 0,
+      "variant": "G9788 =",
+      "lemma": "ψέκας",
+      "source_gloss": "mist",
+      "source_definition": "mist",
+      "gloss_fr": "brouillard",
+      "definition_fr": "brouillard",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "ambiguous",
+      "candidats_rahlfs": [
+        {
+          "index": 438527,
+          "reference": "Cant.5.2",
+          "forme": "ψεκάδων",
+          "lemme": "ψεκάς",
+          "accentuation_identique": false,
+          "morphologie": "N.GPF",
+          "lexique": "714033"
+        },
+        {
+          "index": 446842,
+          "reference": "Job.24.8",
+          "forme": "ψεκάδων",
+          "lemme": "ψεκάς",
+          "accentuation_identique": false,
+          "morphologie": "N.GPF",
+          "lexique": "714033"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714033"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115284",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        },
+        {
+          "id": "n115408",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9791",
+      "index": 0,
+      "variant": "G9791 =",
+      "lemma": "ψευδῶς",
+      "source_gloss": "falsely",
+      "source_definition": "falsely",
+      "gloss_fr": "faussement",
+      "definition_fr": "faussement",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9792",
+      "index": 0,
+      "variant": "G9792 =",
+      "lemma": "ψηλαφητός",
+      "source_gloss": "tangible",
+      "source_definition": "tangible",
+      "gloss_fr": "tangible",
+      "definition_fr": "tangible",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 38688,
+          "reference": "Exod.10.21",
+          "forme": "ψηλαφητὸν",
+          "lemme": "ψηλαφητός",
+          "accentuation_identique": true,
+          "morphologie": "A.NSN",
+          "lexique": "714049"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714049"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115622",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9797",
+      "index": 0,
+      "variant": "G9797 =",
+      "lemma": "ψόα",
+      "source_gloss": "a flank",
+      "source_definition": "a flank",
+      "gloss_fr": "un flanc",
+      "definition_fr": "un flanc",
+      "french_file": "lex-fr-G97.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 58313,
+          "reference": "Lev.3.9",
+          "forme": "ψόαις",
+          "lemme": "ψόα",
+          "accentuation_identique": true,
+          "morphologie": "N.DPF",
+          "lexique": "714058"
+        },
+        {
+          "index": 196262,
+          "reference": "2Sam.3.27",
+          "forme": "ψόαν",
+          "lemme": "ψόα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714058"
+        },
+        {
+          "index": 208914,
+          "reference": "2Sam.20.10",
+          "forme": "ψόαν",
+          "lemme": "ψόα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714058"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714058"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115786",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9801",
+      "index": 0,
+      "variant": "G9801 =",
+      "lemma": "ψυγμός",
+      "source_gloss": "a refreshing",
+      "source_definition": "a refreshing",
+      "gloss_fr": "rafraîchissement",
+      "definition_fr": "rafraîchissement",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 85073,
+          "reference": "Num.11.32",
+          "forme": "ψυγμοὺς",
+          "lemme": "ψυγμός",
+          "accentuation_identique": true,
+          "morphologie": "N.APM",
+          "lexique": "714066"
+        },
+        {
+          "index": 583626,
+          "reference": "Ezek.26.5",
+          "forme": "ψυγμὸς",
+          "lemme": "ψυγμός",
+          "accentuation_identique": true,
+          "morphologie": "N.NSM",
+          "lexique": "714066"
+        },
+        {
+          "index": 583860,
+          "reference": "Ezek.26.14",
+          "forme": "ψυγμὸς",
+          "lemme": "ψυγμός",
+          "accentuation_identique": true,
+          "morphologie": "N.NSM",
+          "lexique": "714066"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714066"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115827",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9803",
+      "index": 0,
+      "variant": "G9803 =",
+      "lemma": "ψύλλος",
+      "source_gloss": "a flea",
+      "source_definition": "a flea",
+      "gloss_fr": "une puce",
+      "definition_fr": "une puce",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 189657,
+          "reference": "1Sam.24.15",
+          "forme": "ψύλλου",
+          "lemme": "ψύλλος",
+          "accentuation_identique": true,
+          "morphologie": "N.GSM",
+          "lexique": "714068"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714068"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n115862",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9806",
+      "index": 0,
+      "variant": "G9806 =",
+      "lemma": "ψωραγριάω",
+      "source_gloss": "to have chronic mange",
+      "source_definition": "to have chronic mange",
+      "gloss_fr": "souffrir de gale chronique",
+      "definition_fr": "souffrir de gale chronique",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 72132,
+          "reference": "Lev.22.22",
+          "forme": "ψωραγριῶντα",
+          "lemme": "ψωραγριάω",
+          "accentuation_identique": true,
+          "morphologie": "V.PAPAPN",
+          "lexique": "714080"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714080"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116007",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9807",
+      "index": 0,
+      "variant": "G9807 =",
+      "lemma": "ᾤα",
+      "source_gloss": "an edge",
+      "source_definition": "an edge",
+      "gloss_fr": "un bord",
+      "definition_fr": "un bord",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "ambiguous",
+      "candidats_rahlfs": [
+        {
+          "index": 49630,
+          "reference": "Exod.28.32",
+          "forme": "ᾤαν",
+          "lemme": "ᾤα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714082"
+        },
+        {
+          "index": 55363,
+          "reference": "Exod.36.30",
+          "forme": "ᾤαν",
+          "lemme": "ᾤα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714082"
+        },
+        {
+          "index": 414129,
+          "reference": "Ps.132.2",
+          "forme": "ᾤαν",
+          "lemme": "ᾤα",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714082"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714082"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116030",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        },
+        {
+          "id": "n116031",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9810",
+      "index": 0,
+      "variant": "G9810 =",
+      "lemma": "ὠμία",
+      "source_gloss": "protrusion",
+      "source_definition": "protrusion",
+      "gloss_fr": "saillie",
+      "definition_fr": "saillie",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 178659,
+          "reference": "1Sam.9.2",
+          "forme": "ὠμίαν",
+          "lemme": "ὠμία",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714111"
+        },
+        {
+          "index": 180015,
+          "reference": "1Sam.10.23",
+          "forme": "ὠμίαν",
+          "lemme": "ὠμία",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714111"
+        },
+        {
+          "index": 217177,
+          "reference": "1Kgs.6.8",
+          "forme": "ὠμίαν",
+          "lemme": "ὠμία",
+          "accentuation_identique": true,
+          "morphologie": "N.ASF",
+          "lexique": "714111"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714111"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116181",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9811",
+      "index": 0,
+      "variant": "G9811 =",
+      "lemma": "ὠμός",
+      "source_gloss": "raw",
+      "source_definition": "raw",
+      "gloss_fr": "brut",
+      "definition_fr": "brut",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "ambiguous",
+      "candidats_rahlfs": [
+        {
+          "index": 10908,
+          "reference": "Gen.21.14",
+          "forme": "ὦμον",
+          "lemme": "ὦμος",
+          "accentuation_identique": false,
+          "morphologie": "N.ASM",
+          "lexique": "714114"
+        },
+        {
+          "index": 12694,
+          "reference": "Gen.24.15",
+          "forme": "ὤμων",
+          "lemme": "ὦμος",
+          "accentuation_identique": false,
+          "morphologie": "N.GPM",
+          "lexique": "714114"
+        },
+        {
+          "index": 13352,
+          "reference": "Gen.24.45",
+          "forme": "ὤμων",
+          "lemme": "ὦμος",
+          "accentuation_identique": false,
+          "morphologie": "N.GPM",
+          "lexique": "714114"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714114"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116218",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        },
+        {
+          "id": "n116219",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9812",
+      "index": 0,
+      "variant": "G9812 =",
+      "lemma": "ὠμοτοκέω",
+      "source_gloss": "to bring forth prematurely",
+      "source_definition": "to bring forth prematurely",
+      "gloss_fr": "enfanter prématurément",
+      "definition_fr": "enfanter prématurément",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 445956,
+          "reference": "Job.21.10",
+          "forme": "ὠμοτόκησεν",
+          "lemme": "ὠμοτοκέω",
+          "accentuation_identique": true,
+          "morphologie": "V.AAI3S",
+          "lexique": "714116"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714116"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116225",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9813",
+      "index": 0,
+      "variant": "G9813 =",
+      "lemma": "ὡραιόομαι",
+      "source_gloss": "be beautiful",
+      "source_definition": "be beautiful",
+      "gloss_fr": "être beau",
+      "definition_fr": "être beau",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116299",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9815",
+      "index": 0,
+      "variant": "G9815 =",
+      "lemma": "ὡραϊσμός",
+      "source_gloss": "finery",
+      "source_definition": "finery",
+      "gloss_fr": "parure",
+      "definition_fr": "parure",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 536348,
+          "reference": "Jer.4.30",
+          "forme": "ὡραϊσμός",
+          "lemme": "ὡραϊσμός",
+          "accentuation_identique": true,
+          "morphologie": "N.NSM",
+          "lexique": "714135"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714135"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116305",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9816",
+      "index": 0,
+      "variant": "G9816 =",
+      "lemma": "ὥριμος",
+      "source_gloss": "in season",
+      "source_definition": "in season",
+      "gloss_fr": "en saison",
+      "definition_fr": "en saison",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 441310,
+          "reference": "Job.5.26",
+          "forme": "ὥριμος",
+          "lemme": "ὥριμος",
+          "accentuation_identique": true,
+          "morphologie": "A.NSN",
+          "lexique": "714139"
+        },
+        {
+          "index": 549476,
+          "reference": "Jer.28.33",
+          "forme": "ὥριμος",
+          "lemme": "ὥριμος",
+          "accentuation_identique": true,
+          "morphologie": "A.NSM",
+          "lexique": "714139"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714139"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116337",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9817",
+      "index": 0,
+      "variant": "G9817 =",
+      "lemma": "ὠρύωμα",
+      "source_gloss": "a roaring",
+      "source_definition": "a roaring",
+      "gloss_fr": "un rugissement",
+      "definition_fr": "un rugissement",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9819",
+      "index": 0,
+      "variant": "G9819 =",
+      "lemma": "ὠτότμητος",
+      "source_gloss": "mutilated ears",
+      "source_definition": "mutilated ears",
+      "gloss_fr": "oreilles mutilées",
+      "definition_fr": "oreilles mutilées",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 71530,
+          "reference": "Lev.21.18",
+          "forme": "ὠτότμητος",
+          "lemme": "ὠτότμητος",
+          "accentuation_identique": true,
+          "morphologie": "A.NSM",
+          "lexique": "714166"
+        },
+        {
+          "index": 72157,
+          "reference": "Lev.22.23",
+          "forme": "ὠτότμητον",
+          "lemme": "ὠτότμητος",
+          "accentuation_identique": true,
+          "morphologie": "A.ASN",
+          "lexique": "714166"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "714166"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116466",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9821",
+      "index": 0,
+      "variant": "G9821 =",
+      "lemma": "ὤχρα",
+      "source_gloss": "paleness",
+      "source_definition": "paleness",
+      "gloss_fr": "pâleur",
+      "definition_fr": "pâleur",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n116482",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9822",
+      "index": 0,
+      "variant": "G9822 =",
+      "lemma": "εὐρυχωρία",
+      "source_gloss": "expanse",
+      "source_definition": "expanse",
+      "gloss_fr": "étendue",
+      "definition_fr": "étendue",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 14946,
+          "reference": "Gen.26.22",
+          "forme": "Εὐρυχωρία",
+          "lemme": "εὐρυχωρία",
+          "accentuation_identique": true,
+          "morphologie": "N.NSF",
+          "lexique": "705680"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "705680"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n45065",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9824",
+      "index": 0,
+      "variant": "G9824 =",
+      "lemma": "ἵν",
+      "source_gloss": "hin",
+      "source_definition": "hin",
+      "gloss_fr": "hin (unité de mesure)",
+      "definition_fr": "hin (unité de mesure)",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unique_candidate",
+      "candidats_rahlfs": [
+        {
+          "index": 50845,
+          "reference": "Exod.29.40",
+          "forme": "ιν",
+          "lemme": "ιν",
+          "accentuation_identique": false,
+          "morphologie": "N.GSN",
+          "lexique": "706746"
+        },
+        {
+          "index": 50851,
+          "reference": "Exod.29.40",
+          "forme": "ιν",
+          "lemme": "ιν",
+          "accentuation_identique": false,
+          "morphologie": "N.GSN",
+          "lexique": "706746"
+        },
+        {
+          "index": 51444,
+          "reference": "Exod.30.24",
+          "forme": "ιν",
+          "lemme": "ιν",
+          "accentuation_identique": false,
+          "morphologie": "N.ASN",
+          "lexique": "706746"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "706746"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [
+        {
+          "id": "n50491",
+          "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng10.xml"
+        }
+      ],
+      "controleur": null
+    },
+    {
+      "strong": "G9825",
+      "index": 0,
+      "variant": "G9825 =",
+      "lemma": "Ἀσέν",
+      "source_gloss": "Asen",
+      "source_definition": "Asen",
+      "gloss_fr": "Asen",
+      "definition_fr": "Asen",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9826",
+      "index": 0,
+      "variant": "G9826 =",
+      "lemma": "Βουγαίου",
+      "source_gloss": "Bougean",
+      "source_definition": "Bougean",
+      "gloss_fr": "Bougean",
+      "definition_fr": "Bougean",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9827",
+      "index": 0,
+      "variant": "G9827 =",
+      "lemma": "Ἐδέμ",
+      "source_gloss": "Edem",
+      "source_definition": "Edem",
+      "gloss_fr": "Edem",
+      "definition_fr": "Edem",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 902,
+          "reference": "Gen.2.8",
+          "forme": "Εδεμ",
+          "lemme": "Εδεμ",
+          "accentuation_identique": false,
+          "morphologie": "N.DS",
+          "lexique": "704027"
+        },
+        {
+          "index": 951,
+          "reference": "Gen.2.10",
+          "forme": "Εδεμ",
+          "lemme": "Εδεμ",
+          "accentuation_identique": false,
+          "morphologie": "N.GS",
+          "lexique": "704027"
+        },
+        {
+          "index": 2190,
+          "reference": "Gen.4.16",
+          "forme": "Εδεμ",
+          "lemme": "Εδεμ",
+          "accentuation_identique": false,
+          "morphologie": "N.GS",
+          "lexique": "704027"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "704027"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9828",
+      "index": 0,
+      "variant": "G9828 =",
+      "lemma": "Γεργεσαίοι",
+      "source_gloss": "Gergashites",
+      "source_definition": "Gergashites",
+      "gloss_fr": "Guirgasiens",
+      "definition_fr": "Guirgasiens",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9829",
+      "index": 0,
+      "variant": "G9829 =",
+      "lemma": "Ἡλιουπόλεως",
+      "source_gloss": "Heliopolis",
+      "source_definition": "Heliopolis",
+      "gloss_fr": "Héliopolis",
+      "definition_fr": "Héliopolis",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9830",
+      "index": 0,
+      "variant": "G9830 =",
+      "lemma": "Ὡδουά",
+      "source_gloss": "Hodijah",
+      "source_definition": "Hodijah",
+      "gloss_fr": "Hodijah",
+      "definition_fr": "Hodijah",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9831",
+      "index": 0,
+      "variant": "G9831 =",
+      "lemma": "Ιανήν",
+      "source_gloss": "Janen",
+      "source_definition": "Janen",
+      "gloss_fr": "Janen",
+      "definition_fr": "Janen",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9832",
+      "index": 0,
+      "variant": "G9832 =",
+      "lemma": "Ιεμνάθ",
+      "source_gloss": "Jemnath",
+      "source_definition": "Jemnath",
+      "gloss_fr": "Jemnath",
+      "definition_fr": "Jemnath",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9833",
+      "index": 0,
+      "variant": "G9833 =",
+      "lemma": "Ιωθώρ",
+      "source_gloss": "Jothor",
+      "source_definition": "Jothor",
+      "gloss_fr": "Jothor",
+      "definition_fr": "Jothor",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9834",
+      "index": 0,
+      "variant": "G9834 =",
+      "lemma": "Παρίνοις",
+      "source_gloss": "Parian",
+      "source_definition": "Parian",
+      "gloss_fr": "Parian",
+      "definition_fr": "Parian",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9835",
+      "index": 0,
+      "variant": "G9835 =",
+      "lemma": "Σουταλαάμ",
+      "source_gloss": "Sutalaam",
+      "source_definition": "Sutalaam",
+      "gloss_fr": "Sutalaam",
+      "definition_fr": "Sutalaam",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 29742,
+          "reference": "Gen.46.20",
+          "forme": "Σουταλααμ",
+          "lemme": "Σουταλααμ",
+          "accentuation_identique": false,
+          "morphologie": "N.NSM",
+          "lexique": "711975"
+        },
+        {
+          "index": 29747,
+          "reference": "Gen.46.20",
+          "forme": "Σουταλααμ",
+          "lemme": "Σουταλααμ",
+          "accentuation_identique": false,
+          "morphologie": "N.GSM",
+          "lexique": "711975"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "711975"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9836",
+      "index": 0,
+      "variant": "G9836 =",
+      "lemma": "Ταάμ",
+      "source_gloss": "Tam",
+      "source_definition": "Tam",
+      "gloss_fr": "Tam",
+      "definition_fr": "Tam",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 29744,
+          "reference": "Gen.46.20",
+          "forme": "Τααμ",
+          "lemme": "Τααμ",
+          "accentuation_identique": false,
+          "morphologie": "N.NSM",
+          "lexique": "712680"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "712680"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9840",
+      "index": 0,
+      "variant": "G9840 =",
+      "lemma": "Σουρ",
+      "source_gloss": "Sur",
+      "source_definition": "Sur",
+      "gloss_fr": "Sur",
+      "definition_fr": "Sur",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [
+        {
+          "index": 7914,
+          "reference": "Gen.16.7",
+          "forme": "Σουρ",
+          "lemme": "Σουρ",
+          "accentuation_identique": true,
+          "morphologie": "N.S",
+          "lexique": "711962"
+        },
+        {
+          "index": 10253,
+          "reference": "Gen.20.1",
+          "forme": "Σουρ",
+          "lemme": "Σουρ",
+          "accentuation_identique": true,
+          "morphologie": "N.GS",
+          "lexique": "711962"
+        },
+        {
+          "index": 14138,
+          "reference": "Gen.25.18",
+          "forme": "Σουρ",
+          "lemme": "Σουρ",
+          "accentuation_identique": true,
+          "morphologie": "N.GS",
+          "lexique": "711962"
+        }
+      ],
+      "entrees_lexique_rahlfs": [
+        "711962"
+      ],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    },
+    {
+      "strong": "G9841",
+      "index": 0,
+      "variant": "G9841 =",
+      "lemma": "Αυσίτιδος",
+      "source_gloss": "Ausis",
+      "source_definition": "Ausis",
+      "gloss_fr": "Ausis",
+      "definition_fr": "Ausis",
+      "french_file": "lex-fr-G98.json",
+      "lsj_status": "unmatched",
+      "candidats_rahlfs": [],
+      "entrees_lexique_rahlfs": [],
+      "occurrences_segond": [],
+      "statut": "à vérifier",
+      "candidats_lsj": [],
+      "controleur": null
+    }
+  ]
+}

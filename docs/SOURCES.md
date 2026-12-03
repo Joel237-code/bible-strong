@@ -62,3 +62,7 @@ Les gloses ont été nettoyées et limitées à 60 caractères ; leur forme dév
 ## Définitions grecques enrichies d’après le LSJ — 3 décembre 2026
 
 Les adaptations françaises portant la référence Perseus s’appuient sur STEPBible TBESG (CC BY 4.0) et sur le *Greek–English Lexicon* de Liddell, Scott et Jones, édition 1940, version numérique Perseus Digital Library. Les adaptations du LSJ sont sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les références de l’édition numérique et les statuts sont consignés individuellement dans [le registre du premier lot](https://github.com/Joel237-code/bible-strong/blob/main/audit/lsj-lot-001-registre.json). [Source LSJ](https://github.com/PerseusDL/lexica/tree/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj)
+
+## Comparaison avec le lexique LXX-Rahlfs-1935
+
+Les fiches portant la référence Eliran Wong citent le lexique associé à sa numérisation de la Septante de Rahlfs (CC BY-NC-SA 4.0). Les définitions françaises sont des rédactions éditoriales et la fiche affiche sa source et, lorsqu’il a été utilisé, le renvoi LSJ. [Corpus et lexique consultés](https://github.com/eliranwong/LXX-Rahlfs-1935/tree/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c)
