@@ -106,3 +106,7 @@ La file des gloses hébraïques à accolade initiale est traitée. Les 92 défin
 ## Vérification intégrale à partir de `41f9710`
 
 Premières clôtures documentées sur tous les axes demandés dans le périmètre de la Segond et du SBLGNT. **4 variantes intégralement vérifiées sur 18 224** (G2156, G3717, G3723 et G2534), **18 220 restantes**. Ne pas recompter les quatre entrées si leurs données pertinentes sont inchangées. En Actes 14.10, « droit » relève de G3717, adjectif ὀρθός. En Actes 17.27, l’association G2534 couvre « bien qu’ ». En Luc 19.42, « au moins » est lié à G2534 d’après la lecture longue. La prochaine entrée est G1065, dont le retrait en Luc 19.42 est documenté et dont les autres occurrences restent à vérifier. Les autres priorités de la passe précédente restent ouvertes. [Registre du compteur et preuves par variante](audit/verification-integrale.json)
+
+## Audit automatisé depuis `cbee162`
+
+La première exécution en 25 lots a parcouru les 18 224 variantes et les 31 170 versets. Le compteur intégral reste à 4. Le registre de tri hébraïque contient dix nouvelles rédactions documentées. Reprendre les 122 signaux de glose à début anglais dans l’ordre Strong et les écarts segmentaires au rendu. Le workflow fournit les fichiers détaillés à chaque exécution. [Méthode, compteurs et fichiers de reprise](audit/AUDIT-CORPUS.md)

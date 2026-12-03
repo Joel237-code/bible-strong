@@ -1,0 +1,347 @@
+[
+  {
+    "strong": "H808",
+    "index": 0,
+    "variante": "H808",
+    "avant": {
+      "gloss_fr": "a Fondation (ruine)",
+      "gloss_expanded_fr": "a Fondation (ruine)",
+      "summary_fr": "a Fondation (ruine)",
+      "definition_fr": "de la même H784 (אֵשׁ) (dans le sens d'appuyer fermement; comparer H803 (אֲשׁוּיָה));\na Fondation (ruine)\nÉquivalents KJV (traduits) : fondation.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "a.gl.ab",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Isa.16.7"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "ambigu",
+    "après": {
+      "gloss_fr": "fondations ou gâteaux de raisins, lecture discutée",
+      "gloss_expanded_fr": "fondations ou gâteaux de raisins, lecture discutée",
+      "summary_fr": "fondations ou gâteaux de raisins, lecture discutée",
+      "definition_fr": "En Ésaïe 16.7, la forme apparaît au pluriel construit avant le nom de Kir-Haréseth. Strong comprend « fondations » et le BDB rapproche le mot de celui des gâteaux de raisins. La lamentation sur le pays de Moab et les vignes mentionnées ensuite éclairent la seconde lecture sans trancher le sens.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "a.gl.ab · Isa.16.7",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H829",
+    "index": 0,
+    "variante": "H829",
+    "avant": {
+      "gloss_fr": "a portion mesurée",
+      "gloss_expanded_fr": "a portion mesurée",
+      "summary_fr": "a portion mesurée",
+      "definition_fr": "d'une dérivation incertaine;\na portion mesurée\nÉquivalents KJV (traduits) : bon morceau de chair.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "a.gi.ad",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "2Sam.6.19",
+        "1Chr.16.3"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "ambigu",
+    "après": {
+      "gloss_fr": "portion de nourriture, nature incertaine",
+      "gloss_expanded_fr": "portion de nourriture, nature incertaine",
+      "summary_fr": "portion de nourriture, nature incertaine",
+      "definition_fr": "En 2 Samuel 6.19 et 1 Chroniques 16.3, David distribue à chacun des aliments. Strong comprend une portion mesurée, tandis que le BDB propose un gâteau ou un petit pain. L’objet précis reste incertain.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "a.gi.ad · 2Sam.6.19,1Chr.16.3",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H886",
+    "index": 0,
+    "variante": "H886",
+    "avant": {
+      "gloss_fr": "a Beérothite ou habitant de Beéroth",
+      "gloss_expanded_fr": "a Beérothite ou habitant de Beéroth",
+      "summary_fr": "a Beérothite ou habitant de Beéroth",
+      "definition_fr": "le procès-verbal H881 (בְּאֵרוֹת);\na Beérothite ou habitant de Beéroth\nÉquivalents KJV (traduits) : Beérothite.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "b.ac.ai",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "2Sam.4.2",
+        "2Sam.4.3"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "Beérothite, de Beéroth",
+      "gloss_expanded_fr": "Beérothite, de Beéroth",
+      "summary_fr": "Beérothite, de Beéroth",
+      "definition_fr": "Gentilé de Beéroth, localité rattachée à Benjamin en 2 Samuel 4.2. Le récit appelle Rékab et Baana fils de Rimmon le Beérothite. Le pluriel désigne les gens de Beéroth en 2 Samuel 4.3.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "b.ac.ai · 2Sam.4.2,2Sam.4.3",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H940",
+    "index": 0,
+    "variante": "H940",
+    "avant": {
+      "gloss_fr": "a Buzite ou descendant de Buz",
+      "gloss_expanded_fr": "a Buzite ou descendant de Buz",
+      "summary_fr": "a Buzite ou descendant de Buz",
+      "definition_fr": "Paterymique de H938 (בּוּז);\na Buzite ou descendant de Buz\n- Buzite.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "b.aq.ae",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Job.32.2",
+        "Job.32.6"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "Buzite, désignation de Barakeel",
+      "gloss_expanded_fr": "Buzite, désignation de Barakeel",
+      "summary_fr": "Buzite, désignation de Barakeel",
+      "definition_fr": "Gentilé appliqué à Barakeel, le père d’Élihu, en Job 32.2 et 32.6. Le récit distingue cette désignation du nom personnel Barakeel.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "b.aq.ae · Job.32.2,Job.32.6",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H1076",
+    "index": 0,
+    "variante": "H1076",
+    "avant": {
+      "gloss_fr": "a Bakrite (collectivement) ou descendants de Béker",
+      "gloss_expanded_fr": "a Bakrite (collectivement) ou descendants de Béker",
+      "summary_fr": "a Bakrite (collectivement) ou descendants de Béker",
+      "definition_fr": "Patentymiquement de H1071 (בֶכֶר);\na Bakrite (collectivement) ou descendants de Béker\nÉquivalents KJV (traduits) : Bachrites.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "b.br.ad",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Num.26.35"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "Bakrites, famille de Béker",
+      "gloss_expanded_fr": "Bakrites, famille de Béker",
+      "summary_fr": "Bakrites, famille de Béker",
+      "definition_fr": "Gentilé employé collectivement pour la famille de Béker dans le recensement des descendants d’Éphraïm en Nombres 26.35.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "b.br.ad · Num.26.35",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H1108",
+    "index": 0,
+    "variante": "H1108",
+    "avant": {
+      "gloss_fr": "a Bélaite (collectivement) ou descendants de Béla",
+      "gloss_expanded_fr": "a Bélaite (collectivement) ou descendants de Béla",
+      "summary_fr": "a Bélaite (collectivement) ou descendants de Béla",
+      "definition_fr": "Patinymiquement de H1106 (בֶּלַע);\na Bélaite (collectivement) ou descendants de Béla\nÉquivalents KJV (traduits) : Bélaites.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "b.by.ad",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Num.26.38"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "Bélaïtes, famille de Béla",
+      "gloss_expanded_fr": "Bélaïtes, famille de Béla",
+      "summary_fr": "Bélaïtes, famille de Béla",
+      "definition_fr": "Gentilé employé collectivement pour la famille de Béla dans la liste des familles de Benjamin en Nombres 26.38.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "b.by.ad · Num.26.38",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H1284",
+    "index": 0,
+    "variante": "H1284",
+    "avant": {
+      "gloss_fr": "a Bériite (collectivement) ou descendants de Bériah",
+      "gloss_expanded_fr": "a Bériite (collectivement) ou descendants de Bériah",
+      "summary_fr": "a Bériite (collectivement) ou descendants de Bériah",
+      "definition_fr": "Patinymiquement de H1283 (בְּרִיעָה);\na Bériite (collectivement) ou descendants de Bériah\nÉquivalents KJV (traduits) : Bière.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "b.de.af",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Num.26.44"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "Bériites, famille de Béria",
+      "gloss_expanded_fr": "Bériites, famille de Béria",
+      "summary_fr": "Bériites, famille de Béria",
+      "definition_fr": "Gentilé employé collectivement pour la famille de Béria dans le recensement des familles d’Aser en Nombres 26.44.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "b.de.af · Num.26.44",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H1367",
+    "index": 0,
+    "variante": "H1367",
+    "avant": {
+      "gloss_fr": "a frontière, région",
+      "gloss_expanded_fr": "a frontière, région",
+      "summary_fr": "a frontière, région",
+      "definition_fr": "ou גְּבֻלָה; (shortened) féminin de H1366 (גְּבוּל);\na frontière, région\nÉquivalents KJV (traduits) : frontière, liée, côte, point de repère. lieu.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "c.aj.ac",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Deut.32.8",
+        "Job.24.2"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "limite, frontière d’un territoire",
+      "gloss_expanded_fr": "limite, frontière d’un territoire",
+      "summary_fr": "limite, frontière d’un territoire",
+      "definition_fr": "Nom des limites qui délimitent un territoire. Le mot s’emploie pour les frontières des peuples en Deutéronome 32.8 et pour des limites que des personnes déplacent en Job 24.2.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "c.aj.ac · Deut.32.8,Job.24.2",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H1382",
+    "index": 0,
+    "variante": "H1382",
+    "avant": {
+      "gloss_fr": "a Gébalite, ou habitant de Gébal",
+      "gloss_expanded_fr": "a Gébalite, ou habitant de Gébal",
+      "summary_fr": "a Gébalite, ou habitant de Gébal",
+      "definition_fr": "; procès-verbal de H1380 (גְּבַל);\na Gébalite, ou habitant de Gébal\nÉquivalents KJV (traduits) : Giblites, carré de pierre.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "c.aj.ah",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Josh.13.5",
+        "1Kgs.5.32"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "corrigé",
+    "après": {
+      "gloss_fr": "Gébalite, habitant de Gébal",
+      "gloss_expanded_fr": "Gébalite, habitant de Gébal",
+      "summary_fr": "Gébalite, habitant de Gébal",
+      "definition_fr": "Gentilé de Gébal. Josué 13.5 l’emploie pour la population d’un territoire. En 1 Rois 5.32 selon la numérotation massorétique, le pluriel désigne les Gébalites parmi les ouvriers qui préparent les matériaux du Temple.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "c.aj.ah · Josh.13.5,1Kgs.5.32",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  },
+  {
+    "strong": "H1395",
+    "index": 0,
+    "variante": "H1395",
+    "avant": {
+      "gloss_fr": "a Gibathite, ou habitant de Gibath",
+      "gloss_expanded_fr": "a Gibathite, ou habitant de Gibath",
+      "summary_fr": "a Gibathite, ou habitant de Gibath",
+      "definition_fr": "le procès-verbal H1390 (גִּבְעָה);\na Gibathite, ou habitant de Gibath\nGibeathite.",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "preuve": {
+      "article_bdb": "c.al.ag",
+      "url_bdb": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "1Chr.12.3"
+      ],
+      "url_wlc": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+    },
+    "statut": "ambigu",
+    "après": {
+      "gloss_fr": "Gibéathite, originaire de Guibea",
+      "gloss_expanded_fr": "Gibéathite, originaire de Guibea",
+      "summary_fr": "Gibéathite, originaire de Guibea",
+      "definition_fr": "Gentilé appliqué à Schemaa en 1 Chroniques 12.3, dans la liste de ceux qui rejoignent David. Le BDB propose avec réserve de rattacher le nom à Guibea de Benjamin.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "BDB et texte massorétique",
+        "id": "c.al.ag · 1Chr.12.3",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      }
+    }
+  }
+]

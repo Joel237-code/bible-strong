@@ -1,0 +1,381 @@
+{
+  "compteurs": {
+    "variantes_trouvees_dans_source_externe": 18224,
+    "variantes_controlees_automatiquement": 18224,
+    "variantes_avec_signalement": 2017,
+    "variantes_avec_redaction_documentee_reutilisable": 1912,
+    "variantes_au_statut_corrige": 1828,
+    "translitterations_divergentes_deja_documentees": 36,
+    "references_lexicales_lsj_retrouvees": 1237,
+    "variantes_integralement_verifiees": 4,
+    "variantes_francaises_corrigees_delta_documente": 1880,
+    "variantes_examinees_semantiquement_preuve_active": 1915,
+    "variantes_au_statut_ambigu": 91,
+    "variantes_au_statut_bloque": 3,
+    "associations_controlees_contextuellement_registre_integral": 12
+  },
+  "signaux_lexicaux": {
+    "definition_calque_possible": 1009,
+    "glose_fr_identique_a_source": 865,
+    "terme_sensible_prioritaire": 17,
+    "statut:bloqué": 3,
+    "lemme_absent": 1,
+    "statut:ambigu": 91,
+    "redaction_historique_differente": 1,
+    "glose_fragment_anglais_possible": 122
+  },
+  "priorites": {
+    "a_trier": 1906,
+    "controle_structurel_sans_signalement": 16207,
+    "difficile": 111
+  },
+  "associations": {
+    "versets_controles_automatiquement": 31170,
+    "texte_concatene_divergent": 0,
+    "associations_controlees_automatiquement": 422864,
+    "associations_effectives_controlees_automatiquement": 422859,
+    "associations_modifiees_au_rendu": 27,
+    "H:lemme_ou_strong_present_dans_le_verset": 282101,
+    "segment_vide": 9054,
+    "ponctuation_seule": 2042,
+    "H:non_retrouve_a_reference_identique": 6653,
+    "H:reference_source_non_appariee": 1300,
+    "G:lemme_ou_strong_present_dans_le_verset": 118407,
+    "G:non_retrouve_a_reference_identique": 14015,
+    "G:reference_source_non_appariee": 383,
+    "paires_verset_strong_divergentes": 0,
+    "references_dupliquees_concordance": 0
+  },
+  "registres_integraux_a_reexaminer": [],
+  "lots": [
+    {
+      "lot": 1,
+      "premiere": [
+        "G1",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 118,
+      "derniere": [
+        "G731",
+        0
+      ]
+    },
+    {
+      "lot": 2,
+      "premiere": [
+        "G732",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 146,
+      "derniere": [
+        "G1458",
+        0
+      ]
+    },
+    {
+      "lot": 3,
+      "premiere": [
+        "G1459",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 93,
+      "derniere": [
+        "G2197",
+        1
+      ]
+    },
+    {
+      "lot": 4,
+      "premiere": [
+        "G2198",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 162,
+      "derniere": [
+        "G2895",
+        0
+      ]
+    },
+    {
+      "lot": 5,
+      "premiere": [
+        "G2896",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 149,
+      "derniere": [
+        "G3723",
+        0
+      ]
+    },
+    {
+      "lot": 6,
+      "premiere": [
+        "G3724",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 97,
+      "derniere": [
+        "G4457",
+        0
+      ]
+    },
+    {
+      "lot": 7,
+      "premiere": [
+        "G4458",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 128,
+      "derniere": [
+        "G5185",
+        0
+      ]
+    },
+    {
+      "lot": 8,
+      "premiere": [
+        "G5186",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 133,
+      "derniere": [
+        "G6305",
+        0
+      ]
+    },
+    {
+      "lot": 9,
+      "premiere": [
+        "G6306",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 158,
+      "derniere": [
+        "G7059",
+        0
+      ]
+    },
+    {
+      "lot": 10,
+      "premiere": [
+        "G7060",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 158,
+      "derniere": [
+        "G7810",
+        0
+      ]
+    },
+    {
+      "lot": 11,
+      "premiere": [
+        "G7811",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 144,
+      "derniere": [
+        "G8560",
+        0
+      ]
+    },
+    {
+      "lot": 12,
+      "premiere": [
+        "G8561",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 152,
+      "derniere": [
+        "G9310",
+        0
+      ]
+    },
+    {
+      "lot": 13,
+      "premiere": [
+        "G9311",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 116,
+      "derniere": [
+        "H200",
+        0
+      ]
+    },
+    {
+      "lot": 14,
+      "premiere": [
+        "H201",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 14,
+      "derniere": [
+        "H950",
+        0
+      ]
+    },
+    {
+      "lot": 15,
+      "premiere": [
+        "H951",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 24,
+      "derniere": [
+        "H1700",
+        0
+      ]
+    },
+    {
+      "lot": 16,
+      "premiere": [
+        "H1701",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 27,
+      "derniere": [
+        "H2450",
+        0
+      ]
+    },
+    {
+      "lot": 17,
+      "premiere": [
+        "H2451",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 24,
+      "derniere": [
+        "H3200",
+        0
+      ]
+    },
+    {
+      "lot": 18,
+      "premiere": [
+        "H3201",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 25,
+      "derniere": [
+        "H3950",
+        0
+      ]
+    },
+    {
+      "lot": 19,
+      "premiere": [
+        "H3951",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 17,
+      "derniere": [
+        "H4700",
+        0
+      ]
+    },
+    {
+      "lot": 20,
+      "premiere": [
+        "H4701",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 28,
+      "derniere": [
+        "H5450",
+        0
+      ]
+    },
+    {
+      "lot": 21,
+      "premiere": [
+        "H5451",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 24,
+      "derniere": [
+        "H6200",
+        0
+      ]
+    },
+    {
+      "lot": 22,
+      "premiere": [
+        "H6201",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 21,
+      "derniere": [
+        "H6950",
+        0
+      ]
+    },
+    {
+      "lot": 23,
+      "premiere": [
+        "H6951",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 22,
+      "derniere": [
+        "H7700",
+        0
+      ]
+    },
+    {
+      "lot": 24,
+      "premiere": [
+        "H7701",
+        0
+      ],
+      "variantes": 750,
+      "signalees": 30,
+      "derniere": [
+        "H8450",
+        0
+      ]
+    },
+    {
+      "lot": 25,
+      "premiere": [
+        "H8451",
+        0
+      ],
+      "variantes": 224,
+      "signalees": 7,
+      "derniere": [
+        "H8674",
+        0
+      ]
+    }
+  ],
+  "sources_fichiers_sha256": {
+    "tbesg": "734a5b64a1152f67604bf09d32f15c0ba537151961752fcf168087b41b4d93ea",
+    "hebreu": "1f9659ea208f4c498843a0280dacb1448627c33ca77712642d8705793ab66061"
+  }
+}

@@ -25,7 +25,8 @@
         "1Thess.4.12": [
           "honnêtement"
         ]
-      }
+      },
+      "definition_sha256": "783bb7cb26a90571172cbc07292be37e5d39f7ab9f7945d59db548b98a679777"
     },
     {
       "strong": "G3717",
@@ -43,7 +44,8 @@
         "Heb.12.13": [
           "droites"
         ]
-      }
+      },
+      "definition_sha256": "72b3f3f28c30aeaf7d9f31b52e5f004582c6184fe9e193dd24ddc0e14dab6ff0"
     },
     {
       "strong": "G3723",
@@ -68,7 +70,8 @@
         "Luke.20.21": [
           "droitement"
         ]
-      }
+      },
+      "definition_sha256": "7c9974d411878d5a470bf1cc2f036472a1e12a02373bfbf77a999ad83d2230f1"
     },
     {
       "strong": "G2534",
@@ -90,7 +93,8 @@
         "Acts.17.27": [
           "bien qu’"
         ]
-      }
+      },
+      "definition_sha256": "861136fd30b3c69fd0b58491d31813f8ae741bafc09609c9a538927f9898521f"
     }
   ]
 }
