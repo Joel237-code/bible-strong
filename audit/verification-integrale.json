@@ -2,8 +2,8 @@
   "base": "41f9710",
   "perimetre": "Données actives de la Segond 1910 et occurrences grecques du Nouveau Testament confrontées au SBLGNT. Les variantes d’édition ayant un effet sur les associations contrôlées sont consignées.",
   "total": 18224,
-  "integralement_verifiees": 3,
-  "restantes": 18221,
+  "integralement_verifiees": 4,
+  "restantes": 18220,
   "source_grecque": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
   "variantes": [
     {
@@ -15,7 +15,17 @@
       "sens_bref": "dignement, d’une manière convenable",
       "francais_et_definition": "Rédaction de 41f9710 conservée. L’adverbe porte sur la conduite en Romains et 1 Thessaloniciens, et sur la manière de faire les choses dans l’assemblée en 1 Corinthiens.",
       "philologie_et_theologie": "La bienséance ou la conduite convenable est contextuelle. L’adverbe ne définit aucune règle cultuelle particulière.",
-      "associations": {"Rom.13.13": ["honnêtement"], "1Cor.14.40": ["bienséance"], "1Thess.4.12": ["honnêtement"]}
+      "associations": {
+        "Rom.13.13": [
+          "honnêtement"
+        ],
+        "1Cor.14.40": [
+          "bienséance"
+        ],
+        "1Thess.4.12": [
+          "honnêtement"
+        ]
+      }
     },
     {
       "strong": "G3717",
@@ -26,7 +36,14 @@
       "sens_bref": "droit, debout, rectiligne",
       "francais_et_definition": "La définition distingue la posture en Actes et le tracé des chemins dans l’image d’Hébreux.",
       "philologie_et_theologie": "ὀρθός est au nominatif masculin singulier en Actes 14.10. ὀρθάς est à l’accusatif féminin pluriel et qualifie τροχιάς en Hébreux 12.13. Le sens figuré appartient à l’exhortation et ne remplace pas le sens lexical de l’adjectif.",
-      "associations": {"Acts.14.10": ["droit"], "Heb.12.13": ["droites"]}
+      "associations": {
+        "Acts.14.10": [
+          "droit"
+        ],
+        "Heb.12.13": [
+          "droites"
+        ]
+      }
     },
     {
       "strong": "G3723",
@@ -38,7 +55,42 @@
       "francais_et_definition": "La définition distingue parole, jugement et réponse. Les quatre occurrences restent associées à leur rendu français.",
       "philologie_et_theologie": "Adverbe de manière ou de jugement, distinct de ὀρθός. La lecture ὀρθός en Actes 14.10 se retrouve dans le SBLGNT et les éditions comparées dont le Textus Receptus de Scrivener.",
       "source_complementaire": "https://www.cnbible.com/texts/acts/14-10.htm",
-      "associations": {"Mark.7.35": ["bien"], "Luke.7.43": ["bien"], "Luke.10.28": ["bien"], "Luke.20.21": ["droitement"]}
+      "associations": {
+        "Mark.7.35": [
+          "bien"
+        ],
+        "Luke.7.43": [
+          "bien"
+        ],
+        "Luke.10.28": [
+          "bien"
+        ],
+        "Luke.20.21": [
+          "droitement"
+        ]
+      }
+    },
+    {
+      "strong": "G2534",
+      "index": 0,
+      "variante": "G2534 = a Combination of",
+      "lemme": "καίγε",
+      "transcription": "kaige",
+      "sens_bref": "et même, du moins",
+      "francais_et_definition": "La réunion graphique des deux particules dans la vedette correspond à καί γε en Actes dans le SBLGNT. Les trois rendus Segond et la différence d’édition en Luc sont expliqués.",
+      "philologie_et_theologie": "La combinaison marque une insistance en Actes 2.18 et peut être rendue de façon concessive en Actes 17.27. En Luc 19.42, le texte Segond traduit la lecture longue καί γε ἐν τῇ ἡμέρᾳ σου ταύτῃ, relevée dans les éditions byzantine et du Textus Receptus. Le balisage antérieur n’indiquait que γε sur « moins ». Les contextes ne donnent à la combinaison aucun sens théologique spécialisé.",
+      "source_complementaire": "https://biblehub.com/texts/luke/19-42.htm",
+      "associations": {
+        "Luke.19.42": [
+          "au moins"
+        ],
+        "Acts.2.18": [
+          "Oui"
+        ],
+        "Acts.17.27": [
+          "bien qu’"
+        ]
+      }
     }
   ]
 }

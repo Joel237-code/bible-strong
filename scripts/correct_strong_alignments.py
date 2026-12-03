@@ -11,6 +11,10 @@ DATA = ROOT / "docs" / "data"
 
 # Les segments français restent identiques après concaténation.
 CORRECTIONS = {
+    # Luc 19.42 : καί γε dans les lectures byzantine et du Textus Receptus.
+    "Luke.19.42": [
+        ([(", au ", []), ("moins", ["G1065"])], [(", ", []), ("au moins", ["G2534"])]),
+    ],
     # SBLGNT, Actes 14.10 : ὀρθός, adjectif prédicatif.
     "Acts.14.10": [
         ([("droit", ["G3723"])], [("droit", ["G3717"])]),
