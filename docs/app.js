@@ -23,7 +23,46 @@ window.addEventListener('pagehide', saveReadingPosition);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'hidden') saveReadingPosition();
 });
-async function read(b=book,c=chapter,v=0,restoreY=null){let seq=++readSeq;book=b;chapter=Number(c);selected=Number(v);chapters();$('#reading').hidden=false;$('#results').hidden=true;$('#title').innerHTML=esc(name(book))+' <em>'+chapter+'</em>';$('#testament').textContent=books.findIndex(x=>x.id===book)<39?'ANCIEN TESTAMENT':'NOUVEAU TESTAMENT';$('.chapterhead .eyebrow').textContent='LOUIS SEGOND 1910';$('#verses').textContent='Chargement…';try{rows=await data(book);if(seq!==readSeq)return;let vs=rows.filter(x=>x.chapter===chapter);$('#verses').innerHTML=vs.map(x=>`<p class="verse ${x.verse===selected?'selected':''}" id="v${x.verse}"><span class="verse-number">${x.verse}</span>${x.tokens.map(t=>t.text?(t.strong.length?`<button class="word" data-strong="${esc(t.strong.join(','))}" title="${esc(t.strong.join(' · '))}">${esc(t.text)}</button>`:esc(t.text)):'').join('')}${x.tokens.some(t=>t.strong.length)?'':'<span class="unmapped"> — Strong non balisé dans la source</span>'}</p>`).join('');const ref=book+'.'+chapter+'.'+(selected||vs[0].verse);history.replaceState(null,'','#'+ref);$('#prev').disabled=book===books[0].id&&chapter===1;$('#next').disabled=book===books.at(-1).id&&chapter===books.at(-1).chapters;requestAnimationFrame(()=>{if(seq!==readSeq)return;if(restoreY!==null)window.scrollTo(0,restoreY);else if(selected)$('#v'+selected)?.scrollIntoView({block:'center',behavior:'instant'});else window.scrollTo(0,0);displayedPassage={ref,sequence:seq};saveReadingPosition()})}catch(e){$('#verses').textContent=e.message}}
+
+function groupStrongTokens(tokens) {
+    const result = [];
+    const key = t => [...t.strong].sort().join(',');
+
+    for (let i = 0; i < tokens.length; i++) {
+        const t = tokens[i];
+        const last = result[result.length - 1];
+
+        if (
+            last &&
+            last.text.trim() &&
+            last.strong.length &&
+            !t.strong.length &&
+            /^\s+$/.test(t.text)
+        ) {
+            const next = tokens[i + 1];
+
+            if (
+                next &&
+                next.text.trim() &&
+                next.strong.length &&
+                key(last) === key(next)
+            ) {
+                last.text += t.text + next.text;
+                i++;
+                continue;
+            }
+        }
+
+        result.push({
+            ...t,
+            strong: [...t.strong]
+        });
+    }
+
+    return result;
+}
+
+async function read(b=book,c=chapter,v=0,restoreY=null){let seq=++readSeq;book=b;chapter=Number(c);selected=Number(v);chapters();$('#reading').hidden=false;$('#results').hidden=true;$('#title').innerHTML=esc(name(book))+' <em>'+chapter+'</em>';$('#testament').textContent=books.findIndex(x=>x.id===book)<39?'ANCIEN TESTAMENT':'NOUVEAU TESTAMENT';$('.chapterhead .eyebrow').textContent='LOUIS SEGOND 1910';$('#verses').textContent='Chargement…';try{rows=await data(book);if(seq!==readSeq)return;let vs=rows.filter(x=>x.chapter===chapter);$('#verses').innerHTML=vs.map(x=>`<p class="verse ${x.verse===selected?'selected':''}" id="v${x.verse}"><span class="verse-number">${x.verse}</span>${groupStrongTokens(x.tokens).map(t=>t.text?(t.strong.length?`<button class="word" data-strong="${esc(t.strong.join(','))}" title="${esc(t.strong.join(' · '))}">${esc(t.text)}</button>`:esc(t.text)):'').join('')}${x.tokens.some(t=>t.strong.length)?'':'<span class="unmapped"> — Strong non balisé dans la source</span>'}</p>`).join('');const ref=book+'.'+chapter+'.'+(selected||vs[0].verse);history.replaceState(null,'','#'+ref);$('#prev').disabled=book===books[0].id&&chapter===1;$('#next').disabled=book===books.at(-1).id&&chapter===books.at(-1).chapters;requestAnimationFrame(()=>{if(seq!==readSeq)return;if(restoreY!==null)window.scrollTo(0,restoreY);else if(selected)$('#v'+selected)?.scrollIntoView({block:'center',behavior:'instant'});else window.scrollTo(0,0);displayedPassage={ref,sequence:seq};saveReadingPosition()})}catch(e){$('#verses').textContent=e.message}}
 async function navigateRef(ref){const [b,c,v]=ref.split('.');if(innerWidth<901)$('#lexicon').classList.remove('open');await read(b,c,v)}
 function frenchDefinitionCredit(entry){
   if(entry.review_status==="bloqué")return entry.lexical_reference?"Identification provisoire. La preuve textuelle reste à confirmer.":"Traduction provisoire. La forme grecque exacte reste à confirmer dans un témoin.";
