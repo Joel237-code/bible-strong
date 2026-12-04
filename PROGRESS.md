@@ -110,3 +110,7 @@ Premières clôtures documentées sur tous les axes demandés dans le périmètr
 ## Audit automatisé depuis `cbee162`
 
 La première exécution en 25 lots a parcouru les 18 224 variantes et les 31 170 versets. Le compteur intégral reste à 4. Le registre de tri hébraïque contient dix nouvelles rédactions documentées. Reprendre les 122 signaux de glose à début anglais dans l’ordre Strong et les écarts segmentaires au rendu. Le workflow fournit les fichiers détaillés à chaque exécution. [Méthode, compteurs et fichiers de reprise](audit/AUDIT-CORPUS.md)
+
+## Suite à partir de `e16f0ae`
+
+Les 122 gloses à début anglais sont traitées. Le tri subsistant reprend à H1493 dans le lot 15. Les 27 différences entre stockage et affichage ont été examinées et supprimées. G7192 demeure le seul blocage lexical explicite. Compteur intégral de 11 sur 18 224, avec 25 associations inscrites dans le registre intégral. [Bilan et registres](audit/AUDIT-SUITE-E16F0AE.md)

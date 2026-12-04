@@ -1,0 +1,1061 @@
+[
+  {
+    "strong": "G1",
+    "index": 0,
+    "variante": "G0001G =",
+    "lemme": "α, Ἀλφα",
+    "avant": {
+      "gloss_fr": "Alpha",
+      "gloss_expanded_fr": "Alpha",
+      "summary_fr": "Alpha",
+      "definition_fr": "Α, α, ἄλφα (voir cet article) τό, en Inde,\nalpha, la première lettre de l'alphabet grec. ά = 1, α = 1000. En tant que préfixe, il semble avoir au moins deux et peut-être trois sens distincts:\n1. ἀ- (avant une voyelle, ἀν-) négatif, comme dans ἄ-γνωστος, ἄ-δικος.\n2. ἀ-, ἁ- copulatif, indiquant la communauté et la communauté, comme dans ἁ-πλοῦς, ἀ-κολουθέω, ἀ-δελφός.\n3. Une force intensive (LS, s. α ), comme ἀ-τενίζω est parfois supposé (mais voir Boisacq, voir mot).\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "alpha, première lettre grecque",
+      "gloss_expanded_fr": "alpha, première lettre grecque",
+      "summary_fr": "alpha, première lettre grecque",
+      "definition_fr": "Alpha désigne la première lettre de l’alphabet grec. Dans la formule « l’Alpha et l’Oméga » (Ap 1.8), ces noms de lettres figurent les deux extrémités d’une série. La portée du titre relève du passage.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ap 1.8 · Ἄλφα",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/87-Re-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/87-Re-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G1",
+    "index": 1,
+    "variante": "G0001H =",
+    "lemme": "ἆ",
+    "avant": {
+      "gloss_fr": "Ah !",
+      "gloss_expanded_fr": "Ah !",
+      "summary_fr": "Ah !",
+      "definition_fr": "ἔα,\ninterj.,exprimant la surprise, l'indignation, la peur (en cl. principalement en poët.), ah! ha!:Luk.4:34.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "ah !, exclamation",
+      "gloss_expanded_fr": "ah !, exclamation",
+      "summary_fr": "ah !, exclamation",
+      "definition_fr": "L’interjection ἆ marque une réaction vive, telle que la surprise ou l’indignation. La notice renvoie à Lc 4.34, où le SBLGNT lit ἔα, autre forme d’exclamation que le TAGNT classe sous G1436. L’attestation biblique de ἆ reste à établir.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 4.34 · ἔα, comparaison",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Mat-Jhn%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G2",
+    "index": 0,
+    "variante": "G0002 = the Greek of",
+    "lemme": "Ἀαρών",
+    "avant": {
+      "gloss_fr": "Aaron",
+      "gloss_expanded_fr": "Aaron",
+      "summary_fr": "Aaron",
+      "definition_fr": "Ἀαρών (Hébreux. אַהֲרוֹן ), indicl. (en FFJ, -ῶνος),\nAaron (Exo.4:14, al.): Luk.1:5, Act.7:40, Heb.5:4, 7:11, 9:4.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Aaron",
+      "gloss_expanded_fr": "Aaron",
+      "summary_fr": "Aaron",
+      "definition_fr": "Nom personnel hébreu transmis en grec sous la forme indéclinable Ἀαρών. En Lc 1.5, Élisabeth est présentée comme issue des filles d’Aaron. Hé 5.4 évoque l’appel d’Aaron dans son exposé sur la charge sacerdotale.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 1.5 · Ἀαρών",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G4",
+    "index": 0,
+    "variante": "G0004 =",
+    "lemme": "ἀβαρής",
+    "avant": {
+      "gloss_fr": "pas trop lourd",
+      "gloss_expanded_fr": "pas trop lourd",
+      "summary_fr": "pas trop lourd",
+      "definition_fr": "αβαρής, -ές\n(βαρός),\nSans poids; métaphoriquement (MM, VGT, voir mot) pas pesant: 2Co.11:9.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sans être à charge",
+      "gloss_expanded_fr": "sans être à charge",
+      "summary_fr": "sans être à charge",
+      "definition_fr": "Adjectif qui peut qualifier ce qui est sans poids. En 2 Co 11.9, Paul l’emploie à propos de sa conduite à Corinthe : il s’est gardé de peser matériellement sur ses destinataires.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "2 Co 11.9 · ἀβαρῆ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/68-2Co-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/68-2Co-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G5",
+    "index": 0,
+    "variante": "G0005 = a Name of",
+    "lemme": "ἀββά",
+    "avant": {
+      "gloss_fr": "Abba",
+      "gloss_expanded_fr": "Abba",
+      "summary_fr": "Abba",
+      "definition_fr": "Ἀββά (T, -ᾶ) en Inde (Aram, אַבָּא, forme explicite de אַב = Héb. אָב, père),\nutilisé dans la phrase Ἀ. ὁ παήρ, Abba, Père (voir Swete sur Mk, I. avec): Mrk.14:36, Rom.8:15, Gal.4:6.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abba, Père",
+      "gloss_expanded_fr": "Abba, Père",
+      "summary_fr": "Abba, Père",
+      "definition_fr": "Forme araméenne אַבָּא, « père », transcrite en grec. En Mc 14.36, l’adresse Ἀββά est suivie du grec ὁ πατήρ. La même formule accompagne le cri des croyants en Rm 8.15 et en Ga 4.6.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mc 14.36 · Αββα ὁ πατήρ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7",
+    "index": 0,
+    "variante": "G0007G = the Greek of",
+    "lemme": "Ἀβιά",
+    "avant": {
+      "gloss_fr": "Abijah",
+      "gloss_expanded_fr": "Abijah",
+      "summary_fr": "Abijah",
+      "definition_fr": "Ἀβιά (Hébreux. אֲבִיָּה, אֲבִיָּהוּ), ὁ, indicl. (en FFJ, Ἀβίας, -α),\nAbia, Abijah.\n1. Fils de Rehoboam (3Ki.14:1): Mat.1:7.\n2. Un prêtre de la ligne d'Éléazar (1Ch.24:3, 10): Luk.1:5.\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abia, fils de Roboam",
+      "gloss_expanded_fr": "Abia, fils de Roboam",
+      "summary_fr": "Abia, fils de Roboam",
+      "definition_fr": "Nom de personne transmis en grec sous la forme Ἀβιά. Cette variante désigne Abia, fils de Roboam dans la généalogie de Mt 1.7. Pour le nom du fils d’Abia, le TAGNT signale Ἀσά dans le texte reçu et le texte byzantin, tandis que le SBLGNT lit Ἀσάφ.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 1.7 · Ἀβιά, Ἀβιὰ, G0007G dans TAGNT",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Mat-Jhn%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G7",
+    "index": 1,
+    "variante": "G0007H = the Greek of",
+    "lemme": "Ἀβιά",
+    "avant": {
+      "gloss_fr": "Abijah",
+      "gloss_expanded_fr": "Abijah",
+      "summary_fr": "Abijah",
+      "definition_fr": "Ἀβιά (Hébreux. אֲבִיָּה, אֲבִיָּהוּ), ὁ, indicl. (en FFJ, Ἀβίας, -α),\nAbia, Abijah.\n1. Fils de Rehoboam (3Ki.14:1): Mat.1:7.\n2. Un prêtre de la ligne d'Éléazar (1Ch.24:3, 10): Luk.1:5.\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abia, chef d’une classe sacerdotale",
+      "gloss_expanded_fr": "Abia, chef d’une classe sacerdotale",
+      "summary_fr": "Abia, chef d’une classe sacerdotale",
+      "definition_fr": "Nom de personne transmis en grec sous la forme Ἀβιά. Cette variante est celle de la classe sacerdotale à laquelle Zacharie appartient en Lc 1.5. Le nom figure au huitième rang de la liste de 1 Ch 24.10.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 1.5 · Ἀβιά, G0007H dans TAGNT",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAGNT%20Mat-Jhn%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9",
+    "index": 0,
+    "variante": "G0009 =",
+    "lemme": "Ἀβιληνή",
+    "avant": {
+      "gloss_fr": "Abilène",
+      "gloss_expanded_fr": "Abilène",
+      "summary_fr": "Abilène",
+      "definition_fr": "Ἀβειληνή (T, Rec. Ἀβι-), -ῆς, ἡ, (sc. χώρα),\nAbilene, un quartier de l'Anti-Liban : Luk.3:1.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abilène, région de l’Anti-Liban",
+      "gloss_expanded_fr": "Abilène, région de l’Anti-Liban",
+      "summary_fr": "Abilène, région de l’Anti-Liban",
+      "definition_fr": "Nom d’une région de l’Anti-Liban, autour d’Abila. En Lc 3.1, le génitif Ἀβιληνῆς précise le territoire dont Lysanias est tétrarque.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 3.1 · Ἀβιληνῆς",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G10",
+    "index": 0,
+    "variante": "G0010 =",
+    "lemme": "Ἀβιούδ",
+    "avant": {
+      "gloss_fr": "Abiud",
+      "gloss_expanded_fr": "Abiud",
+      "summary_fr": "Abiud",
+      "definition_fr": "Ἀβιούδ, ὁ, Indecl. (Heb. אֲבִיָּהוּד),\nAbiud, Abihud : Mat.1:13.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abiud",
+      "gloss_expanded_fr": "Abiud",
+      "summary_fr": "Abiud",
+      "definition_fr": "Nom masculin indéclinable dans la généalogie de Mt 1.13. La même graphie grecque désigne le fils de Zorobabel puis le père d’Éliakim, conformément à la reprise des noms qui structure cette liste.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 1.13 · Ἀβιούδ et Ἀβιοὺδ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G11",
+    "index": 0,
+    "variante": "G0011 = the Greek of",
+    "lemme": "Ἀβραάμ",
+    "avant": {
+      "gloss_fr": "Abraham",
+      "gloss_expanded_fr": "Abraham",
+      "summary_fr": "Abraham",
+      "definition_fr": "Ἀβραάμ (Hébreux. אַבְרָהָם), ὁ, indicl. (en FFJ, Ἄβραμος, -ου; MM, VGT, voir mot),\nAbraham (Gen.17:5 Al.: Mat.1:1, 2 Voir également les notes explicatives de l'annexe I.\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abraham",
+      "gloss_expanded_fr": "Abraham",
+      "summary_fr": "Abraham",
+      "definition_fr": "Nom personnel hébreu transmis en grec sous la forme indéclinable Ἀβραάμ. Mt 1.1 ouvre la généalogie en nommant Jésus « fils d’Abraham », et Mt 1.2 commence la suite des générations avec Abraham et Isaac.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 1.1–2 · Ἀβραάμ et Ἀβραὰμ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G14",
+    "index": 0,
+    "variante": "G0014 =",
+    "lemme": "ἀγαθοεργέω",
+    "avant": {
+      "gloss_fr": "pour faire le bien",
+      "gloss_expanded_fr": "pour faire le bien",
+      "summary_fr": "pour faire le bien",
+      "definition_fr": "ἀγαθοεργέω, -ῶ,\npour faire le bien, montrez la bonté: 1 Ti 6:18 (Crémère, 8).\nἀγαθουργέω, -ῶ, formulaire contractuel (rare, voir WH, App., 145) de ἀγαθοερ- (voir cet article)\npour faire le bien: Act.14:17.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "faire le bien",
+      "gloss_expanded_fr": "faire le bien",
+      "summary_fr": "faire le bien",
+      "definition_fr": "Agir pour le bien ou accomplir de bonnes actions. En 1 Tm 6.18, l’infinitif introduit la conduite demandée aux riches, associée à la générosité. En Ac 14.17, la forme apparentée ἀγαθουργέω évoque les bienfaits illustrés par les pluies et les récoltes.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 Tm 6.18 · ἀγαθοεργεῖν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/75-1Ti-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/75-1Ti-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G15",
+    "index": 0,
+    "variante": "G0015 =",
+    "lemme": "ἀγαθοποιέω",
+    "avant": {
+      "gloss_fr": "pour faire le bien",
+      "gloss_expanded_fr": "pour faire le bien",
+      "summary_fr": "pour faire le bien",
+      "definition_fr": "ἀγαθὀ-ποιέω, -ῶ (= cl. ἀγαθὸν ποιεῖν, εὐεργετεῖν),\n[en LXX: Num.10:32, Jdg.17:13 A, Zep.1:12 (יטב Bonjour.), Tob.12:13 B, 1Ma.11:33, 2Ma.1:2 * ;]\nfaire le bien;\n(a) univ. : 1Pe.2:15, 20, 3:6, 17, 3Jo.11;\nb) pour le bénéfice d'un autre : Mrk.3:4 (T, ἀγαθὸν ποιῆσαι), Luk.6:9;\n(avec) accusateur de personne(s), Luk.6:33, 35 (Cremer, 8).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "faire le bien, faire du bien",
+      "gloss_expanded_fr": "faire le bien, faire du bien",
+      "summary_fr": "faire le bien, faire du bien",
+      "definition_fr": "Agir de manière bonne ou faire du bien à quelqu’un. En Lc 6.33–35, le verbe vise notamment le bien fait à autrui, y compris au-delà de la réciprocité. En 1 P 2.20, il qualifie la conduite de personnes qui en viennent pourtant à souffrir.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 6.33–35 · ἀγαθοποιῆτε, ἀγαθοποιεῖτε",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G16",
+    "index": 0,
+    "variante": "G0016 =",
+    "lemme": "ἀγαθοποιΐα",
+    "avant": {
+      "gloss_fr": "faire le bien",
+      "gloss_expanded_fr": "faire le bien",
+      "summary_fr": "faire le bien",
+      "definition_fr": "ἀγαθοποιία, -ας, ἡ\n(ἀγαθοποιός),\nBien faire : 1Pe.4:19.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "pratique du bien",
+      "gloss_expanded_fr": "pratique du bien",
+      "summary_fr": "pratique du bien",
+      "definition_fr": "Nom qui désigne le fait de faire le bien. En 1 P 4.19, le datif ἐν ἀγαθοποιΐᾳ associe la confiance au Créateur à la poursuite d’une conduite bonne dans la souffrance.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 P 4.19 · ἀγαθοποιΐᾳ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/81-1Pe-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/81-1Pe-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G17",
+    "index": 0,
+    "variante": "G0017 =",
+    "lemme": "ἀγαθοποιός",
+    "avant": {
+      "gloss_fr": "faire le bien",
+      "gloss_expanded_fr": "faire le bien",
+      "summary_fr": "faire le bien",
+      "definition_fr": "ἀγαθοποιός, -όν = cl. ἀγαθουργός,\n[en LXX, d'une femme qui traite agréablement pour corrompre, Sir.42:14 * ;]\nbien agir, agir correctement (Plut.): 1Pe.2:14 (Cremer, 8; MM, VGT, voir mot).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "qui agit bien",
+      "gloss_expanded_fr": "qui agit bien",
+      "summary_fr": "qui agit bien",
+      "definition_fr": "Adjectif qui qualifie une personne dont la conduite est bonne. En 1 P 2.14, le pluriel substantivé désigne les gens qui font le bien dans l’opposition avec κακοποιῶν, les auteurs du mal.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 P 2.14 · ἀγαθοποιῶν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/81-1Pe-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/81-1Pe-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G18",
+    "index": 0,
+    "variante": "G0018 =",
+    "lemme": "ἀγαθός",
+    "avant": {
+      "gloss_fr": "Bonne",
+      "gloss_expanded_fr": "Bonne",
+      "summary_fr": "Bonne",
+      "definition_fr": "ἀγαθός, -ή, -όν,\n[en LXX principalement pour טוֹב ;]\nen général, bon, dans le sens physique et moral, utilisé de personnes, choses, actes, conditions, etc., appliqué à ce qui est considéré comme «parfait dans son genre, afin de produire plaisir et satisfaction, ... ce qui, en soi bon, est aussi à la fois pour le bien et l'avantage de celui qui vient en contact avec lui\" (Cremer, 3): γῆ, Luk.8:8; δένδρον, Mat.7:18; καρδία, Luk.8:15; δόσις, Jas.1:17; μέρις, Luk.10:42; ἔργον (fréquemment à Pl.), Php.1:6; ἐλπίς, 2Th.2:16; θησαυρός, Mat.12:35; μνεία, 1Th.3:6 (cf. 2Ma.7:20); comme subst., τὸ ἀ, ce qui est moralement bon, bénéfique, acceptable pour Dieu, Rom.12:2; ἐργάζεσθαι τὸ ἀ, Rom.2:10, Eph.4:28; πράσσειν, Rom.9:11, 2Co.5:10; διώκειν, 1Th.5:15; μιμεῖσθαι, III Jo 11; κολλᾶσθαι τῷ ἀ, Rom.12:9; ερωτᾶν περὶ τοῦ ἀ., Mat.19:17; διάκονος εἰς τὸ ἀ., Rom.13:4; τὸ ἀ. σου, ta faveur, le bénéfice, Phm 14; pl., τὰ ἀ. de biens, de biens, Luk.12:18; des bienfaits spirituels, Rom.10:15, Heb.9:11, 10:1. ἀ est opposé à πονηρός, Mat.5:45, 20:5; κακός, Rom.7:19; φαῦλος, Rom.9:11, 2Co.5:10 (cf. MM, VGT, voir mot).\n- Oui, c'est ça. καλός, δίκαιος. κ. se réfère correctement à la bienveillance telle qu'elle se manifeste dans la forme: ἀ. à l'excellence intérieure (cf. καλὸς κἀγαθός et ἐν καρδία κ. καὶ ἀ., Luk.8:15) . En Rom.5:7, où il est contrasté δ., ἀ. implique une gentillesse et une attractivité pas nécessairement possédées par le δίκαιος, qui ne fait que mesurer jusqu'à un niveau élevé de rectitude (cf. ἀγαθωσύνη). (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "bon, bienfaisant",
+      "gloss_expanded_fr": "bon, bienfaisant",
+      "summary_fr": "bon, bienfaisant",
+      "definition_fr": "Adjectif qualifiant une personne, une chose ou un acte jugé bon, valable ou bénéfique. Mt 7.18 l’applique à l’arbre dont procèdent de bons fruits et Lc 8.15 au cœur qui accueille la parole. Au neutre substantivé, τὸ ἀγαθόν peut désigner le bien.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 7.18 · ἀγαθόν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G19",
+    "index": 0,
+    "variante": "G0019 =",
+    "lemme": "ἀγαθωσύνη",
+    "avant": {
+      "gloss_fr": "Seigneur !",
+      "gloss_expanded_fr": "Seigneur !",
+      "summary_fr": "Seigneur !",
+      "definition_fr": "ἀγαθωσύνη(sur la résiliation, voir:ἁγιότηςWH, App., 152; MM, VGT, voir mot), -ης, ἡ\n(ἀγαθός), [en LXX pour טוֹבָה, טוֹב, טוּב, seulement en Heb. bks. ;](représentant le plus aimable, commeδικαιοσύνη, l'élément plus sévère dans le caractère idéal,\" AE, Eph., 5:9; sur sa relation avecχρηστότης, voir Tr., Syn., lxiii):Rom.15:14, Gal.5:22, 2Th.1:11.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "bonté, disposition à faire le bien",
+      "gloss_expanded_fr": "bonté, disposition à faire le bien",
+      "summary_fr": "bonté, disposition à faire le bien",
+      "definition_fr": "Nom qui désigne la bonté comme qualité morale. Ga 5.22 la compte dans le fruit de l’Esprit, à côté de χρηστότης, souvent traduit par « bienveillance ». Rm 15.14 l’attribue aux destinataires en lien avec leur capacité à s’avertir mutuellement.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ga 5.22 · ἀγαθωσύνη",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/69-Ga-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/69-Ga-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G21",
+    "index": 0,
+    "variante": "G0021 =",
+    "lemme": "ἀγαλλιάω",
+    "avant": {
+      "gloss_fr": "pour se réjouir",
+      "gloss_expanded_fr": "pour se réjouir",
+      "summary_fr": "pour se réjouir",
+      "definition_fr": "ἀγαλλιάω, -ῶ, forme hellénistique de cl. ἀγάλλωPour glorifier, au milieu.ομαι, pour exulter en;\n[en LXX (le plus souvent en Pss) principalement pour גיל, רנן Pi. ;]\npour exulter, réjouissez-vous beaucoup; avant ἐπί, avec datif, Luk.1:47; avec mod. datif, 1Pe.1:8, Rev.19:7. Moyennement, avec le même sens: Mat.5:12, Luk.10:21, Act.2:26, 16:34, 1Pe.4:13; avant ἵνα, Jhn.8:56; ἐν, Jhn.5:35 (1 aor. pass. perh. au milieu; mais voir Mozley, Psauter, 5), 1Pe.1:6 (Cremer, 590).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "exulter, se réjouir vivement",
+      "gloss_expanded_fr": "exulter, se réjouir vivement",
+      "summary_fr": "exulter, se réjouir vivement",
+      "definition_fr": "Éprouver ou exprimer une joie vive. En Lc 1.47, le verbe introduit l’exultation de Marie en Dieu, son Sauveur. La voix moyenne porte également ce sens en Lc 10.21.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 1.47 et 10.21 · ἠγαλλίασεν, ἠγαλλιάσατο",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G29",
+    "index": 0,
+    "variante": "G0029 =",
+    "lemme": "ἀγγαρεύω",
+    "avant": {
+      "gloss_fr": "pour forcer",
+      "gloss_expanded_fr": "pour forcer",
+      "summary_fr": "pour forcer",
+      "definition_fr": "ἀγγαρεύω (du persan, cf. Vg. angiaire, et l'Héb. אִגֶרֶת; sur l'orthogr., voir Bl., §6, 1; M, Pr., 46),\npour impressionner dans la fonction publique, employer un messager; par conséquent, obliger à effectuer un service (prob. commun dans la vernac.; cf. Deiss., BS, 86f., MM, Exp., iv; VGT, voir mot): Mat.5:41, 27:32, Mrk.15:21.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "réquisitionner, contraindre à servir",
+      "gloss_expanded_fr": "réquisitionner, contraindre à servir",
+      "summary_fr": "réquisitionner, contraindre à servir",
+      "definition_fr": "Obliger quelqu’un à rendre un service. En Mt 5.41, il s’agit d’imposer un trajet. En Mc 15.21, Simon de Cyrène est requis pour porter la croix. L’emploi administratif de réquisition éclaire la notion de contrainte.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mc 15.21 · ἀγγαρεύουσιν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G30",
+    "index": 0,
+    "variante": "G0030 =",
+    "lemme": "ἀγγεῖον",
+    "avant": {
+      "gloss_fr": "pot",
+      "gloss_expanded_fr": "pot",
+      "summary_fr": "pot",
+      "definition_fr": "ἀγγεῖον, -ου, τό\n(ἄγγος ), [en LXX principalement pour כְּלִי ;]\nun navire (voir MM, VGT, voir mot): Mat.25:4.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "récipient, vase",
+      "gloss_expanded_fr": "récipient, vase",
+      "summary_fr": "récipient, vase",
+      "definition_fr": "Récipient pouvant contenir notamment un liquide. En Mt 25.4, les jeunes femmes prévoyantes emportent de l’huile dans des récipients, avec leurs lampes. Ce verset atteste le datif pluriel.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 25.4 · ἀγγείοις",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G33",
+    "index": 0,
+    "variante": "G0033 = a Form of",
+    "lemme": "ἄγε",
+    "avant": {
+      "gloss_fr": "à mener",
+      "gloss_expanded_fr": "à mener",
+      "summary_fr": "à mener",
+      "definition_fr": "ἄγε, l'impérat. de ἄγω,\nVenez! utilisé comme adv. et adressé, comme φέρε, à une ou plusieurs personnes: Jas.4:13, 5:1.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "allons !, interpellation",
+      "gloss_expanded_fr": "allons !, interpellation",
+      "summary_fr": "allons !, interpellation",
+      "definition_fr": "Impératif singulier de ἄγω employé comme formule d’appel. En Jc 4.13 et 5.1, ἄγε νῦν introduit une interpellation qui s’adresse à un groupe. « Allons, maintenant ! » rend cet emploi discursif.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Jc 4.13 et 5.1 · Ἄγε νῦν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/80-Jas-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/80-Jas-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G36",
+    "index": 0,
+    "variante": "G0036 =",
+    "lemme": "ἀγενής",
+    "avant": {
+      "gloss_fr": "faible",
+      "gloss_expanded_fr": "faible",
+      "summary_fr": "faible",
+      "definition_fr": "ἀγενής, -ές\n(γένος),\n1. à naître (Plat.);\n2. sans famille, ignoble, base (contre ἀγαθός, Soph., P., 105): en face de εὐγενής, 1Co.1:28 (pour exx. de π., voir MM, VGT, voir mot).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "de basse naissance, sans prestige",
+      "gloss_expanded_fr": "de basse naissance, sans prestige",
+      "summary_fr": "de basse naissance, sans prestige",
+      "definition_fr": "Adjectif qui peut qualifier ce qui est dépourvu de naissance reconnue ou de rang social. En 1 Co 1.28, le neutre pluriel désigne ce qui passe pour sans prestige aux yeux du monde, en parallèle avec ce qui est méprisé.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 Co 1.28 · ἀγενῆ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G60",
+    "index": 0,
+    "variante": "G0060 =",
+    "lemme": "ἀγοραῖος",
+    "avant": {
+      "gloss_fr": "du marché",
+      "gloss_expanded_fr": "du marché",
+      "summary_fr": "du marché",
+      "definition_fr": "ἀγοραῖος, -ον\n(ἀγορά),\n1. fréquentant la ἀγορά , une chaise roulante dans le ἀγορά (Xen., al.): Act.17:5.\n2. Dans les écrivains tardifs (Strab., al.), propre à la ἀγορά : ἀγοραῖοι (sc. ἥμεραι) ἀγονται (cf. Lat. conventus agere), les jours de cour sont gardés, Act.19:38 (pour l'exx. des deux usages, voir MM, VGT, voir mot).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "de l’agora, du marché ou du tribunal",
+      "gloss_expanded_fr": "de l’agora, du marché ou du tribunal",
+      "summary_fr": "de l’agora, du marché ou du tribunal",
+      "definition_fr": "Adjectif relatif à l’agora et à ses fonctions. En Ac 17.5, le masculin pluriel substantivé vise des gens qui fréquentent la place publique. En Ac 19.38, le féminin pluriel s’entend des jours d’audience.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ac 17.5 et 19.38 · ἀγοραίων, ἀγοραῖοι",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G62",
+    "index": 0,
+    "variante": "G0062 =",
+    "lemme": "ἀγράμματος",
+    "avant": {
+      "gloss_fr": "non scolarisés",
+      "gloss_expanded_fr": "non scolarisés",
+      "summary_fr": "non scolarisés",
+      "definition_fr": "ἀγραυλέω, -ῶ\n(ἀγραυλος, logement dans le champ; ἀγρός, αὐλή),\npour vivre dans les champs: Luk.2:8.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sans instruction scolaire",
+      "gloss_expanded_fr": "sans instruction scolaire",
+      "summary_fr": "sans instruction scolaire",
+      "definition_fr": "Adjectif qui signale une absence de formation aux lettres. En Ac 4.13, les interlocuteurs de Pierre et Jean les reconnaissent comme ἀγράμματοι et ἰδιῶται. Le passage les présente selon la perception de leurs interlocuteurs et la question de leur capacité individuelle à lire reste ouverte.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ac 4.13 · ἀγράμματοι",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G63",
+    "index": 0,
+    "variante": "G0063 =",
+    "lemme": "ἀγραυλέω",
+    "avant": {
+      "gloss_fr": "pour vivre à l'extérieur",
+      "gloss_expanded_fr": "pour vivre à l'extérieur",
+      "summary_fr": "pour vivre à l'extérieur",
+      "definition_fr": "pour habiter dans le champ, (Nouveau Testament) (ML)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "séjourner en plein air",
+      "gloss_expanded_fr": "séjourner en plein air",
+      "summary_fr": "séjourner en plein air",
+      "definition_fr": "Le verbe s’applique à des personnes qui restent aux champs ou en plein air. En Lc 2.8, le participe ἀγραυλοῦντες décrit les bergers qui passent la nuit dehors en veillant sur leur troupeau.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 2.8 · ἀγραυλοῦντες",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G69",
+    "index": 0,
+    "variante": "G0069 =",
+    "lemme": "ἀγρυπνέω",
+    "avant": {
+      "gloss_fr": "Soyez vigilants",
+      "gloss_expanded_fr": "Soyez vigilants",
+      "summary_fr": "Soyez vigilants",
+      "definition_fr": "ἀγρυπνέω, -ῶ (ἄγρυπνος, à la recherche de sommeil ; ἀγρεύω, ὕπνος),\n[en LXX principalement pour שׁקד ;]\nêtre sans sommeil, éveillé (Theogn., Xen., al.); métaphoriquement (LXX) = cl. ἐγρήγορα, pour être vigilant, vigilant : Mrk.13:33, Luk.21:36, Eph.6:18, Heb.13:17.†\n- Oui, c'est ça. γρηγορέω (voir cet article); νήφω, associés à γ. en 1Pe.5:8, exprimant une vivacité qui résulte de la maîtrise de soi, une condition de morale, pas seulement de la vigilance mentale (voir M, Th., I, 5:6). (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "veiller, rester vigilant",
+      "gloss_expanded_fr": "veiller, rester vigilant",
+      "summary_fr": "veiller, rester vigilant",
+      "definition_fr": "Rester éveillé ou attentif. En Lc 21.36, l’impératif appelle à veiller et à prier. En Hé 13.17, le verbe évoque la vigilance de responsables envers les personnes confiées à leur soin.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 21.36 · ἀγρυπνεῖτε",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G72",
+    "index": 0,
+    "variante": "G0072 =",
+    "lemme": "ἀγωγή",
+    "avant": {
+      "gloss_fr": "autoconduite",
+      "gloss_expanded_fr": "autoconduite",
+      "summary_fr": "autoconduite",
+      "definition_fr": "ἀγωγή, -ῆς, ἡ\n(ἄγω), [en LXX: Est.2:20 10:3, 2Ma.4:16 6:8 11:24, 3Ma.4:10 * ;]\n1. un transport.\n2. un leader, un guide; métaphoriquement, une formation; d'où, de l'expression ἀ. τοῦ βίου, absol., conduite, mode de vie: 2Ti.3:10 (Cremer, 61; MM, VGT, voir mot).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "conduite, manière de vivre",
+      "gloss_expanded_fr": "conduite, manière de vivre",
+      "summary_fr": "conduite, manière de vivre",
+      "definition_fr": "Le nom peut désigner l’action de conduire ou la formation qui en résulte. En 2 Tm 3.10, il désigne la manière de vivre de Paul que son destinataire a pu suivre, dans une série qui comprend aussi son enseignement et son dessein.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "2 Tm 3.10 · ἀγωγῇ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/76-2Ti-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/76-2Ti-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G74",
+    "index": 0,
+    "variante": "G0074 =",
+    "lemme": "ἀγωνία",
+    "avant": {
+      "gloss_fr": "une lutte",
+      "gloss_expanded_fr": "une lutte",
+      "summary_fr": "une lutte",
+      "definition_fr": "ἀγωνία, -ας, ἡ\n(ἀγών), [en LXX: 2Ma.3:14,16 15:19 * ;]\n1. un concours de lutte (Eur., Xen.).\n2. De l'esprit, grande peur, agonie, angoisse (Dem., Arist.): Luk.22:44 (cf. Champ, Notes, 77 f. ; Abbott, Essais, 101 f. ; MM, VGT, voir mot).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "angoisse, lutte intérieure",
+      "gloss_expanded_fr": "angoisse, lutte intérieure",
+      "summary_fr": "angoisse, lutte intérieure",
+      "definition_fr": "Le mot peut désigner une lutte ou une vive angoisse. En Lc 22.44, le datif dans ἐν ἀγωνίᾳ décrit l’état de Jésus au moment où il prie avec plus d’intensité. Lc 22.43–44 présente une variation de présence selon les témoins.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 22.44 · ἀγωνίᾳ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G76",
+    "index": 0,
+    "variante": "G0076 = the Greek of",
+    "lemme": "Ἀδάμ",
+    "avant": {
+      "gloss_fr": "C'est moi qui ai fait ça.",
+      "gloss_expanded_fr": "C'est moi qui ai fait ça.",
+      "summary_fr": "C'est moi qui ai fait ça.",
+      "definition_fr": "Ἀδάμ, ὁindecl. (Héb. אָדָם),\nAdam:Luk.3:38, Rom.5:14, 1Co.15:22,45, 1Ti.2:13,14 Ju 14. Christὁ ἔσχατος Ἀ., 1Co.15:45.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Adam",
+      "gloss_expanded_fr": "Adam",
+      "summary_fr": "Adam",
+      "definition_fr": "Nom personnel transmis en grec sous la forme indéclinable Ἀδάμ. Lc 3.38 le place au terme de la généalogie. En 1 Co 15.45, Paul oppose le premier Adam au « dernier Adam », titre employé dans son argumentation sur la résurrection.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 3.38 · Ἀδὰμ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G78",
+    "index": 0,
+    "variante": "G0078 =",
+    "lemme": "Ἀδδί",
+    "avant": {
+      "gloss_fr": "Addi",
+      "gloss_expanded_fr": "Addi",
+      "summary_fr": "Addi",
+      "definition_fr": "Ἀδδεί (Rec. Ἀδδί), ὁ,\nAjouter: Luk.3:28.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Addi",
+      "gloss_expanded_fr": "Addi",
+      "summary_fr": "Addi",
+      "definition_fr": "Nom propre masculin dans la généalogie de Jésus en Lc 3.28. L’édition SBLGNT lit Ἀδδί, construit avec l’article au génitif. La notice d’Abbott–Smith relève aussi la graphie Ἀδδεί.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 3.28 · τοῦ Ἀδδὶ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G88",
+    "index": 0,
+    "variante": "G0088 =",
+    "lemme": "ἀδιάλειπτος",
+    "avant": {
+      "gloss_fr": "continu",
+      "gloss_expanded_fr": "continu",
+      "summary_fr": "continu",
+      "definition_fr": "ἀδιάλειπτος, -ον\n(διαλείπω),\nà l'état d'urgence, sans interruption: Rom.9:2, 2Ti.1:3. (Pour exx., voir MM, VGT, voir mot) †\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "incessant, sans interruption",
+      "gloss_expanded_fr": "incessant, sans interruption",
+      "summary_fr": "incessant, sans interruption",
+      "definition_fr": "Adjectif qualifiant ce qui se poursuit sans arrêt. En Rm 9.2, il qualifie la douleur de Paul. En 2 Tm 1.3, il qualifie le souvenir du destinataire dans les prières.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Rm 9.2 · ἀδιάλειπτος",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G92",
+    "index": 0,
+    "variante": "G0092 =",
+    "lemme": "ἀδίκημα",
+    "avant": {
+      "gloss_fr": "la criminalité",
+      "gloss_expanded_fr": "la criminalité",
+      "summary_fr": "la criminalité",
+      "definition_fr": "ἀδίκημα, -τος, τό\n(ἀδικέω ), [en LXX pour עָוֹן, פֶּשַׁע, etc.;]\nune faute, une blessure, une faute (MM, VGT, voir mot): Act.18:14 24:20, Rev.18:5.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "tort, faute, infraction",
+      "gloss_expanded_fr": "tort, faute, infraction",
+      "summary_fr": "tort, faute, infraction",
+      "definition_fr": "Acte répréhensible ou tort commis. En Ac 18.14, Gallion envisage l’hypothèse d’une infraction pour distinguer une affaire judiciaire de la contestation qui lui est soumise. En Ap 18.5, le pluriel désigne les fautes imputées à Babylone.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ac 18.14 · ἀδίκημά",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G96",
+    "index": 0,
+    "variante": "G0096 =",
+    "lemme": "ἀδόκιμος",
+    "avant": {
+      "gloss_fr": "échec",
+      "gloss_expanded_fr": "échec",
+      "summary_fr": "échec",
+      "definition_fr": "ἀ-δόκιμος, -ον,\n[en LXX:Pro.25:4, Isa.1:22 (סִיג) * ;]\n\n1. des choses (prop. de métaux: LXX, ll. avec), ne tenant pas l'épreuve, rejeté:γῆ, Heb.6:8.\n\n2. Des personnes, rejetées après essai, réprouvent :Rom.1:28, 1Co.9:27, 2Co.13:5-7, 2Ti.3:8, Tit.1:16(Cremer, 212).(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "qui ne satisfait pas à l’épreuve",
+      "gloss_expanded_fr": "qui ne satisfait pas à l’épreuve",
+      "summary_fr": "qui ne satisfait pas à l’épreuve",
+      "definition_fr": "Se dit de ce qui échoue à une épreuve, se révèle impropre ou se trouve écarté. En Hé 6.8, une terre qui produit des épines est qualifiée de la sorte. En 1 Co 9.27, Paul l’applique à sa propre situation éventuelle dans une image de compétition.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Hé 6.8 · ἀδόκιμος",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/79-Heb-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/79-Heb-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G97",
+    "index": 0,
+    "variante": "G0097 =",
+    "lemme": "ἄδολος",
+    "avant": {
+      "gloss_fr": "pure",
+      "gloss_expanded_fr": "pure",
+      "summary_fr": "pure",
+      "definition_fr": "ἄδολος, -ον,\n1. sans guilde (Pind., Thuc).\n2. de liquides (Æsch., Eur., et les écrivains en prose tardive), authentiques, purs (en π. et en MGr. de vin, aussi de maïs: MM, VGT, voir mot; Milligan, NTD, 77): de lait, métaphoriquement, 1Pe.2:2.\n† SYN.: ἀκέραιος (voir cet article) ἄκακος, ἁπλοῦς. (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sans fraude, pur",
+      "gloss_expanded_fr": "sans fraude, pur",
+      "summary_fr": "sans fraude, pur",
+      "definition_fr": "Adjectif pouvant qualifier une personne sans tromperie ou ce qui est pur et sans mélange. En 1 P 2.2, il s’applique au lait dans une image qui présente la croissance des croyants comme celle de nouveau-nés nourris de lait.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 P 2.2 · ἄδολον γάλα",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/81-1Pe-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/81-1Pe-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  }
+]

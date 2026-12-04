@@ -1,0 +1,431 @@
+[
+  {
+    "strong": "H2427",
+    "variant": "H2427",
+    "lemme": "חִיל",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (attente de l ' accouchement)",
+      "summary_fr": "a (attente de l ' accouchement)",
+      "definition_fr": "et (féminine) חִילָה; de H2342 (חוּל);\na (attente de l ' accouchement)\nÉquivalents KJV (traduits) : douleur, douleur, douleur.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "douleur, angoisse ou convulsion",
+      "summary_fr": "douleur, angoisse ou convulsion",
+      "definition_fr": "Le nom évoque une souffrance qui fait se tordre. En Jérémie 6:24, la comparaison explicite est celle des douleurs de l’accouchement. En Exode 15:14, il décrit l’angoisse qui saisit une population.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.bf.ac,h.bf.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Jer.6.24",
+          "Exod.15.14"
+        ],
+        "formes": {
+          "Jer.6.24": [
+            {
+              "forme": "חִ֖יל",
+              "lemme_annoté": "2427 a",
+              "morphologie": "HNcmsa"
+            }
+          ],
+          "Exod.15.14": [
+            {
+              "forme": "חִ֣יל",
+              "lemme_annoté": "2427 a",
+              "morphologie": "HNcmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H4365",
+    "variant": "H4365",
+    "lemme": "מִכְמֶרֶת",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (pêcheur) net",
+      "summary_fr": "a (pêcheur) net",
+      "definition_fr": "ou מִכְמֹרֶת; féminin de H4364 (מַכְמָר);\na (pêcheur) net\nÉquivalents KJV (traduits) : glisser, filet.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "filet de pêche",
+      "summary_fr": "filet de pêche",
+      "definition_fr": "Nom du filet utilisé pour la pêche, attesté dans la description des pêcheurs en Ésaïe 19:8. Une forme voisine désigne le filet dans l’image du conquérant qui capture des peuples en Habacuc 1:15–16.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.bw.ad,k.bw.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.19.8",
+          "Hab.1.15",
+          "Hab.1.16"
+        ],
+        "formes": {
+          "Isa.19.8": [
+            {
+              "forme": "מִכְמֹ֛רֶת",
+              "lemme_annoté": "4365 b",
+              "morphologie": "HNcfsa"
+            }
+          ],
+          "Hab.1.15": [
+            {
+              "forme": "בְּ/מִכְמַרְתּ֑/וֹ",
+              "lemme_annoté": "b/4365 a",
+              "morphologie": "HR/Ncfsc/Sp3ms"
+            }
+          ],
+          "Hab.1.16": [
+            {
+              "forme": "לְ/מִכְמַרְתּ֑/וֹ",
+              "lemme_annoté": "l/4365 a",
+              "morphologie": "HR/Ncfsc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H4576",
+    "variant": "H4576",
+    "lemme": "מַעְדֵּר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (salon)",
+      "summary_fr": "a (salon)",
+      "definition_fr": "à partir H5737 (עֲדַר);\na (salon)\n- C'est matock.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "houe, outil pour biner",
+      "summary_fr": "houe, outil pour biner",
+      "definition_fr": "En Ésaïe 7:25, le nom désigne un outil qui sert à travailler la terre des collines. Le BDB l’identifie à une houe.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "p.ay.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.7.25"
+        ],
+        "formes": {
+          "Isa.7.25": [
+            {
+              "forme": "בַּ/מַּעְדֵּר֙",
+              "lemme_annoté": "b/4576",
+              "morphologie": "HRd/Ncmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H4997",
+    "variant": "H4997",
+    "lemme": "נֹאד",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (peau ou cuir) sac (pour fluides)",
+      "summary_fr": "a (peau ou cuir) sac (pour fluides)",
+      "definition_fr": "ou נאוֹד lemma נֹאוד voyelle, corrigée en נאוֹד xlit nô'wd corrigé à n'ôwd; aussi (féminine) נֹאדָה; d'une racine non utilisée de signification incertaine;\na (peau ou cuir) sac (pour fluides)\nÉquivalents KJV (traduits) : bouteille.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "outre",
+      "summary_fr": "outre",
+      "definition_fr": "Récipient en peau destiné aux liquides. En 1 Samuel 16:20, il contient du vin. En Josué 9:4 et 9:13, l’état des outres fait partie du récit sur les envoyés de Gabaon.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "n.ab.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.16.20",
+          "Josh.9.4",
+          "Josh.9.13"
+        ],
+        "formes": {
+          "1Sam.16.20": [
+            {
+              "forme": "וְ/נֹ֣אד",
+              "lemme_annoté": "c/4997",
+              "morphologie": "HC/Ncmsc"
+            }
+          ],
+          "Josh.9.4": [
+            {
+              "forme": "וְ/נֹאד֥וֹת",
+              "lemme_annoté": "c/4997",
+              "morphologie": "HC/Ncmpc"
+            }
+          ],
+          "Josh.9.13": [
+            {
+              "forme": "נֹאד֤וֹת",
+              "lemme_annoté": "4997",
+              "morphologie": "HNcmpc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H5438",
+    "variant": "H5438",
+    "lemme": "סִבָּה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (provisoire) tour (des affaires)",
+      "summary_fr": "a (provisoire) tour (des affaires)",
+      "definition_fr": "à partir H5437 (סָבַב);\na (provisoire) tour (des affaires)\nÉquivalents KJV (traduits) : cause.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "tournure des événements",
+      "summary_fr": "tournure des événements",
+      "definition_fr": "En 1 Rois 12:15, le nom désigne la tournure prise par la réponse de Roboam. Le récit l’attribue au Seigneur et la rapporte à une parole antérieure. La notion de tournure vient du nom, et l’attribution est formulée par le passage.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "o.ad.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.12.15"
+        ],
+        "formes": {
+          "1Kgs.12.15": [
+            {
+              "forme": "סִבָּה֙",
+              "lemme_annoté": "5438",
+              "morphologie": "HNcfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6092",
+    "variant": "H6092",
+    "lemme": "עָצֵב",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (employé)",
+      "summary_fr": "a (employé)",
+      "definition_fr": "à partir H6087 (עָצַב);\na (employé)\nÉquivalents KJV (traduits) : travail.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "travailleur, ouvrier",
+      "summary_fr": "travailleur, ouvrier",
+      "definition_fr": "Nom de celui qui fournit un travail pénible. En Ésaïe 58:3, le pluriel désigne les travailleurs qu’oppriment les personnes à qui le discours s’adresse.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "p.ei.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.58.3"
+        ],
+        "formes": {
+          "Isa.58.3": [
+            {
+              "forme": "עַצְּבֵי/כֶ֖ם",
+              "lemme_annoté": "6092",
+              "morphologie": "HNcmpc/Sp2mp"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6599",
+    "variant": "H6599",
+    "lemme": "פִּתְגָּם",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (judiciaire)",
+      "summary_fr": "a (judiciaire)",
+      "definition_fr": "d'origine persane;\na (judiciaire)\nÉquivalents KJV (traduits) : décret, sentence.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "édit, sentence",
+      "summary_fr": "édit, sentence",
+      "definition_fr": "Nom d’une décision officielle. Il désigne un édit du roi en Esther 1:20 et une sentence à exécuter dans Ecclésiaste 8:11.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "q.dy.ak",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Esth.1.20",
+          "Eccl.8.11"
+        ],
+        "formes": {
+          "Esth.1.20": [
+            {
+              "forme": "פִּתְגָ֨ם",
+              "lemme_annoté": "6599",
+              "morphologie": "HNcmsc"
+            }
+          ],
+          "Eccl.8.11": [
+            {
+              "forme": "פִתְגָ֔ם",
+              "lemme_annoté": "6599",
+              "morphologie": "HNcmsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6656",
+    "variant": "H6656",
+    "lemme": "צְדָא",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a (sinister) conception",
+      "summary_fr": "a (sinister) conception",
+      "definition_fr": "(Araméen) d'une racine non utilisée correspondant à H6658 (צָדָה) dans le sens de l'intention;\na (sinister) conception\nÉquivalents KJV (traduits) : vrai.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "intention délibérée (sens discuté)",
+      "summary_fr": "intention délibérée (sens discuté)",
+      "definition_fr": "En Daniel 3:14, le terme araméen entre dans une question du roi sur le refus de servir ses dieux. Le BDB comprend une intention, éventuellement hostile. Le tour interrogatif et la nuance précise restent discutés.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xr.ac.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Dan.3.14"
+        ],
+        "formes": {
+          "Dan.3.14": [
+            {
+              "forme": "הַ/צְדָּ֕א",
+              "lemme_annoté": "d/6656",
+              "morphologie": "ATi/Ncmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H6961",
+    "variant": "H6961",
+    "lemme": "קָוֶה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a (mesure) cordon (comme pour la fixation)",
+      "summary_fr": "a (mesure) cordon (comme pour la fixation)",
+      "definition_fr": "à partir H6960 (קָוָה);\na (mesure) cordon (comme pour la fixation)\nLigne.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "cordeau, ligne de mesure",
+      "summary_fr": "cordeau, ligne de mesure",
+      "definition_fr": "Nom du cordeau. En 1 Rois 7:23, il sert à mesurer le bassin. En Jérémie 31:39 et en Zacharie 1:16, il appartient à l’image des travaux dans la ville. L’écriture massorétique présente קוה avec une autre forme lue.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "s.aq.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.7.23",
+          "Jer.31.39",
+          "Zech.1.16"
+        ],
+        "formes": {
+          "1Kgs.7.23": [
+            {
+              "forme": "ו/קוה",
+              "lemme_annoté": "c/6961",
+              "morphologie": "HC/Ncmsa"
+            },
+            {
+              "forme": "וְ/קָו֙",
+              "lemme_annoté": "c/6961",
+              "morphologie": "HC/Ncmsc"
+            }
+          ],
+          "Jer.31.39": [
+            {
+              "forme": "קוה",
+              "lemme_annoté": "6961",
+              "morphologie": "HNcmsc"
+            }
+          ],
+          "Zech.1.16": [
+            {
+              "forme": "ו/קוה",
+              "lemme_annoté": "c/6961",
+              "morphologie": "HC/Ncmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  }
+]

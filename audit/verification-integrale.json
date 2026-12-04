@@ -1,9 +1,9 @@
 {
   "base": "41f9710",
-  "perimetre": "Données actives de la Segond 1910 et occurrences grecques du Nouveau Testament confrontées au SBLGNT. Les variantes d’édition ayant un effet sur les associations contrôlées sont consignées.",
+  "perimetre": "Données actives de la Segond 1910 et occurrences grecques du Nouveau Testament confrontées au SBLGNT. Les variantes d’édition ayant un effet sur les associations contrôlées sont consignées. Les entrées hébraïques examinées sont confrontées au WLC annoté et au BDB avec correspondance de versification.",
   "total": 18224,
-  "integralement_verifiees": 4,
-  "restantes": 18220,
+  "integralement_verifiees": 11,
+  "restantes": 18213,
   "source_grecque": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
   "variantes": [
     {
@@ -95,6 +95,179 @@
         ]
       },
       "definition_sha256": "861136fd30b3c69fd0b58491d31813f8ae741bafc09609c9a538927f9898521f"
+    },
+    {
+      "strong": "H1076",
+      "index": 0,
+      "variante": "H1076",
+      "lemme": "בַּכְרִי",
+      "transcription": "Bakrîy",
+      "sens_bref": "Bakrites, famille de Béker",
+      "francais_et_definition": "Rédaction de e16f0ae confirmée dans les occurrences relevées par le WLC et dans le BDB, article b.br.ad.",
+      "philologie_et_theologie": "Gentilé à valeur collective dans la généalogie d’Éphraïm. La Segond emploie le pluriel « Bakrites ». Le recensement décrit une famille.",
+      "source_complementaire": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "source_lexicale": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Num.26.35"
+      ],
+      "formes_wlc": "הַבַּכְרִי",
+      "associations": {
+        "Num.26.35": [
+          "Bakrites"
+        ]
+      },
+      "definition_sha256": "8d461bb36be2dc558706ebdb491c4c3dfa5f0117b3132f990c8bba55b5116b33"
+    },
+    {
+      "strong": "H1108",
+      "index": 0,
+      "variante": "H1108",
+      "lemme": "בַּלְעִי",
+      "transcription": "Balʻîy",
+      "sens_bref": "Bélaïtes, famille de Béla",
+      "francais_et_definition": "Rédaction de e16f0ae confirmée dans les occurrences relevées par le WLC et dans le BDB, article b.by.ad.",
+      "philologie_et_theologie": "Gentilé collectif dans la généalogie de Benjamin. La Segond écrit « Balites ». La graphie de la glose française préserve un rapprochement lisible avec le nom Béla.",
+      "source_complementaire": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "source_lexicale": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Num.26.38"
+      ],
+      "formes_wlc": "הַבַּלְעִי",
+      "associations": {
+        "Num.26.38": [
+          "Balites"
+        ]
+      },
+      "definition_sha256": "4a5e21a543eb6cb2643b75a63145b6062478a1aed2b9aadbce916e6816073a8f"
+    },
+    {
+      "strong": "H1284",
+      "index": 0,
+      "variante": "H1284",
+      "lemme": "בְּרִיעִי",
+      "transcription": "Bᵉrîyʻîy",
+      "sens_bref": "Bériites, famille de Béria",
+      "francais_et_definition": "Rédaction de e16f0ae confirmée dans les occurrences relevées par le WLC et dans le BDB, article b.de.af.",
+      "philologie_et_theologie": "Gentilé collectif dans la généalogie d’Aser. La Segond écrit « Beriites ». Le contexte précise la famille de Béria concernée.",
+      "source_complementaire": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "source_lexicale": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Num.26.44"
+      ],
+      "formes_wlc": "הַבְּרִיעִי",
+      "associations": {
+        "Num.26.44": [
+          "Beriites"
+        ]
+      },
+      "definition_sha256": "51ace5f2c9c3b048290b49cd8aa88b798bb98b44099e20315978fbb8862cd9fe"
+    },
+    {
+      "strong": "H940",
+      "index": 0,
+      "variante": "H940",
+      "lemme": "בּוּזִי",
+      "transcription": "Bûwzîy",
+      "sens_bref": "Buzite, désignation de Barakeel",
+      "francais_et_definition": "Rédaction de e16f0ae confirmée dans les occurrences relevées par le WLC et dans le BDB, article b.aq.ae.",
+      "philologie_et_theologie": "Le gentilé qualifie Barakeel, père d’Élihu. « De Buz » traduit l’appartenance. Le gentilé ne précise pas à lui seul la nature exacte du rattachement.",
+      "source_complementaire": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "source_lexicale": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Job.32.2",
+        "Job.32.6"
+      ],
+      "formes_wlc": "הַבּוּזִי",
+      "associations": {
+        "Job.32.2": [
+          "Buz"
+        ],
+        "Job.32.6": [
+          "Buz"
+        ]
+      },
+      "definition_sha256": "553d752f9ecb9881f6376c489ecddba2c816e40ed91ef83f9ce46c7abf4616d3"
+    },
+    {
+      "strong": "H1382",
+      "index": 0,
+      "variante": "H1382",
+      "lemme": "גִּבְלִי",
+      "transcription": "Giblîy",
+      "sens_bref": "Gébalite, habitant de Gébal",
+      "francais_et_definition": "Rédaction de e16f0ae confirmée dans les occurrences relevées par le WLC et dans le BDB, article c.aj.ah.",
+      "philologie_et_theologie": "Nom de population, singulier collectif en Josué et pluriel en Rois. La Segond écrit « Guibliens ». En Rois le gentilé situe un groupe d’ouvriers, sans fixer leur métier. La référence massorétique 5.32 correspond à la Segond 5.18.",
+      "source_complementaire": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "source_lexicale": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "Josh.13.5",
+        "1Kgs.5.32"
+      ],
+      "formes_wlc": "הַגִּבְלִי, הַגִּבְלִים",
+      "associations": {
+        "Josh.13.5": [
+          "Guibliens"
+        ],
+        "1Kgs.5.18": [
+          "Guibliens"
+        ]
+      },
+      "definition_sha256": "997df99043e16ddb91f9dff894ad79bd041bde57c6e7e905d6329a5677da3271"
+    },
+    {
+      "strong": "H886",
+      "index": 0,
+      "variante": "H886",
+      "lemme": "בְּאֵרֹתִי",
+      "transcription": "Bᵉʼêrôthîy",
+      "sens_bref": "Beérothite, de Beéroth",
+      "francais_et_definition": "Rédaction de e16f0ae confirmée dans les occurrences relevées par le WLC et dans le BDB, article b.ac.ai.",
+      "philologie_et_theologie": "Gentilé singulier pour Rimmon puis Naharaï, pluriel collectif pour les habitants en 2 Samuel 4.3. « De Beéroth » et « Beérothiens » rendent les deux usages. Le second Beéroth de 4.2 est le toponyme, distinct du gentilé.",
+      "source_complementaire": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+      "source_lexicale": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml",
+      "references_wlc": [
+        "2Sam.4.2",
+        "2Sam.4.3",
+        "2Sam.4.5",
+        "2Sam.4.9",
+        "2Sam.23.37"
+      ],
+      "formes_wlc": "הַבְּאֵרֹתִי, הַבְּאֵרֹתִים",
+      "associations": {
+        "2Sam.4.2": [
+          "Beéroth"
+        ],
+        "2Sam.4.3": [
+          "Beérothiens"
+        ],
+        "2Sam.4.5": [
+          "Beéroth"
+        ],
+        "2Sam.4.9": [
+          "Beéroth"
+        ],
+        "2Sam.23.37": [
+          "Beéroth"
+        ]
+      },
+      "definition_sha256": "cd76e771688a3b714e235871dde8434b0c8bfe020bf74d0edae3f330ef9b6da7"
+    },
+    {
+      "strong": "G72",
+      "index": 0,
+      "variante": "G0072 =",
+      "lemme": "ἀγωγή",
+      "transcription": "agōgē",
+      "sens_bref": "conduite, manière de vivre",
+      "francais_et_definition": "La conduite de Paul en 2 Timothée 3.10 est le seul emploi néotestamentaire recensé dans le SBLGNT. La rédaction rend l’emploi de manière de vivre.",
+      "philologie_et_theologie": "ἀγωγῇ est un datif féminin singulier énuméré avec l’enseignement, le dessein et d’autres traits que le destinataire a suivis. Le verset illustre l’usage de conduite dans une énumération. La portée de l’exemple appartient au contexte.",
+      "source_complementaire": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/76-2Ti-morphgnt.txt",
+      "associations": {
+        "2Tim.3.10": [
+          "conduite"
+        ]
+      },
+      "definition_sha256": "8d5e5cb1b3e9172bd10e68409ef1525fb2e36d3a6f1d0e5013cb7bb44161bf00"
     }
   ]
 }

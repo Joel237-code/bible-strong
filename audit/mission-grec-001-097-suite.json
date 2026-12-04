@@ -1,0 +1,674 @@
+[
+  {
+    "strong": "G8",
+    "index": 0,
+    "variante": "G0008 = the Greek of",
+    "lemme": "Ἀβιαθάρ",
+    "avant": {
+      "gloss_fr": "Abiathar",
+      "gloss_expanded_fr": "Abiathar",
+      "summary_fr": "Abiathar",
+      "definition_fr": "Ἀβιάθαρ, ὁ, Indecl. (Heb. אֶבְיָתָר),\nAbiathar (1Ki.21:1): Mrk.2:26.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Abiathar",
+      "gloss_expanded_fr": "Abiathar",
+      "summary_fr": "Abiathar",
+      "definition_fr": "Nom hébreu transmis en grec sous la forme indéclinable Ἀβιαθάρ. Mc 2.26 place l’action de David ἐπὶ Ἀβιαθὰρ ἀρχιερέως, dans un récit où 1 S 21 nomme le prêtre Achimélec. Le nom grec est clair. La relation chronologique entre les deux récits reste discutée.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mc 2.26 · Ἀβιαθὰρ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G12",
+    "index": 0,
+    "variante": "G0012 =",
+    "lemme": "ἄβυσσος",
+    "avant": {
+      "gloss_fr": "abîme",
+      "gloss_expanded_fr": "abîme",
+      "summary_fr": "abîme",
+      "definition_fr": "ἄ-βυσσος, -ον (Ion. βυσσός = βυθός),\n1. en cl., sans limites, sans fond (par exemple ἄ. πέλαγος, ἄ. πλοῦτος Æsch.).\n2. [En LXX (pour תְּהוֹם, Gen.1:2, al.; exc. Isa.44:27, Job.41:22 pour צוּלָה, מְצוּלָה, Job.36:16 pour רַחַב) et] NT, comme subst. (MM, VGT, voir mot), ἡ ἄ. (sc. χώρα ), l'abîme;\n(a) de la mer (Gen.1:2);\n(b) du monde souterrain, comme la demeure des morts : Rom.10:7 (une paraphrase de Deu.30:13 LXX); comme demeure des démons, Luk.8:31, Rev.9:1, 2, 11, 11:7, 17:8, 20:1, 3 (Cremer, 2).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "abîme, profondeur béante",
+      "gloss_expanded_fr": "abîme, profondeur béante",
+      "summary_fr": "abîme, profondeur béante",
+      "definition_fr": "Adjectif signifiant « sans fond », employé comme nom pour désigner une profondeur. En Gn 1.2, la Septante l’emploie pour les eaux profondes. En Lc 8.31, les démons craignent d’être envoyés dans l’abîme. En Rm 10.7, il apparaît dans une question sur la descente, rapportée à la remontée du Christ d’entre les morts.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 8.31 · ἄβυσσον",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G20",
+    "index": 0,
+    "variante": "G0020 =",
+    "lemme": "ἀγαλλίασις",
+    "avant": {
+      "gloss_fr": "joie",
+      "gloss_expanded_fr": "joie",
+      "summary_fr": "joie",
+      "definition_fr": "ἀγαλλίασις, -εως, ἡ\n(ἀγαλλιάω ), [en LXX (le plus souvent en Pss. et souvent couplé avec εὐφροσύνη, en tant que Ps 44(45):15), principalement pour גִּיל ;]\nexultation, joie exubérante: Luk.1:44, Act.2:46, Heb.1:924 juin; χαρὰ καὶ ἀ., Luk.1:14 (Cremer, 592).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "joie vive, exultation",
+      "gloss_expanded_fr": "joie vive, exultation",
+      "summary_fr": "joie vive, exultation",
+      "definition_fr": "Élan de joie pouvant se marquer extérieurement. En Lc 1.14, le nom accompagne χαρά dans l’annonce de la naissance de Jean. En Lc 1.44, il qualifie la joie du tressaillement de l’enfant.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 1.14 et 1.44 · ἀγαλλίασις, ἀγαλλιάσει",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G22",
+    "index": 0,
+    "variante": "G0022 =",
+    "lemme": "ἄγαμος",
+    "avant": {
+      "gloss_fr": "non mariés",
+      "gloss_expanded_fr": "non mariés",
+      "summary_fr": "non mariés",
+      "definition_fr": "ἄ-γαμος, -ον\n[en LXX: 4Ma.16:9 * ;]\nnon marié: 1Co.7:8, 32; fem. (= cl. ἄνανδρος ), ib. 11, 34.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "non marié, sans conjoint",
+      "gloss_expanded_fr": "non marié, sans conjoint",
+      "summary_fr": "non marié, sans conjoint",
+      "definition_fr": "Adjectif qui désigne une personne sans conjoint. En 1 Co 7.8, le pluriel apparaît à côté des veuves. En 1 Co 7.11, le féminin s’applique à une femme qui s’est séparée de son mari. Le mot précise ainsi l’état matrimonial au moment envisagé.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 Co 7.8 et 7.11 · ἀγάμοις, ἄγαμος",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G23",
+    "index": 0,
+    "variante": "G0023 =",
+    "lemme": "ἀγανακτέω",
+    "avant": {
+      "gloss_fr": "être indigné",
+      "gloss_expanded_fr": "être indigné",
+      "summary_fr": "être indigné",
+      "definition_fr": "ἀγανακτέω, -ῶ (ἄγαν Beaucoup. ἄχομαι, pour faire le deuil),\n[en LXX: Wis.5:22, 12:27, Da TH Bel 28, 4Ma.4:21 * ;]\npour être indigné: Mat.21:15, 26:8, Mrk.10:14, 14:4; avant περί, Mat.20:24, Mrk.10:41; avant ὅτι, Luk.13:14 (voir MM, VGT, voir mot).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "s’indigner, éprouver du mécontentement",
+      "gloss_expanded_fr": "s’indigner, éprouver du mécontentement",
+      "summary_fr": "s’indigner, éprouver du mécontentement",
+      "definition_fr": "Manifester son indignation devant ce que l’on désapprouve. En Mc 10.14, Jésus réagit à l’attitude des disciples envers les enfants. En Mc 14.4, certains s’indignent de l’usage du parfum.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mc 10.14 et 14.4 · ἠγανάκτησεν, ἀγανακτοῦντες",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G24",
+    "index": 0,
+    "variante": "G0024 =",
+    "lemme": "ἀγανάκτησις",
+    "avant": {
+      "gloss_fr": "indignation",
+      "gloss_expanded_fr": "indignation",
+      "summary_fr": "indignation",
+      "definition_fr": "ἀγανάκτησις, -εως, ἡ\n(ἀγανακτέω), [en LXX: Est.18:3 א 1 * ;]\nindignation : 2Co.7:11 (voir MM, VGT, voir mot).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "indignation",
+      "gloss_expanded_fr": "indignation",
+      "summary_fr": "indignation",
+      "definition_fr": "Nom d’une réaction de vive désapprobation. En 2 Co 7.11, l’indignation figure dans la série des réactions que Paul attribue à la tristesse des Corinthiens. Le nom laisse implicite l’objet précis de cette indignation.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "2 Co 7.11 · ἀγανάκτησιν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/68-2Co-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/68-2Co-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G27",
+    "index": 0,
+    "variante": "G0027 =",
+    "lemme": "ἀγαπητός",
+    "avant": {
+      "gloss_fr": "bien-aimé",
+      "gloss_expanded_fr": "bien-aimé",
+      "summary_fr": "bien-aimé",
+      "definition_fr": "ἀγαπητός, -ή, -όν\n(ἀγαπάω ), [en LXX principalement pour יָתִיד, יָדִיד ;]\nbien-aimés (voir M, Pr. 221);\n(a) par Dieu: du Christ, Mat.3:17; des hommes, Rom.1:7;\nb) par les chrétiens, les uns des autres: 1Co.4:14; souvent comme forme d'adresse, ib. 10:14; ἐχθρός, Rom.11:28 (voir AR, Eph., 229; Cremer, 17; MM, VGT, voir mot).\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "bien-aimé, cher",
+      "gloss_expanded_fr": "bien-aimé, cher",
+      "summary_fr": "bien-aimé, cher",
+      "definition_fr": "Adjectif qualifiant une personne qui est aimée. Au baptême en Mt 3.17, « le bien-aimé » qualifie le Fils. En 1 P 2.11, le pluriel sert de terme d’adresse affectueux aux destinataires.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 3.17 · ἀγαπητός",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G31",
+    "index": 0,
+    "variante": "G0031 =",
+    "lemme": "ἀγγελία",
+    "avant": {
+      "gloss_fr": "message",
+      "gloss_expanded_fr": "message",
+      "summary_fr": "message",
+      "definition_fr": "ἀγγελία, -ας, ἡ\n(ἄγγελος ), [en LXX principalement pour שְׁמוּעָה ;]\nun message: 1Jo.1:5, 3:11 (Cremer, 18; MM, VGT, voir mot).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "message, annonce",
+      "gloss_expanded_fr": "message, annonce",
+      "summary_fr": "message, annonce",
+      "definition_fr": "Ce qui est transmis à des auditeurs. En 1 Jn 1.5, le terme introduit le message selon lequel Dieu est lumière. En 1 Jn 3.11, il introduit l’appel à s’aimer les uns les autres. Le contenu varie avec la proposition qu’il introduit.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 Jn 1.5 et 3.11 · ἀγγελία",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/83-1Jn-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/83-1Jn-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G34",
+    "index": 0,
+    "variante": "G0034 =",
+    "lemme": "ἀγέλη",
+    "avant": {
+      "gloss_fr": "troupeau",
+      "gloss_expanded_fr": "troupeau",
+      "summary_fr": "troupeau",
+      "definition_fr": "ἀγέλη, -ης, ἡ\n(ἄγω ), [en LXX principalement pour עֵ֫דֶר ;]\nun troupeau: Mat.8:30-32, Mrk.5:11, 13, Luk.8:32,33.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "troupeau d’animaux",
+      "gloss_expanded_fr": "troupeau d’animaux",
+      "summary_fr": "troupeau d’animaux",
+      "definition_fr": "Ensemble d’animaux rassemblés en troupe. Dans les récits parallèles de Mt 8.30–32, Mc 5.11–13 et Lc 8.32–33, le nom désigne un troupeau de porcs. Le complément précise l’espèce.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 8.30–32 · ἀγέλη, ἀγέλην",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G35",
+    "index": 0,
+    "variante": "G0035 =",
+    "lemme": "ἀγενεαλόγητος",
+    "avant": {
+      "gloss_fr": "sans généalogie",
+      "gloss_expanded_fr": "sans généalogie",
+      "summary_fr": "sans généalogie",
+      "definition_fr": "ἀγενεαλόγητος, -ον\n(γενεαλογέω),\nsans généalogie, c'est-à-dire sans pedigree enregistré (cf. Neh.7:64): Heb.7:3 (Cremer, 152; MM, VGT, voir mot).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sans généalogie",
+      "gloss_expanded_fr": "sans généalogie",
+      "summary_fr": "sans généalogie",
+      "definition_fr": "Adjectif qualifiant l’absence de généalogie. En Hé 7.3, il appartient à la description de Melchisédek au début de la comparaison avec le Fils de Dieu. L’absence de généalogie consignée et la portée du portrait dans l’argumentation sont des questions distinctes.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Hé 7.3 · ἀγενεαλόγητος",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/79-Heb-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/79-Heb-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G65",
+    "index": 0,
+    "variante": "G0065 =",
+    "lemme": "ἀγριέλαιος",
+    "avant": {
+      "gloss_fr": "olivier sauvage",
+      "gloss_expanded_fr": "olivier sauvage",
+      "summary_fr": "olivier sauvage",
+      "definition_fr": "ἀγρι-έλαιος, -ον\n1. de l'olive sauvage (Anth.).\n2. Comme subst., l'olive sauvage: Rom.11:17, 24 (CGT, en 1.; MM, VGT, voir mot).\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "olivier sauvage",
+      "gloss_expanded_fr": "olivier sauvage",
+      "summary_fr": "olivier sauvage",
+      "definition_fr": "Adjectif « d’olivier sauvage », également employé comme nom de l’arbre. En Rm 11.17 et 11.24, le contraste avec l’olivier cultivé et l’image de la greffe structurent l’argumentation de Paul. La valeur de l’image se dégage du passage.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Rm 11.17 et 11.24 · ἀγριέλαιος, ἀγριελαίου",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G66",
+    "index": 0,
+    "variante": "G0066 =",
+    "lemme": "ἄγριος",
+    "avant": {
+      "gloss_fr": "sauvage",
+      "gloss_expanded_fr": "sauvage",
+      "summary_fr": "sauvage",
+      "definition_fr": "ἄγριος, -α, -ον\n(ἀγρός ), [en LXX pour שָׂדֶה, etc.;]\n1. vivant dans des champs sauvages: μέλι. Mat.3:4, Mrk.1:6.\n2. sauvage, féroce: Ju 13. (Cf. utilisation en π. d'une blessure maligne; MM, VGT, voir mot)\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sauvage, impétueux",
+      "gloss_expanded_fr": "sauvage, impétueux",
+      "summary_fr": "sauvage, impétueux",
+      "definition_fr": "Adjectif qualifiant ce qui vient de la nature sauvage ou manifeste une force indomptée. En Mt 3.4, il caractérise le miel dont se nourrit Jean Baptiste. En Jude 13, il qualifie des vagues impétueuses dans une comparaison.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mt 3.4 · ἄγριον",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G67",
+    "index": 0,
+    "variante": "G0067 =",
+    "lemme": "Ἀγρίππας",
+    "avant": {
+      "gloss_fr": "Agrippa",
+      "gloss_expanded_fr": "Agrippa",
+      "summary_fr": "Agrippa",
+      "definition_fr": "Ἀγρίππας, -α (Bl., § 7, 2), ὁ\nAgrippa (II): Act.25:13, 22, 23, 24, 26 26:1, 2, 19, 27, 28, 32. (Pour Agrippa I, voir: Ἡρῴδης, 3.) †\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "Agrippa II",
+      "gloss_expanded_fr": "Agrippa II",
+      "summary_fr": "Agrippa II",
+      "definition_fr": "Nom du roi Agrippa II dans Ac 25–26. Il se rend à Césarée avec Bérénice et entend Paul exposer sa défense devant Festus et lui.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ac 25.13 · Ἀγρίππας",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G70",
+    "index": 0,
+    "variante": "G0070 =",
+    "lemme": "ἀγρυπνία",
+    "avant": {
+      "gloss_fr": "Insomnie",
+      "gloss_expanded_fr": "Insomnie",
+      "summary_fr": "Insomnie",
+      "definition_fr": "ἀγρυπνία, -ας, ἡ (voir ci-dessus),\n[en LXX: Si.9, 2Ma.2:26 * ;]\nl'insomnie, en regardant : 2Co.6:5 11:27. (Plat., Hdt.; pour exx. en π., voir MM, VGT, voir mot) †\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "veilles, nuits sans sommeil",
+      "gloss_expanded_fr": "veilles, nuits sans sommeil",
+      "summary_fr": "veilles, nuits sans sommeil",
+      "definition_fr": "Privation de sommeil ou période de veille. En 2 Co 6.5 et 11.27, Paul énumère ces veilles parmi les difficultés traversées. Le pluriel évoque des nuits sans repos.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "2 Co 6.5 et 11.27 · ἀγρυπνίαις",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/68-2Co-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/68-2Co-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G82",
+    "index": 0,
+    "variante": "G0082 =",
+    "lemme": "ἄδηλος",
+    "avant": {
+      "gloss_fr": "obscure",
+      "gloss_expanded_fr": "obscure",
+      "summary_fr": "obscure",
+      "definition_fr": "ἄ-δηλος, -ον\n(δῆλος, [en LXX: Ps 50 (51):6 (בַּטֻחוֹת) ;]\n1. invisible, non observé, non manifeste (Ps, l.with): Luk.11:44.\n2. incertain, indistincte : 1Co.14:8.\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "invisible, indistinct",
+      "gloss_expanded_fr": "invisible, indistinct",
+      "summary_fr": "invisible, indistinct",
+      "definition_fr": "Adjectif qualifiant ce qui échappe à la perception ou reste mal discernable. En Lc 11.44, les tombes ne se remarquent pas. En 1 Co 14.8, le son de la trompette est trop indistinct pour signaler le combat.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Lc 11.44 · ἄδηλα",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G83",
+    "index": 0,
+    "variante": "G0083 =",
+    "lemme": "ἀδηλότης",
+    "avant": {
+      "gloss_fr": "incertitude",
+      "gloss_expanded_fr": "incertitude",
+      "summary_fr": "incertitude",
+      "definition_fr": "ἀδηλότης, -ητος, ἡ\n(ἄδηλος),\nincertitude: 1Ti.6:17.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "incertitude, caractère peu sûr",
+      "gloss_expanded_fr": "incertitude, caractère peu sûr",
+      "summary_fr": "incertitude, caractère peu sûr",
+      "definition_fr": "Qualité de ce dont on ne peut être assuré. En 1 Tm 6.17, le datif avec ἐπί précise sur quoi les riches sont invités à éviter de fonder leur espérance : l’incertitude de la richesse.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 Tm 6.17 · ἀδηλότητι",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/75-1Ti-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/75-1Ti-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G84",
+    "index": 0,
+    "variante": "G0084 =",
+    "lemme": "ἀδήλως",
+    "avant": {
+      "gloss_fr": "De façon incertaine",
+      "gloss_expanded_fr": "De façon incertaine",
+      "summary_fr": "De façon incertaine",
+      "definition_fr": "ἀδήλως\n(ἄδηλος),\nadv. incertainement: de direction, 1Co.9:26.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "sans direction claire, au hasard",
+      "gloss_expanded_fr": "sans direction claire, au hasard",
+      "summary_fr": "sans direction claire, au hasard",
+      "definition_fr": "Adverbe qui décrit une action dont le but ou la direction manque de clarté. En 1 Co 9.26, Paul l’emploie sous la négation dans l’image de la course, suivie de celle du boxeur qui frappe dans le vide.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "1 Co 9.26 · ἀδήλως",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/67-1Co-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G85",
+    "index": 0,
+    "variante": "G0085 =",
+    "lemme": "ἀδημονέω",
+    "avant": {
+      "gloss_fr": "être affligé",
+      "gloss_expanded_fr": "être affligé",
+      "summary_fr": "être affligé",
+      "definition_fr": "ἀδημονέω, -ῶ (sur la dérivation, voir MM, VGT, voir mot), [en Aq.: Job.18:20; Sm.: Psa.60 (61):3 115:2 (116:11), Ecc.7:17(16), Eze.3:15 * ;]\npour être troublé, en détresse (MM, l. avec): Mat.26:37, Mrk.14:33, Php.2:26.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "être en détresse, ressentir de l’angoisse",
+      "gloss_expanded_fr": "être en détresse, ressentir de l’angoisse",
+      "summary_fr": "être en détresse, ressentir de l’angoisse",
+      "definition_fr": "Verbe décrivant un trouble profond. En Mc 14.33, Jésus commence à éprouver cette détresse à Gethsémané. En Ph 2.26, le participe décrit l’inquiétude d’Épaphrodite, qui sait que les Philippiens ont appris sa maladie.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Mc 14.33 · ἀδημονεῖν",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G87",
+    "index": 0,
+    "variante": "G0087 =",
+    "lemme": "ἀδιάκριτος",
+    "avant": {
+      "gloss_fr": "impartial",
+      "gloss_expanded_fr": "impartial",
+      "summary_fr": "impartial",
+      "definition_fr": "ἀ-διά-κριτος, -ον\n(διακρίνω), [en LXX: Pro.25:1 * ;]\n1. ne pas être séparés, mélangés, non distinguables (cf. Pr, l. avec, et voir Lft., Ignat. Eph., §3).\n2. sans incertitude (Hort, en l., mais voir MM, VGT, voir mot): Jas.3:17.\n† (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "impartiale ou sans hésitation",
+      "gloss_expanded_fr": "impartiale ou sans hésitation",
+      "summary_fr": "impartiale ou sans hésitation",
+      "definition_fr": "Adjectif appliqué à la sagesse d’en haut en Jc 3.17. « Impartiale » est une lecture possible dans la liste des qualités relationnelles. Abbott–Smith rapporte aussi l’interprétation « sans incertitude ». Le choix entre ces traductions reste discuté.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Jc 3.17 · ἀδιάκριτος",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/80-Jas-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/80-Jas-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G98",
+    "index": 0,
+    "variante": "G0098 =",
+    "lemme": "Ἀδραμυττηνός",
+    "avant": {
+      "gloss_fr": "Adramyttium",
+      "gloss_expanded_fr": "Adramyttium",
+      "summary_fr": "Adramyttium",
+      "definition_fr": "Ἁδραμυντηνός (T, Rec. Ἀδραμυττηνός), -ή,-όν,\nd'Adramyttium, port maritime de Mysia: Act.27:2.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "d’Adramytte, ville portuaire de Mysie",
+      "gloss_expanded_fr": "d’Adramytte, ville portuaire de Mysie",
+      "summary_fr": "d’Adramytte, ville portuaire de Mysie",
+      "definition_fr": "Adjectif qui rattache à la ville portuaire d’Adramytte, en Mysie. En Ac 27.2, le datif neutre s’accorde avec πλοίῳ et qualifie le navire dans lequel le groupe de Paul embarque.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ac 27.2 · Ἀδραμυττηνῷ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G99",
+    "index": 0,
+    "variante": "G0099 =",
+    "lemme": "Ἀδρίας",
+    "avant": {
+      "gloss_fr": "Mer Adriatique",
+      "gloss_expanded_fr": "Mer Adriatique",
+      "summary_fr": "Mer Adriatique",
+      "definition_fr": "Ἁδρίας (T, Rec. Ἀδρίας), -ου, ὁ,\nla mer Adriatique, dans l'usage grec ultérieur étendu pour prendre dans toutes les eaux entre la Grèce et l'Italie: Act.27:27.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "mer d’Adria, Adriatique au sens antique",
+      "gloss_expanded_fr": "mer d’Adria, Adriatique au sens antique",
+      "summary_fr": "mer d’Adria, Adriatique au sens antique",
+      "definition_fr": "Nom de mer dont l’acception antique peut inclure des eaux plus méridionales que l’Adriatique moderne. En Ac 27.27, il désigne les eaux où le navire de Paul dérive avant le naufrage à Malte.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "TBESG / SBLGNT-MorphGNT",
+        "id": "Ac 27.27 · Ἀδρίᾳ",
+        "url": "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+        "license": "TBESG CC BY 4.0"
+      }
+    },
+    "sources_consultees": [
+      "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "https://github.com/morphgnt/sblgnt/blob/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt"
+    ],
+    "controleur": "Codex"
+  }
+]

@@ -19,8 +19,11 @@ CORRECTIONS = {
     "Acts.14.10": [
         ([("droit", ["G3723"])], [("droit", ["G3717"])]),
     ],
-    # SBLGNT, Actes 17.27 : καί γε rendu par la locution « bien que ».
+    # SBLGNT, Actes 17.27 : γε reste implicite dans εἰ ἄρα γε.
+    # La seconde combinaison καί γε est rendue par « bien que ».
     "Acts.17.27": [
+        ([("qu’", ["G1487"]), ("ils s’", []), ("efforçassent", ["G1065"])],
+         [("qu’", ["G1487"]), ("", ["G1065"]), ("ils s’efforçassent", [])]),
         ([(", bien ", []), ("qu’", ["G2534"])],
          [(", ", []), ("bien qu’", ["G2534"])]),
     ],
@@ -63,6 +66,79 @@ CORRECTIONS = {
     "Job.5.5": [
         ([("viennent", ["H3947"]), (" l’enlever ", [])],
          [("viennent ", []), ("l’enlever", ["H3947"]), (" ", [])]),
+    ],
+    # 2 Chroniques 7.8 : גָּדוֹל מְאֹד qualifie la multitude.
+    # Le toponyme ou l’entrée de Hamath est rendu par « environs de Hamath ».
+    "2Chr.7.8": [
+        ([("grande", ["H3966"]), (" ", []), ("multitude", ["H6951"]),
+          (" était ", []), ("venue", ["H1419"])],
+         [("grande", ["H1419", "H3966"]), (" ", []), ("multitude", ["H6951"]),
+          (" était venue", [])]),
+    ],
+    # Jérémie 10.22 : בָּאָה au féminin qualifie שְׁמוּעָה.
+    "Jer.10.22": [
+        ([("Voici, une ", []), ("rumeur", ["H8052"]), (" se ", []),
+          ("fait", ["H6963"]), (" ", []), ("entendre", ["H935"]),
+          ("\u202f; ", []), ("C’", ["H2009"]), ("est un ", [])],
+         [("Voici", ["H2009"]), (", une ", []), ("rumeur", ["H6963", "H8052"]),
+          (" ", []), ("se fait entendre", ["H935"]), ("\u202f; C’est un ", [])]),
+        ([("vient", ["H776"]), (" du ", []), ("septentrion", ["H6828"])],
+         [("vient ", []), ("du septentrion", ["H776", "H6828"])]),
+    ],
+    # Ésaïe 41.10 : אֲנִי est le sujet. Les deux אַף restent implicites.
+    "Isa.41.10": [
+        ([("car", ["H3588"]), (" je ", []), ("suis", ["H589"]), (" ", []), ("avec", ["H5973"])],
+         [("car", ["H3588"]), (" ", []), ("je", ["H589"]), (" suis ", []), ("avec", ["H5973"])]),
+        ([("car", ["H3588"]), (" je ", []), ("suis", ["H589"]), (" ton ", []), ("Dieu", ["H430"])],
+         [("car", ["H3588"]), (" ", []), ("je", ["H589"]), (" suis ton ", []), ("Dieu", ["H430"])]),
+        ([("viens", ["H637"]), (" à ton ", []), ("secours", ["H5826"]),
+          (", ", []), ("Je", ["H637"]), (" te ", []), ("soutiens", ["H8551"])],
+         [("", ["H637"]), ("viens à ton secours", ["H5826"]), (", ", []),
+          ("", ["H637"]), ("Je te ", []), ("soutiens", ["H8551"])]),
+    ],
+    # Ésaïe 41.14 : אֲנִי עֲזַרְתִּיךְ, « Je viens à ton secours ».
+    "Isa.41.14": [
+        ([("\u202f; Je ", []), ("viens", ["H589"]), (" à ton ", []), ("secours", ["H5826"])],
+         [("\u202f; ", []), ("Je", ["H589"]), (" ", []), ("viens à ton secours", ["H5826"])]),
+    ],
+    # Ecclésiaste 2.24 : גַּם זֹה puis הִיא sont rendus par « cela aussi ».
+    "Eccl.2.24": [
+        ([("et", ["H1571"]), (" à ", []), ("faire", ["H7200"]), (" ", []), ("jouir", ["H7200"])],
+         [("et à ", []), ("faire jouir", ["H7200"])]),
+        ([("j’", ["H589"]), ("ai vu que ", []), ("cela", ["H2090"]), (" ", []), ("aussi", ["H3588"]),
+          (" ", []), ("vient", ["H1931"])],
+         [("j’", ["H589"]), ("ai ", []), ("vu", ["H7200"]), (" ", []), ("que", ["H3588"]), (" ", []),
+          ("cela", ["H2090", "H1931"]), (" ", []), ("aussi", ["H1571"]), (" vient", [])]),
+    ],
+    # Juges 16.5–6,15 : בַּמֶּה est l’interrogatif rendu « d’où ».
+    "Judg.16.5": [
+        ([(" d’où lui ", []), ("vient", ["H4100"])],
+         [(" ", []), ("d’où", ["H4100"]), (" lui vient", [])]),
+    ],
+    "Judg.16.6": [
+        ([(", d’où ", []), ("vient", ["H4100"])],
+         [(", ", []), ("d’où", ["H4100"]), (" vient", [])]),
+    ],
+    "Judg.16.15": [
+        ([(" d’où ", []), ("vient", ["H4100"])],
+         [(" ", []), ("d’où", ["H4100"]), (" vient", [])]),
+    ],
+    # Ecclésiaste 7.10 : מֶה הָיָה, « D’où vient ».
+    "Eccl.7.10": [
+        ([("\u00a0: D’où ", []), ("vient", ["H4100"]), (" ", []), ("que", ["H1961"])],
+         [("\u00a0: ", []), ("D’où", ["H4100"]), (" ", []), ("vient", ["H1961"]), (" que", [])]),
+    ],
+    # Genèse 42.14 : le second אמר est le participe discursif implicite.
+    "Gen.42.14": [
+        ([("viens", ["H559"]), (" ", []), ("de", ["H413"]), (" vous le ", []),
+          ("dire", ["H1696"]), (",", ["H834"])],
+         [("viens de ", []), ("vous", ["H413"]), (" le ", []), ("dire", ["H1696"]),
+          ("", ["H559"]), (",", ["H834"])]),
+    ],
+    # Zacharie 13.6 : בֵּין יָדֶיךָ, « aux mains » dans la Segond.
+    "Zech.13.6": [
+        ([(" as aux ", []), ("mains", ["H3027"])],
+         [(" as ", []), ("aux", ["H996"]), (" ", []), ("mains", ["H3027"])]),
     ],
     # Genèse 17.20 : אֹתוֹ reprend Ismaël comme objet de « bénirai ».
     # L’intensification מְאֹד מְאֹד est rendue par « à l’infini ».
@@ -148,6 +224,16 @@ CORRECTIONS = {
         ([("vient", ["G1537"]), (" des ", []), ("hommes", ["G444"])],
          [("vient ", []), ("des", ["G1537"]), (" ", []), ("hommes", ["G444"])]),
     ],
+    # Romains 2.29 : ἐξ ἀνθρώπων, « des hommes ».
+    "Rom.2.29": [
+        ([("vient", ["G1537"]), (" ", []), ("pas", ["G3756"]), (" des ", [])],
+         [("vient ", []), ("pas", ["G3756"]), (" ", []), ("des", ["G1537"]), (" ", [])]),
+    ],
+    # Galates 6.1 : le premier καί a une nuance concessive implicite.
+    "Gal.6.1": [
+        ([("vient", ["G2532"]), (" à être ", []), ("surpris", ["G4301"])],
+         [("", ["G2532"]), ("vient à être surpris", ["G4301"])]),
+    ],
     # Luc.15.8 : la seconde δραχμή est reprise par le pronom partitif.
     "Luke.15.8": [
         ([(", et qu’elle en ", []), ("perde", ["G622"]), (" ", []), ("une", ["G1520"]), (",", ["G1406"])],
@@ -228,6 +314,20 @@ CORRECTIONS = {
           (" ", []), ("exhortez", ["G3560"]), ("-", ["G4146"])],
          [(" ", []), ("abondamment", ["G4146"]), ("\u202f; ", []), ("instruisez", ["G1321"]),
           ("-vous ", []), ("et", ["G2532"]), (" ", []), ("exhortez", ["G3560"]), ("-", [])]),
+    ],
+    # Le numéro G1489 correspond à l’expression entière εἴ γε.
+    "2Cor.5.3": [
+        ([("si", ["G1489"]), (" du moins nous sommes ", [])],
+         [("si du moins", ["G1489"]), (" nous sommes ", [])]),
+    ],
+    "Eph.3.2": [
+        ([("si du ", []), ("moins", ["G1489"])], [("si du moins", ["G1489"])]),
+    ],
+    "Eph.4.21": [
+        ([("si du ", []), ("moins", ["G1489"])], [("si du moins", ["G1489"])]),
+    ],
+    "Col.1.23": [
+        ([("si du ", []), ("moins", ["G1489"])], [("si du moins", ["G1489"])]),
     ],
     # Héb.7.27 : τοῦτο γὰρ ἐποίησεν, « car ceci, il l’a fait ».
     "Heb.7.27": [

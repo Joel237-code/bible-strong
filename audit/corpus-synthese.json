@@ -2,45 +2,44 @@
   "compteurs": {
     "variantes_trouvees_dans_source_externe": 18224,
     "variantes_controlees_automatiquement": 18224,
-    "variantes_avec_signalement": 2017,
-    "variantes_avec_redaction_documentee_reutilisable": 1912,
-    "variantes_au_statut_corrige": 1828,
+    "variantes_avec_signalement": 994,
+    "variantes_avec_redaction_documentee_reutilisable": 2099,
+    "variantes_au_statut_corrige": 1989,
     "translitterations_divergentes_deja_documentees": 36,
-    "references_lexicales_lsj_retrouvees": 1237,
-    "variantes_integralement_verifiees": 4,
-    "variantes_francaises_corrigees_delta_documente": 1880,
-    "variantes_examinees_semantiquement_preuve_active": 1915,
-    "variantes_au_statut_ambigu": 91,
-    "variantes_au_statut_bloque": 3,
-    "associations_controlees_contextuellement_registre_integral": 12
+    "references_lexicales_lsj_retrouvees": 1234,
+    "variantes_integralement_verifiees": 11,
+    "variantes_francaises_corrigees_delta_documente": 4361,
+    "variantes_examinees_semantiquement_preuve_active": 2102,
+    "variantes_au_statut_ambigu": 119,
+    "variantes_au_statut_bloque": 1,
+    "associations_controlees_contextuellement_registre_integral": 25
   },
   "signaux_lexicaux": {
-    "definition_calque_possible": 1009,
-    "glose_fr_identique_a_source": 865,
+    "statut:ambigu": 119,
+    "glose_fr_identique_a_source": 855,
     "terme_sensible_prioritaire": 17,
-    "statut:bloqué": 3,
     "lemme_absent": 1,
-    "statut:ambigu": 91,
     "redaction_historique_differente": 1,
-    "glose_fragment_anglais_possible": 122
+    "statut:bloqué": 1,
+    "definition_calque_possible": 2
   },
   "priorites": {
-    "a_trier": 1906,
-    "controle_structurel_sans_signalement": 16207,
-    "difficile": 111
+    "controle_structurel_sans_signalement": 17230,
+    "difficile": 137,
+    "a_trier": 857
   },
   "associations": {
+    "associations_modifiees_au_rendu": 0,
     "versets_controles_automatiquement": 31170,
     "texte_concatene_divergent": 0,
-    "associations_controlees_automatiquement": 422864,
-    "associations_effectives_controlees_automatiquement": 422859,
-    "associations_modifiees_au_rendu": 27,
-    "H:lemme_ou_strong_present_dans_le_verset": 282101,
-    "segment_vide": 9054,
+    "associations_controlees_automatiquement": 422865,
+    "associations_effectives_controlees_automatiquement": 422865,
+    "H:lemme_ou_strong_present_dans_le_verset": 282106,
+    "segment_vide": 9059,
     "ponctuation_seule": 2042,
     "H:non_retrouve_a_reference_identique": 6653,
     "H:reference_source_non_appariee": 1300,
-    "G:lemme_ou_strong_present_dans_le_verset": 118407,
+    "G:lemme_ou_strong_present_dans_le_verset": 118408,
     "G:non_retrouve_a_reference_identique": 14015,
     "G:reference_source_non_appariee": 383,
     "paires_verset_strong_divergentes": 0,
@@ -55,7 +54,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 118,
+      "signalees": 82,
       "derniere": [
         "G731",
         0
@@ -68,7 +67,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 146,
+      "signalees": 104,
       "derniere": [
         "G1458",
         0
@@ -81,7 +80,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 93,
+      "signalees": 54,
       "derniere": [
         "G2197",
         1
@@ -94,7 +93,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 162,
+      "signalees": 125,
       "derniere": [
         "G2895",
         0
@@ -107,7 +106,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 149,
+      "signalees": 110,
       "derniere": [
         "G3723",
         0
@@ -120,7 +119,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 97,
+      "signalees": 54,
       "derniere": [
         "G4457",
         0
@@ -133,7 +132,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 128,
+      "signalees": 101,
       "derniere": [
         "G5185",
         0
@@ -146,7 +145,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 133,
+      "signalees": 66,
       "derniere": [
         "G6305",
         0
@@ -159,7 +158,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 158,
+      "signalees": 37,
       "derniere": [
         "G7059",
         0
@@ -172,7 +171,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 158,
+      "signalees": 20,
       "derniere": [
         "G7810",
         0
@@ -185,7 +184,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 144,
+      "signalees": 28,
       "derniere": [
         "G8560",
         0
@@ -198,7 +197,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 152,
+      "signalees": 22,
       "derniere": [
         "G9310",
         0
@@ -211,7 +210,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 116,
+      "signalees": 24,
       "derniere": [
         "H200",
         0
@@ -237,7 +236,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 24,
+      "signalees": 17,
       "derniere": [
         "H1700",
         0
@@ -250,7 +249,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 27,
+      "signalees": 22,
       "derniere": [
         "H2450",
         0
@@ -263,7 +262,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 24,
+      "signalees": 15,
       "derniere": [
         "H3200",
         0
@@ -276,7 +275,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 25,
+      "signalees": 14,
       "derniere": [
         "H3950",
         0
@@ -289,7 +288,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 17,
+      "signalees": 9,
       "derniere": [
         "H4700",
         0
@@ -302,7 +301,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 28,
+      "signalees": 17,
       "derniere": [
         "H5450",
         0
@@ -315,7 +314,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 24,
+      "signalees": 15,
       "derniere": [
         "H6200",
         0
@@ -328,7 +327,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 21,
+      "signalees": 10,
       "derniere": [
         "H6950",
         0
@@ -341,7 +340,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 22,
+      "signalees": 17,
       "derniere": [
         "H7700",
         0
@@ -354,7 +353,7 @@
         0
       ],
       "variantes": 750,
-      "signalees": 30,
+      "signalees": 13,
       "derniere": [
         "H8450",
         0
@@ -367,7 +366,7 @@
         0
       ],
       "variantes": 224,
-      "signalees": 7,
+      "signalees": 4,
       "derniere": [
         "H8674",
         0

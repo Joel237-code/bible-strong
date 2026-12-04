@@ -1,0 +1,2528 @@
+[
+  {
+    "strong": "G2",
+    "index": 0,
+    "variante": "G0002 = the Greek of",
+    "lemme": "Ἀαρών",
+    "avant": {
+      "definition_fr": "Ἀαρών (Hébreux. אַהֲרוֹן ), indicl. (en FFJ, -ῶνος),\nC'est vrai.Exo.4:14, al.): Luk.1:5, Act.7:40, Heb.5:4, 7:11, 9:4.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἀαρών (Hébreux. אַהֲרוֹן ), indicl. (en FFJ, -ῶνος),\nAaron (Exo.4:14, al.): Luk.1:5, Act.7:40, Heb.5:4, 7:11, 9:4.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0002 = the Greek of",
+      "source_sha256": "1e9727cc1a351db74309e305d488861f1b6bdaff24b5e7325e919067145e9e33",
+      "corrections": [
+        {
+          "source": "Aaron (",
+          "avant": "C’est vrai.",
+          "après": "Aaron (",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G142",
+    "index": 0,
+    "variante": "G0142 =",
+    "lemme": "αἴρω",
+    "avant": {
+      "definition_fr": "αἴρω,\n[en LXX principalement pour נשׂא, également pour לקח, etc.;]\n1. pour soulever, prendre, soulever ou dessiner : Jhn.8:59 11:41, Act.27:17C'est vrai.\n2. porter : Mat.4:6 16 h 24, al.\n3. à supporter ou à enlever, à emporter, à enlever: Mat.21:21, Jhn.19:31, 1Co.5:12 6:15 (voir Lft., Notes, 216), al; de l'enlèvement du péché par Christ, Jhn.1:29, 1Jn.3:5. (cf. ἀπ᾽, ἐξ-, ἐπ-, μετ-, συν-, ὑπερ-αίρω) Pour les exx. de π., voir MM, VGT, voir mot)\n(AS)"
+    },
+    "après": {
+      "definition_fr": "αἴρω,\n[en LXX principalement pour נשׂא, également pour לקח, etc.;]\n1. pour soulever, prendre, soulever ou dessiner : Jhn.8:59 11:41, Act.27:17, et ailleurs.\n2. porter : Mat.4:6 16 h 24, al.\n3. à supporter ou à enlever, à emporter, à enlever: Mat.21:21, Jhn.19:31, 1Co.5:12 6:15 (voir Lft., Notes, 216), al; de l'enlèvement du péché par Christ, Jhn.1:29, 1Jn.3:5. (cf. ἀπ᾽, ἐξ-, ἐπ-, μετ-, συν-, ὑπερ-αίρω) Pour les exx. de π., voir MM, VGT, voir mot)\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0142",
+      "source_sha256": "c06e281e5b5fac20099841f7be8d18ed1598783cb60b4c3d5f0bdf17f0539c97",
+      "corrections": [
+        {
+          "source": "Act.27:17, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1045",
+    "index": 0,
+    "variante": "G1045 = the Greek of",
+    "lemme": "Γάδ",
+    "avant": {
+      "definition_fr": "Γάδ, ὁ, Indecl. (Heb. גָּד),\nC'est vrai.Gen.30:11 49:13, al.): Rev.7:5.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Γάδ, ὁ, Indecl. (Heb. גָּד),\nGad (Gen.30:11 49:13, al.): Rev.7:5.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1045 = the Greek of",
+      "source_sha256": "e6b249ce8c32af1192c25c281c23da5ef3cecd33e6275851369ce874653e2238",
+      "corrections": [
+        {
+          "source": "Gad (",
+          "avant": "C’est vrai.",
+          "après": "Gad (",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1093",
+    "index": 0,
+    "variante": "G1093G = a Meaning of",
+    "lemme": "γῆ",
+    "avant": {
+      "definition_fr": "γῆ, γῆς, ἡ,\n[en LXX pour אֲדָמָה , אֶרֶץ, etc.;]\n1. la terre, le monde: Luk.21:35, Act.1:8, Heb.11:13, Rev.3:10, al.; en face de οὐρανός, Mat.5:18 11:25, Mrk.13:27C'est vrai.\n2. terre;\n(a) en face de la mer ou de l'eau: Mrk.4:1, Luk.5:3, Jhn.6:21, al.;\nb) en tant que sujets de culture: Mat.13:5, Mrk.4:8, Luk.13:7, Heb.6:7, al.;\n(avec) le sol : Mat.10:29, Mrk.8:6, Luk.24:5, Jhn.8:6, al.;\n(d) une région, un pays : Luk.4:25, Rom.9:28, Jas.5:17; γῆ Ἰσραήλ, Mat.2:20, 21; Χαλδαίων, Act.7:4; ἡ Ἰουδαία γῆ, Jhn.3:22; avec génie de la ou des personnes, Act.7:3.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "γῆ, γῆς, ἡ,\n[en LXX pour אֲדָמָה , אֶרֶץ, etc.;]\n1. la terre, le monde: Luk.21:35, Act.1:8, Heb.11:13, Rev.3:10, al.; en face de οὐρανός, Mat.5:18 11:25, Mrk.13:27, et ailleurs.\n2. terre;\n(a) en face de la mer ou de l'eau: Mrk.4:1, Luk.5:3, Jhn.6:21, al.;\nb) en tant que sujets de culture: Mat.13:5, Mrk.4:8, Luk.13:7, Heb.6:7, al.;\n(avec) le sol : Mat.10:29, Mrk.8:6, Luk.24:5, Jhn.8:6, al.;\n(d) une région, un pays : Luk.4:25, Rom.9:28, Jas.5:17; γῆ Ἰσραήλ, Mat.2:20, 21; Χαλδαίων, Act.7:4; ἡ Ἰουδαία γῆ, Jhn.3:22; avec génie de la ou des personnes, Act.7:3.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1093G = a Meaning of",
+      "source_sha256": "17d696364337f46e665a810c335036d0c0323846aaabca1e90ac2ef6ffe73601",
+      "corrections": [
+        {
+          "source": "Mrk.13:27, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1093",
+    "index": 1,
+    "variante": "G1093H = a Meaning of",
+    "lemme": "γῆ",
+    "avant": {
+      "definition_fr": "γῆ, γῆς, ἡ,\n[en LXX pour אֲדָמָה , אֶרֶץ, etc.;]\n1. la terre, le monde: Luk.21:35, Act.1:8, Heb.11:13, Rev.3:10, al.; en face de οὐρανός, Mat.5:18 11:25, Mrk.13:27C'est vrai.\n2. terre;\n(a) en face de la mer ou de l'eau: Mrk.4:1, Luk.5:3, Jhn.6:21, al.;\nb) en tant que sujets de culture: Mat.13:5, Mrk.4:8, Luk.13:7, Heb.6:7, al.;\n(avec) le sol : Mat.10:29, Mrk.8:6, Luk.24:5, Jhn.8:6, al.;\n(d) une région, un pays : Luk.4:25, Rom.9:28, Jas.5:17; γῆ Ἰσραήλ, Mat.2:20, 21; Χαλδαίων, Act.7:4; ἡ Ἰουδαία γῆ, Jhn.3:22; avec génie de la ou des personnes, Act.7:3.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "γῆ, γῆς, ἡ,\n[en LXX pour אֲדָמָה , אֶרֶץ, etc.;]\n1. la terre, le monde: Luk.21:35, Act.1:8, Heb.11:13, Rev.3:10, al.; en face de οὐρανός, Mat.5:18 11:25, Mrk.13:27, et ailleurs.\n2. terre;\n(a) en face de la mer ou de l'eau: Mrk.4:1, Luk.5:3, Jhn.6:21, al.;\nb) en tant que sujets de culture: Mat.13:5, Mrk.4:8, Luk.13:7, Heb.6:7, al.;\n(avec) le sol : Mat.10:29, Mrk.8:6, Luk.24:5, Jhn.8:6, al.;\n(d) une région, un pays : Luk.4:25, Rom.9:28, Jas.5:17; γῆ Ἰσραήλ, Mat.2:20, 21; Χαλδαίων, Act.7:4; ἡ Ἰουδαία γῆ, Jhn.3:22; avec génie de la ou des personnes, Act.7:3.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1093H = a Meaning of",
+      "source_sha256": "17d696364337f46e665a810c335036d0c0323846aaabca1e90ac2ef6ffe73601",
+      "corrections": [
+        {
+          "source": "Mrk.13:27, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1093",
+    "index": 2,
+    "variante": "G1093I =",
+    "lemme": "γῆ",
+    "avant": {
+      "definition_fr": "γῆ, γῆς, ἡ,\n[en LXX pour אֲדָמָה , אֶרֶץ, etc.;]\n1. la terre, le monde: Luk.21:35, Act.1:8, Heb.11:13, Rev.3:10, al.; en face de οὐρανός, Mat.5:18 11:25, Mrk.13:27C'est vrai.\n2. terre;\n(a) en face de la mer ou de l'eau: Mrk.4:1, Luk.5:3, Jhn.6:21, al.;\nb) en tant que sujets de culture: Mat.13:5, Mrk.4:8, Luk.13:7, Heb.6:7, al.;\n(avec) le sol : Mat.10:29, Mrk.8:6, Luk.24:5, Jhn.8:6, al.;\n(d) une région, un pays : Luk.4:25, Rom.9:28, Jas.5:17; γῆ Ἰσραήλ, Mat.2:20, 21; Χαλδαίων, Act.7:4; ἡ Ἰουδαία γῆ, Jhn.3:22; avec génie de la ou des personnes, Act.7:3.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "γῆ, γῆς, ἡ,\n[en LXX pour אֲדָמָה , אֶרֶץ, etc.;]\n1. la terre, le monde: Luk.21:35, Act.1:8, Heb.11:13, Rev.3:10, al.; en face de οὐρανός, Mat.5:18 11:25, Mrk.13:27, et ailleurs.\n2. terre;\n(a) en face de la mer ou de l'eau: Mrk.4:1, Luk.5:3, Jhn.6:21, al.;\nb) en tant que sujets de culture: Mat.13:5, Mrk.4:8, Luk.13:7, Heb.6:7, al.;\n(avec) le sol : Mat.10:29, Mrk.8:6, Luk.24:5, Jhn.8:6, al.;\n(d) une région, un pays : Luk.4:25, Rom.9:28, Jas.5:17; γῆ Ἰσραήλ, Mat.2:20, 21; Χαλδαίων, Act.7:4; ἡ Ἰουδαία γῆ, Jhn.3:22; avec génie de la ou des personnes, Act.7:3.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1093I",
+      "source_sha256": "17d696364337f46e665a810c335036d0c0323846aaabca1e90ac2ef6ffe73601",
+      "corrections": [
+        {
+          "source": "Mrk.13:27, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1453",
+    "index": 0,
+    "variante": "G1453 =",
+    "lemme": "ἐγείρω",
+    "avant": {
+      "definition_fr": "ἐγείρω, [en LXX pour קוּם, etc. ;] trans. (impérat. ἔγειρε utilisés de manière intransitive, Mat.9:5, Mrk.2:11, al.);\n1. pour se réveiller, se réveiller du sommeil : Mrk.4:38, Act.12:7; métaphoriquement, de l'éveil spirituel, Rom.13:11 (passage) Eph.5:14; passer., pour être excité, se réveiller: Mat.25:7, Mrk.4:27; ἀπὸ τ. ὕπνου, Mat.1:24.\n2. Freq. en NT, pour ressusciter des morts : νεκρούς, Jhn.5:21, Act.26:8, 2Co.1:9; ἐκ νεκρῶν, Jhn.12:1, Act.3:15, Rom.8:11, al.; passe, ressuscite de la mort: Mat.11:5, Luk.7:22, Jhn.2:22, Rom.6:9, al.; ἀπὸ τ. νεκρῶν, Mat.14:2C'est vrai.\n3. À la fin de Gk.,\n(a) de lever, de s'asseoir, de mentir, de maladie; mi. et passer., de lever: Mat.9:5, 7 Mrk.1:31 9:27 10:49, al.; redondant, comme Heb. קוּם, Mat.2:15 9:19, Rev.11:1 (voir Dalman, 23f);\n(b) pour soulever, faire apparaître : Act.13:22 (cf. Jdg.2:18); τέκνα, Mat.3:9; passer., pour apparaître: Mat.11:11, Mrk.13:22C'est vrai.\n4. pour réveiller, remuer; passer., se lever contre: Mat.24:7, Mrk.13:8.\n5. De bâtiments, pour élever : τ. ναόν, Jhn.2:19, 20 (cf. Deu.16:22, Sir.49:13); (cf. δι-, ἐξ-, συν-εγείρω, et V. Cremer, 224).\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐγείρω, [en LXX pour קוּם, etc. ;] trans. (impérat. ἔγειρε utilisés de manière intransitive, Mat.9:5, Mrk.2:11, al.);\n1. pour se réveiller, se réveiller du sommeil : Mrk.4:38, Act.12:7; métaphoriquement, de l'éveil spirituel, Rom.13:11 (passage) Eph.5:14; passer., pour être excité, se réveiller: Mat.25:7, Mrk.4:27; ἀπὸ τ. ὕπνου, Mat.1:24.\n2. Freq. en NT, pour ressusciter des morts : νεκρούς, Jhn.5:21, Act.26:8, 2Co.1:9; ἐκ νεκρῶν, Jhn.12:1, Act.3:15, Rom.8:11, al.; passe, ressuscite de la mort: Mat.11:5, Luk.7:22, Jhn.2:22, Rom.6:9, al.; ἀπὸ τ. νεκρῶν, Mat.14:2, et ailleurs.\n3. À la fin de Gk.,\n(a) de lever, de s'asseoir, de mentir, de maladie; mi. et passer., de lever: Mat.9:5, 7 Mrk.1:31 9:27 10:49, al.; redondant, comme Heb. קוּם, Mat.2:15 9:19, Rev.11:1 (voir Dalman, 23f);\n(b) pour soulever, faire apparaître : Act.13:22 (cf. Jdg.2:18); τέκνα, Mat.3:9; passer., pour apparaître: Mat.11:11, Mrk.13:22, et ailleurs.\n4. pour réveiller, remuer; passer., se lever contre: Mat.24:7, Mrk.13:8.\n5. De bâtiments, pour élever : τ. ναόν, Jhn.2:19, 20 (cf. Deu.16:22, Sir.49:13); (cf. δι-, ἐξ-, συν-εγείρω, et V. Cremer, 224).\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1453",
+      "source_sha256": "fe36f88cb48f4d20140ed49401ae7a9e0c44e04121e95b4ac65dbe1e4b23fb5b",
+      "corrections": [
+        {
+          "source": "Mat.14:2, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Mrk.13:22, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1473",
+    "index": 0,
+    "variante": "G1473 =",
+    "lemme": "ἐγώ",
+    "avant": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1473",
+      "source_sha256": "213eed418a224e0d9205ed23daf6a69bb077c78ff9822bba85e6dc7ee849f471",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1564",
+    "index": 0,
+    "variante": "G1564 =",
+    "lemme": "ἐκεῖθεν",
+    "avant": {
+      "definition_fr": "ἐκεῖθεν\n[en LXX principalement pour שָׁם ;]\n1. du lieu, de là : Mat.4:21, Mrk.6:1C'est vrai.\n2. De temps, par la suite (voir: κἀκεῖθεν).\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐκεῖθεν\n[en LXX principalement pour שָׁם ;]\n1. du lieu, de là : Mat.4:21, Mrk.6:1, et ailleurs.\n2. De temps, par la suite (voir: κἀκεῖθεν).\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1564",
+      "source_sha256": "25d9b9987cd19412f62eb8ced4ceb422f6ef3c380e87e4fa11d7e9962b548b8b",
+      "corrections": [
+        {
+          "source": "Mrk.6:1, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1700",
+    "index": 0,
+    "variante": "G1700 = a Form of",
+    "lemme": "ἐμοῦ",
+    "avant": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1700 = a Form of",
+      "source_sha256": "213eed418a224e0d9205ed23daf6a69bb077c78ff9822bba85e6dc7ee849f471",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G1803",
+    "index": 0,
+    "variante": "G1803 =",
+    "lemme": "ἕξ",
+    "avant": {
+      "definition_fr": "ἕξ, οἱ, αἱ, τά\nen Inde,\nsix : Mat.17:1, Luk.13:14C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἕξ, οἱ, αἱ, τά\nen Inde,\nsix : Mat.17:1, Luk.13:14, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G1803",
+      "source_sha256": "dd7d687a735ca8b17c2571d30b5ba4e0d9c7ca695717ac5966f2db8b8acf9519",
+      "corrections": [
+        {
+          "source": "Luk.13:14, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2193",
+    "index": 0,
+    "variante": "G2193 =",
+    "lemme": "ἕως",
+    "avant": {
+      "definition_fr": "ἕως,\nparticule relative (Done latin, usque),\nexprimant le terminus ad quem (cf. Burton, §321ff.).\nI. En conjonction;\n1. jusqu'à, jusqu'à;\n(a) d'un fait dans le passé, avec indic.: Mat.2:9, al (Wis.10:14, al.);\n(b) ἕως ἄν, avec sous-catégorie: Mat.2:13 5:18, Mrk.6:10, al; sans ἄν (M. Pr., 168f.; Lft., Notes, 115), Mrk.14:32 (Burton, §325), Luk.12:59, 2Th.2:7, al.;\n(avec) avec indic., présent (Burton, §328; BL, §65, 10): Mrk.6:45, Jhn.21:22, 23 1Ti.4:13.\n2. C. indic., aussi longtemps que, pendant (Burton, §327): Jhn.9:4 (Plat., Phaedo, 89c).\nII. En tant qu'adverbe (principalement dans les écrivains tardifs).\n1. Du temps, jusqu'à, jusqu'au;\n(a) en tant que préparation avec génie (BL, §40, 6; M, Pr., 99): τ. ἡμέρας, Mat.26:29, Luk.1:80, Rom.11:8, al.; ὥρας, Mat.27:45, al.; τέλους, 1Co.1:8, 2Co.1:13; τ. νῦν, Mat.24:21, Mrk.13:19 (1Ma.2:33); ἐτῶν ὀγ(sur le terrain, notes, 49f), Luk.2:37; τ. ἐλθεῖν, Act.8:40; avant les noms et les événements, Mat.1:17 2:15, Luk.11:51, Jas.5:7, al.;\nb) avant οὗ, ὅτου, avec la force d'un conjc. (Burton, §330; M, Pr., 91);\n(α) ἕ. οὗ (Hdt., ii, 143; Plut., al.): avec indicateurs, Mat.1:25 (WH br., οὗ) 13:33, al.; avec sous-jc. aor., Mat.14:22, al.;\n(β) ἔ. ὅτου: avec sous-jc., Luk.13:8; avec indicateurs, Mat.5:25 (jusqu'à ce que), Jhn.9:18;\n(avec) avec adv. (ἔ. ὀψέ, Thuc, iii, 108: ἄρτι, Mat.11:12, Jhn.2:10, 1Co.4:13, al.; πότε (M, Pr. 107), Mat.17:17, Mrk.9:19, Jhn.10:24C'est vrai.\n2. De lieu, jusqu'à, même à, à (Arist., al.);\n(a) en tant que préparation avec génie (voir ci-dessus): Mt 1123, Lk 1015, al.;\nb) avec adv. (BL, §40, 6) : ἄνω, Jhn.2:7; ἔσω, Mrk.14:54; κάτω, Mat.27:51, Mrk.15:38; ὧδε, Luk.23:5;\n(avec) avec prép. : ἔξω, Act.21:5; πρός, Luk.24:50 (Domaines, notes, 83).\n3. Quantité, mesure, etc.: Mat.18:21, Mrk.6:23, Luk.22:51C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἕως,\nparticule relative (Done latin, usque),\nexprimant le terminus ad quem (cf. Burton, §321ff.).\nI. En conjonction;\n1. jusqu'à, jusqu'à;\n(a) d'un fait dans le passé, avec indic.: Mat.2:9, al (Wis.10:14, al.);\n(b) ἕως ἄν, avec sous-catégorie: Mat.2:13 5:18, Mrk.6:10, al; sans ἄν (M. Pr., 168f.; Lft., Notes, 115), Mrk.14:32 (Burton, §325), Luk.12:59, 2Th.2:7, al.;\n(avec) avec indic., présent (Burton, §328; BL, §65, 10): Mrk.6:45, Jhn.21:22, 23 1Ti.4:13.\n2. C. indic., aussi longtemps que, pendant (Burton, §327): Jhn.9:4 (Plat., Phaedo, 89c).\nII. En tant qu'adverbe (principalement dans les écrivains tardifs).\n1. Du temps, jusqu'à, jusqu'au;\n(a) en tant que préparation avec génie (BL, §40, 6; M, Pr., 99): τ. ἡμέρας, Mat.26:29, Luk.1:80, Rom.11:8, al.; ὥρας, Mat.27:45, al.; τέλους, 1Co.1:8, 2Co.1:13; τ. νῦν, Mat.24:21, Mrk.13:19 (1Ma.2:33); ἐτῶν ὀγ(sur le terrain, notes, 49f), Luk.2:37; τ. ἐλθεῖν, Act.8:40; avant les noms et les événements, Mat.1:17 2:15, Luk.11:51, Jas.5:7, al.;\nb) avant οὗ, ὅτου, avec la force d'un conjc. (Burton, §330; M, Pr., 91);\n(α) ἕ. οὗ (Hdt., ii, 143; Plut., al.): avec indicateurs, Mat.1:25 (WH br., οὗ) 13:33, al.; avec sous-jc. aor., Mat.14:22, al.;\n(β) ἔ. ὅτου: avec sous-jc., Luk.13:8; avec indicateurs, Mat.5:25 (jusqu'à ce que), Jhn.9:18;\n(avec) avec adv. (ἔ. ὀψέ, Thuc, iii, 108: ἄρτι, Mat.11:12, Jhn.2:10, 1Co.4:13, al.; πότε (M, Pr. 107), Mat.17:17, Mrk.9:19, Jhn.10:24, et ailleurs.\n2. De lieu, jusqu'à, même à, à (Arist., al.);\n(a) en tant que préparation avec génie (voir ci-dessus): Mt 1123, Lk 1015, al.;\nb) avec adv. (BL, §40, 6) : ἄνω, Jhn.2:7; ἔσω, Mrk.14:54; κάτω, Mat.27:51, Mrk.15:38; ὧδε, Luk.23:5;\n(avec) avec prép. : ἔξω, Act.21:5; πρός, Luk.24:50 (Domaines, notes, 83).\n3. Quantité, mesure, etc.: Mat.18:21, Mrk.6:23, Luk.22:51, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2193",
+      "source_sha256": "9cd8947a11aad759ce84ecaa91010c5ebc48708c1b961478f9836e154abd782a",
+      "corrections": [
+        {
+          "source": "Jhn.10:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Luk.22:51, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2248",
+    "index": 0,
+    "variante": "G2248 = a Form of",
+    "lemme": "ἡμᾶς",
+    "avant": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2248 = a Form of",
+      "source_sha256": "213eed418a224e0d9205ed23daf6a69bb077c78ff9822bba85e6dc7ee849f471",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2249",
+    "index": 0,
+    "variante": "G2249 = a Form of",
+    "lemme": "ἡμεῖς",
+    "avant": {
+      "definition_fr": "ἡμεῖς, voir: ἐγώ.\nἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἡμεῖς, voir: ἐγώ.\nἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2249 = a Form of",
+      "source_sha256": "e11359630b826265eac66caa0b51a2145b2042439c1bc8f9dfbd7ed8edbb0f4b",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2254",
+    "index": 0,
+    "variante": "G2254 = a Form of",
+    "lemme": "ἡμῖν",
+    "avant": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2254 = a Form of",
+      "source_sha256": "213eed418a224e0d9205ed23daf6a69bb077c78ff9822bba85e6dc7ee849f471",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2257",
+    "index": 0,
+    "variante": "G2257 = a Form of",
+    "lemme": "ἡμῶν",
+    "avant": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2257 = a Form of",
+      "source_sha256": "213eed418a224e0d9205ed23daf6a69bb077c78ff9822bba85e6dc7ee849f471",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2424",
+    "index": 0,
+    "variante": "G2424G =",
+    "lemme": "Ἰησοῦς",
+    "avant": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24C'est vrai.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24, et ailleurs.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2424G",
+      "source_sha256": "525c196c7c47258e4e84328f7d103539ce37ec957cf93c7faeb05dcfecd4568d",
+      "corrections": [
+        {
+          "source": "Mrk.1:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2424",
+    "index": 1,
+    "variante": "G2424H = a Name of",
+    "lemme": "Ἰησοῦς",
+    "avant": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24C'est vrai.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24, et ailleurs.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2424H = a Name of",
+      "source_sha256": "525c196c7c47258e4e84328f7d103539ce37ec957cf93c7faeb05dcfecd4568d",
+      "corrections": [
+        {
+          "source": "Mrk.1:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2424",
+    "index": 2,
+    "variante": "G2424I = the Greek of",
+    "lemme": "Ἰησοῦς",
+    "avant": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24C'est vrai.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24, et ailleurs.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2424I = the Greek of",
+      "source_sha256": "525c196c7c47258e4e84328f7d103539ce37ec957cf93c7faeb05dcfecd4568d",
+      "corrections": [
+        {
+          "source": "Mrk.1:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2424",
+    "index": 3,
+    "variante": "G2424J = a Name of",
+    "lemme": "Ἰησοῦς",
+    "avant": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24C'est vrai.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰησοῦς, -οῦDative, les avocats.οῦ, accusatif, -οῦν (Hébreux. יֵשׁוּעַ , יְהֹשֻׁעַ , יְהוֹשׁוּעַ),\n1. JÉSUS : Mat.1:21, al.; ὁ Ἰ, ib. 3:13, al.; Ἰ. Χριστός, ib. 1:1, Mrk.1:1, al.; Χρ. Ἰ., Rom.2:26, al.; κύριος Ἰ., Act.28:31, al.; Ἰησοῦ, voc., Mrk.1:24, et ailleurs.\nJoshua : Act.7:45, Heb.4:8.\n3. Jésus, fils d'Éliézer: Luk.3:28.\n4. Jésus, surnommé Justus : Col.4:11.\n5. voir : βαραββᾶς.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2424J = a Name of",
+      "source_sha256": "525c196c7c47258e4e84328f7d103539ce37ec957cf93c7faeb05dcfecd4568d",
+      "corrections": [
+        {
+          "source": "Mrk.1:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2448",
+    "index": 0,
+    "variante": "G2448 = the Greek of",
+    "lemme": "Ἰουδά",
+    "avant": {
+      "definition_fr": "Ἰούδα, (a) Ἰουδαῖος, ὁ, un Juif: Jhn.4:9, Act.18:24, Rom.2:28; pl., Rev.2:9 3:9; οἱ Ἰ., Mat.2:2, Mrk.7:3, Jhn.2:6, al.; Ἰ. τε καὶ Ἕλληνες, Act.14:1, al.; κ. προσήλυτοι, Act.2:10; ἔθνη τε κ. Ἰ., Act.14:5; οἱ κατὰ τὰ ἔθνη, Act.21:21; des chrétiens juifs, Gal.2:13; de la classe dirigeante qui s'est opposée à Jésus, Jhn.1:19 2:18 5:10 11:8 13:33, al.;\n(b) Ἰουδαία, -ας, ἡ (Sc. γῆ, χώρα, voir. Jhn.3:22, Mrk.1:5), (Hébreux. יְהוּדָה), Judæa: Mat.2:1, Luk.1:5, Jhn.4:3C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰούδα, (a) Ἰουδαῖος, ὁ, un Juif: Jhn.4:9, Act.18:24, Rom.2:28; pl., Rev.2:9 3:9; οἱ Ἰ., Mat.2:2, Mrk.7:3, Jhn.2:6, al.; Ἰ. τε καὶ Ἕλληνες, Act.14:1, al.; κ. προσήλυτοι, Act.2:10; ἔθνη τε κ. Ἰ., Act.14:5; οἱ κατὰ τὰ ἔθνη, Act.21:21; des chrétiens juifs, Gal.2:13; de la classe dirigeante qui s'est opposée à Jésus, Jhn.1:19 2:18 5:10 11:8 13:33, al.;\n(b) Ἰουδαία, -ας, ἡ (Sc. γῆ, χώρα, voir. Jhn.3:22, Mrk.1:5), (Hébreux. יְהוּדָה), Judæa: Mat.2:1, Luk.1:5, Jhn.4:3, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2448 = the Greek of",
+      "source_sha256": "c1e93d1852687a5d38ef7366295ffdd8780f3fb1ac14aad2775121d8f499f7be",
+      "corrections": [
+        {
+          "source": "Jhn.4:3, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2453",
+    "index": 0,
+    "variante": "G2453G = the Greek of",
+    "lemme": "Ἰουδαῖος",
+    "avant": {
+      "definition_fr": "Ἰουδαῖος, -αία, -αῖον\n(Ἰούδας),\nJuive : ἀνήρ, Act.10:28 22:3; ἄνθρωπος, Act.21:39; ψευδοπροφήτης, 13:6; ἀσχιερεύς, 19:14; γυνή, 16:1 24:24; γῆ, Jhn.3:22; χώρα, Mrk.1:5. Sur le fond,\n(a) Ἰουδαῖος, ὁ, un Juif: Jhn.4:9, Act.18:24, Rom.2:28; pl., Rev.2:9 3:9; οἱ Ἰ., Mat.2:2, Mrk.7:3, Jhn.2:6, al.; Ἰ. τε καὶ Ἕλληνες, Act.14:1, al.; κ. προσήλυτοι, Act.2:10; ἔθνη τε κ. Ἰ., Act.14:5; οἱ κατὰ τὰ ἔθνη, Act.21:21; des chrétiens juifs, Gal.2:13; de la classe dirigeante qui s'est opposée à Jésus, Jhn.1:19 2:18 5:10 11:8 13:33, al.;\n(b) Ἰουδαία, -ας, ἡ (Sc. γῆ, χώρα, voir. Jhn.3:22, Mrk.1:5), (Hébreux. יְהוּדָה), Judæa: Mat.2:1, Luk.1:5, Jhn.4:3C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰουδαῖος, -αία, -αῖον\n(Ἰούδας),\nJuive : ἀνήρ, Act.10:28 22:3; ἄνθρωπος, Act.21:39; ψευδοπροφήτης, 13:6; ἀσχιερεύς, 19:14; γυνή, 16:1 24:24; γῆ, Jhn.3:22; χώρα, Mrk.1:5. Sur le fond,\n(a) Ἰουδαῖος, ὁ, un Juif: Jhn.4:9, Act.18:24, Rom.2:28; pl., Rev.2:9 3:9; οἱ Ἰ., Mat.2:2, Mrk.7:3, Jhn.2:6, al.; Ἰ. τε καὶ Ἕλληνες, Act.14:1, al.; κ. προσήλυτοι, Act.2:10; ἔθνη τε κ. Ἰ., Act.14:5; οἱ κατὰ τὰ ἔθνη, Act.21:21; des chrétiens juifs, Gal.2:13; de la classe dirigeante qui s'est opposée à Jésus, Jhn.1:19 2:18 5:10 11:8 13:33, al.;\n(b) Ἰουδαία, -ας, ἡ (Sc. γῆ, χώρα, voir. Jhn.3:22, Mrk.1:5), (Hébreux. יְהוּדָה), Judæa: Mat.2:1, Luk.1:5, Jhn.4:3, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2453G = the Greek of",
+      "source_sha256": "0c106f2072a763bd56fe260fbac6430c64023364ccf523dc0bdb0a8905a0f90f",
+      "corrections": [
+        {
+          "source": "Jhn.4:3, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2476",
+    "index": 0,
+    "variante": "G2476 =",
+    "lemme": "ἵστημι",
+    "avant": {
+      "definition_fr": "ἵστημι, et dans les écrivains tardifs, aussi ἱστάνω (Veitch, voir mot; Bl., §23, 2; M, Pr., 55), [en LXX principalement pour עמד, קוּם, également pour נצב Bonjour. יצב (En milliers de dollars des États-Unis)\nI. Trans, dans pres., impf., fut. et 1 aor. acte. et dans les temps du col.\n1. faire pour se tenir, placer, mettre, mettre en place, établir, nommer: avec l'accusatif de personne(s), Mrk.7:9, Act.1:23 6:13 17:31, Heb.10:9; ID. avant ἐπί, avec localisation accusative, Mat.4:5, Luk.4:9; ἐν μέσῳ, Mat.18:2, Mrk.9:36, Jhn.8:[3]; ἐνώπιον, Act.6:6; παρ᾽ ἑαυτῷ, Luk.9:47; ἐκ δεξιῶν, Mat.25:33; au milieu, pour se placer, pour se tenir : Rev.18:15; ainsi passent aussi., à faire debout, à tenir: Mat.2:9, Luk.11:18 19:8, 2Co.13:1C'est vrai.\n2. à mettre dans un équilibre, à peser (cl.; LXX pour שׁקל, Isa.46:6, al.): Mat.26:15,\nII. Intrans., en pf., plpf. (avec sens du présent et impf.; M, Pr., 147f.) et 2 aor. acte., de se tenir, de se maintenir, de rester immobile: Mat.20:32 26:73, Mrk.10:49, Luk.8:44, Jhn.1:35 3:29, Act.16:9, al.; avant ἐν, Mat.6:5, al.; ἐνώπιον, Act.10:30, al.; πρός, avec local datif, Jhn.18:16; ἐπί, avec un loc. genitif, Luk.6:17, Act.5:23 25:10, al.; ἔμπροσθεν, Mat.27:11; κύκλῳ, Rev.7:11; ἐκ δεξιῶν, Luk.1:11; ἐπί, avec accusatif, Mat.13:2, Rev.3:20; παρά, Luk.5:2; ἐκεῖ, Mrk.11:5; ὧδε, Mrk.9:1; ὅπου, Mrk.13:14; ἔξω, Mat.12:46; μακρόθεν, Luk.18:13; πόρρωθεν, Luk.17:12. Métaphorique, pour se tenir prêt, tenir ferme, être ferme: 1Co.7:37 10:12, Eph.6:11, 13 14, Col.4:12; τ. πίστει, Rom.11:20; ἐν τ. ἀληθείᾳ, Jhn.8:44; εν τ. χάριτι, Rom.5:2; ἐν τ. εὐαγγελίῳ, 1Co.15:1 (cf. ἀν-, ἐπ-ἀν-, ἐξ-ἀν, ἀνθ-, ἀφ-, δι-, ἐν-, ἐξ-, ἐπ- (-μαι), ἐφ-, κατ-ἐφ-, συν-ἐφ-, καθ-, ἀντι-καθ-, ἀπο-καθ-, μεθ-, παρ-, περι-, προ-, συν-ίστημι).\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἵστημι, et dans les écrivains tardifs, aussi ἱστάνω (Veitch, voir mot; Bl., §23, 2; M, Pr., 55), [en LXX principalement pour עמד, קוּם, également pour נצב Bonjour. יצב (En milliers de dollars des États-Unis)\nI. Trans, dans pres., impf., fut. et 1 aor. acte. et dans les temps du col.\n1. faire pour se tenir, placer, mettre, mettre en place, établir, nommer: avec l'accusatif de personne(s), Mrk.7:9, Act.1:23 6:13 17:31, Heb.10:9; ID. avant ἐπί, avec localisation accusative, Mat.4:5, Luk.4:9; ἐν μέσῳ, Mat.18:2, Mrk.9:36, Jhn.8:[3]; ἐνώπιον, Act.6:6; παρ᾽ ἑαυτῷ, Luk.9:47; ἐκ δεξιῶν, Mat.25:33; au milieu, pour se placer, pour se tenir : Rev.18:15; ainsi passent aussi., à faire debout, à tenir: Mat.2:9, Luk.11:18 19:8, 2Co.13:1, et ailleurs.\n2. à mettre dans un équilibre, à peser (cl.; LXX pour שׁקל, Isa.46:6, al.): Mat.26:15,\nII. Intrans., en pf., plpf. (avec sens du présent et impf.; M, Pr., 147f.) et 2 aor. acte., de se tenir, de se maintenir, de rester immobile: Mat.20:32 26:73, Mrk.10:49, Luk.8:44, Jhn.1:35 3:29, Act.16:9, al.; avant ἐν, Mat.6:5, al.; ἐνώπιον, Act.10:30, al.; πρός, avec local datif, Jhn.18:16; ἐπί, avec un loc. genitif, Luk.6:17, Act.5:23 25:10, al.; ἔμπροσθεν, Mat.27:11; κύκλῳ, Rev.7:11; ἐκ δεξιῶν, Luk.1:11; ἐπί, avec accusatif, Mat.13:2, Rev.3:20; παρά, Luk.5:2; ἐκεῖ, Mrk.11:5; ὧδε, Mrk.9:1; ὅπου, Mrk.13:14; ἔξω, Mat.12:46; μακρόθεν, Luk.18:13; πόρρωθεν, Luk.17:12. Métaphorique, pour se tenir prêt, tenir ferme, être ferme: 1Co.7:37 10:12, Eph.6:11, 13 14, Col.4:12; τ. πίστει, Rom.11:20; ἐν τ. ἀληθείᾳ, Jhn.8:44; εν τ. χάριτι, Rom.5:2; ἐν τ. εὐαγγελίῳ, 1Co.15:1 (cf. ἀν-, ἐπ-ἀν-, ἐξ-ἀν, ἀνθ-, ἀφ-, δι-, ἐν-, ἐξ-, ἐπ- (-μαι), ἐφ-, κατ-ἐφ-, συν-ἐφ-, καθ-, ἀντι-καθ-, ἀπο-καθ-, μεθ-, παρ-, περι-, προ-, συν-ίστημι).\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2476",
+      "source_sha256": "eb5583cce324b68832d47e958c134bd185c26ff324630155fe133c8b19eedaad",
+      "corrections": [
+        {
+          "source": "2Co.13:1, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2486",
+    "index": 0,
+    "variante": "G2486 =",
+    "lemme": "ἰχθύς",
+    "avant": {
+      "definition_fr": "ἰχθύς, -ύoς, ὁ\n[en LXX pour דָּג, דָּגָה ;]\nun poisson: Mat.7:10, Mrk.6:38C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἰχθύς, -ύoς, ὁ\n[en LXX pour דָּג, דָּגָה ;]\nun poisson: Mat.7:10, Mrk.6:38, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2486",
+      "source_sha256": "322feed58ba5b88ccef6eb3a5f397c4ed51aa0c8c5efe356e2126ac3ff9939b1",
+      "corrections": [
+        {
+          "source": "Mrk.6:38, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 0,
+    "variante": "G2501G =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501G",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 1,
+    "variante": "G2501H =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501H",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 2,
+    "variante": "G2501I =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501I",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 3,
+    "variante": "G2501J =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501J",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 4,
+    "variante": "G2501K =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501K",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 5,
+    "variante": "G2501L =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501L",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 6,
+    "variante": "G2501M =",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501M",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2501",
+    "index": 7,
+    "variante": "G2501N = the Greek of",
+    "lemme": "Ἰωσήφ",
+    "avant": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46C'est vrai.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἰωσήφ En Inde.\n(FlJ, Ἰώσηπος, -ου), ὁ (Hébreux. יוֹסֵף),\nJoseph;\n1. le Fils de Jacob: Jhn.4:5, Act.7:9, 13-14 7:18, Heb.11:21-22, Rev.7:8.\n2. Dans la généalogie de notre Seigneur,\n(a) le fils de Matthias : Luk.3:24;\nb) le fils Joram : Luk.3:30.\n3. Le mari de Marie, la mère du Seigneur Mat.1:16 - Oui. Luk.1:27, Jhn.1:46, et ailleurs.\n4. Un des frères de notre Seigneur (voir: ἀδελφός): Mat.13:55.\n5. Fils de Marie : Mat.27:56 (-σῆς, WH, mg, VR).\n6. Joseph d'Arimambæa : Mat.27:57, 59, Mrk.15:43, 45, Luk.23:50, Jhn.19:38.\n7. voir: Βαρνάβας.\n8. voir: Βαρσαβᾶς\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2501N = the Greek of",
+      "source_sha256": "727bc326107041e0cfb16972ab58bdda2767a7bfb51e848dc840eb422a570597",
+      "corrections": [
+        {
+          "source": "Jhn.1:46, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2504",
+    "index": 0,
+    "variante": "G2504 = a Combination of",
+    "lemme": "κἀγώ",
+    "avant": {
+      "definition_fr": "κἀγώ Voir: ἐγώ.\nἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7C'est vrai.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "κἀγώ Voir: ἐγώ.\nἐγώ, génie, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitique) μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς,\nd'une ou de plusieurs personnes\nI.\n(a) Le nom est habituellement emphatique, lorsqu'il est exprimé en subjc, comme dans Mat.3:11, Mrk.1:8, Luk.3:16, al. Mais souvent il n'y a pas d'accent apparent, comme Mat.10:16, Jhn.10:17; ἰδοὺ ἐ. (= Héb. הִנֵּנִי, voir. 1Ki.3:8), Act.9:10; ἐ. (comme Heb. אֲנִי), je le suis, Jhn.1:23 (LXX), Act.7:32 (LXX).\n(b) Les formes enclitiques (voir supr.) sont utilisées avec des noms, des adjectifs, des verbes, des adverbes, où il n'y a pas d'accent : ἐν τ. πατρί μου, Jhn.14:20; μου τ. λόγους, Mat.7:24; ὀπίσω μου, Mat.3:11; ἰσχυρότερός μου, ib.; λέγει μοι, Rev.5:5; aussi avec la préparation. πρός, comme Mrk.9:19, al. Les formes complètes (ἐμοῦ, etc.) sont utilisés avec les autres prépositions, comme δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., aussi pour mettre l'accent, comme Luk.10:16, Jhn.7:23, Mrk.14:7, et ailleurs.\n(avec) Le génie μου et ἡμῶν sont souvent utilisés pour le poss. pronoms ἐμός, ἡμέτερος: τ. λαόν μου, Mat.2:6; μου τῂ ἀπιστιᾳ, Mrk.9:24.\n(d) τί ἐμοὶ καὶ σοί ( = Héb. מַה־לִי וָלָךְ, Jdg.11:12, al.), c'est-à-dire ce que nous avons en commun: Mat.8:29, Mrk.1:24, 5:7, Luk.8:28, Jhn.2:4; τί γάρ μοι, 1Co.5:2.\n(e) Échange de ἐγώ et ἡμεῖς, fréquent en π., apparaît dans Pauline Epp. (voir M, Pr., 86f., M, Th., 131f.).\n(f) κἀγώ (= καὶ ἐγώ) et moi, même moi, je: Mat.2:8, Luk.2:48, Jhn.6:56, Rom.3:7, 1Co.7:40, al.; κἀγώ . . . καί, les deux . . . et, Jhn.7:28.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2504 = a Combination of",
+      "source_sha256": "8d8352e1be9ecdb45a8ce4576bf5fe842ac3f8d1ed0a0cfc12b3c2c8e324f7fe",
+      "corrections": [
+        {
+          "source": "Mrk.14:7, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2815",
+    "index": 0,
+    "variante": "G2815 =",
+    "lemme": "Κλήμης",
+    "avant": {
+      "definition_fr": "Κλήμης, -εντος, ὁ\nC'est vrai. Php.4:3.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Κλήμης, -εντος, ὁ\nClément : Php.4:3.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2815",
+      "source_sha256": "7d69103f60ad925415e57768d8e34f4ace088b61c81c1ad52a8a5edc9057cd10",
+      "corrections": [
+        {
+          "source": "Clement:",
+          "avant": "C’est vrai.",
+          "après": "Clément :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2921",
+    "index": 0,
+    "variante": "G2921 =",
+    "lemme": "Κρίσπος",
+    "avant": {
+      "definition_fr": "Κρίσπος, -ου, ὁ\nC'est vrai. Act.18:8, 1Co.1:14.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Κρίσπος, -ου, ὁ\nCrispus : Act.18:8, 1Co.1:14.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2921",
+      "source_sha256": "682a5efde3a48212c3a4eed30d7f4689f2c7f20f7acfc75fbad053278957397b",
+      "corrections": [
+        {
+          "source": "Crispus:",
+          "avant": "C’est vrai.",
+          "après": "Crispus :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2962",
+    "index": 0,
+    "variante": "G2962G =",
+    "lemme": "κύριος",
+    "avant": {
+      "definition_fr": "κύριος, -α, -ον (également -ος, -ον),\n[en LXX (subst.) principalement pour יהוה, également pour בַּעַל , אָדוֹן, etc.;]\nayant un pouvoir (κῦρος) ou autorité; comme subst., ὁ κ., seigneur, maître;\n1. en général: avec génie de la chose(s), Mat.9:38 20:8, Mrk.12:9 13:35, Luk.19:33; τ. σαββάτου, Mat.12:8, Mrk.2:28, Luk.6:5; avec génie de la ou des personnes, δούλου, etc., Mat.10:24, Luk.14:21, Act.16:16, al.; absol, en face de οἱ δοῦλοι, Eph.6:5, 9 al., de l'empereur (Deiss., LAE, 161), Act.25:26; θεοὶ πολλοὶ καὶ κ. πολλοί, 1Co.8:5; d'un mari, 1Pe.3:6; en tant que titre de respect pour les maîtres, les enseignants, les magistrats, etc., Mat.13:27 16:22 27:63, Mrk.7:28, Luk.5:12, Jhn.4:11, Act.9:5C'est vrai.\n2. Comme un titre divin (fréquemment dans π.; Deiss., LAE, 353 ss.); dans NT,\n(a) de Dieu : ὁ κ., Mat.5:33, Mrk.5:19, Luk.1:6, Act.7:33, Heb.8:2, Jas.4:15, al.; anarth. (Bl., §46, 6) Mat.21:9, Mrk.13:20, Luk.1:17, Heb.7:21, 1Pe.1:25, al.; κ. τ. οὐρανοῦ καὶ τ. γῆς, Mat.11:25; τ. κυριευόντων, 1Ti.6:15; κ. ὁ θεός, Mat.4:7, 10 Al.; ID. avant παντοκράτωρ, Rev.4:8; κ. σαβαώθ, Rom.9:29; (ὁ) ἄγγελος κυρίου, Mat.1:20 2:13, Luk.1:11, al.; πνεῦμα κυρίου, Luk.4:18, Act.8:39;\n(b) du Christ : Mat.21:3, Mrk.11:3, Luk.1:43 20:44, al.; de Jésus après sa résurrection (Dalman, Paroles, 330), Act.10:36, Rom.14:8, 1Cie 7:22, Eph.4:5, al.; ὁ κ. μου, Jhn.20:28; ὁ κ. Ἰησοῦς, Act.1:21, 1Co.11:23, al.; id. avant Χριστός, Eph.1:2, al.; ὁ κ. ἡμῶν, 1Ti.1:14, Heb.7:14, al.; ID. avant Ἰησοῦς, 1Th.3:11, Heb.13:20, al.; Χριστός, Rom.16:18; Ἰ Χ., 1Co.1:2, 1Th.1:3, al.; Ἰ. Χ. (Χ. Ἰ) ὁ κ. (ἡμῶν), Rom.1:4, Col.2:6, Eph.3:11, al.; ὁ κ. καὶ ὁ σωτὴρ, 2Pe.3:2; ID. avant Ἰ. Χ., ib. 18; anarth., 1Co.7:22, 25 Jas.5:4, al.; κ. κυρίων, Rev.19:16; avec préparation, ἀπὸ (κατὰ, πρὸς, σὺν, etc.) κ., Col.3:24C'est vrai.\nSYN: voir: δεσπότης. (AS)"
+    },
+    "après": {
+      "definition_fr": "κύριος, -α, -ον (également -ος, -ον),\n[en LXX (subst.) principalement pour יהוה, également pour בַּעַל , אָדוֹן, etc.;]\nayant un pouvoir (κῦρος) ou autorité; comme subst., ὁ κ., seigneur, maître;\n1. en général: avec génie de la chose(s), Mat.9:38 20:8, Mrk.12:9 13:35, Luk.19:33; τ. σαββάτου, Mat.12:8, Mrk.2:28, Luk.6:5; avec génie de la ou des personnes, δούλου, etc., Mat.10:24, Luk.14:21, Act.16:16, al.; absol, en face de οἱ δοῦλοι, Eph.6:5, 9 al., de l'empereur (Deiss., LAE, 161), Act.25:26; θεοὶ πολλοὶ καὶ κ. πολλοί, 1Co.8:5; d'un mari, 1Pe.3:6; en tant que titre de respect pour les maîtres, les enseignants, les magistrats, etc., Mat.13:27 16:22 27:63, Mrk.7:28, Luk.5:12, Jhn.4:11, Act.9:5, et ailleurs.\n2. Comme un titre divin (fréquemment dans π.; Deiss., LAE, 353 ss.); dans NT,\n(a) de Dieu : ὁ κ., Mat.5:33, Mrk.5:19, Luk.1:6, Act.7:33, Heb.8:2, Jas.4:15, al.; anarth. (Bl., §46, 6) Mat.21:9, Mrk.13:20, Luk.1:17, Heb.7:21, 1Pe.1:25, al.; κ. τ. οὐρανοῦ καὶ τ. γῆς, Mat.11:25; τ. κυριευόντων, 1Ti.6:15; κ. ὁ θεός, Mat.4:7, 10 Al.; ID. avant παντοκράτωρ, Rev.4:8; κ. σαβαώθ, Rom.9:29; (ὁ) ἄγγελος κυρίου, Mat.1:20 2:13, Luk.1:11, al.; πνεῦμα κυρίου, Luk.4:18, Act.8:39;\n(b) du Christ : Mat.21:3, Mrk.11:3, Luk.1:43 20:44, al.; de Jésus après sa résurrection (Dalman, Paroles, 330), Act.10:36, Rom.14:8, 1Cie 7:22, Eph.4:5, al.; ὁ κ. μου, Jhn.20:28; ὁ κ. Ἰησοῦς, Act.1:21, 1Co.11:23, al.; id. avant Χριστός, Eph.1:2, al.; ὁ κ. ἡμῶν, 1Ti.1:14, Heb.7:14, al.; ID. avant Ἰησοῦς, 1Th.3:11, Heb.13:20, al.; Χριστός, Rom.16:18; Ἰ Χ., 1Co.1:2, 1Th.1:3, al.; Ἰ. Χ. (Χ. Ἰ) ὁ κ. (ἡμῶν), Rom.1:4, Col.2:6, Eph.3:11, al.; ὁ κ. καὶ ὁ σωτὴρ, 2Pe.3:2; ID. avant Ἰ. Χ., ib. 18; anarth., 1Co.7:22, 25 Jas.5:4, al.; κ. κυρίων, Rev.19:16; avec préparation, ἀπὸ (κατὰ, πρὸς, σὺν, etc.) κ., Col.3:24, et ailleurs.\nSYN: voir: δεσπότης. (AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2962G",
+      "source_sha256": "69289e70f1f340468c70a9f7e71a6fcae14d05cb998e51f84fe04b0bcd6ab7d6",
+      "corrections": [
+        {
+          "source": "Act.9:5, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Col.3:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2962",
+    "index": 1,
+    "variante": "G2962H = a Meaning of",
+    "lemme": "κύριος",
+    "avant": {
+      "definition_fr": "κύριος, -α, -ον (également -ος, -ον),\n[en LXX (subst.) principalement pour יהוה, également pour בַּעַל , אָדוֹן, etc.;]\nayant un pouvoir (κῦρος) ou autorité; comme subst., ὁ κ., seigneur, maître;\n1. en général: avec génie de la chose(s), Mat.9:38 20:8, Mrk.12:9 13:35, Luk.19:33; τ. σαββάτου, Mat.12:8, Mrk.2:28, Luk.6:5; avec génie de la ou des personnes, δούλου, etc., Mat.10:24, Luk.14:21, Act.16:16, al.; absol, en face de οἱ δοῦλοι, Eph.6:5, 9 al., de l'empereur (Deiss., LAE, 161), Act.25:26; θεοὶ πολλοὶ καὶ κ. πολλοί, 1Co.8:5; d'un mari, 1Pe.3:6; en tant que titre de respect pour les maîtres, les enseignants, les magistrats, etc., Mat.13:27 16:22 27:63, Mrk.7:28, Luk.5:12, Jhn.4:11, Act.9:5C'est vrai.\n2. Comme un titre divin (fréquemment dans π.; Deiss., LAE, 353 ss.); dans NT,\n(a) de Dieu : ὁ κ., Mat.5:33, Mrk.5:19, Luk.1:6, Act.7:33, Heb.8:2, Jas.4:15, al.; anarth. (Bl., §46, 6) Mat.21:9, Mrk.13:20, Luk.1:17, Heb.7:21, 1Pe.1:25, al.; κ. τ. οὐρανοῦ καὶ τ. γῆς, Mat.11:25; τ. κυριευόντων, 1Ti.6:15; κ. ὁ θεός, Mat.4:7, 10 Al.; ID. avant παντοκράτωρ, Rev.4:8; κ. σαβαώθ, Rom.9:29; (ὁ) ἄγγελος κυρίου, Mat.1:20 2:13, Luk.1:11, al.; πνεῦμα κυρίου, Luk.4:18, Act.8:39;\n(b) du Christ : Mat.21:3, Mrk.11:3, Luk.1:43 20:44, al.; de Jésus après sa résurrection (Dalman, Paroles, 330), Act.10:36, Rom.14:8, 1Cie 7:22, Eph.4:5, al.; ὁ κ. μου, Jhn.20:28; ὁ κ. Ἰησοῦς, Act.1:21, 1Co.11:23, al.; id. avant Χριστός, Eph.1:2, al.; ὁ κ. ἡμῶν, 1Ti.1:14, Heb.7:14, al.; ID. avant Ἰησοῦς, 1Th.3:11, Heb.13:20, al.; Χριστός, Rom.16:18; Ἰ Χ., 1Co.1:2, 1Th.1:3, al.; Ἰ. Χ. (Χ. Ἰ) ὁ κ. (ἡμῶν), Rom.1:4, Col.2:6, Eph.3:11, al.; ὁ κ. καὶ ὁ σωτὴρ, 2Pe.3:2; ID. avant Ἰ. Χ., ib. 18; anarth., 1Co.7:22, 25 Jas.5:4, al.; κ. κυρίων, Rev.19:16; avec préparation, ἀπὸ (κατὰ, πρὸς, σὺν, etc.) κ., Col.3:24C'est vrai.\nSYN: voir: δεσπότης. (AS)"
+    },
+    "après": {
+      "definition_fr": "κύριος, -α, -ον (également -ος, -ον),\n[en LXX (subst.) principalement pour יהוה, également pour בַּעַל , אָדוֹן, etc.;]\nayant un pouvoir (κῦρος) ou autorité; comme subst., ὁ κ., seigneur, maître;\n1. en général: avec génie de la chose(s), Mat.9:38 20:8, Mrk.12:9 13:35, Luk.19:33; τ. σαββάτου, Mat.12:8, Mrk.2:28, Luk.6:5; avec génie de la ou des personnes, δούλου, etc., Mat.10:24, Luk.14:21, Act.16:16, al.; absol, en face de οἱ δοῦλοι, Eph.6:5, 9 al., de l'empereur (Deiss., LAE, 161), Act.25:26; θεοὶ πολλοὶ καὶ κ. πολλοί, 1Co.8:5; d'un mari, 1Pe.3:6; en tant que titre de respect pour les maîtres, les enseignants, les magistrats, etc., Mat.13:27 16:22 27:63, Mrk.7:28, Luk.5:12, Jhn.4:11, Act.9:5, et ailleurs.\n2. Comme un titre divin (fréquemment dans π.; Deiss., LAE, 353 ss.); dans NT,\n(a) de Dieu : ὁ κ., Mat.5:33, Mrk.5:19, Luk.1:6, Act.7:33, Heb.8:2, Jas.4:15, al.; anarth. (Bl., §46, 6) Mat.21:9, Mrk.13:20, Luk.1:17, Heb.7:21, 1Pe.1:25, al.; κ. τ. οὐρανοῦ καὶ τ. γῆς, Mat.11:25; τ. κυριευόντων, 1Ti.6:15; κ. ὁ θεός, Mat.4:7, 10 Al.; ID. avant παντοκράτωρ, Rev.4:8; κ. σαβαώθ, Rom.9:29; (ὁ) ἄγγελος κυρίου, Mat.1:20 2:13, Luk.1:11, al.; πνεῦμα κυρίου, Luk.4:18, Act.8:39;\n(b) du Christ : Mat.21:3, Mrk.11:3, Luk.1:43 20:44, al.; de Jésus après sa résurrection (Dalman, Paroles, 330), Act.10:36, Rom.14:8, 1Cie 7:22, Eph.4:5, al.; ὁ κ. μου, Jhn.20:28; ὁ κ. Ἰησοῦς, Act.1:21, 1Co.11:23, al.; id. avant Χριστός, Eph.1:2, al.; ὁ κ. ἡμῶν, 1Ti.1:14, Heb.7:14, al.; ID. avant Ἰησοῦς, 1Th.3:11, Heb.13:20, al.; Χριστός, Rom.16:18; Ἰ Χ., 1Co.1:2, 1Th.1:3, al.; Ἰ. Χ. (Χ. Ἰ) ὁ κ. (ἡμῶν), Rom.1:4, Col.2:6, Eph.3:11, al.; ὁ κ. καὶ ὁ σωτὴρ, 2Pe.3:2; ID. avant Ἰ. Χ., ib. 18; anarth., 1Co.7:22, 25 Jas.5:4, al.; κ. κυρίων, Rev.19:16; avec préparation, ἀπὸ (κατὰ, πρὸς, σὺν, etc.) κ., Col.3:24, et ailleurs.\nSYN: voir: δεσπότης. (AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2962H = a Meaning of",
+      "source_sha256": "69289e70f1f340468c70a9f7e71a6fcae14d05cb998e51f84fe04b0bcd6ab7d6",
+      "corrections": [
+        {
+          "source": "Act.9:5, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Col.3:24, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G2980",
+    "index": 0,
+    "variante": "G2980 =",
+    "lemme": "λαλέω",
+    "avant": {
+      "definition_fr": "λαλέω, -ῶ,\n[en LXX principalement pour דּבר pi., aussi pour אמר, etc.;]\n1. à dire: des choses inanimées, Rev.4:1 10:4; métaphoriquement, Heb.11:4 12:24.\n2. pour parler, parler, dire : absol., Mat.9:33 12:46, Mrk.5:35, Luk.8:49; avant ὡς, 1Co.13:11, Rev.13:11; εἰς, 1Co.14:9; ἐκ, Mat.12:34; avec l'accusatif de choses, Mat.10:19, Mrk.11:32, Jhn.8:30, al.; avec dative de personne(s), Mat.12:46, Luk.24:6, Rom.7:1, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.9:18, Jhn.10:6, al.; avec préparation, πρός, μετά, περί, Mrk.6:50, Luk.1:19 2,33, al.; ἐν, ἐξ, ἀπό, Mat.13:3, Jhn.12:49 14:10, al.; λ. τ. λόγον, Mrk.8:32, al.; avant orat. dir. (non cl.), Mrk.14:31, Heb.5:5 11:18; Hébraïque (Dalman, Paroles, 25f.), ἐλάλησε λέγων, Mat.14:27, Jhn.8:12, Act.8:26C'est vrai.\nSYN.: voir: λέγω. (AS)"
+    },
+    "après": {
+      "definition_fr": "λαλέω, -ῶ,\n[en LXX principalement pour דּבר pi., aussi pour אמר, etc.;]\n1. à dire: des choses inanimées, Rev.4:1 10:4; métaphoriquement, Heb.11:4 12:24.\n2. pour parler, parler, dire : absol., Mat.9:33 12:46, Mrk.5:35, Luk.8:49; avant ὡς, 1Co.13:11, Rev.13:11; εἰς, 1Co.14:9; ἐκ, Mat.12:34; avec l'accusatif de choses, Mat.10:19, Mrk.11:32, Jhn.8:30, al.; avec dative de personne(s), Mat.12:46, Luk.24:6, Rom.7:1, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.9:18, Jhn.10:6, al.; avec préparation, πρός, μετά, περί, Mrk.6:50, Luk.1:19 2,33, al.; ἐν, ἐξ, ἀπό, Mat.13:3, Jhn.12:49 14:10, al.; λ. τ. λόγον, Mrk.8:32, al.; avant orat. dir. (non cl.), Mrk.14:31, Heb.5:5 11:18; Hébraïque (Dalman, Paroles, 25f.), ἐλάλησε λέγων, Mat.14:27, Jhn.8:12, Act.8:26, et ailleurs.\nSYN.: voir: λέγω. (AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G2980",
+      "source_sha256": "dbe5ae33d391ffdadb930e52366525e55357148decfde42a02c10d43c12c8296",
+      "corrections": [
+        {
+          "source": "Act.8:26, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3105",
+    "index": 0,
+    "variante": "G3105 =",
+    "lemme": "μαίνομαι",
+    "avant": {
+      "definition_fr": "μαίνομαι\n[en LXX: Jer.25:16 (הָלַל C'est vrai.) Jer.29:26 (שָׁגַע (p.), Wis.14:28, a). ;]\n1. pour faire rage, être furieuse.\n2. pour rave, soyez fou : Jhn.10:29, Act.12:15 26:24-25, 1Co.14:23 (cf. ἐμ-μαίνομαι).†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μαίνομαι\n[en LXX: Jer.25:16 (הָלַל hitpael) Jer.29:26 (שָׁגַע (p.), Wis.14:28, a). ;]\n1. pour faire rage, être furieuse.\n2. pour rave, soyez fou : Jhn.10:29, Act.12:15 26:24-25, 1Co.14:23 (cf. ἐμ-μαίνομαι).†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3105",
+      "source_sha256": "4d3184d290636a7903667f773647b51da3dce893654f7c0f1c3a4f69e53ac418",
+      "corrections": [
+        {
+          "source": "hith.",
+          "avant": "C’est vrai.",
+          "après": "hitpael",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3154",
+    "index": 0,
+    "variante": "G3154 =",
+    "lemme": "ματαιόω",
+    "avant": {
+      "definition_fr": "ματαιόω, -ῶ\n(μάταιος ), [en LXX: 4Ki.17:15, Jer.2:5C'est vrai. הָבַל, etc.;]\npour rendre vains, insensés; Rom.1:21.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ματαιόω, -ῶ\n(μάταιος ), [en LXX: 4Ki.17:15, Jer.2:5, et ailleurs. הָבַל, etc.;]\npour rendre vains, insensés; Rom.1:21.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3154",
+      "source_sha256": "aafcab82bd2236ae96ec0162d9333ba20425bf7df5a07127b9604862c16d9f7b",
+      "corrections": [
+        {
+          "source": "Jer.2:5, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3173",
+    "index": 0,
+    "variante": "G3173 =",
+    "lemme": "μέγας",
+    "avant": {
+      "definition_fr": "μέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4C'est vrai.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, 'ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζοναC'est vrai. μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4, et ailleurs.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, 'ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζονα, forme contractée : μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3173",
+      "source_sha256": "76c2c9e17bd65450cb6fa8a6d61d510c11d155398ccdf022a3c323c5f9020dd0",
+      "corrections": [
+        {
+          "source": "Rev.6:4, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "μείζονα, contr. μείζω",
+          "avant": "C'est vrai.",
+          "après": ", forme contractée :",
+          "nature": "forme contractée du comparatif"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3176",
+    "index": 0,
+    "variante": "G3176 =",
+    "lemme": "μέγιστος",
+    "avant": {
+      "definition_fr": "μέγιστος, voir: μέγας.\nμέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4C'est vrai.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζοναC'est vrai. μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μέγιστος, voir: μέγας.\nμέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4, et ailleurs.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζονα, forme contractée : μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3176",
+      "source_sha256": "f2c98168246dbb6ac10182e16b15b51c1ab383240c96666df39d8cc4cf167c2f",
+      "corrections": [
+        {
+          "source": "Rev.6:4, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "μείζονα, contr. μείζω",
+          "avant": "C'est vrai.",
+          "après": ", forme contractée :",
+          "nature": "forme contractée du comparatif"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3186",
+    "index": 0,
+    "variante": "G3186 = a Form of",
+    "lemme": "μειζότερος",
+    "avant": {
+      "definition_fr": "μειζότερος, voir: μέγας.\nμέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4C'est vrai.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζοναC'est vrai. μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μειζότερος, voir: μέγας.\nμέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4, et ailleurs.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζονα, forme contractée : μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3186 = a Form of",
+      "source_sha256": "c4dc0f9e4538177bdb3d56faa8d17f227c412e63b2fbcc93e46ccb9312d1e267",
+      "corrections": [
+        {
+          "source": "Rev.6:4, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "μείζονα, contr. μείζω",
+          "avant": "C'est vrai.",
+          "après": ", forme contractée :",
+          "nature": "forme contractée du comparatif"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3187",
+    "index": 0,
+    "variante": "G3187 = a Meaning of",
+    "lemme": "μείζων",
+    "avant": {
+      "definition_fr": "μείζων, voir: μέγας.\nμέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4C'est vrai.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζοναC'est vrai. μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μείζων, voir: μέγας.\nμέγας, μεγάλη, μέγα,\n[en LXX principalement pour גָּדוֹל, également pour מַרְבֶּה , רַב (incl. μείζων), רֹב (μέγιστος) ;]\ngrand;\n1. de forme externe, taille corporelle, mesure, étendue: λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4, et ailleurs.\n2. D'intensité et de degré: δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21.\n3. De rang;\n(a) des personnes: θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (voir infra), Mat.18:1 (cf. Dalman, Words, 113f.); neut. pour le masculin (Bl., §32, 1), Mat.12:6;\n(b) des choses : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (voir infra, et cf. Field, Notes, 16f.), Mat.22:36; compar. pour superl. (M, Pr., 78), 1Co.13:13.\n4.\n(a) Comparaison μείζων: Mat.11:11 23:17, al.; neut. pl., μείζονα, forme contractée : μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. 236; Bl., §11, 4), III Jo 4;\nb) superl, μέγιστος (Deiss., BS, 365), 2Pe.1:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3187 = a Meaning of",
+      "source_sha256": "ea27b729ec3573092e966c9ef1d1ce043fc6bc257f51596ea6c6f3647c7315c7",
+      "corrections": [
+        {
+          "source": "Rev.6:4, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "μείζονα, contr. μείζω",
+          "avant": "C'est vrai.",
+          "après": ", forme contractée :",
+          "nature": "forme contractée du comparatif"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3326",
+    "index": 0,
+    "variante": "G3326 =",
+    "lemme": "μετά",
+    "avant": {
+      "definition_fr": "μετά (avant voyelle) μετ᾽; sur la négligence de l'élision dans certains cas, V. WH, App., 146 b),\nprep. avec génie, accusatif (dans le poète, aussi avec dative), [en LXX pour אַחַד , עִם , אֵת, etc.].\nI. C. génie,\n1. parmi, au milieu : Mrk.1:13, Luk.22:37 (LXX, ἐν) 24:5, Jhn.18:5, al.; διωγμῶν, Mrk.10:30.\n2. De l'association et de la compagnie, avec (dans ce sens, il a progressivement remplacé σύν, dont il est beaucoup plus fréquent dans NT; cf. Bl., §42, 3): avec genitiv de personne(s), Mat.8:11 20:20 Mrk.1:29 3:7 Luk.5:30, Jhn.3:22, Gal.2:1, al. mult.; εἶναι μετά, Mat.5:25, Mrk.3:14, al.; métaphoriquement, de l'aide et de l'orientation divines, Jhn.3:2, Act.7:9, Php.4:9, al.; en face de εἶναι κατά, Mat.12:30, Luk.11:23; dans l'usage hellénistique (mais voir M, Pr., 106, 246f.), πολεμεῖν μετά = cl. π., avec datif, pour faire la guerre contre (si LXX pour נִלְחַם עִם, 1Ki.17:33), Rev.2:16, al.; avec génie de la chose(s), χαρᾶς, Mat.13:20, Mrk.4:16, al.; ὀργῆς, Mrk.3:5C'est vrai.\nII. C. accusatif,\n1. du lieu, derrière, après : Heb.9:3.\n2. De temps, après : Mat.17:1, Mrk.14:1, Luk.1:24, Act.1:5, Gal.1:18, al.; μετὰ τοῦτο, Jhn.2:12, al.; ταῦτα, Mrk.16:[12], Luk.5:27, Jhn.3:22, al; avec inf. artic. (BL, §71, 5; 72, 3), Mat.26:32, Mrk.1:14C'est vrai.\nIII. En composition,\n1. d'association ou de communauté: μεταδίδωμι, μετέχω, etc.\n2. Échange ou transfert : μεταλλάσσω, μετοικίζω, etc.\n3. après : μεταμέλομαι.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μετά (avant voyelle) μετ᾽; sur la négligence de l'élision dans certains cas, V. WH, App., 146 b),\nprep. avec génie, accusatif (dans le poète, aussi avec dative), [en LXX pour אַחַד , עִם , אֵת, etc.].\nI. C. génie,\n1. parmi, au milieu : Mrk.1:13, Luk.22:37 (LXX, ἐν) 24:5, Jhn.18:5, al.; διωγμῶν, Mrk.10:30.\n2. De l'association et de la compagnie, avec (dans ce sens, il a progressivement remplacé σύν, dont il est beaucoup plus fréquent dans NT; cf. Bl., §42, 3): avec genitiv de personne(s), Mat.8:11 20:20 Mrk.1:29 3:7 Luk.5:30, Jhn.3:22, Gal.2:1, al. mult.; εἶναι μετά, Mat.5:25, Mrk.3:14, al.; métaphoriquement, de l'aide et de l'orientation divines, Jhn.3:2, Act.7:9, Php.4:9, al.; en face de εἶναι κατά, Mat.12:30, Luk.11:23; dans l'usage hellénistique (mais voir M, Pr., 106, 246f.), πολεμεῖν μετά = cl. π., avec datif, pour faire la guerre contre (si LXX pour נִלְחַם עִם, 1Ki.17:33), Rev.2:16, al.; avec génie de la chose(s), χαρᾶς, Mat.13:20, Mrk.4:16, al.; ὀργῆς, Mrk.3:5, et ailleurs.\nII. C. accusatif,\n1. du lieu, derrière, après : Heb.9:3.\n2. De temps, après : Mat.17:1, Mrk.14:1, Luk.1:24, Act.1:5, Gal.1:18, al.; μετὰ τοῦτο, Jhn.2:12, al.; ταῦτα, Mrk.16:[12], Luk.5:27, Jhn.3:22, al; avec inf. artic. (BL, §71, 5; 72, 3), Mat.26:32, Mrk.1:14, et ailleurs.\nIII. En composition,\n1. d'association ou de communauté: μεταδίδωμι, μετέχω, etc.\n2. Échange ou transfert : μεταλλάσσω, μετοικίζω, etc.\n3. après : μεταμέλομαι.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3326",
+      "source_sha256": "b81f224f0508805a5af4ad93cde1f93a293c33f25f6fc8c590f4f02721bbc766",
+      "corrections": [
+        {
+          "source": "Mrk.3:5, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Mrk.1:14, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3404",
+    "index": 0,
+    "variante": "G3404 =",
+    "lemme": "μισέω",
+    "avant": {
+      "definition_fr": "μισέω, -ῶ\n[en LXX principalement pour שָׂנֵא ;]\nà la haine: avec l'accusatif de personne(s) Mat.5:43 24:10, Luk.1:71 6:22, 27 19:14, Jhn.7:7 15:18-19, 23-26 17:14, Tit.3:3, 1Jn.2:9 Jn 2:11 Jn 3:13 Jn 3:15 Jn 4:20 Rev.17:16; passer., Mat.10:22 24:9, Mrk.13:13, Luk.21:17; avec l'accusatif de choses, Jhn.3:20, Rom.7:15, Eph.5:29, Heb.1:9, 23 juin, Rev.2:6; passer., Rev.18:2. Comme l'Héb. שָׂנֵא est parfois trouvé avec le sens modifié de l'indifférence ou du mépris relatif d'une chose par rapport à une autre (cf. Gen.29:30-31, Deu.21:15-16, Mal.1:3C'est vrai. μ. dans le poulailler: Mat.6:24, Luk.14:26 16:13, Jhn.12:25, Rom.9:13\" (LXX) †\n(AS)"
+    },
+    "après": {
+      "definition_fr": "μισέω, -ῶ\n[en LXX principalement pour שָׂנֵא ;]\nà la haine: avec l'accusatif de personne(s) Mat.5:43 24:10, Luk.1:71 6:22, 27 19:14, Jhn.7:7 15:18-19, 23-26 17:14, Tit.3:3, 1Jn.2:9 Jn 2:11 Jn 3:13 Jn 3:15 Jn 4:20 Rev.17:16; passer., Mat.10:22 24:9, Mrk.13:13, Luk.21:17; avec l'accusatif de choses, Jhn.3:20, Rom.7:15, Eph.5:29, Heb.1:9, 23 juin, Rev.2:6; passer., Rev.18:2. Comme l'Héb. שָׂנֵא est parfois trouvé avec le sens modifié de l'indifférence ou du mépris relatif d'une chose par rapport à une autre (cf. Gen.29:30-31, Deu.21:15-16, Mal.1:3) Le verbe a probablement ce sens dans les passages suivants : Mat.6:24, Luk.14:26 16:13, Jhn.12:25, Rom.9:13\" (LXX) †\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3404",
+      "source_sha256": "bc75300fdbfa232331420c69dc7daf867c72ce3bfaf76f0622279b42e7a596c7",
+      "corrections": [
+        {
+          "source": ") so prob. μ. in the foll.:",
+          "avant": "C'est vrai. μ. dans le poulailler:",
+          "après": ") Le verbe a probablement ce sens dans les passages suivants :",
+          "nature": "introduction des références suivantes et maintien de la réserve"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3625",
+    "index": 0,
+    "variante": "G3625 =",
+    "lemme": "οἰκουμένη",
+    "avant": {
+      "definition_fr": "οἰκουμένη, -ης, ἡ\n(p.c.v.d.) οἰκέω; C'est vrai. γῆ) [en LXX principalement pour תֵּבֵל, אֶרֶץ ;]\nla terre habitée;\n(a) en cl., les pays occupés par les Grecs, comme disting. des terres barbares (Hdt., Dem., al.);\n(b) dans les autres écrivains, le monde romain : Luk.2:1, Act.11:28 24:5; par Meton., de ses habitants: Act.17:6 19:27;\n(avec) dans LXX (Psa.23:1 71:8, al.) et NT, aussi du monde habité entier: Mat.24:14, Luk.4:5 21:26, Rom.10:18, Heb.1:6, Rev.3:10 16:14; par Meton. (ut supr.), Act.17:31, Rev.12:9;\n(d) de l'âge messianique, ἡ οἰ. ἡ μέλλουσα = ὁ αἰὼ ὁ μέλλων: Heb.2:5.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "οἰκουμένη, -ης, ἡ\n(participe présent passif féminin de οἰκέω, avec γῆ sous-entendu) [en LXX principalement pour תֵּבֵל, אֶרֶץ ;]\nla terre habitée;\n(a) en cl., les pays occupés par les Grecs, comme disting. des terres barbares (Hdt., Dem., al.);\n(b) dans les autres écrivains, le monde romain : Luk.2:1, Act.11:28 24:5; par Meton., de ses habitants: Act.17:6 19:27;\n(avec) dans LXX (Psa.23:1 71:8, al.) et NT, aussi du monde habité entier: Mat.24:14, Luk.4:5 21:26, Rom.10:18, Heb.1:6, Rev.3:10 16:14; par Meton. (ut supr.), Act.17:31, Rev.12:9;\n(d) de l'âge messianique, ἡ οἰ. ἡ μέλλουσα = ὁ αἰὼ ὁ μέλλων: Heb.2:5.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3625",
+      "source_sha256": "ea887f621021ded13cb5ddfbbcdc88661f57e06a64896f9dd7af605e6203a1e7",
+      "corrections": [
+        {
+          "source": "fem. Pres. pass. ptcp. of οἰκέω; sc. γῆ",
+          "avant": "(p.c.v.d.) οἰκέω; C'est vrai. γῆ)",
+          "après": "(participe présent passif féminin de οἰκέω, avec γῆ sous-entendu)",
+          "nature": "explication grammaticale du terme sous-entendu"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3754",
+    "index": 0,
+    "variante": "G3754G =",
+    "lemme": "ὅτι",
+    "avant": {
+      "definition_fr": "ὅτι,\nconjc. (prop. neut. ὅστις).\nI. En tant que conjc, introduisant une clause objective, cela;\n1. après des verbes de voir, de connaître, de penser, de dire, de sentir: Mat.3:9 6:32 11:25, Mrk.3:28, Luk.2:49, Jhn.2:22, Act.4:13, Rom.1:13 8:38 10:9, Php.4:15, Jas.2:24, al.; elliptiquement, Jhn.6:46, Php.3:12C'est vrai.\n2. Après εἶναι (γίνεσθαι): définition d'une manifestation ou d'une personne, Jhn.3:19 16:19, Rom.9:6, 1Jn.3:16 al.; avec pron. interrog., Mat.8:27, Mrk.4:41, Luk.4:36, Jhn.4:22 al.; id. elliptiquement, Luk.2:49, Act.5:4, 9, al.;\n3. Intranslatible, avant le discours direct (ὅτι C'est vrai. Mat.7:23, Mrk.2:16, Luk.1:61, Jhn.1:20, Act.15:1, Heb.11:18, al. (sur le pléonastique ὡς ὅτι, voir: ὡς).\nII. Comme particule causale, pour cela, parce que: Mat.5:4-12, Luk.6:20, 21, J0 1:30 5:27, Act.1:5, 1Jn.4:18, Rev.3:10, al. mult.; διὰ τοῦτο ὅτι, Jhn.8:47 10:17, al.; répondre à une question (διὰ τί), Rom.9:32, al.; οὐκ ὅτι . . . ἀλλ᾽ ὅτι, Jhn.6:26 12:6.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ὅτι,\nconjc. (prop. neut. ὅστις).\nI. En tant que conjc, introduisant une clause objective, cela;\n1. après des verbes de voir, de connaître, de penser, de dire, de sentir: Mat.3:9 6:32 11:25, Mrk.3:28, Luk.2:49, Jhn.2:22, Act.4:13, Rom.1:13 8:38 10:9, Php.4:15, Jas.2:24, al.; elliptiquement, Jhn.6:46, Php.3:12, et ailleurs.\n2. Après εἶναι (γίνεσθαι): définition d'une manifestation ou d'une personne, Jhn.3:19 16:19, Rom.9:6, 1Jn.3:16 al.; avec pron. interrog., Mat.8:27, Mrk.4:41, Luk.4:36, Jhn.4:22 al.; id. elliptiquement, Luk.2:49, Act.5:4, 9, al.;\n3. Intranslatible, avant le discours direct (ὅτι de citation) : Mat.7:23, Mrk.2:16, Luk.1:61, Jhn.1:20, Act.15:1, Heb.11:18, al. (sur le pléonastique ὡς ὅτι, voir: ὡς).\nII. Comme particule causale, pour cela, parce que: Mat.5:4-12, Luk.6:20, 21, J0 1:30 5:27, Act.1:5, 1Jn.4:18, Rev.3:10, al. mult.; διὰ τοῦτο ὅτι, Jhn.8:47 10:17, al.; répondre à une question (διὰ τί), Rom.9:32, al.; οὐκ ὅτι . . . ἀλλ᾽ ὅτι, Jhn.6:26 12:6.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3754G",
+      "source_sha256": "17c0c2045ad1e1abd16427634d79fdfa9611b59c14487dc513c9092bf77c18e2",
+      "corrections": [
+        {
+          "source": "Php.3:12, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "(ὅτι recitantis):",
+          "avant": "C'est vrai.",
+          "après": "de citation) :",
+          "nature": "notation grammaticale de discours direct"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3754",
+    "index": 1,
+    "variante": "G3754H = a Meaning of",
+    "lemme": "ὅτι",
+    "avant": {
+      "definition_fr": "ὅτι,\nconjc. (prop. neut. ὅστις).\nI. En tant que conjc, introduisant une clause objective, cela;\n1. après des verbes de voir, de connaître, de penser, de dire, de sentir: Mat.3:9 6:32 11:25, Mrk.3:28, Luk.2:49, Jhn.2:22, Act.4:13, Rom.1:13 8:38 10:9, Php.4:15, Jas.2:24, al.; elliptiquement, Jhn.6:46, Php.3:12C'est vrai.\n2. Après εἶναι (γίνεσθαι): définition d'une manifestation ou d'une personne, Jhn.3:19 16:19, Rom.9:6, 1Jn.3:16 al.; avec pron. interrog., Mat.8:27, Mrk.4:41, Luk.4:36, Jhn.4:22 al.; id. elliptiquement, Luk.2:49, Act.5:4, 9, al.;\n3. Intranslatible, avant le discours direct (ὅτι C'est vrai. Mat.7:23, Mrk.2:16, Luk.1:61, Jhn.1:20, Act.15:1, Heb.11:18, al. (sur le pléonastique ὡς ὅτι, voir: ὡς).\nII. Comme particule causale, pour cela, parce que: Mat.5:4-12, Luk.6:20, 21, J0 1:30 5:27, Act.1:5, 1Jn.4:18, Rev.3:10, al. mult.; διὰ τοῦτο ὅτι, Jhn.8:47 10:17, al.; répondre à une question (διὰ τί), Rom.9:32, al.; οὐκ ὅτι . . . ἀλλ᾽ ὅτι, Jhn.6:26 12:6.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ὅτι,\nconjc. (prop. neut. ὅστις).\nI. En tant que conjc, introduisant une clause objective, cela;\n1. après des verbes de voir, de connaître, de penser, de dire, de sentir: Mat.3:9 6:32 11:25, Mrk.3:28, Luk.2:49, Jhn.2:22, Act.4:13, Rom.1:13 8:38 10:9, Php.4:15, Jas.2:24, al.; elliptiquement, Jhn.6:46, Php.3:12, et ailleurs.\n2. Après εἶναι (γίνεσθαι): définition d'une manifestation ou d'une personne, Jhn.3:19 16:19, Rom.9:6, 1Jn.3:16 al.; avec pron. interrog., Mat.8:27, Mrk.4:41, Luk.4:36, Jhn.4:22 al.; id. elliptiquement, Luk.2:49, Act.5:4, 9, al.;\n3. Intranslatible, avant le discours direct (ὅτι de citation) : Mat.7:23, Mrk.2:16, Luk.1:61, Jhn.1:20, Act.15:1, Heb.11:18, al. (sur le pléonastique ὡς ὅτι, voir: ὡς).\nII. Comme particule causale, pour cela, parce que: Mat.5:4-12, Luk.6:20, 21, J0 1:30 5:27, Act.1:5, 1Jn.4:18, Rev.3:10, al. mult.; διὰ τοῦτο ὅτι, Jhn.8:47 10:17, al.; répondre à une question (διὰ τί), Rom.9:32, al.; οὐκ ὅτι . . . ἀλλ᾽ ὅτι, Jhn.6:26 12:6.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3754H = a Meaning of",
+      "source_sha256": "17c0c2045ad1e1abd16427634d79fdfa9611b59c14487dc513c9092bf77c18e2",
+      "corrections": [
+        {
+          "source": "Php.3:12, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "(ὅτι recitantis):",
+          "avant": "C'est vrai.",
+          "après": "de citation) :",
+          "nature": "notation grammaticale de discours direct"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3767",
+    "index": 0,
+    "variante": "G3767 =",
+    "lemme": "οὖν",
+    "avant": {
+      "definition_fr": "οὖν,\nParticules\nexprimant une conséquence ou une séquence simple (ne se tenant jamais en premier dans une phrase), c'est pourquoi: Mat.3:10, Luk.3:9, Jhn.8:38, Act.1:21, Rom.5:9, al.; dans des exhortations, Mat.3:8, Luk.11:35, Act.3:19, Rom.6:12, al.; en questions, Mat.13:28, Mrk.15:12, Jhn.8:[5], Rom.6:1, al.; continuer un récit ou le reprendre après une digression, Mat.1:17, Luk.3:18, Jhn.1:22 2:18 (et très souvent dans cet Évangile), Act.26:22, al.; ἄρα οὖν (voir: ἄρα); ἐπεὶ οὖν, Heb.2:14; οὖν avec ptcp. (= ἐπεὶ οὖν), Act.2:30, Rom.5:1, al.; ἐὰν οὖν (où οὖν plutôt dans le sens appartient à l'apodose), Mat.5:23, Luk.4:7, Jhn.6:62, Rom.2:26, al.; ὡς οὖν, Jhn.4:1C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "οὖν,\nParticules\nexprimant une conséquence ou une séquence simple (ne se tenant jamais en premier dans une phrase), c'est pourquoi: Mat.3:10, Luk.3:9, Jhn.8:38, Act.1:21, Rom.5:9, al.; dans des exhortations, Mat.3:8, Luk.11:35, Act.3:19, Rom.6:12, al.; en questions, Mat.13:28, Mrk.15:12, Jhn.8:[5], Rom.6:1, al.; continuer un récit ou le reprendre après une digression, Mat.1:17, Luk.3:18, Jhn.1:22 2:18 (et très souvent dans cet Évangile), Act.26:22, al.; ἄρα οὖν (voir: ἄρα); ἐπεὶ οὖν, Heb.2:14; οὖν avec ptcp. (= ἐπεὶ οὖν), Act.2:30, Rom.5:1, al.; ἐὰν οὖν (où οὖν plutôt dans le sens appartient à l'apodose), Mat.5:23, Luk.4:7, Jhn.6:62, Rom.2:26, al.; ὡς οὖν, Jhn.4:1, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3767",
+      "source_sha256": "1f870b7b96393ae5a1a7b71c302e5a3772491f0e56f7809e45b29c366d740bf9",
+      "corrections": [
+        {
+          "source": "Jhn.4:1, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3772",
+    "index": 0,
+    "variante": "G3772 =",
+    "lemme": "οὐρανός",
+    "avant": {
+      "definition_fr": "οὐρανός, -οῦ, ὁ,\n[en LXX principalement pour שָׁמַיִם (d'où, souvent pl., οἱ οὐ., voir infra) ;]\nle ciel;\n1. de la voûte ou du firmament du ciel, du ciel et des régions aériennes au-dessus de la terre: ἡ γῆ, Heb.1:10, 2Pe.3:5, 10; ὁ οὐ. καὶ ἡ γῆC'est-à-dire le monde, l'univers, Mat.5:18, Mrk.13:31, Luk.10:21, Act.4:24, Rev.10:6, al.; ἀπ᾽ ἄκρων οὐ. ἕως ἄ. αὐτῶν (en l'absence de l'art. aft. prep., voir Bl, §46, 5) Mat.24:31; ὑπὸ τὸν οὐ., Act.2:5, Col.1:23; ὑψωθῆναι ἕως τοῦ οὐ., figurément, Mat.11:23, Luk.10:15; σημεῖον ἐκ τοῦ οὐ., Mat.16:1, Mrk.8:11, al.; αἱ νεφέλαι, Mat.24:30, al.; τὰ πετεινὰ τοῦ οὐ., Mat.6:26, Mrk.4:32, al.; οἱ ἀστέρες τοῦ οὐ., Rev.6:13, al.; pl. (οἱ) οὐ(Bl., §32, 5) Mat.3:16, Mrk.1:10, Jhn.1:32, 2Pe.3:7, 13 al.\n2. De la demeure de Dieu et d'autres êtres bénis: des anges, Mat.24:36, Mrk.12:25, Gal.1:8, Rev.10:1, al.; du Christ glorifié, Mrk.16:[19], Luk.24:51, Act.3:21, Rom.10:6, al.; de Dieu, Mat.5:34, Rom.1:18, al.; ὁ Πατὴρ ὁ ἐν τοῖς οὐ. (Dalman, mots, 184 ss.), Mat.5:16 6:1, al.; θησαυρὸς ἐν οὐ., Mat.6:20, Mrk.10:21C'est vrai.\n3. Par Meton.,\n(a) des habitants du ciel: Rev.18:20 (cf. ib. 12:12, Job.15:15, Isa.44:23);\n(b) comme une référence évasive à Dieu, caractéristique du judaïsme ultérieur (Dalman, Paroles, 204s): Mat.21:25, Mrk.11:30, Luk.15:18, Jhn.3:27, al.; ἡ βασιλεία τῶν οὐ. (= τοῦ Θεοῦ); voir: βασιλεία).\nβασιλεία, -ας, ἡ\n(βασιλεύω ), [en LXX, principalement pour מַמְלָכָה , מַלְכוּת ;]\n1. prop. abstrait, souveraineté, pouvoir royal, dominion: Luk.1:33 22:29, Jhn.18:36, Act.1:6, Heb.1:8, 1Co.15:24; λαβεῖν β., Luk.19:12, 15 Rev.17:12; δοῦναι τὴν, ib. 17; ἔχειν β, ib. 18; ἔρχεσθαι ἐν τ. (εἰς τὴν) β., Mat.16:28, Luk.23:42; β. τ. θεοῦ, Rev.12:10.\n2. Par meton., béton (MM, Exp., x),\n(a) un royaume, le territoire ou le peuple sur lequel le roi dirige (Est.5:3, al.): Mat.4:8 12:25, 26 24:7, Mrk.3:24 6:23, Luk.4:5, Heb.11:33, al.;\nb) la majesté royale (cf. notre phrase Sa Majesté), le roi lui-même (τ. σπέρμα τῆς β., 4Ki.11:1).\n3. Dans LXX (Wis.6:5, Tob.13:1, al.), Targ. et NT, de la domination messianique et du royaume, ἡ β. τ. θεοῦ, τ. οὐρανῶν (Hébreux. מַלְכוּת שָׁמַיִם- Aram. - C'est quoi ? מַלְכוּתָא דִשׁמַיָּא; voir Dalman, Words, 91-147, Cremer, 132, 658), le royaume de Dieu (sur l'équivalence des deux phrases, voir Dalman., op. cit., 93, 218f.); τ. θεοῦ, Mat.6:33 12 h 28, al.; τ. οὐρανῶν, Mat.3:2 4:17, al.; τ. Χριστοῦ (מַלִכוּת דִמְשִׁיחא, Targ. Jon. sur Isa.53:10), Eph.5:5; τ. κυρίου, 2Pe.1:11, Rev.11:15; τ. Δαυείδ, Mrk.11:10; absolu, ἡ β., Mat.4:23, Jas.2:5, al. Le royaume est considéré comme présent: Mat.11:12, Luk.17:21, Rom.14:17, al.; comme ce qui doit être consommé à l'avenir, Mat.6:10, Mrk.9:1, Jhn.3:5, 2Pe.1:11, al. Les phrases dignes de mention sont les suivantes: ζητεῖν τὴν β., Mat.6:33; δέχεσθαι, Mrk.10:15; κλρονομεῖν, Mat.25:34; διδόναι, Lk 12:32; παραλαμβάνειν, Heb.12:28; αὐτῶν (τοιούτων) εστὶν ἡ β., Mat.5:3, 10 19:14, Mrk.10:14, Luk.18:16; διὰ τὴν β., Mat.19:12; ἕνεκεν τῆς β., Luk.18:29; εὐαγγελίζεσθαι, κηρύσσειν, διαγγέλλειν τὴν β., Luk.4:43 9:2, 60; ἤγγικεν ἡ β., Mat.3:2, Mrk.1:15; κλεῖς τῆς β., Mat.16:10; κλείειν τὴν β., Mat.23:14; υἱοὶ τῆς β., Mat.8:12 13:38 (cf. Cremer, 132, 658).\n\\ (AS)"
+    },
+    "après": {
+      "definition_fr": "οὐρανός, -οῦ, ὁ,\n[en LXX principalement pour שָׁמַיִם (d'où, souvent pl., οἱ οὐ., voir infra) ;]\nle ciel;\n1. de la voûte ou du firmament du ciel, du ciel et des régions aériennes au-dessus de la terre: ἡ γῆ, Heb.1:10, 2Pe.3:5, 10; ὁ οὐ. καὶ ἡ γῆC'est-à-dire le monde, l'univers, Mat.5:18, Mrk.13:31, Luk.10:21, Act.4:24, Rev.10:6, al.; ἀπ᾽ ἄκρων οὐ. ἕως ἄ. αὐτῶν (en l'absence de l'art. aft. prep., voir Bl, §46, 5) Mat.24:31; ὑπὸ τὸν οὐ., Act.2:5, Col.1:23; ὑψωθῆναι ἕως τοῦ οὐ., figurément, Mat.11:23, Luk.10:15; σημεῖον ἐκ τοῦ οὐ., Mat.16:1, Mrk.8:11, al.; αἱ νεφέλαι, Mat.24:30, al.; τὰ πετεινὰ τοῦ οὐ., Mat.6:26, Mrk.4:32, al.; οἱ ἀστέρες τοῦ οὐ., Rev.6:13, al.; pl. (οἱ) οὐ(Bl., §32, 5) Mat.3:16, Mrk.1:10, Jhn.1:32, 2Pe.3:7, 13 al.\n2. De la demeure de Dieu et d'autres êtres bénis: des anges, Mat.24:36, Mrk.12:25, Gal.1:8, Rev.10:1, al.; du Christ glorifié, Mrk.16:[19], Luk.24:51, Act.3:21, Rom.10:6, al.; de Dieu, Mat.5:34, Rom.1:18, al.; ὁ Πατὴρ ὁ ἐν τοῖς οὐ. (Dalman, mots, 184 ss.), Mat.5:16 6:1, al.; θησαυρὸς ἐν οὐ., Mat.6:20, Mrk.10:21, et ailleurs.\n3. Par Meton.,\n(a) des habitants du ciel: Rev.18:20 (cf. ib. 12:12, Job.15:15, Isa.44:23);\n(b) comme une référence évasive à Dieu, caractéristique du judaïsme ultérieur (Dalman, Paroles, 204s): Mat.21:25, Mrk.11:30, Luk.15:18, Jhn.3:27, al.; ἡ βασιλεία τῶν οὐ. (= τοῦ Θεοῦ); voir: βασιλεία).\nβασιλεία, -ας, ἡ\n(βασιλεύω ), [en LXX, principalement pour מַמְלָכָה , מַלְכוּת ;]\n1. prop. abstrait, souveraineté, pouvoir royal, dominion: Luk.1:33 22:29, Jhn.18:36, Act.1:6, Heb.1:8, 1Co.15:24; λαβεῖν β., Luk.19:12, 15 Rev.17:12; δοῦναι τὴν, ib. 17; ἔχειν β, ib. 18; ἔρχεσθαι ἐν τ. (εἰς τὴν) β., Mat.16:28, Luk.23:42; β. τ. θεοῦ, Rev.12:10.\n2. Par meton., béton (MM, Exp., x),\n(a) un royaume, le territoire ou le peuple sur lequel le roi dirige (Est.5:3, al.): Mat.4:8 12:25, 26 24:7, Mrk.3:24 6:23, Luk.4:5, Heb.11:33, al.;\nb) la majesté royale (cf. notre phrase Sa Majesté), le roi lui-même (τ. σπέρμα τῆς β., 4Ki.11:1).\n3. Dans LXX (Wis.6:5, Tob.13:1, al.), Targ. et NT, de la domination messianique et du royaume, ἡ β. τ. θεοῦ, τ. οὐρανῶν (Hébreux. מַלְכוּת שָׁמַיִם- Aram. - C'est quoi ? מַלְכוּתָא דִשׁמַיָּא; voir Dalman, Words, 91-147, Cremer, 132, 658), le royaume de Dieu (sur l'équivalence des deux phrases, voir Dalman., op. cit., 93, 218f.); τ. θεοῦ, Mat.6:33 12 h 28, al.; τ. οὐρανῶν, Mat.3:2 4:17, al.; τ. Χριστοῦ (מַלִכוּת דִמְשִׁיחא, Targ. Jon. sur Isa.53:10), Eph.5:5; τ. κυρίου, 2Pe.1:11, Rev.11:15; τ. Δαυείδ, Mrk.11:10; absolu, ἡ β., Mat.4:23, Jas.2:5, al. Le royaume est considéré comme présent: Mat.11:12, Luk.17:21, Rom.14:17, al.; comme ce qui doit être consommé à l'avenir, Mat.6:10, Mrk.9:1, Jhn.3:5, 2Pe.1:11, al. Les phrases dignes de mention sont les suivantes: ζητεῖν τὴν β., Mat.6:33; δέχεσθαι, Mrk.10:15; κλρονομεῖν, Mat.25:34; διδόναι, Lk 12:32; παραλαμβάνειν, Heb.12:28; αὐτῶν (τοιούτων) εστὶν ἡ β., Mat.5:3, 10 19:14, Mrk.10:14, Luk.18:16; διὰ τὴν β., Mat.19:12; ἕνεκεν τῆς β., Luk.18:29; εὐαγγελίζεσθαι, κηρύσσειν, διαγγέλλειν τὴν β., Luk.4:43 9:2, 60; ἤγγικεν ἡ β., Mat.3:2, Mrk.1:15; κλεῖς τῆς β., Mat.16:10; κλείειν τὴν β., Mat.23:14; υἱοὶ τῆς β., Mat.8:12 13:38 (cf. Cremer, 132, 658).\n\\ (AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3772",
+      "source_sha256": "897c744ad4227b427d9603f36441e67fe68cd67c04f681e2f95053d0f6fe8ba2",
+      "corrections": [
+        {
+          "source": "Mrk.10:21, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3780",
+    "index": 0,
+    "variante": "G3780 = a Form of",
+    "lemme": "οὐχί",
+    "avant": {
+      "definition_fr": "οὐχί\nrenforcement de la forme de οὐ,\npas;\n(a) dans les phrases neg., pas du tout: Luk.1:60 12:51, Jhn.13:10, al.;\n(b) plus fréquemment dans les questions où un affirmateur est attendu. Mat.5:46-47, Luk.6:39, Jhn.11:9C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "οὐχί\nrenforcement de la forme de οὐ,\npas;\n(a) dans les phrases neg., pas du tout: Luk.1:60 12:51, Jhn.13:10, al.;\n(b) plus fréquemment dans les questions où un affirmateur est attendu. Mat.5:46-47, Luk.6:39, Jhn.11:9, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3780 = a Form of",
+      "source_sha256": "c8890a1088fc0fed6ed8b355ae0ee5d2517772e9700fb9df0962b9bb517808d5",
+      "corrections": [
+        {
+          "source": "Jhn.11:9, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3793",
+    "index": 0,
+    "variante": "G3793 =",
+    "lemme": "ὄχλος",
+    "avant": {
+      "definition_fr": "ὄχλος, -ου, ὁ,\n[en LXX pour הָמוֹן (principalement dans Da TH), קָהָל , חַיִל, etc.;]\n1. une foule mouvante ou une multitude de personnes, une foule : Mat.9:23, Mrk.2:4, Luk.5:1, Jhn.5:13, al.; pl., Mat.5:1, Mrk.10:1, Luk.3:7et fréq.; ὄ. ἱκανός, Mrk.10:46, al.; τοσοῦτος, Mat.15:33; οὐ μετ᾽ ὄχλου, Act.24:18; ἄτερ ὄχλου, Luk.22:6; πᾶς ὁ ὄ., Mat.13:2, Mrk.2:13, al.; ὄ. πολύς, Mat.20:29, Mrk.5:21, al.; ὁ πολὺς ὄ. (ὄ. π.), la population, les gens ordinaires, Mrk.12:37 (Écart, en l.; Champ, Notes, 37), Jhn.12:9 (Westc, en l.).\n2. (Comme cl., en face δῆμος (voir cet article), et cf. Tr., Syn., §xcviii), la population, le peuple (cf. ὁ πολὺς ὄ., supr.), Mat.14:5 21:26, Mrk.12:12, Jhn.7:12b; donc avec mépris (cl.), Jhn.7:49. Dans un sens plus général, une multitude: avec génie, ὀνομάτων (voir: ὀ.), Act.1:15; μαθητῶν, Luk.6:17C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ὄχλος, -ου, ὁ,\n[en LXX pour הָמוֹן (principalement dans Da TH), קָהָל , חַיִל, etc.;]\n1. une foule mouvante ou une multitude de personnes, une foule : Mat.9:23, Mrk.2:4, Luk.5:1, Jhn.5:13, al.; pl., Mat.5:1, Mrk.10:1, Luk.3:7et fréq.; ὄ. ἱκανός, Mrk.10:46, al.; τοσοῦτος, Mat.15:33; οὐ μετ᾽ ὄχλου, Act.24:18; ἄτερ ὄχλου, Luk.22:6; πᾶς ὁ ὄ., Mat.13:2, Mrk.2:13, al.; ὄ. πολύς, Mat.20:29, Mrk.5:21, al.; ὁ πολὺς ὄ. (ὄ. π.), la population, les gens ordinaires, Mrk.12:37 (Écart, en l.; Champ, Notes, 37), Jhn.12:9 (Westc, en l.).\n2. (Comme cl., en face δῆμος (voir cet article), et cf. Tr., Syn., §xcviii), la population, le peuple (cf. ὁ πολὺς ὄ., supr.), Mat.14:5 21:26, Mrk.12:12, Jhn.7:12b; donc avec mépris (cl.), Jhn.7:49. Dans un sens plus général, une multitude: avec génie, ὀνομάτων (voir: ὀ.), Act.1:15; μαθητῶν, Luk.6:17, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3793",
+      "source_sha256": "80214b584b2898524339514b23835d20c3e32609046635ec2754363af4a1e6ee",
+      "corrections": [
+        {
+          "source": "Luk.6:17, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3853",
+    "index": 0,
+    "variante": "G3853 =",
+    "lemme": "παραγγέλλω",
+    "avant": {
+      "definition_fr": "παρ-αγγέλλω\n(παρά, ἀγγὲλλω ), [en LXX pour שָׁמַע Pi., bonjour, etc. ;]\n1. pour transmettre un message (Æsch., Eur.).\n2. pour commander, commande (Hdt., Xen., al.) : avec inf., Act.15:5; avec l'accusatif de choses, 1Co.11:17, 2Th.3:4, 1Ti.4:11 5:7; avant ἵνα (M, Pr. 207; Bl., § 69, 4), Mrk.6:8, 2Th.3:12; avec dative de personne(s), Act.17:30 C'est vrai. 1Th.4:11; avant λέγων, Mat.10:5; avec inf. aor, Mat.15:35, Mrk.8:6, Luk.8:29, Act.10:42 16:18 (prés. aoristique; voir M, Pr., 119); id. avec nég., μή, Luk.5:14 8:56, Act.23:22, 1Co.7:10; avec inf. pres., Act.16:23, 2Th.3:6; id. avec nég., ιή, Luk.9:21, Act.1:4 4:18 5:28, 40, 1Ti.1:3 6:17; avec accusatif, τοῦτο, avant ὅτι (E1., § 70, 3), 2Th.3:10; avec accusatif et inf., Act.23:30, 2Th.3:6, 1Ti.6:13 (Bl., par. 72, 5).†\nSYN.: voir: ἐντέλλω (AS)"
+    },
+    "après": {
+      "definition_fr": "παρ-αγγέλλω\n(παρά, ἀγγὲλλω ), [en LXX pour שָׁמַע Pi., bonjour, etc. ;]\n1. pour transmettre un message (Æsch., Eur.).\n2. pour commander, commande (Hdt., Xen., al.) : avec inf., Act.15:5; avec l'accusatif de choses, 1Co.11:17, 2Th.3:4, 1Ti.4:11 5:7; avant ἵνα (M, Pr. 207; Bl., § 69, 4), Mrk.6:8, 2Th.3:12; avec dative de personne(s), Act.17:30 R, txt., 1Th.4:11; avant λέγων, Mat.10:5; avec inf. aor, Mat.15:35, Mrk.8:6, Luk.8:29, Act.10:42 16:18 (prés. aoristique; voir M, Pr., 119); id. avec nég., μή, Luk.5:14 8:56, Act.23:22, 1Co.7:10; avec inf. pres., Act.16:23, 2Th.3:6; id. avec nég., ιή, Luk.9:21, Act.1:4 4:18 5:28, 40, 1Ti.1:3 6:17; avec accusatif, τοῦτο, avant ὅτι (E1., § 70, 3), 2Th.3:10; avec accusatif et inf., Act.23:30, 2Th.3:6, 1Ti.6:13 (Bl., par. 72, 5).†\nSYN.: voir: ἐντέλλω (AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3853",
+      "source_sha256": "b7973726f1326dfb78328c7333a999ad316c2d8a2bcc37fd46b8a92a50000a77",
+      "corrections": [
+        {
+          "source": "R, txt.",
+          "avant": "C’est vrai.",
+          "après": "R, txt.,",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G3855",
+    "index": 0,
+    "variante": "G3855 =",
+    "lemme": "παράγω",
+    "avant": {
+      "definition_fr": "παρ-άγω\n[en LXX principalement pour עָבַר ;]\n1. trans., pour mener par, de côté, lead in, lead forward, etc.\n2. Intrans.,\n(a) à passer par : Mat.9:9, 27 20:30, Mrk.2:14 15:21, Jhn.8:59 C'est vrai. Jhn.9:1; avant παρό, avec accusatif, Mrk.1:16;\n(b) pour partir, partir ; métaphoriquement, pour passer : 1Co.7:31; mi., 1Jn.2:8 Jn 2:17.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "παρ-άγω\n[en LXX principalement pour עָבַר ;]\n1. trans., pour mener par, de côté, lead in, lead forward, etc.\n2. Intrans.,\n(a) à passer par : Mat.9:9, 27 20:30, Mrk.2:14 15:21, Jhn.8:59 R, txt., Jhn.9:1; avant παρό, avec accusatif, Mrk.1:16;\n(b) pour partir, partir ; métaphoriquement, pour passer : 1Co.7:31; mi., 1Jn.2:8 Jn 2:17.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G3855",
+      "source_sha256": "0e88418b5b60418aa1269784127712d5a02fb1e2da7890c8884ce68eed957e83",
+      "corrections": [
+        {
+          "source": "R, txt.",
+          "avant": "C’est vrai.",
+          "après": "R, txt.,",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4210",
+    "index": 0,
+    "variante": "G4210 =",
+    "lemme": "πορφύρεος",
+    "avant": {
+      "definition_fr": "πορφύρεος, -α, -ον C'est vrai.οῦς, -ᾶ, -οῦν\n(ποπφύρα ), [en LXX pour אַרְגָּמָן ;]\npourpre: Jhn.19:2, 5; comme subst., πορφυροῦν (sc. ἱμάτιον), Rev.17:4 18:6.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "πορφύρεος, -α, -ον forme contractée : -οῦς, -ᾶ, -οῦν\n(ποπφύρα ), [en LXX pour אַרְגָּמָן ;]\npourpre: Jhn.19:2, 5; comme subst., πορφυροῦν (sc. ἱμάτιον), Rev.17:4 18:6.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4210",
+      "source_sha256": "fd470a5da1dbfe66650ad2612408f4feaabd3a534361ca2e1457ecb2e5fec066",
+      "corrections": [
+        {
+          "source": "contr., -οῦς",
+          "avant": "C’est vrai.",
+          "après": "forme contractée : -",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4413",
+    "index": 0,
+    "variante": "G4413G =",
+    "lemme": "πρῶτος",
+    "avant": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20C'est vrai.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50C'est vrai.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20, et ailleurs.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50, et ailleurs.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4413G",
+      "source_sha256": "2f74947bbcd222927b10e609f3279393753a7b7470d66a6ee31424c459b6073e",
+      "corrections": [
+        {
+          "source": "Mrk.12:20, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Act.13:50, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4413",
+    "index": 1,
+    "variante": "G4413H = a Meaning of",
+    "lemme": "πρῶτος",
+    "avant": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20C'est vrai.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50C'est vrai.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20, et ailleurs.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50, et ailleurs.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4413H = a Meaning of",
+      "source_sha256": "2f74947bbcd222927b10e609f3279393753a7b7470d66a6ee31424c459b6073e",
+      "corrections": [
+        {
+          "source": "Mrk.12:20, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Act.13:50, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4413",
+    "index": 2,
+    "variante": "G4413I = a Meaning of",
+    "lemme": "πρῶτος",
+    "avant": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20C'est vrai.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50C'est vrai.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20, et ailleurs.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50, et ailleurs.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4413I = a Meaning of",
+      "source_sha256": "2f74947bbcd222927b10e609f3279393753a7b7470d66a6ee31424c459b6073e",
+      "corrections": [
+        {
+          "source": "Mrk.12:20, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Act.13:50, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4413",
+    "index": 3,
+    "variante": "G4413J = a Meaning of",
+    "lemme": "πρῶτος",
+    "avant": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20C'est vrai.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50C'est vrai.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "B. Superl., πρῶτος, -η, -ον,\n[en LXX principalement pour רִאשׁוֹן, également pour אֶחַד, etc.;]\nd'abord\n1. de l'heure ou du lieu;\n(a) absol., comme subst., ὁ π.., Luk.14:18, Jhn.19:32, 1Co.14:30; ὁ π. καὶ ὁ ἔσχατος, Rev.1:17 2:8 22:13; neut., τὸ π., en face de τ. δεύτερον, Heb.10:9; τὰ π., en face de τ. ἔσχατα, Mat.12:45, Luk.11:26, 2Pe.2:20; anarth., Mat.10:2; pl., Mat.19:30, Mrk.10:31, Luk.13:30; ἐν πρώτοις (EV, tout d'abord), 1Co.15:3;\n(b) comme adj. : πρώτῃ; (Sc. ἡμέρᾳ) σαββάτου, Mk 16:[9]; φυλακή, en face de δευτέρα, Act.12:10; equiv. à adv. en anglais, Jhn.8:[7] 20:4, 8 Act.27:43, Rom.10:19, 1Ti.1:16, 1Jn.4:19; = πρότερος (cf. M, Pr., 79; Bl, §11, 5; Thackeray, Gr., 183f.): avec génie, π. μου ἦν (mon chef : Abbott, Jg., 509 s.; mais cf. M, Pr., 245), Jhn.1:15, 30; avec art., Mrk.14:12, Act.1:1, al.; avant ὁ δεύτερος, etc., Mat.22:25, Mrk.12:20, et ailleurs.\n2. De rang ou de dignité, chef, directeur : Mat.20:27 22:38, Mrk.9:35, Eph.6:2, al.; avec génie, Mrk.12:28, 29 al.; πόλις (sur le terrain, notes, 124), Act.16:12; avec art., Luk.15:22 19:47, Act.13:50, et ailleurs.\n3. Neut., πρῶτον, comme adv., d'abord, au premier;\n(a) du temps : Mat.8:21, Mrk.4:28, al.; τὸ π., Jhn.10:40, al.;\n(b) de l'ordre : Rom.3:2, 1Co.11:18, al.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4413J = a Meaning of",
+      "source_sha256": "2f74947bbcd222927b10e609f3279393753a7b7470d66a6ee31424c459b6073e",
+      "corrections": [
+        {
+          "source": "Mrk.12:20, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Act.13:50, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4466",
+    "index": 0,
+    "variante": "G4466 = the Greek of",
+    "lemme": "Ῥαγαῦ",
+    "avant": {
+      "definition_fr": "Ῥαγαύ (Rec.αῦ), ὁ, Indecl. (LXX pour Heb. רְעוּ, Gen.11:18, al.),\nC'est vrai. Luk.3:35.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ῥαγαύ (Rec.αῦ), ὁ, Indecl. (LXX pour Heb. רְעוּ, Gen.11:18, al.),\nRéou : Luk.3:35.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4466 = the Greek of",
+      "source_sha256": "dad37eb9fca24be8c68b757d8c3410fd8e5b904ba43b44e7899cbbf9320c2284",
+      "corrections": [
+        {
+          "source": "Reu:",
+          "avant": "C’est vrai.",
+          "après": "Réou :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4671",
+    "index": 0,
+    "variante": "G4671 = a Form of",
+    "lemme": "σοί",
+    "avant": {
+      "definition_fr": "αὐτός, -ή, -ό,\nPron. déterminative, à la fin du Gk. beaucoup plus souvent qu'en cl. (WM, 178f.; Jannaris, HGG, §1399).\n1. Ephratic (ainsi toujours en nom. exc. quand précédé par l'art., voir infr., iii);\n(1) soi (ipse), exprimant opposition, distinction, exclusion, etc., αὐ. ἐκχυθήσεται, Luk.5:37; αὐ. ἐγινώσκεν, Jhn.2:25; αὐ.ὑμεῖς, Jhn.3:28; καὶ αὐ. ἐγώ, Rom.15:14; αὐ. Ἰησοῦς, Jhn.2:24; αὐ. καὶ οἱ μετ᾽ αὐτοῦ, Mrk.2:25; ὑμεῖς αὐ., Mrk.6:31; esp. (comme freq en cl.) αὐ. ὁ, Mat.3:4, Mrk.6:17, Jhn.16:27, 1Th.3:11, al.; à la fin de Gk., parfois affaibli, ἐν αὐτῇ τ. ὥρᾳ À cette heure-là, Luk.10:21 (M, Pr. 91; MM, voir mot);\n(2) émotif, il, elle, il (M, Pr., 86; Bl., §48, 1, 2, 7), Mat.1:21, 12:50, Luk.6:35, al.; pointant vers quelqu'un comme maître (cl.), Mat.8:24, Mrk.4:38, al.; αὐ., καὶ αὐ. = οὗτος, ὁ δε (BL, §48, 1), Mat.14:2, Mrk.14:15, 44, Luk.1:22, 2:28C'est vrai.\n2. Dans les cas obliques (cl.), pour le simple pron. de 3e de personne, il, elle, il, Mat.7:9, 10:12, 26:44, al.; avec ptcp. dans l'absol. génitif, Mat.9:18, Mrk.13:1, al. (pour les constructions irrég., V. Bl., §74, 5); plionastiquement après le parent (cf. Heb. אֲשֶׁר לוֹ; WM, 184ff.; Bl., §50, 4; MM, voir mot), Mrk.7:25, Rev.3:8, 7:2, al.; dans le const. ad sensum, sans sujet approprié expressément indiqué, Mat.4:23, Act.8:5, 2Co.2:13, al.; génie αὐτοῦ = ἐκείνου, Rom.11:11, 1Th.2:19, Tit.3:5, Heb.2:4.\n3. ὁ, ἡ, τὸ αὐ., la même chose: Heb.1:12, 13:8; τὸ αὐ., ποιεῖν, Mat.5:46, 47, al.; φρονεῖν, Rom.12:16, 15:5, Php.2:2, al.; τὰ αὐ., Act.15:27, Rom.2:1, al.; κατὰ τὸ (τὰ) αὐ. (MM, voir mot), Act.14:1, Luk.6:23, al.; ἐπὶ τὸ αὐ., ensemble (MM, voir mot), Mat.22:34, Act.1:15, al.; ἓν κ. τὸ αὐ., 1Co.11:5, 12:11; avec datif (cl.), 1Co.11:5; avec un nom, λόγος, Mrk.14:39; μέτρος, Php.1:30; πνεῦμα, 1Co.12:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "αὐτός, -ή, -ό,\nPron. déterminative, à la fin du Gk. beaucoup plus souvent qu'en cl. (WM, 178f.; Jannaris, HGG, §1399).\n1. Ephratic (ainsi toujours en nom. exc. quand précédé par l'art., voir infr., iii);\n(1) soi (ipse), exprimant opposition, distinction, exclusion, etc., αὐ. ἐκχυθήσεται, Luk.5:37; αὐ. ἐγινώσκεν, Jhn.2:25; αὐ.ὑμεῖς, Jhn.3:28; καὶ αὐ. ἐγώ, Rom.15:14; αὐ. Ἰησοῦς, Jhn.2:24; αὐ. καὶ οἱ μετ᾽ αὐτοῦ, Mrk.2:25; ὑμεῖς αὐ., Mrk.6:31; esp. (comme freq en cl.) αὐ. ὁ, Mat.3:4, Mrk.6:17, Jhn.16:27, 1Th.3:11, al.; à la fin de Gk., parfois affaibli, ἐν αὐτῇ τ. ὥρᾳ À cette heure-là, Luk.10:21 (M, Pr. 91; MM, voir mot);\n(2) émotif, il, elle, il (M, Pr., 86; Bl., §48, 1, 2, 7), Mat.1:21, 12:50, Luk.6:35, al.; pointant vers quelqu'un comme maître (cl.), Mat.8:24, Mrk.4:38, al.; αὐ., καὶ αὐ. = οὗτος, ὁ δε (BL, §48, 1), Mat.14:2, Mrk.14:15, 44, Luk.1:22, 2:28, et ailleurs.\n2. Dans les cas obliques (cl.), pour le simple pron. de 3e de personne, il, elle, il, Mat.7:9, 10:12, 26:44, al.; avec ptcp. dans l'absol. génitif, Mat.9:18, Mrk.13:1, al. (pour les constructions irrég., V. Bl., §74, 5); plionastiquement après le parent (cf. Heb. אֲשֶׁר לוֹ; WM, 184ff.; Bl., §50, 4; MM, voir mot), Mrk.7:25, Rev.3:8, 7:2, al.; dans le const. ad sensum, sans sujet approprié expressément indiqué, Mat.4:23, Act.8:5, 2Co.2:13, al.; génie αὐτοῦ = ἐκείνου, Rom.11:11, 1Th.2:19, Tit.3:5, Heb.2:4.\n3. ὁ, ἡ, τὸ αὐ., la même chose: Heb.1:12, 13:8; τὸ αὐ., ποιεῖν, Mat.5:46, 47, al.; φρονεῖν, Rom.12:16, 15:5, Php.2:2, al.; τὰ αὐ., Act.15:27, Rom.2:1, al.; κατὰ τὸ (τὰ) αὐ. (MM, voir mot), Act.14:1, Luk.6:23, al.; ἐπὶ τὸ αὐ., ensemble (MM, voir mot), Mat.22:34, Act.1:15, al.; ἓν κ. τὸ αὐ., 1Co.11:5, 12:11; avec datif (cl.), 1Co.11:5; avec un nom, λόγος, Mrk.14:39; μέτρος, Php.1:30; πνεῦμα, 1Co.12:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4671 = a Form of",
+      "source_sha256": "af4f20ed583eb64c62ec9617d48076413f5813187f54d87504f598ea9fec080e",
+      "corrections": [
+        {
+          "source": "2:28, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4675",
+    "index": 0,
+    "variante": "G4675 = a Form of",
+    "lemme": "σοῦ",
+    "avant": {
+      "definition_fr": "αὐτός, -ή, -ό,\nPron. déterminative, à la fin du Gk. beaucoup plus souvent qu'en cl. (WM, 178f.; Jannaris, HGG, §1399).\n1. Ephratic (ainsi toujours en nom. exc. quand précédé par l'art., voir infr., iii);\n(1) soi (ipse), exprimant opposition, distinction, exclusion, etc., αὐ. ἐκχυθήσεται, Luk.5:37; αὐ. ἐγινώσκεν, Jhn.2:25; αὐ.ὑμεῖς, Jhn.3:28; καὶ αὐ. ἐγώ, Rom.15:14; αὐ. Ἰησοῦς, Jhn.2:24; αὐ. καὶ οἱ μετ᾽ αὐτοῦ, Mrk.2:25; ὑμεῖς αὐ., Mrk.6:31; esp. (comme freq en cl.) αὐ. ὁ, Mat.3:4, Mrk.6:17, Jhn.16:27, 1Th.3:11, al.; à la fin de Gk., parfois affaibli, ἐν αὐτῇ τ. ὥρᾳ À cette heure-là, Luk.10:21 (M, Pr. 91; MM, voir mot);\n(2) émotif, il, elle, il (M, Pr., 86; Bl., §48, 1, 2, 7), Mat.1:21, 12:50, Luk.6:35, al.; pointant vers quelqu'un comme maître (cl.), Mat.8:24, Mrk.4:38, al.; αὐ., καὶ αὐ. = οὗτος, ὁ δε (BL, §48, 1), Mat.14:2, Mrk.14:15, 44, Luk.1:22, 2:28C'est vrai.\n2. Dans les cas obliques (cl.), pour le simple pron. de 3e de personne, il, elle, il, Mat.7:9, 10:12, 26:44, al.; avec ptcp. dans l'absol. génitif, Mat.9:18, Mrk.13:1, al. (pour les constructions irrég., V. Bl., §74, 5); plionastiquement après le parent (cf. Heb. אֲשֶׁר לוֹ; WM, 184ff.; Bl., §50, 4; MM, voir mot), Mrk.7:25, Rev.3:8, 7:2, al.; dans le const. ad sensum, sans sujet approprié expressément indiqué, Mat.4:23, Act.8:5, 2Co.2:13, al.; génie αὐτοῦ = ἐκείνου, Rom.11:11, 1Th.2:19, Tit.3:5, Heb.2:4.\n3. ὁ, ἡ, τὸ αὐ., la même chose: Heb.1:12, 13:8; τὸ αὐ., ποιεῖν, Mat.5:46, 47, al.; φρονεῖν, Rom.12:16, 15:5, Php.2:2, al.; τὰ αὐ., Act.15:27, Rom.2:1, al.; κατὰ τὸ (τὰ) αὐ. (MM, voir mot), Act.14:1, Luk.6:23, al.; ἐπὶ τὸ αὐ., ensemble (MM, voir mot), Mat.22:34, Act.1:15, al.; ἓν κ. τὸ αὐ., 1Co.11:5, 12:11; avec datif (cl.), 1Co.11:5; avec un nom, λόγος, Mrk.14:39; μέτρος, Php.1:30; πνεῦμα, 1Co.12:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "αὐτός, -ή, -ό,\nPron. déterminative, à la fin du Gk. beaucoup plus souvent qu'en cl. (WM, 178f.; Jannaris, HGG, §1399).\n1. Ephratic (ainsi toujours en nom. exc. quand précédé par l'art., voir infr., iii);\n(1) soi (ipse), exprimant opposition, distinction, exclusion, etc., αὐ. ἐκχυθήσεται, Luk.5:37; αὐ. ἐγινώσκεν, Jhn.2:25; αὐ.ὑμεῖς, Jhn.3:28; καὶ αὐ. ἐγώ, Rom.15:14; αὐ. Ἰησοῦς, Jhn.2:24; αὐ. καὶ οἱ μετ᾽ αὐτοῦ, Mrk.2:25; ὑμεῖς αὐ., Mrk.6:31; esp. (comme freq en cl.) αὐ. ὁ, Mat.3:4, Mrk.6:17, Jhn.16:27, 1Th.3:11, al.; à la fin de Gk., parfois affaibli, ἐν αὐτῇ τ. ὥρᾳ À cette heure-là, Luk.10:21 (M, Pr. 91; MM, voir mot);\n(2) émotif, il, elle, il (M, Pr., 86; Bl., §48, 1, 2, 7), Mat.1:21, 12:50, Luk.6:35, al.; pointant vers quelqu'un comme maître (cl.), Mat.8:24, Mrk.4:38, al.; αὐ., καὶ αὐ. = οὗτος, ὁ δε (BL, §48, 1), Mat.14:2, Mrk.14:15, 44, Luk.1:22, 2:28, et ailleurs.\n2. Dans les cas obliques (cl.), pour le simple pron. de 3e de personne, il, elle, il, Mat.7:9, 10:12, 26:44, al.; avec ptcp. dans l'absol. génitif, Mat.9:18, Mrk.13:1, al. (pour les constructions irrég., V. Bl., §74, 5); plionastiquement après le parent (cf. Heb. אֲשֶׁר לוֹ; WM, 184ff.; Bl., §50, 4; MM, voir mot), Mrk.7:25, Rev.3:8, 7:2, al.; dans le const. ad sensum, sans sujet approprié expressément indiqué, Mat.4:23, Act.8:5, 2Co.2:13, al.; génie αὐτοῦ = ἐκείνου, Rom.11:11, 1Th.2:19, Tit.3:5, Heb.2:4.\n3. ὁ, ἡ, τὸ αὐ., la même chose: Heb.1:12, 13:8; τὸ αὐ., ποιεῖν, Mat.5:46, 47, al.; φρονεῖν, Rom.12:16, 15:5, Php.2:2, al.; τὰ αὐ., Act.15:27, Rom.2:1, al.; κατὰ τὸ (τὰ) αὐ. (MM, voir mot), Act.14:1, Luk.6:23, al.; ἐπὶ τὸ αὐ., ensemble (MM, voir mot), Mat.22:34, Act.1:15, al.; ἓν κ. τὸ αὐ., 1Co.11:5, 12:11; avec datif (cl.), 1Co.11:5; avec un nom, λόγος, Mrk.14:39; μέτρος, Php.1:30; πνεῦμα, 1Co.12:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4675 = a Form of",
+      "source_sha256": "af4f20ed583eb64c62ec9617d48076413f5813187f54d87504f598ea9fec080e",
+      "corrections": [
+        {
+          "source": "2:28, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G4863",
+    "index": 0,
+    "variante": "G4863 =",
+    "lemme": "συνάγω",
+    "avant": {
+      "definition_fr": "συν-άγω\n[en LXX principalement pour אָסַף, également pour קָבַץ, etc. (cf. Kennedy, Sources, 128) ;]\nde rassembler ou de rassembler des choses, Jhn.6:12-13; avant εἰς, Mat.3:12, al.; ἐκεῖ, Luk.12:18; ποῦ, Luk.12:17; συναγαγὼν πάντα (Sc. εἰς ἀργύριον; Voir Champ, Notes, 68, MM, xxiv), ayant tout vendu: Luk.15:13; des personnes, Jhn.11:52; esp. des assemblées, Mat.2:4, Jhn.11:47, Act.14:27, al. Pass., pour être rassemblé ou se réunir: Mat.22:41, Mrk.2:2, Luk.22:66, al.; avant ἐπί Mrk.5:21, Act.4:27; πρός, Mat.13:2, Mrk.4:1, al.; εἰς, Rev.19:17; ἐν, Act.11:26; μετά, Mat.28:12; οὗ, Mat.18:20; ὅπου, Mat.26:57; ἐκεῖ, Jhn.18:2C'est vrai.\nDans les écrivains tardifs (voir Kennedy, Sources, 128; cf. Deu.22:2, al.), pour recevoir hospitalièrement, divertir: Mat.25:35, 38 25:43 (cf. ἐπι-συνάγω)\n(AS)"
+    },
+    "après": {
+      "definition_fr": "συν-άγω\n[en LXX principalement pour אָסַף, également pour קָבַץ, etc. (cf. Kennedy, Sources, 128) ;]\nde rassembler ou de rassembler des choses, Jhn.6:12-13; avant εἰς, Mat.3:12, al.; ἐκεῖ, Luk.12:18; ποῦ, Luk.12:17; συναγαγὼν πάντα (Sc. εἰς ἀργύριον; Voir Champ, Notes, 68, MM, xxiv), ayant tout vendu: Luk.15:13; des personnes, Jhn.11:52; esp. des assemblées, Mat.2:4, Jhn.11:47, Act.14:27, al. Pass., pour être rassemblé ou se réunir: Mat.22:41, Mrk.2:2, Luk.22:66, al.; avant ἐπί Mrk.5:21, Act.4:27; πρός, Mat.13:2, Mrk.4:1, al.; εἰς, Rev.19:17; ἐν, Act.11:26; μετά, Mat.28:12; οὗ, Mat.18:20; ὅπου, Mat.26:57; ἐκεῖ, Jhn.18:2, et ailleurs.\nDans les écrivains tardifs (voir Kennedy, Sources, 128; cf. Deu.22:2, al.), pour recevoir hospitalièrement, divertir: Mat.25:35, 38 25:43 (cf. ἐπι-συνάγω)\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G4863",
+      "source_sha256": "f02dc30666846bdfa75318cc37f23cb363dc03e80dbe21b1b97b2afb680b90f9",
+      "corrections": [
+        {
+          "source": "Jhn.18:2, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G500",
+    "index": 0,
+    "variante": "G0500 =",
+    "lemme": "ἀντίχριστος",
+    "avant": {
+      "definition_fr": "άντι-χριατος, -ον, ό\nAntichrist, \"celui qui prend la forme du Christ s'oppose au Christ\" (Westc., Epp. Jo., 70): 1Jn.2:18 Jn 2:22 Jn 4:3, 1Jn.1:7 - C'est vrai. 1Jn.2:18 (cf. ψευδόχριστος, et voir MM, VGT, voir mot).†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "άντι-χριατος, -ον, ό\nAntichrist, \"celui qui prend la forme du Christ s'oppose au Christ\" (Westc., Epp. Jo., 70): 1Jn.2:18 Jn 2:22 Jn 4:3, 1Jn.1:7 ; au pluriel : 1Jn.2:18 (cf. ψευδόχριστος, et voir MM, VGT, voir mot).†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0500",
+      "source_sha256": "98f875e21fa074a9c23562e6ec1c2ad473459bec4f1885239f63c44a6b82138f",
+      "corrections": [
+        {
+          "source": "pl. 1Jn.2:18",
+          "avant": " - C'est vrai.",
+          "après": " ; au pluriel :",
+          "nature": "introduction d’une référence au pluriel"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5095",
+    "index": 0,
+    "variante": "G5095 =",
+    "lemme": "Τιμόθεος",
+    "avant": {
+      "definition_fr": "Τιμόθεος, -ου, ὁ\nTimothy : Act.17:14-15 18:5, Rom.16:21C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Τιμόθεος, -ου, ὁ\nTimothy : Act.17:14-15 18:5, Rom.16:21, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5095",
+      "source_sha256": "611e0912c8313453e2ff63b6405c37ffae7376c4d7e32865c253095746640b43",
+      "corrections": [
+        {
+          "source": "Rom.16:21, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5100",
+    "index": 0,
+    "variante": "G5100 =",
+    "lemme": "τις",
+    "avant": {
+      "definition_fr": "τις- Neut. - C'est quoi ? τι, génitif, τινός,\npron. indéfinie enclitique, liée à l'interrog. τίς comme πού, πως, ποτέ à ποῦ, πῶς, πότε.\nI. En tant que subst.,\n1. un, un certain: Luk.9:49, Jhn.11:1, Act.5:25, al.; pl., τίνες, certains : Luk.13:1, Act.15:1, Rom.3:8C'est vrai.\n2. quelqu'un, n'importe qui, quelque chose, n' importe quoi : Mat.12:29, Mrk.9:30, Luk.8:46, Jhn.2:25, Act.17:25, Rom.5:7, al.; = infef., un (français sur), Mrk.8:4, Jhn.2:25, Rom.8:24, al.; pl., τινες Certains, Mrk.14:4C'est vrai.\nII. Comme adj.,\n1. un certain & #160;: Mat.18:12, Luk.1:5 8:27, Act.3:2, al.; avec les noms propres, Mrk.15:21, Luk.23:26, al.; avec partie génitale, Luk.7:19C'est vrai.\n2. certains & #160;: Mrk.16:[8], Jhn.5:14, Act.17:21 24:24, Heb.11:40C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "τις- Neut. - C'est quoi ? τι, génitif, τινός,\npron. indéfinie enclitique, liée à l'interrog. τίς comme πού, πως, ποτέ à ποῦ, πῶς, πότε.\nI. En tant que subst.,\n1. un, un certain: Luk.9:49, Jhn.11:1, Act.5:25, al.; pl., τίνες, certains : Luk.13:1, Act.15:1, Rom.3:8, et ailleurs.\n2. quelqu'un, n'importe qui, quelque chose, n' importe quoi : Mat.12:29, Mrk.9:30, Luk.8:46, Jhn.2:25, Act.17:25, Rom.5:7, al.; = infef., un (français sur), Mrk.8:4, Jhn.2:25, Rom.8:24, al.; pl., τινες Certains, Mrk.14:4, et ailleurs.\nII. Comme adj.,\n1. un certain & #160;: Mat.18:12, Luk.1:5 8:27, Act.3:2, al.; avec les noms propres, Mrk.15:21, Luk.23:26, al.; avec partie génitale, Luk.7:19, et ailleurs.\n2. certains & #160;: Mrk.16:[8], Jhn.5:14, Act.17:21 24:24, Heb.11:40, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5100",
+      "source_sha256": "e2d1090fca90e1a5db7261115f474a3c5b973f90d8df7df192665e722a25b0f8",
+      "corrections": [
+        {
+          "source": "Rom.3:8, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Mrk.14:4, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Luk.7:19, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        },
+        {
+          "source": "Heb.11:40, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5101",
+    "index": 0,
+    "variante": "G5101 =",
+    "lemme": "τίς",
+    "avant": {
+      "definition_fr": "τίς- Neut. - C'est quoi ? τί, génitif, τίνος[en LXX pour מָה , מִי ;] en masculin et en fem.,\nQui, qui, quoi?; in neut., qui, qui?, utilisé à la fois dans les questions directes et indirectes.\nI. En tant que subst.,\n1. 1. masculin, féminin: τίς; Qui, quoi ? Mat.3:7 26:68; Mrk.11:28, Luk.9:9, al. mult.; avec partie génitale, Act.7:52, Heb.1:5, al; avant ἐκ (= partie génitale), Mat.6:27, Luk.14:28, Jhn.8:46; = ποῖος, Mrk.4:41 6:2, Luk.19:3, Act.17:19, al.; = πότερος (M, Pr. 77), Mat.21:31 27:17, Luk.22:27, al.; = ὅς ou ὅστις (rare in cl.; voir Bl., §50, 5; M, Pr., 93), Act.13:25.\n2. Neut. : τί; Quoi ? Mat.5:47 11:7, Mrk.10:3, al.; χάριν τίνος, 1Jn.3:12; διὰ τί, Mat.9:11, al.; εἰς τί, Mat.14:31, al.; elliptiquement, ἵνα τί (Sc. γένηται), pourquoi, Mat.9:5, al.; τί οὖν, Rom.3:9 6:1, 15 1Co.14:15, al.; τί γάρ, Rom.3:3, Phi 1:18; τί ἐμοὶ (ὑμῖν) καὶ σοί, voir: ἔγω.\nII. Comme adj.: qui? quoi? qui?, Mat.5:46, Luk.14:31, Jhn.2:18C'est vrai.\nIII. Comme adv.: = διὰ τι (τί ὅτι), pourquoi, Mat.6:28, Mrk.4:40, Luk.6:46, Jhn.18:23, al.; en questions, = une négation, Mat.27:4, Jhn.21:22, 23 1Co.5:12 7:16, al. en exclamations (comme Heb. מָה ), comment (2Ki.6:20, Psa.3:2, al.), Luk.12:49.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "τίς- Neut. - C'est quoi ? τί, génitif, τίνος[en LXX pour מָה , מִי ;] en masculin et en fem.,\nQui, qui, quoi?; in neut., qui, qui?, utilisé à la fois dans les questions directes et indirectes.\nI. En tant que subst.,\n1. 1. masculin, féminin: τίς; Qui, quoi ? Mat.3:7 26:68; Mrk.11:28, Luk.9:9, al. mult.; avec partie génitale, Act.7:52, Heb.1:5, al; avant ἐκ (= partie génitale), Mat.6:27, Luk.14:28, Jhn.8:46; = ποῖος, Mrk.4:41 6:2, Luk.19:3, Act.17:19, al.; = πότερος (M, Pr. 77), Mat.21:31 27:17, Luk.22:27, al.; = ὅς ou ὅστις (rare in cl.; voir Bl., §50, 5; M, Pr., 93), Act.13:25.\n2. Neut. : τί; Quoi ? Mat.5:47 11:7, Mrk.10:3, al.; χάριν τίνος, 1Jn.3:12; διὰ τί, Mat.9:11, al.; εἰς τί, Mat.14:31, al.; elliptiquement, ἵνα τί (Sc. γένηται), pourquoi, Mat.9:5, al.; τί οὖν, Rom.3:9 6:1, 15 1Co.14:15, al.; τί γάρ, Rom.3:3, Phi 1:18; τί ἐμοὶ (ὑμῖν) καὶ σοί, voir: ἔγω.\nII. Comme adj.: qui? quoi? qui?, Mat.5:46, Luk.14:31, Jhn.2:18, et ailleurs.\nIII. Comme adv.: = διὰ τι (τί ὅτι), pourquoi, Mat.6:28, Mrk.4:40, Luk.6:46, Jhn.18:23, al.; en questions, = une négation, Mat.27:4, Jhn.21:22, 23 1Co.5:12 7:16, al. en exclamations (comme Heb. מָה ), comment (2Ki.6:20, Psa.3:2, al.), Luk.12:49.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5101",
+      "source_sha256": "8d82c74c335e57e157c7c386f19b639757e911c549ff402d86f94eaf0ef51bb9",
+      "corrections": [
+        {
+          "source": "Jhn.2:18, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5144",
+    "index": 0,
+    "variante": "G5144 =",
+    "lemme": "τριάκοντα",
+    "avant": {
+      "definition_fr": "τριάκοντα, ἱο, αἱ, τά En Inde.\n(τρεῖς),\nTrente : Mat.13:8C'est vrai.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "τριάκοντα, ἱο, αἱ, τά En Inde.\n(τρεῖς),\nTrente : Mat.13:8, et ailleurs.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5144",
+      "source_sha256": "1ebc8d964988943cd11eb5d1f792df252fb190116870aaa49122883be2d6da13",
+      "corrections": [
+        {
+          "source": "Mat.13:8, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5435",
+    "index": 0,
+    "variante": "G5435 =",
+    "lemme": "Φρυγία",
+    "avant": {
+      "definition_fr": "φρυγία, -ας, ἡ\n(prop., l'adj., Φρυγίος, -α, -ον; C'est vrai. γῆ, χώρα),\nPhrygia, une région d'Asie Mineure: Act.2:10; Φ. καὶ Γαλατικὴ χώρα (Γ. χ. κ. Φ.), Act.16:6 18:23 (sur ces phrases voir DB, i, 89 f.; CGT, Gal., xxii f.).†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "φρυγία, -ας, ἡ\n(prop., l'adj., Φρυγίος, -α, -ον; sous-entendre γῆ, χώρα),\nPhrygia, une région d'Asie Mineure: Act.2:10; Φ. καὶ Γαλατικὴ χώρα (Γ. χ. κ. Φ.), Act.16:6 18:23 (sur ces phrases voir DB, i, 89 f.; CGT, Gal., xxii f.).†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5435",
+      "source_sha256": "b2ce792e1b632364a60093c868ea5e19eb9fdc17551ef468cb7750ab4ef182d9",
+      "corrections": [
+        {
+          "source": "sc. γῆ, χώρα",
+          "avant": "C’est vrai.",
+          "après": "sous-entendre",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5514",
+    "index": 0,
+    "variante": "G5514 =",
+    "lemme": "Χλόη",
+    "avant": {
+      "definition_fr": "Χλόη, -ης, ἡ\n(c'est-à-dire feuillage tendre),\nC'est vrai. 1Co.1:11.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Χλόη, -ης, ἡ\n(c'est-à-dire feuillage tendre),\nChloé : 1Co.1:11.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5514",
+      "source_sha256": "e1f0baa5096023db20992ead95ee0af5f3f0dfe125e3027ad7d085fa9539ea95",
+      "corrections": [
+        {
+          "source": "Chloe:",
+          "avant": "C’est vrai.",
+          "après": "Chloé :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5514",
+    "index": 1,
+    "variante": "G5514G =",
+    "lemme": "Χλόη",
+    "avant": {
+      "definition_fr": "Χλόη, -ης, ἡ\n(c'est-à-dire feuillage tendre),\nC'est vrai. 1Co.1:11.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Χλόη, -ης, ἡ\n(c'est-à-dire feuillage tendre),\nChloé : 1Co.1:11.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5514G",
+      "source_sha256": "e1f0baa5096023db20992ead95ee0af5f3f0dfe125e3027ad7d085fa9539ea95",
+      "corrections": [
+        {
+          "source": "Chloe:",
+          "avant": "C’est vrai.",
+          "après": "Chloé :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G5514",
+    "index": 2,
+    "variante": "G5514H =",
+    "lemme": "Χλόη",
+    "avant": {
+      "definition_fr": "Χλόη, -ης, ἡ\n(c'est-à-dire feuillage tendre),\nC'est vrai. 1Co.1:11.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Χλόη, -ης, ἡ\n(c'est-à-dire feuillage tendre),\nChloé : 1Co.1:11.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G5514H",
+      "source_sha256": "e1f0baa5096023db20992ead95ee0af5f3f0dfe125e3027ad7d085fa9539ea95",
+      "corrections": [
+        {
+          "source": "Chloe:",
+          "avant": "C’est vrai.",
+          "après": "Chloé :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G846",
+    "index": 0,
+    "variante": "G0846 =",
+    "lemme": "αὐτός",
+    "avant": {
+      "definition_fr": "αὐτός, -ή, -ό,\nPron. déterminative, à la fin du Gk. beaucoup plus souvent qu'en cl. (WM, 178f.; Jannaris, HGG, §1399).\n1. Ephratic (ainsi toujours en nom. exc. quand précédé par l'art., voir infr., iii);\n(1) soi (ipse), exprimant opposition, distinction, exclusion, etc., αὐ. ἐκχυθήσεται, Luk.5:37; αὐ. ἐγινώσκεν, Jhn.2:25; αὐ.ὑμεῖς, Jhn.3:28; καὶ αὐ. ἐγώ, Rom.15:14; αὐ. Ἰησοῦς, Jhn.2:24; αὐ. καὶ οἱ μετ᾽ αὐτοῦ, Mrk.2:25; ὑμεῖς αὐ., Mrk.6:31; esp. (comme freq en cl.) αὐ. ὁ, Mat.3:4, Mrk.6:17, Jhn.16:27, 1Th.3:11, al.; à la fin de Gk., parfois affaibli, ἐν αὐτῇ τ. ὥρᾳ À cette heure-là, Luk.10:21 (M, Pr. 91; MM, voir mot);\n(2) émotif, il, elle, il (M, Pr., 86; Bl., §48, 1, 2, 7), Mat.1:21, 12:50, Luk.6:35, al.; pointant vers quelqu'un comme maître (cl.), Mat.8:24, Mrk.4:38, al.; αὐ., καὶ αὐ. = οὗτος, ὁ δε (BL, §48, 1), Mat.14:2, Mrk.14:15, 44, Luk.1:22, 2:28C'est vrai.\n2. Dans les cas obliques (cl.), pour le simple pron. de 3e de personne, il, elle, il, Mat.7:9, 10:12, 26:44, al.; avec ptcp. dans l'absol. génitif, Mat.9:18, Mrk.13:1, al. (pour les constructions irrég., V. Bl., §74, 5); plionastiquement après le parent (cf. Heb. אֲשֶׁר לוֹ; WM, 184ff.; Bl., §50, 4; MM, voir mot), Mrk.7:25, Rev.3:8, 7:2, al.; dans le const. ad sensum, sans sujet approprié expressément indiqué, Mat.4:23, Act.8:5, 2Co.2:13, al.; génie αὐτοῦ = ἐκείνου, Rom.11:11, 1Th.2:19, Tit.3:5, Heb.2:4.\n3. ὁ, ἡ, τὸ αὐ., la même chose: Heb.1:12, 13:8; τὸ αὐ., ποιεῖν, Mat.5:46, 47, al.; φρονεῖν, Rom.12:16, 15:5, Php.2:2, al.; τὰ αὐ., Act.15:27, Rom.2:1, al.; κατὰ τὸ (τὰ) αὐ. (MM, voir mot), Act.14:1, Luk.6:23, al.; ἐπὶ τὸ αὐ., ensemble (MM, voir mot), Mat.22:34, Act.1:15, al.; ἓν κ. τὸ αὐ., 1Co.11:5, 12:11; avec datif (cl.), 1Co.11:5; avec un nom, λόγος, Mrk.14:39; μέτρος, Php.1:30; πνεῦμα, 1Co.12:4.\n(AS)"
+    },
+    "après": {
+      "definition_fr": "αὐτός, -ή, -ό,\nPron. déterminative, à la fin du Gk. beaucoup plus souvent qu'en cl. (WM, 178f.; Jannaris, HGG, §1399).\n1. Ephratic (ainsi toujours en nom. exc. quand précédé par l'art., voir infr., iii);\n(1) soi (ipse), exprimant opposition, distinction, exclusion, etc., αὐ. ἐκχυθήσεται, Luk.5:37; αὐ. ἐγινώσκεν, Jhn.2:25; αὐ.ὑμεῖς, Jhn.3:28; καὶ αὐ. ἐγώ, Rom.15:14; αὐ. Ἰησοῦς, Jhn.2:24; αὐ. καὶ οἱ μετ᾽ αὐτοῦ, Mrk.2:25; ὑμεῖς αὐ., Mrk.6:31; esp. (comme freq en cl.) αὐ. ὁ, Mat.3:4, Mrk.6:17, Jhn.16:27, 1Th.3:11, al.; à la fin de Gk., parfois affaibli, ἐν αὐτῇ τ. ὥρᾳ À cette heure-là, Luk.10:21 (M, Pr. 91; MM, voir mot);\n(2) émotif, il, elle, il (M, Pr., 86; Bl., §48, 1, 2, 7), Mat.1:21, 12:50, Luk.6:35, al.; pointant vers quelqu'un comme maître (cl.), Mat.8:24, Mrk.4:38, al.; αὐ., καὶ αὐ. = οὗτος, ὁ δε (BL, §48, 1), Mat.14:2, Mrk.14:15, 44, Luk.1:22, 2:28, et ailleurs.\n2. Dans les cas obliques (cl.), pour le simple pron. de 3e de personne, il, elle, il, Mat.7:9, 10:12, 26:44, al.; avec ptcp. dans l'absol. génitif, Mat.9:18, Mrk.13:1, al. (pour les constructions irrég., V. Bl., §74, 5); plionastiquement après le parent (cf. Heb. אֲשֶׁר לוֹ; WM, 184ff.; Bl., §50, 4; MM, voir mot), Mrk.7:25, Rev.3:8, 7:2, al.; dans le const. ad sensum, sans sujet approprié expressément indiqué, Mat.4:23, Act.8:5, 2Co.2:13, al.; génie αὐτοῦ = ἐκείνου, Rom.11:11, 1Th.2:19, Tit.3:5, Heb.2:4.\n3. ὁ, ἡ, τὸ αὐ., la même chose: Heb.1:12, 13:8; τὸ αὐ., ποιεῖν, Mat.5:46, 47, al.; φρονεῖν, Rom.12:16, 15:5, Php.2:2, al.; τὰ αὐ., Act.15:27, Rom.2:1, al.; κατὰ τὸ (τὰ) αὐ. (MM, voir mot), Act.14:1, Luk.6:23, al.; ἐπὶ τὸ αὐ., ensemble (MM, voir mot), Mat.22:34, Act.1:15, al.; ἓν κ. τὸ αὐ., 1Co.11:5, 12:11; avec datif (cl.), 1Co.11:5; avec un nom, λόγος, Mrk.14:39; μέτρος, Php.1:30; πνεῦμα, 1Co.12:4.\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0846",
+      "source_sha256": "af4f20ed583eb64c62ec9617d48076413f5813187f54d87504f598ea9fec080e",
+      "corrections": [
+        {
+          "source": "2:28, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G863",
+    "index": 0,
+    "variante": "G0863G =",
+    "lemme": "ἀφίημι",
+    "avant": {
+      "definition_fr": "ἀφ-ίημι,\n[en LXX pour נשׂא, נוח Bonjour. נתן, סלח - Oui, oui. עזב, etc.;]\n1. pour envoyer, envoyer, laisser aller: de divorce (DB, iii, 274a), τ. γυναῖκα (Hdt.), 1Co.7:11-13; du décès, τ. πνεῦμα (Gen.35:18, Hdt, al.), Mat.27:50; (φωνήν, pour crier, Mrk.15:37; des dettes, à remettre, à pardonner (cl.), τ. δανεῖον, Mat.18:27; τ. ὀφειλήν, Mat.18:32; esp. des péchés (Cremer 296f.), τ. ἁμαρτίας, ἁμαρτήματα, ἀνομίας, Mat.9:2, Rom.4:7\" (LXX), 1Jn.1:9, al.; présent ponctuel et itératif (M, Pr. 119), Mrk.2:5, Luk.11:4; Ion. pf., ἀφέωνται (M, Pr., 38), Luk.5:23.\n2. pour partir seul, quitter, négliger : Mat.4:11 5:24 15:14, Mrk.1:20, 31 Jhn.4:3, 28 al.; τ. ἐντολὴν τ. θεοῦ, Mrk.7:8; τον̀ τ. ἀρχῆς τ. Χριστοῦ λόγον, Heb.6:1; τ. ἀγάπην τ. πρώτην, Rev.2:4; ptcp., ἀφείς, pléonastique (comme dans Aram; M, Pr., 14; Dalman, Mots, 21f.), Mat.13:36 22:22, Mrk.8:13C'est vrai.\n3. pour laisser, souffrir, permettre : Mat.3:15; avec accusatif, Mat.3:15, 19:14, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.5:40; avec inf. pres., Mat.23:14, al.; aor., Mrk.5:37, al.; à la fin de Gk. (M, Pr., 175f.), avant ἵνα, Mrk.11:16, Jhn.12:7; avec sous-jonction (M, Pr., l. avec; Bl., §64, 2), Mat.7:4 27:49, Mrk.15:36, Luk.6:42 (voir plus loin MM, voir mot).\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἀφ-ίημι,\n[en LXX pour נשׂא, נוח Bonjour. נתן, סלח - Oui, oui. עזב, etc.;]\n1. pour envoyer, envoyer, laisser aller: de divorce (DB, iii, 274a), τ. γυναῖκα (Hdt.), 1Co.7:11-13; du décès, τ. πνεῦμα (Gen.35:18, Hdt, al.), Mat.27:50; (φωνήν, pour crier, Mrk.15:37; des dettes, à remettre, à pardonner (cl.), τ. δανεῖον, Mat.18:27; τ. ὀφειλήν, Mat.18:32; esp. des péchés (Cremer 296f.), τ. ἁμαρτίας, ἁμαρτήματα, ἀνομίας, Mat.9:2, Rom.4:7\" (LXX), 1Jn.1:9, al.; présent ponctuel et itératif (M, Pr. 119), Mrk.2:5, Luk.11:4; Ion. pf., ἀφέωνται (M, Pr., 38), Luk.5:23.\n2. pour partir seul, quitter, négliger : Mat.4:11 5:24 15:14, Mrk.1:20, 31 Jhn.4:3, 28 al.; τ. ἐντολὴν τ. θεοῦ, Mrk.7:8; τον̀ τ. ἀρχῆς τ. Χριστοῦ λόγον, Heb.6:1; τ. ἀγάπην τ. πρώτην, Rev.2:4; ptcp., ἀφείς, pléonastique (comme dans Aram; M, Pr., 14; Dalman, Mots, 21f.), Mat.13:36 22:22, Mrk.8:13, et ailleurs.\n3. pour laisser, souffrir, permettre : Mat.3:15; avec accusatif, Mat.3:15, 19:14, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.5:40; avec inf. pres., Mat.23:14, al.; aor., Mrk.5:37, al.; à la fin de Gk. (M, Pr., 175f.), avant ἵνα, Mrk.11:16, Jhn.12:7; avec sous-jonction (M, Pr., l. avec; Bl., §64, 2), Mat.7:4 27:49, Mrk.15:36, Luk.6:42 (voir plus loin MM, voir mot).\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0863G",
+      "source_sha256": "61adba2e21589e97e7e6552732657c93ba1b39d365975a4a786ef0b576edd461",
+      "corrections": [
+        {
+          "source": "Mrk.8:13, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G863",
+    "index": 1,
+    "variante": "G0863H = a Meaning of",
+    "lemme": "ἀφίημι",
+    "avant": {
+      "definition_fr": "ἀφ-ίημι,\n[en LXX pour נשׂא, נוח Bonjour. נתן, סלח - Oui, oui. עזב, etc.;]\n1. pour envoyer, envoyer, laisser aller: de divorce (DB, iii, 274a), τ. γυναῖκα (Hdt.), 1Co.7:11-13; du décès, τ. πνεῦμα (Gen.35:18, Hdt, al.), Mat.27:50; (φωνήν, pour crier, Mrk.15:37; des dettes, à remettre, à pardonner (cl.), τ. δανεῖον, Mat.18:27; τ. ὀφειλήν, Mat.18:32; esp. des péchés (Cremer 296f.), τ. ἁμαρτίας, ἁμαρτήματα, ἀνομίας, Mat.9:2, Rom.4:7\" (LXX), 1Jn.1:9, al.; présent ponctuel et itératif (M, Pr. 119), Mrk.2:5, Luk.11:4; Ion. pf., ἀφέωνται (M, Pr., 38), Luk.5:23.\n2. pour partir seul, quitter, négliger : Mat.4:11 5:24 15:14, Mrk.1:20, 31 Jhn.4:3, 28 al.; τ. ἐντολὴν τ. θεοῦ, Mrk.7:8; τον̀ τ. ἀρχῆς τ. Χριστοῦ λόγον, Heb.6:1; τ. ἀγάπην τ. πρώτην, Rev.2:4; ptcp., ἀφείς, pléonastique (comme dans Aram; M, Pr., 14; Dalman, Mots, 21f.), Mat.13:36 22:22, Mrk.8:13C'est vrai.\n3. pour laisser, souffrir, permettre : Mat.3:15; avec accusatif, Mat.3:15, 19:14, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.5:40; avec inf. pres., Mat.23:14, al.; aor., Mrk.5:37, al.; à la fin de Gk. (M, Pr., 175f.), avant ἵνα, Mrk.11:16, Jhn.12:7; avec sous-jonction (M, Pr., l. avec; Bl., §64, 2), Mat.7:4 27:49, Mrk.15:36, Luk.6:42 (voir plus loin MM, voir mot).\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἀφ-ίημι,\n[en LXX pour נשׂא, נוח Bonjour. נתן, סלח - Oui, oui. עזב, etc.;]\n1. pour envoyer, envoyer, laisser aller: de divorce (DB, iii, 274a), τ. γυναῖκα (Hdt.), 1Co.7:11-13; du décès, τ. πνεῦμα (Gen.35:18, Hdt, al.), Mat.27:50; (φωνήν, pour crier, Mrk.15:37; des dettes, à remettre, à pardonner (cl.), τ. δανεῖον, Mat.18:27; τ. ὀφειλήν, Mat.18:32; esp. des péchés (Cremer 296f.), τ. ἁμαρτίας, ἁμαρτήματα, ἀνομίας, Mat.9:2, Rom.4:7\" (LXX), 1Jn.1:9, al.; présent ponctuel et itératif (M, Pr. 119), Mrk.2:5, Luk.11:4; Ion. pf., ἀφέωνται (M, Pr., 38), Luk.5:23.\n2. pour partir seul, quitter, négliger : Mat.4:11 5:24 15:14, Mrk.1:20, 31 Jhn.4:3, 28 al.; τ. ἐντολὴν τ. θεοῦ, Mrk.7:8; τον̀ τ. ἀρχῆς τ. Χριστοῦ λόγον, Heb.6:1; τ. ἀγάπην τ. πρώτην, Rev.2:4; ptcp., ἀφείς, pléonastique (comme dans Aram; M, Pr., 14; Dalman, Mots, 21f.), Mat.13:36 22:22, Mrk.8:13, et ailleurs.\n3. pour laisser, souffrir, permettre : Mat.3:15; avec accusatif, Mat.3:15, 19:14, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.5:40; avec inf. pres., Mat.23:14, al.; aor., Mrk.5:37, al.; à la fin de Gk. (M, Pr., 175f.), avant ἵνα, Mrk.11:16, Jhn.12:7; avec sous-jonction (M, Pr., l. avec; Bl., §64, 2), Mat.7:4 27:49, Mrk.15:36, Luk.6:42 (voir plus loin MM, voir mot).\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0863H = a Meaning of",
+      "source_sha256": "61adba2e21589e97e7e6552732657c93ba1b39d365975a4a786ef0b576edd461",
+      "corrections": [
+        {
+          "source": "Mrk.8:13, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G863",
+    "index": 2,
+    "variante": "G0863I = a Meaning of",
+    "lemme": "ἀφίημι",
+    "avant": {
+      "definition_fr": "ἀφ-ίημι,\n[en LXX pour נשׂא, נוח Bonjour. נתן, סלח - Oui, oui. עזב, etc.;]\n1. pour envoyer, envoyer, laisser aller: de divorce (DB, iii, 274a), τ. γυναῖκα (Hdt.), 1Co.7:11-13; du décès, τ. πνεῦμα (Gen.35:18, Hdt, al.), Mat.27:50; (φωνήν, pour crier, Mrk.15:37; des dettes, à remettre, à pardonner (cl.), τ. δανεῖον, Mat.18:27; τ. ὀφειλήν, Mat.18:32; esp. des péchés (Cremer 296f.), τ. ἁμαρτίας, ἁμαρτήματα, ἀνομίας, Mat.9:2, Rom.4:7\" (LXX), 1Jn.1:9, al.; présent ponctuel et itératif (M, Pr. 119), Mrk.2:5, Luk.11:4; Ion. pf., ἀφέωνται (M, Pr., 38), Luk.5:23.\n2. pour partir seul, quitter, négliger : Mat.4:11 5:24 15:14, Mrk.1:20, 31 Jhn.4:3, 28 al.; τ. ἐντολὴν τ. θεοῦ, Mrk.7:8; τον̀ τ. ἀρχῆς τ. Χριστοῦ λόγον, Heb.6:1; τ. ἀγάπην τ. πρώτην, Rev.2:4; ptcp., ἀφείς, pléonastique (comme dans Aram; M, Pr., 14; Dalman, Mots, 21f.), Mat.13:36 22:22, Mrk.8:13C'est vrai.\n3. pour laisser, souffrir, permettre : Mat.3:15; avec accusatif, Mat.3:15, 19:14, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.5:40; avec inf. pres., Mat.23:14, al.; aor., Mrk.5:37, al.; à la fin de Gk. (M, Pr., 175f.), avant ἵνα, Mrk.11:16, Jhn.12:7; avec sous-jonction (M, Pr., l. avec; Bl., §64, 2), Mat.7:4 27:49, Mrk.15:36, Luk.6:42 (voir plus loin MM, voir mot).\n(AS)"
+    },
+    "après": {
+      "definition_fr": "ἀφ-ίημι,\n[en LXX pour נשׂא, נוח Bonjour. נתן, סלח - Oui, oui. עזב, etc.;]\n1. pour envoyer, envoyer, laisser aller: de divorce (DB, iii, 274a), τ. γυναῖκα (Hdt.), 1Co.7:11-13; du décès, τ. πνεῦμα (Gen.35:18, Hdt, al.), Mat.27:50; (φωνήν, pour crier, Mrk.15:37; des dettes, à remettre, à pardonner (cl.), τ. δανεῖον, Mat.18:27; τ. ὀφειλήν, Mat.18:32; esp. des péchés (Cremer 296f.), τ. ἁμαρτίας, ἁμαρτήματα, ἀνομίας, Mat.9:2, Rom.4:7\" (LXX), 1Jn.1:9, al.; présent ponctuel et itératif (M, Pr. 119), Mrk.2:5, Luk.11:4; Ion. pf., ἀφέωνται (M, Pr., 38), Luk.5:23.\n2. pour partir seul, quitter, négliger : Mat.4:11 5:24 15:14, Mrk.1:20, 31 Jhn.4:3, 28 al.; τ. ἐντολὴν τ. θεοῦ, Mrk.7:8; τον̀ τ. ἀρχῆς τ. Χριστοῦ λόγον, Heb.6:1; τ. ἀγάπην τ. πρώτην, Rev.2:4; ptcp., ἀφείς, pléonastique (comme dans Aram; M, Pr., 14; Dalman, Mots, 21f.), Mat.13:36 22:22, Mrk.8:13, et ailleurs.\n3. pour laisser, souffrir, permettre : Mat.3:15; avec accusatif, Mat.3:15, 19:14, al.; avec l'accusatif de chose(s) et dative de personne(s), Mat.5:40; avec inf. pres., Mat.23:14, al.; aor., Mrk.5:37, al.; à la fin de Gk. (M, Pr., 175f.), avant ἵνα, Mrk.11:16, Jhn.12:7; avec sous-jonction (M, Pr., l. avec; Bl., §64, 2), Mat.7:4 27:49, Mrk.15:36, Luk.6:42 (voir plus loin MM, voir mot).\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0863I = a Meaning of",
+      "source_sha256": "61adba2e21589e97e7e6552732657c93ba1b39d365975a4a786ef0b576edd461",
+      "corrections": [
+        {
+          "source": "Mrk.8:13, al.",
+          "avant": "C'est vrai.",
+          "après": ", et ailleurs.",
+          "nature": "abréviation bibliographique al. après une référence"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  },
+  {
+    "strong": "G883",
+    "index": 0,
+    "variante": "G0883 =",
+    "lemme": "Ἀχαϊκός",
+    "avant": {
+      "definition_fr": "Ἀχαϊκός, -οῦ, ὁ\nC'est vrai. 1Co.16:17.†\n(AS)"
+    },
+    "après": {
+      "definition_fr": "Ἀχαϊκός, -οῦ, ὁ\nAchaïcus : 1Co.16:17.†\n(AS)"
+    },
+    "statut": "à vérifier",
+    "type_controle": "rédaction française, renvois et références",
+    "controleur": "Codex",
+    "preuve": {
+      "source": "STEPBible, TBESG",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "licence": "CC BY 4.0",
+      "id": "G0883",
+      "source_sha256": "9a19a80e415159de577bfc0c7c5e8886e4d4bd592297092d4f079ecb081ab272",
+      "corrections": [
+        {
+          "source": "Achaicus:",
+          "avant": "C’est vrai.",
+          "après": "Achaïcus :",
+          "nature": "restauration du nom ou de la note grammaticale"
+        }
+      ]
+    },
+    "portee": "correction_formelle"
+  }
+]

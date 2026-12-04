@@ -1,0 +1,122 @@
+[
+  {
+    "strong": "G9042",
+    "variante": "G9042 =",
+    "avant": {
+      "gloss_fr": "sigma final ou signe numérique à distinguer",
+      "gloss_expanded_fr": "sigma final ou signe numérique à distinguer",
+      "summary_fr": "sigma final ou signe numérique à distinguer",
+      "definition_fr": "Le caractère ς est la forme finale du sigma grec. Le signe numérique de valeur six est distingué du sigma final par le LSJ. Une occurrence est nécessaire pour identifier la notation visée par la fiche.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n92966",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng21.xml",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    "après": {
+      "gloss_fr": "signe numérique de valeur six",
+      "gloss_expanded_fr": "signe numérique de valeur six",
+      "summary_fr": "signe numérique de valeur six",
+      "definition_fr": "Le lexique STEPBible classe ici comme chiffre le signe de valeur six, transcrit par un caractère qui ressemble au sigma final. Le LSJ distingue les deux fonctions et renvoie à l’ancien digamma pour la numération. L’occurrence biblique précise reste à localiser.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "STEPBible TFLSJ et sources complémentaires",
+        "id": "TBESG G9042 ; TFLSJ extra, ligne 3087 ; LSJ n92966, section A",
+        "url": "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TFLSJ%20extra%20-%20Translators%20Formatted%20full%20LSJ%20Bible%20lexicon%20-%20STEPBible.org%20CC%20BY.txt"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G8930",
+    "variante": "G8930 =",
+    "avant": {
+      "gloss_fr": "coussin pour la tête",
+      "gloss_expanded_fr": "coussin pour la tête",
+      "summary_fr": "coussin pour la tête",
+      "definition_fr": "Le mot apparenté προσκεφάλαιον est attesté dans le LSJ pour un oreiller ou un coussin, notamment en Marc 4.38. La forme προσκεφαλής de la fiche reste à identifier dans son passage.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n89587",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    "après": {
+      "gloss_fr": "coussin pour la tête, graphie à confirmer",
+      "gloss_expanded_fr": "coussin pour la tête, graphie à confirmer",
+      "summary_fr": "coussin pour la tête, graphie à confirmer",
+      "definition_fr": "STEPBible rapproche cette fiche de προσκεφάλαιον, « coussin pour la tête ». En Esdras A 3.8, les trois jeunes gens placent leur écrit sous le coussin du roi. Marc 4.38 utilise le même lemme. La forme προσκεφαλής inscrite dans TBESG reste à localiser.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "STEPBible TFLSJ et sources complémentaires",
+        "id": "TFLSJ extra, ligne 2975 ; Brooke–McLean–Thackeray, II/4, p. 566, Esdras A 3.8 ; Marc 4.38",
+        "url": "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TFLSJ%20extra%20-%20Translators%20Formatted%20full%20LSJ%20Bible%20lexicon%20-%20STEPBible.org%20CC%20BY.txt"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9817",
+    "variante": "G9817 =",
+    "avant": {
+      "gloss_fr": "rugissement, hurlement",
+      "gloss_expanded_fr": "rugissement, hurlement",
+      "summary_fr": "rugissement, hurlement",
+      "definition_fr": "Nom d’un cri d’animal, rapproché de ὤρυμα attesté en Ézéchiel 19.7 selon le LSJ. La graphie particulière ὠρύωμα de la fiche reste à confirmer.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Perseus Digital Library, LSJ 1940",
+        "id": "n116396",
+        "url": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    "après": {
+      "gloss_fr": "rugissement, hurlement, graphie à confirmer",
+      "gloss_expanded_fr": "rugissement, hurlement, graphie à confirmer",
+      "summary_fr": "rugissement, hurlement, graphie à confirmer",
+      "definition_fr": "En Ézéchiel 19.7, l’image du lion qui ravage la région est accompagnée du bruit de son rugissement. Rahlfs et Swete transmettent ὠρύματος, génitif de ὤρυμα. Le renvoi de STEPBible et le LSJ donnent ce lemme pour l’emploi cité. La forme ὠρύωμα de la fiche reste à localiser.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "STEPBible TFLSJ et sources complémentaires",
+        "id": "TFLSJ extra, ligne 3860 ; LSJ ὤρυμα ; Rahlfs et Swete, Ézéchiel 19.7",
+        "url": "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TFLSJ%20extra%20-%20Translators%20Formatted%20full%20LSJ%20Bible%20lexicon%20-%20STEPBible.org%20CC%20BY.txt"
+      }
+    },
+    "controleur": "Codex"
+  },
+  {
+    "strong": "G9620",
+    "variante": "G9620 =",
+    "avant": {
+      "gloss_fr": "cour ou enceinte, sens incertain",
+      "gloss_expanded_fr": "cour ou enceinte, sens incertain",
+      "summary_fr": "cour ou enceinte, sens incertain",
+      "definition_fr": "La forme φαρουριμ indique un lieu auprès de l’entrée et d’une pièce du Temple en 4 Règnes 23.11. Le lexique de Rahlfs propose le sens de cours.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "Eliran Wong, Lexique LXX-Rahlfs-1935",
+        "url": "https://github.com/eliranwong/LXX-Rahlfs-1935/blob/a1b5ff1c739f93cdd18dbab4c9e3fc6b1043141c/09a_LXX_lexicon/01-04.csv",
+        "id": "713373",
+        "license": "CC BY-NC-SA 4.0"
+      }
+    },
+    "après": {
+      "gloss_fr": "dépendance du Temple, type de lieu discuté",
+      "gloss_expanded_fr": "dépendance du Temple, type de lieu discuté",
+      "summary_fr": "dépendance du Temple, type de lieu discuté",
+      "definition_fr": "En 4 Règnes 23.11, Rahlfs transmet φαρουριμ et Swete φαρουρείμ pour situer une pièce près de l’entrée du Temple. STEPBible rapproche ces formes de l’hébreu de 2 Rois 23.11 et le BDB compare le singulier employé en 1 Chroniques 26.18. La disposition exacte de cette dépendance reste incertaine.",
+      "review_status": "ambigu",
+      "lexical_reference": {
+        "source": "STEPBible TFLSJ et sources complémentaires",
+        "id": "TFLSJ extra, ligne 3663 ; BDB q.cv.ah ; WLC, 2 Rois 23.11 et 1 Chroniques 26.18 ; Rahlfs et Swete, 4 Règnes 23.11",
+        "url": "https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TFLSJ%20extra%20-%20Translators%20Formatted%20full%20LSJ%20Bible%20lexicon%20-%20STEPBible.org%20CC%20BY.txt"
+      }
+    },
+    "controleur": "Codex"
+  }
+]

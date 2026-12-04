@@ -1,0 +1,262 @@
+[
+  {
+    "strong": "G26",
+    "index": 0,
+    "variante": "G0026 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "amour",
+      "gloss_expanded_fr": "amour",
+      "summary_fr": "Amour, bienveillance ou attachement. Le contexte en précise l’objet et la portée.",
+      "definition_fr": "ἀγάπη, -ης, ἡ\n[en LXX pour אַהֲבָה, qui est également rendu par ἀγάπησις et φιλία ;]\nl'amour, la bonne volonté, l'estime. En dehors des bibl. et des livres eccl., il n'y a pas d'exemple clair (avec Deiss., LAE, 18:4, 70:2, cf. le même écrivain dans Constr. Quar., ii, 4; et avec MM, VGT, voir mot, cf. Dr. Moulton dans Exp. Times, xxvi, 3, 139). ἀγαπάω, -ῶ,\n1. De l'amour des hommes:\n(a) l'un à l'autre, Jhn.13:35;\nb) à Dieu, 1Jn.2:5.\n2. De l'amour divin;\n(a) L'amour de Dieu: aux hommes, Rom.5:8; au Christ, Jhn.17:26;\n(b) L'amour du Christ pour les hommes : Rom.8:35.\n3. En pl., fêtes d'amour: Ju 12 (DB, iii, 157).\n- Oui, c'est ça. φιλία. ἀ., signifiant correctement (voir: ἀγαπάω) l'amour qui choisit son objet, est repris de LXX, où sa connotation est plus générale, dans NT, et il est utilisé exclusivement pour exprimer ce lien spirituel d'amour entre Dieu et l'homme et entre l'homme, dans le Christ, qui est caractéristique du christianisme. φιλία, amitié (Jas.4:4 seulement), στοργή, affection naturelle (en NT seulement dans les composés, voir: ἄστοργος) et ἔρως, l'amour sexuel, qui n'est pas utilisé dans NT, sa place étant prise par ἐπιθυμία. (Cf. ἀγαπάω; et voir Abbott, Essais, 70f.; DB, vol. i., 555; Cremer, 13, 593; MM, VGT, voir mot). (AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "amour, affection, attachement",
+      "gloss_expanded_fr": "amour, affection, attachement",
+      "summary_fr": "amour, affection, attachement",
+      "definition_fr": "Le nom désigne l’amour ou l’attachement, dont le contexte précise l’objet. En Jean 13.35, l’amour mutuel caractérise les disciples. En Romains 5.8, Paul parle de l’amour de Dieu envers les humains. En 1 Corinthiens 13.4, il le décrit par ses effets, comme la patience.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Jean 13.35, Romains 5.8 et 1 Corinthiens 13.4 ; TBESG G0026",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G1343",
+    "index": 0,
+    "variante": "G1343 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "la justice",
+      "gloss_expanded_fr": "la justice",
+      "summary_fr": "la justice",
+      "definition_fr": "δικαιοσύνη, -ης, ἡ\n(δίκαιος ), [en LXX principalement pour צֶדֶק, et cognates, Gen.15:6, al., rarement pour חֶסֶד, Gen.19:19 ;]\nle caractère de ὁ δίκαιος (voir cet article)\n1. dans le sens large, la justice, la conformité à la volonté divine dans le but, la pensée et l'action: Mat.5:6, Jhn.16:8, Act.13:10, Rom.4:3; λόγος δικαιοσύνης, enseignement de r., Heb.5:13; βασιλεὺς δ(cf. FlJ, BJ, vi, 10, β. δίκαιος), Heb.7:2; ὅπλα δ., Rom.6:13; ὁδὸς δ., Mat.21:32; θώραξ τῆς δ., Eph.6:14; διὰκονοι δ., 2Co.11:15; ὁσιότης καὶ δ., Luk.1:75Cf. Eph.4:24; ἀγαθωσύνῃ καὶ δ., Eph.5:9; δ. κ. εἰρήνη κ. χαρά, Rom.14:17; δ. κ. ἁγιασμός, 1Co.1:30; en face de ἁμαρτία, Rom.8:10; ἀνομία, 2Co.6:14; άδικία, Rom.3:5; ποιεῖν τὴν δ., 1Jn.2:29 Jn 3:7; id. en tant que terme inclusif pour les devoirs actifs de la vie religieuse (ICC, in l; Abbott, Essais, 73 ff), Mat.6:1; ἐργάζεσθαι δ., Act.10:35; διώκειν δ., 1Ti.6:11; πληροῦν πᾶσαν δ., Mat.3:15; ζῆν τῇ δ., 1Pe.2:24; δ. θεοῦ, une justice divine dans son caractère et son origine, Mat.6:33, Jas.1:20, (où il inclut également l'idée de la r. personnelle de Dieu ; voir CPI, sur Rom.1:17) Rom.1:17 3:5, 21-26 10:3, 2Co.5:21, Php.3:9; ἡ δ. τ. πίσιεως, Rom.4:11; ἡ ἐκ π. δ., Rom.9:30; ἡ κατὰ π. δ., Heb.11:7; en face de cela est ἡ ἐκ νόμου δ., Rom.10:5; ἡ δ. ἐν ν., Php.3:6; ἡ ἰδία δ., Rom.10:3Cf. Php.3:9\n2. Au sens étroit (cf. δίκαιος) , justice : Act.17:31, 2Pe.1:1, Rev.19:11 (DCG, ii, 529 ss.; Cremer, 190, 690).\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "justice, conduite droite",
+      "gloss_expanded_fr": "justice, conduite droite",
+      "summary_fr": "justice, conduite droite",
+      "definition_fr": "Le mot évoque la justice ou la droiture. En Matthieu 5.6, elle est l’objet de la faim et de la soif. En Romains 4.3, Paul reprend la formule où la foi d’Abraham lui est comptée comme justice. En Romains 6.18, la justice caractérise le service auquel les croyants sont appelés.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Matthieu 5.6, Romains 4.3 et 6.18 ; TBESG G1343",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G386",
+    "index": 0,
+    "variante": "G0386 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "résurrection",
+      "gloss_expanded_fr": "résurrection",
+      "summary_fr": "résurrection",
+      "definition_fr": "ἀνά-στασις, -εως, ή\n(ἀνίστημι ), [en LXX: Zep.3:8 (קוּם ), La 3:63 (קִימָה), קִימָה), Psa.66:1-20 titre, Dan LXX 11:20, 2Ma.7:14 2Mac 12:43 * ;]\n1. un soulèvement, un réveil, un soulèvement (en Inscr. de l'érection d'un monument, voir MM, VGT, voir mot): Luk.2:34.\n2. une résurrection des morts (voir DCG, ii, 605b);\n(a) du Christ : Act.1:22 2:31 4:33 Rom.6:5, Php.3:10, 1Pe.3:21; ἐξ ἀ. νεκρῶν, Rom.1:4 (CCI, en l); ἐκ νεκρῶν, 1Pe.1:3;\n(b) de personnes en OT hist. (par exemple : 3Ki.17:17 ff.): Heb.11:35;\n(avec) de la résurrection générale: Mat.22:23, 28 22:30 Mrk.12:18, 23 Luk.20:27, 33 20:36, Jhn.11:24, Act.17:18 23:8 24:15, 2Ti.2:18; ἀ. ἐκ νεκρῶν, Luk.20:35, Act.4:2; τῶν νεκρῶν, Mat.22:31, Act.17:32 23:6 24:21 26:23, 1Co.15:12-13 15:21 15:42, Heb.6:2; ἀ. ζωῆς, la résurrection à la vie (cf. 2Ma.7:14, ἀ. εἰς ζωήν) et ἀ. τ. κρίσεως, τ. au jugement, Jhn.5:29; ἀ. τ. δικαίων, Luk.14:14; κρείττων ἀ., Heb.11:35; le ἡ ἀ. ἡ πρώτη, Rev.20:5-8, voir Swete, dans I, Weste. Jhn.5:1-47, mais voir aussi Thayer, voir la parole; par meton. de Christ comme Auteur de ἀ., Jhn.11:25 (voir DB, iv, 231; Cremer, 307).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "relèvement, résurrection",
+      "gloss_expanded_fr": "relèvement, résurrection",
+      "summary_fr": "relèvement, résurrection",
+      "definition_fr": "Le nom peut désigner un relèvement. En Luc 2.34, il est associé à la chute dans la parole adressée à Marie. En 1 Corinthiens 15.12, la résurrection des morts est l’enjeu de l’argument de Paul.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Luc 2.34 et 1 Corinthiens 15.12 ; TBESG G0386",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G4102",
+    "index": 0,
+    "variante": "G4102G =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "la foi",
+      "gloss_expanded_fr": "la foi",
+      "summary_fr": "la foi",
+      "definition_fr": "πίστις, -εως, ἡ\n(πείθω), [en LXX principalement pour אֱמוּנָה ;]\n\n1. au sens actif, foi, croyance, confiance, confiance en NT toujours de foi religieuse en Dieu ou Christ ou choses spirituelles:Mat.8:10, Luk.5:20, Act.14:9, Rom.1:8, 1Co.2:5, 2Co.1:24, 1Ti.1:5, al.; avec obj génitif,Mrk.11:22, Act.3:16, Rom.3:22, Gal.2:16, Eph.3:12, Jas.2:1, al.; avec prep.,ἐν, Rom.3:25, Gal.3:26, Eph.1:15, Col.1:24, 1Ti.1:14 3:13, 2Ti.1:13 3:15, 2Pe.1:1; εἰς, Act.20:21 24:24 26:18, Col.2:5, 1Pe.1:21; πρός, 1Th.1:8Phm 5 ;ἐπίAvec accusatifHeb.6:1; ἐν τῇ π. στήκειν (εἶναι, μένειν), 1Co.16:13, 1Co.13:5, 1Ti.2:15; ὑπακοὴ τῆς π., Rom.1:5 16:26; ὁ ἐκ π., Rom.3:26 4:16, Gal.3:12; διὰ (τῆς) π., Rom.3:30, Gal.2:16, Php.3:9Par meton, objectivement, ce qui est l'objet ou le contenu de la croyance, la foi :Act.6:7 14:22, Gal.1:23 3:23 6:10, Php.1:26, 27 Ju 3, 20, et perh. aussiAct.13:8 16:5, Rom.1:5et 16:26 (voir supr.),1Co.16:13, Col.1:23, 2Th.3:2(Ft., Notes, 125),1Ti.1:19 3:9 4:1, 6 5:8 6:10, 12, 2Ti.3:8 4:7 Tit.1:4, 13 3:15, 1Pe.5:9.\n\n2. Au sens passif,\n(a) fidélité, fidélité :Mat.23:23, Gal.5:22; ἡ π. τοῦ θεοῦ, Rom.3:3;\n\n(b) objectivement, une foi éprouvée, un gage de fidélité :1Ti.5:12(Sur les différentes nuances de sens dans lesquelles le mot est utilisé dans NT, voir en particulier ICC sur WEBRom.1:17, pp. 31 et suiv.; Lft., Ga., 154 et suv.; Stevens, Th. NT, 422, 515 et suif.; DB, i, 830 et suive.; Cremer, voir mot)(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "foi, confiance",
+      "gloss_expanded_fr": "foi, confiance",
+      "summary_fr": "foi, confiance",
+      "definition_fr": "Le mot exprime ici la confiance accordée ou la foi. En Matthieu 8.10, Jésus souligne la foi du centurion. En Actes 20.21, Paul parle de la foi dirigée vers Jésus. Voir aussi la variante consacrée à la fidélité.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Matthieu 8.10 et Actes 20.21 ; TBESG G4102G",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G4102",
+    "index": 1,
+    "variante": "G4102H = a Meaning of",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "foi: fidélité",
+      "gloss_expanded_fr": "foi: fidélité",
+      "summary_fr": "foi: fidélité",
+      "definition_fr": "πίστις, -εως, ἡ\n(πείθω), [en LXX principalement pour אֱמוּנָה ;]\n\n1. au sens actif, foi, croyance, confiance, confiance en NT toujours de foi religieuse en Dieu ou Christ ou choses spirituelles:Mat.8:10, Luk.5:20, Act.14:9, Rom.1:8, 1Co.2:5, 2Co.1:24, 1Ti.1:5, al.; avec obj génitif,Mrk.11:22, Act.3:16, Rom.3:22, Gal.2:16, Eph.3:12, Jas.2:1, al.; avec prep.,ἐν, Rom.3:25, Gal.3:26, Eph.1:15, Col.1:24, 1Ti.1:14 3:13, 2Ti.1:13 3:15, 2Pe.1:1; εἰς, Act.20:21 24:24 26:18, Col.2:5, 1Pe.1:21; πρός, 1Th.1:8Phm 5 ;ἐπίAvec accusatifHeb.6:1; ἐν τῇ π. στήκειν (εἶναι, μένειν), 1Co.16:13, 1Co.13:5, 1Ti.2:15; ὑπακοὴ τῆς π., Rom.1:5 16:26; ὁ ἐκ π., Rom.3:26 4:16, Gal.3:12; διὰ (τῆς) π., Rom.3:30, Gal.2:16, Php.3:9Par meton, objectivement, ce qui est l'objet ou le contenu de la croyance, la foi :Act.6:7 14:22, Gal.1:23 3:23 6:10, Php.1:26, 27 Ju 3, 20, et perh. aussiAct.13:8 16:5, Rom.1:5et 16:26 (voir supr.),1Co.16:13, Col.1:23, 2Th.3:2(Ft., Notes, 125),1Ti.1:19 3:9 4:1, 6 5:8 6:10, 12, 2Ti.3:8 4:7 Tit.1:4, 13 3:15, 1Pe.5:9.\n\n2. Au sens passif,\n(a) fidélité, fidélité :Mat.23:23, Gal.5:22; ἡ π. τοῦ θεοῦ, Rom.3:3;\n\n(b) objectivement, une foi éprouvée, un gage de fidélité :1Ti.5:12(Sur les différentes nuances de sens dans lesquelles le mot est utilisé dans NT, voir en particulier ICC sur WEBRom.1:17, pp. 31 et suiv.; Lft., Ga., 154 et suv.; Stevens, Th. NT, 422, 515 et suif.; DB, i, 830 et suive.; Cremer, voir mot)(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "fidélité, fiabilité",
+      "gloss_expanded_fr": "fidélité, fiabilité",
+      "summary_fr": "fidélité, fiabilité",
+      "definition_fr": "Le mot peut désigner la fidélité dans une relation ou le fait d’être digne de confiance. En Romains 3.3, l’infidélité de certains est opposée à la fidélité de Dieu. En Matthieu 23.23, le mot figure parmi les exigences de la Loi aux côtés de la justice et de la miséricorde.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Romains 3.3 et Matthieu 23.23 ; TBESG G4102H",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G5485",
+    "index": 0,
+    "variante": "G5485 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "grâce ; faveur",
+      "gloss_expanded_fr": "grâce ; faveur",
+      "summary_fr": "Faveur ou bienveillance accordée ; peut aussi exprimer la reconnaissance.",
+      "definition_fr": "χάρις, -ιτος, ἡAbbott-Smith n'inclut pas l'article ici., accusatif,χάριν (χάριταenAct.24:27, Ju 4; voir WH, App., 157),[en LXX principalement pour חֵן ;]\nobjectivement, ce qui cause l'estime favorable, la grâce, la grace, la beauté de la forme, la grillance de la parole (cl.Ecc.10:12, Sir.21:16, al.):Col.4:6; λόγοι τ. χάριτος(Génitif Qual.)Luk.4:22.\n\n2. Subjectivement,\n(a) de la part du donateur, la grâce, la bienveillance, la gentillesse, la bonne volonté, la faveur:Luk.2:52, Act.7:10, al.; en particulier dans NT de la faveur divine, la grâce, en mettant l'accent sur sa liberté et de l'universalité:Luk.1:30, Act.14:26, Rom.1:7, 1Co.1:3, al. ; opposé àὀφείλημα, Rom.4:416; àἔργα, Rom.11:6;\n\n(b) de la part du destinataire, un sentiment de faveur a reçu, merci, gratitude:Rom.6:177:25, al.;χ. ἔχεινPour être reconnaissant,Luk.17:9, 1Ti.1:12, al.Objectivement, de l'effet de la grâce,\n(a) un état de grâce :Rom.5:2, 2Ti.2:1, 1Pe.5:12, 2Pe.3:18;\n\n(b) une preuve ou un don de grâce (cl., une faveur) :Jhn.1:16, Act.6:8, Rom.1:5, 1Co.3:10, 2Co.9:8, Gal.2:9, Eph.3:2, 1Pe.5:5, 10 al. (Pour un traitement plus complet de l'utilisation du NT, voir AR, Eph., 221 ss.; DB, ii, 254 ss; DCG, i, 686 ss ; Cremer, voir mot).(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "grâce, faveur ou reconnaissance",
+      "gloss_expanded_fr": "grâce, faveur ou reconnaissance",
+      "summary_fr": "grâce, faveur ou reconnaissance",
+      "definition_fr": "Le nom peut désigner une faveur reçue, comme en Actes 7.46, et la grâce de Dieu, comme en Romains 3.24. Dans la formule « grâce à Dieu » en 1 Corinthiens 15.57, il exprime le remerciement.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Actes 7.46, Romains 3.24 et 1 Corinthiens 15.57 ; TBESG G5485",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G3875",
+    "index": 0,
+    "variante": "G3875 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "Conseiller",
+      "gloss_expanded_fr": "Conseiller",
+      "summary_fr": "Conseiller",
+      "definition_fr": "παρά-κλητος, -ον\n(παρακαλεω ), [en aq., Th.: Job.16:2 * ;]\nappelé à son aide dans une cause judiciaire (Dion. Cass.); par conséquent, le plus souvent comme subst., ὁ π., un avocat, plaideur, intercesseur (Dem., al.; ainsi dans Rabbinic ill., פְּרַקְלִיטָא ), \"un ami de l'accusé, appelé à parler à son caractère, ou autrement obtenir de la sympathie en sa faveur\" (Field, Notes, 102). ὁ π.,\n(a) du Christ, 1Jn.2:1 (voir CPI, Jo. Epp., 23 ss.);\n(b) du Saint Esprit (AV, consolateur; mais voir op. avec), Jhn.14:16, 26 15:26 16:7 (cf. aussi Abbott, Essais, 86, 97; Deiss., LAE, 339 f.; MM, xviii; Westc., Jo., ii, 188)\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "défenseur, assistant",
+      "gloss_expanded_fr": "défenseur, assistant",
+      "summary_fr": "défenseur, assistant",
+      "definition_fr": "Personne qui intervient pour venir en aide à quelqu’un. En Jean 14.16 et 14.26, le mot désigne celui qui est donné aux disciples, identifié comme l’Esprit Saint. En 1 Jean 2.1, Jésus est présenté comme défenseur auprès du Père. Le contexte précise le rôle d’assistance.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Jean 14.16, 14.26 et 1 Jean 2.1 ; TBESG G3875",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G2435",
+    "index": 0,
+    "variante": "G2435 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "propitiatoire",
+      "gloss_expanded_fr": "propitiatoire",
+      "summary_fr": "propitiatoire",
+      "definition_fr": "ἱλαστήριος, -α, -ον\n(ἱλάσκομαι ), [en LXX: 4Ma.17:22; neut., Exo.25:16 (17) ss. Exo.31:7 35:12 37:6 ss., Lev.16:2, 13 - Oui. Num.7:89 (כַּפֹּרֶת), Eze.43:14, 17 43:20 (עֲזָרָה) Amo.9:1 (sur l'original ici, voir Deiss., BS, 127)* ;]\npropitiatoire (μνῆμα, FlJ, Ant., xvi, 7, 1; θάνατος, 2Mac, l.avec): de Christ, Rom.3:25; comme subst., το ἱ. (sc. ἐπίθεμα, Exo.25:16-17, où le mot se trouve d'abord en LXX et où ἱ. ἐ. = כַּפֹּרֶת ( (voir cet article) dans BDB, voir mot), autre rendu simplement τὸ ἱ; Voir Deiss., 124 ss.; Westc., He., in l), Heb.9:5.†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "propitiatoire, moyen d’expiation",
+      "gloss_expanded_fr": "propitiatoire, moyen d’expiation",
+      "summary_fr": "propitiatoire, moyen d’expiation",
+      "definition_fr": "Dans la description du sanctuaire en Hébreux 9.5, le terme désigne le couvercle de l’arche. Il correspond à la désignation de cette pièce dans l’Exode grec. En Romains 3.25, le terme est appliqué au Christ. Les traductions rendent cet emploi par « moyen d’expiation », « propitiatoire » ou une expression équivalente selon l’analyse du contexte.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Hébreux 9.5 et Romains 3.25 ; Swete, Exode 25.16 ; TBESG G2435",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G2434",
+    "index": 0,
+    "variante": "G2434 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "propitiatoire",
+      "gloss_expanded_fr": "propitiatoire",
+      "summary_fr": "propitiatoire",
+      "definition_fr": "ἱλασμός, -οῦ\n(ἱλάσκομαι ), [en LXX: Lev.25:9, Num.5:8 (כִּפֻּר), Psa.130:4, Da TH Dan.9:9 (סְלִיחָה), Amo.8:14 (אַשְׁמָה), Eze.44:27 (חַטָּאָה), 1Ch.28:20, Sir.18:20 A, 2Ma.3:33 * ;]\n1. un apaisant (Plut.).\n2. un moyen d'apaisement, de propitiation (Philo; Nu, Ez, ll.with): 1Jn.2:2 Jn 4:10.\n3. Dans LXX également pardon (Ps, Da TH, ll.with).†\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "expiation, moyen d’expiation",
+      "gloss_expanded_fr": "expiation, moyen d’expiation",
+      "summary_fr": "expiation, moyen d’expiation",
+      "definition_fr": "Le nom se rapporte au traitement du péché et de ses effets. En 1 Jean 2.2, Jésus est présenté comme l’expiation pour les péchés. En 1 Jean 4.10, cet emploi est lié à l’initiative de Dieu, qui envoie son Fils. Le mot se traduit aussi par « propitiation » selon la lecture du passage.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, 1 Jean 2.2 et 4.10 ; TBESG G2434",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  },
+  {
+    "strong": "G652",
+    "index": 0,
+    "variante": "G0652 =",
+    "controleur": "Codex",
+    "avant": {
+      "gloss_fr": "apôtre",
+      "gloss_expanded_fr": "apôtre",
+      "summary_fr": "apôtre",
+      "definition_fr": "ἀπόστολος, -ου, ὁ\n(ἀοστέλλω), [en LXX;3Ki.14:6 A (שָׁלַח) * ;]\n\n1. une flotte, une expédition (Dem.).\n2. un messager, un envoyé en mission (Hdt., LXX, l.with, etπ.; voir M, Pr., 37 f.; MM, voir mot; M, Th., i, 2:7 et ref.):Jhn.13:16, 2Co.8:23 Php.2:25.\n\n3. En NT, un apôtre du Christ\n(a) avec référence spéciale aux Douze :Mat.10:2, Mrk.3:14, Luk.11:49, Eph.3:5, Rev.18:20, al., l'égalité avec qui est revendiquée par saint Paul,Gal.1:1, 11 ss,1Ti.2:7, a1.;\n\n(b) dans un sens plus large des enseignants chrétiens éminents, comme Barnabas,Act.14:14, apparemment aussi Silvain et Timothée,1Th.2:6et peut-être Andronicus et Junias (Junia?),Rom.16:7(voir ICC, in l) ; de faux enseignants, revendiquant l’apostolat :2Co.11:5 11:13, Rev.2:2. (Sur les différentes utilisations du terme dans NT, voir Lit., Gal., 92-101; Cremer, 530; DB, i, 126; DCG, I, 105; Enc. Br., ii, 196 et suiv.)(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "apôtre, envoyé, délégué",
+      "gloss_expanded_fr": "apôtre, envoyé, délégué",
+      "summary_fr": "apôtre, envoyé, délégué",
+      "definition_fr": "Personne envoyée avec une mission. En Matthieu 10.2, le terme désigne les Douze. En 2 Corinthiens 8.23, il désigne des délégués des Églises. Le contexte distingue le titre des Douze de l’emploi plus général.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "MorphGNT/SBLGNT et TBESG",
+        "id": "SBLGNT, Matthieu 10.2 et 2 Corinthiens 8.23 ; TBESG G0652",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    }
+  }
+]

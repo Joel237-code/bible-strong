@@ -1,0 +1,27 @@
+[
+  {
+    "strong": "G1065",
+    "variante": "G1065 =",
+    "avant": {
+      "gloss_fr": "En effet",
+      "gloss_expanded_fr": "En effet",
+      "summary_fr": "En effet",
+      "definition_fr": "γε, particule postpositive enclitique, plus rare dansκοινήque dans cl., donnant une importance particulière au mot auquel il est attaché, le distinguant comme le plus petit ou le plus important (Thayer, voir mot),au moins, même (mais pas toujours traduisible en anglais);\n1. utilisé seul:Luk.11:8 18:5 Rom.8:32.\n\n2. Plus fréquemment avec d'autres particules :αλλά γε, Luk.24:21, 1Co.9:2; ἄρα γε, Mat.7:20 17:26, Act.17:27; ἆρά γε, Act.8:30; εἴ γε(Rec.εἴγε), 2Co.5:3, Gal.3:4, Eph.3:2 4:21, Col.1:23(voir Meyer, Ellic., sur Ga, Eph, ll. avec; Lft., on Ga, Col., lll. avec);εἰ δὲ μήγεSuite à une affirmation,Mat.6:1, Luk.10:613:9; une négation,Mat.9:17, Luk.5:36, 37 14:32, 2Co.11:16; καί γε(Rec.καίγε,cl.καὶ . . . γε), Luk.19:42(WH om.),Act.2:18 17:27; καίτοιγε (L καίτοι γε, Tr.καί τοι γε), Jhn.4:2; μενοῦνγε(voir mot) ;μήτι γεVoir:μήτι; ὄφελόν, 1Co.4:8.\n(AS)",
+      "review_status": null,
+      "lexical_reference": null
+    },
+    "après": {
+      "gloss_fr": "au moins, même, en effet",
+      "gloss_expanded_fr": "au moins, même, en effet",
+      "summary_fr": "au moins, même, en effet",
+      "definition_fr": "Particule enclitique qui met un élément en relief, souvent avec une autre particule. En Luc 11.8, elle souligne la raison donnée pour se lever. Avec ἀλλά, elle introduit une restriction ou un contraste, comme en 1 Corinthiens 9.2 (« au moins pour vous »). Avec εἰ, elle nuance la condition (« si du moins », Éphésiens 3.2). En Actes 17.27, elle appartient à deux groupes distincts, ἄρα γε et καί γε. En français, l’insistance peut être rendue par une locution ou rester implicite.",
+      "review_status": "corrigé",
+      "lexical_reference": {
+        "source": "SBLGNT et TBESG",
+        "id": "Luc 11.8, 1 Corinthiens 9.2, Éphésiens 3.2, Actes 17.27 (γέ)",
+        "url": "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      }
+    },
+    "controleur": "Codex"
+  }
+]

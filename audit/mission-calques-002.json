@@ -1,0 +1,1742 @@
+[
+  {
+    "strong": "H1425",
+    "variant": "H1425",
+    "lemme": "גָּדִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Gadite (collectivement) ou descendants de Gad",
+      "summary_fr": "a Gadite (collectivement) ou descendants de Gad",
+      "definition_fr": "Patentymiquement de H1410 (גָּד);\na Gadite (collectivement) ou descendants de Gad\nÉquivalents KJV (traduits) : Gadites, fils de Gad.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Gadite, membre de la tribu de Gad",
+      "summary_fr": "Gadite, membre de la tribu de Gad",
+      "definition_fr": "Gentilé désignant un membre de la tribu de Gad. Dans 1 Chroniques 5:18, la forme singulière s’emploie collectivement parmi plusieurs tribus.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.ao.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.5.18",
+          "1Chr.5.26"
+        ],
+        "formes": {
+          "1Chr.5.18": [
+            {
+              "forme": "וְ/גָדִ֜י",
+              "lemme_annoté": "c/1425",
+              "morphologie": "HC/Ngmsa"
+            }
+          ],
+          "1Chr.5.26": [
+            {
+              "forme": "וְ/לַ/גָּדִ֔י",
+              "lemme_annoté": "c/l/1425",
+              "morphologie": "HC/Rd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1451",
+    "variant": "H1451",
+    "lemme": "גְּדֵרִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Géderite, ou habitant de Geder",
+      "summary_fr": "a Géderite, ou habitant de Geder",
+      "definition_fr": "le procès-verbal H1445 (גֶּדֶר);\na Géderite, ou habitant de Geder\nÉquivalents KJV (traduits) : Gederite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Gédérite, habitant de Guéder",
+      "summary_fr": "Gédérite, habitant de Guéder",
+      "definition_fr": "Gentilé associé à Guéder par le BDB. En 1 Chroniques 27:28, il qualifie Baal-Hanan dans la liste des administrateurs de David.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.at.ai",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.27.28"
+        ],
+        "formes": {
+          "1Chr.27.28": [
+            {
+              "forme": "הַ/גְּדֵרִ֑י",
+              "lemme_annoté": "d/1451",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1477",
+    "variant": "H1477",
+    "lemme": "גּוּנִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Gunite ou descendants de Guni",
+      "summary_fr": "a Gunite ou descendants de Guni",
+      "definition_fr": "Patentymiquement de H1476 (גּוּנִי);\na Gunite (collectivement avec préfixe d'article) ou descendants de Guni\nÉquivalents KJV (traduits) : Des gunites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Gounites, clan de Gouni",
+      "summary_fr": "Gounites, clan de Gouni",
+      "definition_fr": "En Nombres 26:48, ce gentilé au singulier avec article désigne collectivement le clan de Gouni dans le recensement de Nephtali.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.bc.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.48"
+        ],
+        "formes": {
+          "Num.26.48": [
+            {
+              "forme": "הַ/גּוּנִֽי",
+              "lemme_annoté": "d/1477",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1493",
+    "variant": "H1493",
+    "lemme": "גִּזוֹנִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Gizonite ou habitant de Gizoh",
+      "summary_fr": "a Gizonite ou habitant de Gizoh",
+      "definition_fr": "le patricule du nom non utilisé d'un lieu apparemment en Palestine;\na Gizonite ou habitant de Gizoh\nÉquivalents KJV (traduits) : Gizonite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Gizonite, gentilé de lieu incertain",
+      "summary_fr": "Gizonite, gentilé de lieu incertain",
+      "definition_fr": "Gentilé appliqué à Hachem en 1 Chroniques 11:34, dans la liste des guerriers de David. Le lieu dont dérive le gentilé reste mal identifié.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.bj.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.11.34"
+        ],
+        "formes": {
+          "1Chr.11.34": [
+            {
+              "forme": "הַ/גִּ֣זוֹנִ֔י",
+              "lemme_annoté": "d/1493",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1511",
+    "variant": "H1511",
+    "lemme": "גִּזְרִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Grizite ou membre d ' une tribu autochtone en Palestine",
+      "summary_fr": "a Grizite ou membre d ' une tribu autochtone en Palestine",
+      "definition_fr": "(dans le m patrial de H1507 (גֶּזֶר); un Gézérite (collectivement) ou des habitants de Gézér; mais mieux (comme dans le texte) par transposition גִּזְרִי xlit Girzîy corrigé à Gizrîy; H1630 (גְּרִזִים);\na Grizite (collectivement) ou membre d ' une tribu autochtone en Palestine\nGezrites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Guizrien, membre d’un peuple de nom incertain",
+      "summary_fr": "Guizrien, membre d’un peuple de nom incertain",
+      "definition_fr": "Dans 1 Samuel 27:8, le texte écrit porte une forme avec les consonnes גרזי, tandis que la lecture massorétique a גזרי. Ce gentilé collectif figure parmi les populations attaquées dans le récit. L’identification précise du groupe demeure incertaine.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.bp.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.27.8"
+        ],
+        "formes": {
+          "1Sam.27.8": [
+            {
+              "forme": "ו/ה/גרזי",
+              "lemme_annoté": "c/d/1511",
+              "morphologie": "HC/Td/Ngmsa"
+            },
+            {
+              "forme": "וְ/הַ/גִּזְרִ֖י",
+              "lemme_annoté": "c/d/1511",
+              "morphologie": "HC/Td/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1569",
+    "variant": "H1569",
+    "lemme": "גִּלְעָדִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Giladite ou descendant de Gilad",
+      "summary_fr": "a Giladite ou descendant de Gilad",
+      "definition_fr": "Patinymiquement de H1568 (גִּלְעָד);\na Giladite ou descendant de Gilad\nÉquivalents KJV (traduits) : Galaadite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Galaadite, de Galaad",
+      "summary_fr": "Galaadite, de Galaad",
+      "definition_fr": "Gentilé de Galaad. Il qualifie Barzillaï en 2 Samuel 17:27 et désigne collectivement des hommes de Galaad en 2 Rois 15:25.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.cf.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.17.27",
+          "2Kgs.15.25"
+        ],
+        "formes": {
+          "2Sam.17.27": [
+            {
+              "forme": "הַ/גִּלְעָדִ֖י",
+              "lemme_annoté": "d/1569",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "2Kgs.15.25": [
+            {
+              "forme": "גִלְעָדִ֑ים",
+              "lemme_annoté": "1569",
+              "morphologie": "HNgmpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1597",
+    "variant": "H1597",
+    "lemme": "גִּנְזַךְ",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Trésorerie",
+      "summary_fr": "a Trésorerie",
+      "definition_fr": "prolongée de H1595 (גֶּנֶז);\na Trésorerie\nÉquivalents KJV (traduits) : Trésorerie.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "chambre du trésor, réserve",
+      "summary_fr": "chambre du trésor, réserve",
+      "definition_fr": "En 1 Chroniques 28:11, le pluriel apparaît dans la description des pièces dont David transmet le plan à Salomon. Le BDB comprend des chambres où l’on conserve des biens.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.co.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.28.11"
+        ],
+        "formes": {
+          "1Chr.28.11": [
+            {
+              "forme": "וְ/גַנְזַכָּ֧י/ו",
+              "lemme_annoté": "c/1597",
+              "morphologie": "HC/Ncmpc/Sp3ms"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1620",
+    "variant": "H1620",
+    "lemme": "גַּרְגַּר",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a baies (comme si une boulette de rumination)",
+      "summary_fr": "a baies (comme si une boulette de rumination)",
+      "definition_fr": "par redondance de H1641 (גָּרַר);\na baies (comme si une boulette de rumination)\n- Des baies.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "baie, petit fruit",
+      "summary_fr": "baie, petit fruit",
+      "definition_fr": "En Ésaïe 17:6, il désigne les fruits qui restent après le gaulage d’un olivier. Le nom générique peut donc s’appliquer aux olives dans ce contexte.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.df.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Isa.17.6"
+        ],
+        "formes": {
+          "Isa.17.6": [
+            {
+              "forme": "גַּרְגְּרִ֖ים",
+              "lemme_annoté": "1620",
+              "morphologie": "HNcmpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1628",
+    "variant": "H1628",
+    "lemme": "גֵּרוּת",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a résidence (temporaire)",
+      "summary_fr": "a résidence (temporaire)",
+      "definition_fr": "à partir H1481 (גּוּר);\na résidence (temporaire)\nÉquivalents KJV (traduits) : habitation.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "lieu d’étape, gîte",
+      "summary_fr": "lieu d’étape, gîte",
+      "definition_fr": "En Jérémie 41:17, le mot entre dans le nom Guérout-Kimham, où le groupe fait halte avant de se diriger vers l’Égypte. Le BDB évoque avec réserve un relais ou une auberge.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.bf.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Jer.41.17"
+        ],
+        "formes": {
+          "Jer.41.17": [
+            {
+              "forme": "בְּ/גֵר֣וּת",
+              "lemme_annoté": "b/1628",
+              "morphologie": "HR/Ncfsc"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1651",
+    "variant": "H1651",
+    "lemme": "גְּשׁוּרִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Geshurite ou habitants de Geshour",
+      "summary_fr": "a Geshurite ou habitants de Geshour",
+      "definition_fr": "le procès-verbal H1650 (גְּשׁוּר);\na Geshurite (également collectivement) ou habitants de Geshour\nÉquivalents KJV (traduits) : Geshuri, Geshurites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Gueshourite, de Gueshour",
+      "summary_fr": "Gueshourite, de Gueshour",
+      "definition_fr": "Gentilé associé à Gueshour. Il désigne des habitants du nord dans l’énumération de Josué 12:5 et un groupe mentionné dans les incursions de David en 1 Samuel 27:8. Le rapport entre ces groupes reste discuté.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "c.dk.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Josh.12.5",
+          "1Sam.27.8"
+        ],
+        "formes": {
+          "Josh.12.5": [
+            {
+              "forme": "הַ/גְּשׁוּרִ֖י",
+              "lemme_annoté": "d/1651",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "1Sam.27.8": [
+            {
+              "forme": "הַ/גְּשׁוּרִ֥י",
+              "lemme_annoté": "d/1651",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1663",
+    "variant": "H1663",
+    "lemme": "גִּתִּי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Gittite ou habitant de Gath",
+      "summary_fr": "a Gittite ou habitant de Gath",
+      "definition_fr": "le procès-verbal H1661 (גַּת);\na Gittite ou habitant de Gath\nGittite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Gittite, de Gath",
+      "summary_fr": "Gittite, de Gath",
+      "definition_fr": "Gentilé de Gath. Il qualifie Obed-Édom en 2 Samuel 6:10 et est employé pour désigner les hommes de Gath en 2 Samuel 15:18.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.an.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.6.10",
+          "2Sam.15.18"
+        ],
+        "formes": {
+          "2Sam.6.10": [
+            {
+              "forme": "הַ/גִּתִּֽי",
+              "lemme_annoté": "d/1663",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "2Sam.15.18": [
+            {
+              "forme": "הַ/גִּתִּ֞ים",
+              "lemme_annoté": "d/1663",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1784",
+    "variant": "H1784",
+    "lemme": "דִּינַי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Dinaite ou habitant d ' une province inconnue d ' Assyrie",
+      "summary_fr": "a Dinaite ou habitant d ' une province inconnue d ' Assyrie",
+      "definition_fr": "(araméen) partielle de primitive incertain;\na Dinaite ou habitant d ' une province inconnue d ' Assyrie\nDinaite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Dinéens, groupe de nom incertain",
+      "summary_fr": "Dinéens, groupe de nom incertain",
+      "definition_fr": "Nom araméen dans la liste d’Esdras 4:9. Le BDB envisage un gentilé avec réserve. Le texte ne suffit pas à identifier le lieu d’origine ni à exclure une désignation de fonction.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xd.ah.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.9"
+        ],
+        "formes": {
+          "Ezra.4.9": [
+            {
+              "forme": "דִּ֠ינָיֵ/א",
+              "lemme_annoté": "1784",
+              "morphologie": "ANcmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H1839",
+    "variant": "H1839",
+    "lemme": "דָּנִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Danite ou descendants de Dan",
+      "summary_fr": "a Danite ou descendants de Dan",
+      "definition_fr": "Patentymiquement de H1835 (דָּן);\na Danite (souvent collectivement) ou descendants (ou habitants) de Dan\nÉquivalents KJV (traduits) : Danites, de Daniel",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Danite, membre de la tribu de Dan",
+      "summary_fr": "Danite, membre de la tribu de Dan",
+      "definition_fr": "Gentilé de Dan, employé comme nom collectif. Juges 13:2 parle d’une famille de Danites et Juges 18:1 de la tribu en quête d’un territoire.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "d.bh.ae",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Judg.13.2",
+          "Judg.18.1"
+        ],
+        "formes": {
+          "Judg.13.2": [
+            {
+              "forme": "הַ/דָּנִ֖י",
+              "lemme_annoté": "d/1839",
+              "morphologie": "HTd/Np"
+            }
+          ],
+          "Judg.18.1": [
+            {
+              "forme": "הַ/דָּנִ֞י",
+              "lemme_annoté": "d/1839",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2033",
+    "variant": "H2033",
+    "lemme": "הֲרוֹרִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Harorite ou alpiniste",
+      "summary_fr": "a Harorite ou alpiniste",
+      "definition_fr": "un autre formulaire pour H2043 (הֲרָרִי);\na Harorite ou alpiniste\nÉquivalents KJV (traduits) : Harorite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Harorite, gentilé de Haror",
+      "summary_fr": "Harorite, gentilé de Haror",
+      "definition_fr": "Gentilé appliqué à Schammoth en 1 Chroniques 11:27. Le passage l’emploie comme désignation de provenance. Le rapport exact avec la forme « Harodite » de la liste de 2 Samuel demeure discuté.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "e.cd.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.11.27"
+        ],
+        "formes": {
+          "1Chr.11.27": [
+            {
+              "forme": "הַ/הֲרוֹרִ֔י",
+              "lemme_annoté": "d/2033",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2277",
+    "variant": "H2277",
+    "lemme": "חֶבְרִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chebrite (collectivement) ou descendants de Cheber",
+      "summary_fr": "a Chebrite (collectivement) ou descendants de Cheber",
+      "definition_fr": "Patinymiquement de H2268 (חֶבֶר);\na Chebrite (collectivement) ou descendants de Cheber\nÉquivalents KJV (traduits) : Hébérites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Hébrites, clan de Héber",
+      "summary_fr": "Hébrites, clan de Héber",
+      "definition_fr": "Gentilé collectif de la famille de Héber dans le recensement de la tribu d’Aser en Nombres 26:45.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.ai.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.45"
+        ],
+        "formes": {
+          "Num.26.45": [
+            {
+              "forme": "הַֽ/חֶבְרִ֑י",
+              "lemme_annoté": "d/2277",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2340",
+    "variant": "H2340",
+    "lemme": "חִוִּי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chivvite, une des tribus autochtones de Palestine",
+      "summary_fr": "a Chivvite, une des tribus autochtones de Palestine",
+      "definition_fr": "peut-être de H2333 (חַוָּה); un villageois;\na Chivvite, une des tribus autochtones de Palestine\n- Vive.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Hévien, membre des Héviens",
+      "summary_fr": "Hévien, membre des Héviens",
+      "definition_fr": "Gentilé d’un groupe cité parmi les populations du pays de Canaan. En 1 Rois 9:20, les Héviens figurent dans la liste des peuples demeurés dans le pays.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.bb.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.9.20",
+          "1Chr.1.15"
+        ],
+        "formes": {
+          "1Kgs.9.20": [
+            {
+              "forme": "הַ/חִוִּ֣י",
+              "lemme_annoté": "d/2340",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "1Chr.1.15": [
+            {
+              "forme": "הַ/חִוִּ֥י",
+              "lemme_annoté": "d/2340",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2350",
+    "variant": "H2350",
+    "lemme": "חוּפָמִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chuphamite ou descendant de Chupham",
+      "summary_fr": "a Chuphamite ou descendant de Chupham",
+      "definition_fr": "Patentymiquement de H2349 (חוּפָם);\na Chuphamite ou descendant de Chupham\nLes huphamites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Houphamites, clan de Houpham",
+      "summary_fr": "Houphamites, clan de Houpham",
+      "definition_fr": "Gentilé collectif d’un clan de Benjamin rattaché à Houpham en Nombres 26:39.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.bh.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.39"
+        ],
+        "formes": {
+          "Num.26.39": [
+            {
+              "forme": "הַ/חוּפָמִֽי",
+              "lemme_annoté": "d/2350",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2516",
+    "variant": "H2516",
+    "lemme": "חֶלְקִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chelkite ou descendant de Chelek",
+      "summary_fr": "a Chelkite ou descendant de Chelek",
+      "definition_fr": "Patentymiquement de H2507 (חֵלֶק);\na Chelkite ou descendant de Chelek\nÉquivalents KJV (traduits) : Hélkites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Helkites, clan de Hélek",
+      "summary_fr": "Helkites, clan de Hélek",
+      "definition_fr": "Gentilé collectif d’un clan de Manassé rattaché à Hélek en Nombres 26:30.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.da.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.30"
+        ],
+        "formes": {
+          "Num.26.30": [
+            {
+              "forme": "הַֽ/חֶלְקִֽי",
+              "lemme_annoté": "d/2516",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2539",
+    "variant": "H2539",
+    "lemme": "חָמוּלִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chamulite (collectivement) ou descendants de Chamul",
+      "summary_fr": "a Chamulite (collectivement) ou descendants de Chamul",
+      "definition_fr": "Patentymiquement de H2538 (חָמוּל);\na Chamulite (collectivement) ou descendants de Chamul\nÉquivalents KJV (traduits) : Les hamulites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Hamoulites, clan de Hamoul",
+      "summary_fr": "Hamoulites, clan de Hamoul",
+      "definition_fr": "Gentilé collectif de la famille de Hamoul en Nombres 26:21, dans le recensement de Juda.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.dh.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.21"
+        ],
+        "formes": {
+          "Num.26.21": [
+            {
+              "forme": "הֶ/חָמוּלִֽי",
+              "lemme_annoté": "d/2539",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2599",
+    "variant": "H2599",
+    "lemme": "חֲנֹכִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chanokite (collectivement) ou descendants de Chanok",
+      "summary_fr": "a Chanokite (collectivement) ou descendants de Chanok",
+      "definition_fr": "Patentymiquement de H2585 (חֲנוֹךְ);\na Chanokite (collectivement) ou descendants de Chanok\nÉquivalents KJV (traduits) : Hanochites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Hénokites, clan de Hénok",
+      "summary_fr": "Hénokites, clan de Hénok",
+      "definition_fr": "Gentilé collectif de la famille de Hénok en Nombres 26:5, dans le recensement de Ruben.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.dy.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.5"
+        ],
+        "formes": {
+          "Num.26.5": [
+            {
+              "forme": "הַ/חֲנֹכִ֔י",
+              "lemme_annoté": "d/2599",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2662",
+    "variant": "H2662",
+    "lemme": "חֶפְרִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Chephrite (collectivement) ou descendants de Chepher",
+      "summary_fr": "a Chephrite (collectivement) ou descendants de Chepher",
+      "definition_fr": "Patinymiquement de H2660 (חֵפֶר);\na Chephrite (collectivement) ou descendants de Chepher\nHéphérites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Hephrites, clan de Hépher",
+      "summary_fr": "Hephrites, clan de Hépher",
+      "definition_fr": "Gentilé collectif attribué à la famille de Hépher dans le recensement de Manassé en Nombres 26:32.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.es.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.32"
+        ],
+        "formes": {
+          "Num.26.32": [
+            {
+              "forme": "הַֽ/חֶפְרִֽי",
+              "lemme_annoté": "d/2662",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2733",
+    "variant": "H2733",
+    "lemme": "חֲרֹדִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Charodite ou habitant de Charod",
+      "summary_fr": "a Charodite ou habitant de Charod",
+      "definition_fr": "d'une dérivée d'une H2729 (חָרַד) (comparer H5878 (עֵין חֲרֹד));\na Charodite ou habitant de Charod\nÉquivalents KJV (traduits) : Harodite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Harodite, de Harod",
+      "summary_fr": "Harodite, de Harod",
+      "definition_fr": "Gentilé ou indication de provenance appliquée à Schamma et Élika dans la liste des guerriers de David en 2 Samuel 23:25.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.fn.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Sam.23.25"
+        ],
+        "formes": {
+          "2Sam.23.25": [
+            {
+              "forme": "הַֽ/חֲרֹדִ֔י",
+              "lemme_annoté": "d/2733",
+              "morphologie": "HTd/Ngmsa"
+            },
+            {
+              "forme": "הַ/חֲרֹדִֽי",
+              "lemme_annoté": "d/2733",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2741",
+    "variant": "H2741",
+    "lemme": "חֲרוּפִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Charuphite ou habitant de Charuph (ou Chariph)",
+      "summary_fr": "a Charuphite ou habitant de Charuph (ou Chariph)",
+      "definition_fr": "un procès (probablement) d'une forme collatérale H2756 (חָרִיף);\na Charuphite ou habitant de Charuph (ou Chariph)\nHaruphite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Hariphite, rattaché à Hariph",
+      "summary_fr": "Hariphite, rattaché à Hariph",
+      "definition_fr": "Gentilé attribué à Schephathia en 1 Chroniques 12:6. Le texte écrit et la lecture massorétique diffèrent par la forme du nom, et le référent reste incertain.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.ga.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.12.6"
+        ],
+        "formes": {
+          "1Chr.12.6": [
+            {
+              "forme": "ה/חריפי",
+              "lemme_annoté": "d/2741",
+              "morphologie": "HTd/Ngmsa"
+            },
+            {
+              "forme": "הַ/חֲרוּפִֽי",
+              "lemme_annoté": "d/2741",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2772",
+    "variant": "H2772",
+    "lemme": "חֹרֹנִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Choronite ou habitant de Choronaim",
+      "summary_fr": "a Choronite ou habitant de Choronaim",
+      "definition_fr": "le procès-verbal H2773 (חֹרֹנַיִם);\na Choronite ou habitant de Choronaim\n- Horonite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Horonite, gentilé de Sanballat",
+      "summary_fr": "Horonite, gentilé de Sanballat",
+      "definition_fr": "Épithète de Sanballat dans le livre de Néhémie. Le BDB la rattache à Beth-Horon. Le passage ne précise pas auquel des lieux de ce nom elle renvoie.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "b.bp.at",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Neh.2.10",
+          "Neh.13.28"
+        ],
+        "formes": {
+          "Neh.2.10": [
+            {
+              "forme": "הַ/חֹרֹנִ֗י",
+              "lemme_annoté": "d/2772",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "Neh.13.28": [
+            {
+              "forme": "הַ/חֹרֹנִ֑י",
+              "lemme_annoté": "d/2772",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H2967",
+    "variant": "H2967",
+    "lemme": "טַרְפְּלַי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Tarpelite ou habitants de Tarpel",
+      "summary_fr": "a Tarpelite ou habitants de Tarpel",
+      "definition_fr": "(araméen) d'un nom de dérivé étranger;\na Tarpelite (collectivement) ou habitants de Tarpel, un lieu en Assyrie\nÉquivalents KJV (traduits) : Tarpelites. y",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Tarpélites, groupe de nom incertain",
+      "summary_fr": "Tarpélites, groupe de nom incertain",
+      "definition_fr": "Nom araméen d’un groupe énuméré en Esdras 4:9. Le BDB le classe comme gentilé. L’identification avec un lieu précis reste hypothétique.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "xi.ac.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Ezra.4.9"
+        ],
+        "formes": {
+          "Ezra.4.9": [
+            {
+              "forme": "טַרְפְּלָיֵ֣/א",
+              "lemme_annoté": "2967",
+              "morphologie": "ANcmpd/Td"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3155",
+    "variant": "H3155",
+    "lemme": "יִזְרָח",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Jizrach (Ezrachite ou Zarchite) ou descendant de Zérach",
+      "summary_fr": "a Jizrach (Ezrachite ou Zarchite) ou descendant de Zérach",
+      "definition_fr": "une variation pour H250 (אֶזְרָחִי);\na Jizrach (Ezrachite ou Zarchite) ou descendant de Zérach\nÉquivalents KJV (traduits) : Izrahite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jizrahite, gentilé d’origine incertaine",
+      "summary_fr": "Jizrahite, gentilé d’origine incertaine",
+      "definition_fr": "Gentilé attribué à Schamhuth en 1 Chroniques 27:8. Le BDB n’en relève que cet emploi. Le rapprochement avec Zérach ne suffit pas à fixer la filiation.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.cj.ah",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.27.8"
+        ],
+        "formes": {
+          "1Chr.27.8": [
+            {
+              "forme": "הַ/יִּזְרָ֑ח",
+              "lemme_annoté": "d/3155",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3158",
+    "variant": "H3158",
+    "lemme": "יִזְרְעֵאלִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jizreelite ou originaire de Jizreels",
+      "summary_fr": "a Jizreelite ou originaire de Jizreels",
+      "definition_fr": "Patentymiquement de H3157 (יִזְרְעֵאל);\na Jizreelite ou originaire de Jizreels\nÉquivalents KJV (traduits) : Jizreelite.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jizréélite, homme de Jizréel",
+      "summary_fr": "Jizréélite, homme de Jizréel",
+      "definition_fr": "Gentilé masculin de Jizréel, appliqué à Naboth dans le récit de la vigne en 1 Rois 21:1 et 21:4.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.cl.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Kgs.21.1",
+          "1Kgs.21.4"
+        ],
+        "formes": {
+          "1Kgs.21.1": [
+            {
+              "forme": "הַ/יִּזְרְעֵאלִ֖י",
+              "lemme_annoté": "d/3158",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "1Kgs.21.4": [
+            {
+              "forme": "הַ/יִּזְרְעֵאלִ֔י",
+              "lemme_annoté": "d/3158",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3159",
+    "variant": "H3159",
+    "lemme": "יִזְרְעֵאלִית",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jizreelites",
+      "summary_fr": "a Jizreelites",
+      "definition_fr": "féminin de H3158 (יִזְרְעֵאלִי);\na Jizreelites\nÉquivalents KJV (traduits) : Jizreelitess.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jizréélite, femme de Jizréel",
+      "summary_fr": "Jizréélite, femme de Jizréel",
+      "definition_fr": "Forme féminine du gentilé de Jizréel. Elle qualifie Achinoam notamment en 1 Samuel 27:3 et en 1 Chroniques 3:1.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "g.cl.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.27.3",
+          "1Chr.3.1"
+        ],
+        "formes": {
+          "1Sam.27.3": [
+            {
+              "forme": "הַ/יִּזְרְעֵאלִ֔ית",
+              "lemme_annoté": "d/3159",
+              "morphologie": "HTd/Ngfsa"
+            }
+          ],
+          "1Chr.3.1": [
+            {
+              "forme": "הַ/יִּזְרְעֵאלִ֔ית",
+              "lemme_annoté": "d/3159",
+              "morphologie": "HTd/Ngfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3184",
+    "variant": "H3184",
+    "lemme": "יַחְצְאֵלִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jachtseelite (collectivement) ou descendants de Jachtseell",
+      "summary_fr": "a Jachtseelite (collectivement) ou descendants de Jachtseell",
+      "definition_fr": "Patentymiquement de H3183 (יַחְצְאֵל);\na Jachtseelite (collectivement) ou descendants de Jachtseell\nÉquivalents KJV (traduits) : Jahzéélites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jahtséélites, clan de Jahtséel",
+      "summary_fr": "Jahtséélites, clan de Jahtséel",
+      "definition_fr": "Gentilé collectif de la famille de Jahtséel en Nombres 26:48, dans le recensement de Nephtali.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "h.ex.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.48"
+        ],
+        "formes": {
+          "Num.26.48": [
+            {
+              "forme": "הַ/יַּחְצְאֵלִ֑י",
+              "lemme_annoté": "d/3184",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3200",
+    "variant": "H3200",
+    "lemme": "יָכִינִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jakinite (collectivement) ou descendants de Jakin",
+      "summary_fr": "a Jakinite (collectivement) ou descendants de Jakin",
+      "definition_fr": "Patentymiquement de H3199 (יָכִין)lemme יִכִין première voyelle, corrigée יָכִין;\na Jakinite (collectivement) ou descendants de Jakin\nLes jachinites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jakinites, clan de Jakin",
+      "summary_fr": "Jakinites, clan de Jakin",
+      "definition_fr": "Gentilé collectif de la famille de Jakin en Nombres 26:12 dans le recensement de Siméon.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.aw.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.12"
+        ],
+        "formes": {
+          "Num.26.12": [
+            {
+              "forme": "הַ/יָּכִינִֽי",
+              "lemme_annoté": "d/3200",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3228",
+    "variant": "H3228",
+    "lemme": "יְמִינִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jeminite (collectivement) ou descendants de Jamin",
+      "summary_fr": "a Jeminite (collectivement) ou descendants de Jamin",
+      "definition_fr": "Patentymiquement de H3226 (יָמִין);\na Jeminite (collectivement) ou descendants de Jamin\nÉquivalents KJV (traduits) : Jaminites. Voir aussi H1145 (בֶּן־יְמִינִי).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jaminites, clan de Jamin",
+      "summary_fr": "Jaminites, clan de Jamin",
+      "definition_fr": "Gentilé collectif du clan de Jamin en Nombres 26:12, parmi les familles de Siméon. La forme de 2 Samuel 20:1 est associée à Benjamin par le contexte et doit être distinguée de ce clan.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.bs.ah",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.12",
+          "2Sam.20.1"
+        ],
+        "formes": {
+          "Num.26.12": [
+            {
+              "forme": "הַ/יָּמִינִ֑י",
+              "lemme_annoté": "d/3228",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ],
+          "2Sam.20.1": [
+            {
+              "forme": "יְמִינִ֑י",
+              "lemme_annoté": "3228",
+              "morphologie": "HNgmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3325",
+    "variant": "H3325",
+    "lemme": "יִצְהָרִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jitsharite ou descendant de Jitshar",
+      "summary_fr": "a Jitsharite ou descendant de Jitshar",
+      "definition_fr": "Patinymiquement de H3324 (יִצְהָר);\na Jitsharite ou descendant de Jitshar\nÉquivalents KJV (traduits) : Izéharites, Izéarites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jitseharites, famille de Jitsehar",
+      "summary_fr": "Jitseharites, famille de Jitsehar",
+      "definition_fr": "Gentilé de la famille lévitique de Jitsehar. Il s’emploie collectivement dans le classement des familles en 1 Chroniques 26:23.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "r.av.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Chr.26.23",
+          "1Chr.24.22"
+        ],
+        "formes": {
+          "1Chr.26.23": [
+            {
+              "forme": "לַ/יִּצְהָרִ֔י",
+              "lemme_annoté": "l/3325",
+              "morphologie": "HRd/Ngmsa"
+            }
+          ],
+          "1Chr.24.22": [
+            {
+              "forme": "לַ/יִּצְהָרִ֣י",
+              "lemme_annoté": "l/3325",
+              "morphologie": "HRd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3340",
+    "variant": "H3340",
+    "lemme": "יִצְרִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jitsrite (collectivement) ou descendants de Jetser",
+      "summary_fr": "a Jitsrite (collectivement) ou descendants de Jetser",
+      "definition_fr": "; patronymiquement de H3337 (יֵצֶר);\na Jitsrite (collectivement) ou descendants de Jetser\nÉquivalents KJV (traduits) : Jézerites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jitsrites, clan de Jetser",
+      "summary_fr": "Jitsrites, clan de Jetser",
+      "definition_fr": "Gentilé collectif de la famille de Jetser dans le recensement de Nephtali en Nombres 26:49.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "j.cv.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.49"
+        ],
+        "formes": {
+          "Num.26.49": [
+            {
+              "forme": "הַ/יִּצְרִ֑י",
+              "lemme_annoté": "d/3340",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3441",
+    "variant": "H3441",
+    "lemme": "יִשְׁוִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Jishvite (collectivement) ou descendants de Jishvi",
+      "summary_fr": "a Jishvite (collectivement) ou descendants de Jishvi",
+      "definition_fr": "Patinymiquement de H3440 (יִשְׁוִי);\na Jishvite (collectivement) ou descendants de Jishvi\nÉquivalents KJV (traduits) : Jésuites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Jishvites, clan de Jishvi",
+      "summary_fr": "Jishvites, clan de Jishvi",
+      "definition_fr": "Gentilé collectif de la famille de Jishvi dans l’énumération des clans d’Aser en Nombres 26:44.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "v.bp.af",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.44"
+        ],
+        "formes": {
+          "Num.26.44": [
+            {
+              "forme": "הַ/יִּשְׁוִ֑י",
+              "lemme_annoté": "d/3441",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3569",
+    "variant": "H3569",
+    "lemme": "כּוּשִׁי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Cushite ou descendant de Cush",
+      "summary_fr": "a Cushite ou descendant de Cush",
+      "definition_fr": "Patentymiquement de H3568 (כּוּשׁ);\na Cushite ou descendant de Cush\nÉquivalents KJV (traduits) : Cushi, Cushite, Éthiopien(-s).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Koushite, originaire de Koush",
+      "summary_fr": "Koushite, originaire de Koush",
+      "definition_fr": "Gentilé de Koush. En 2 Chroniques 12:3, le pluriel désigne les Koushites dans une liste de peuples. Il s’applique aussi à une personne, par exemple au messager de 2 Samuel 18:21.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.az.ac",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "2Chr.12.3",
+          "2Sam.18.21"
+        ],
+        "formes": {
+          "2Chr.12.3": [
+            {
+              "forme": "וְ/כוּשִֽׁים",
+              "lemme_annoté": "c/3569",
+              "morphologie": "HC/Ngmpa"
+            }
+          ],
+          "2Sam.18.21": [
+            {
+              "forme": "לַ/כּוּשִׁ֔י",
+              "lemme_annoté": "l/3569",
+              "morphologie": "HRd/Ngmsa"
+            },
+            {
+              "forme": "כוּשִׁ֛י",
+              "lemme_annoté": "3569",
+              "morphologie": "HNgmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3614",
+    "variant": "H3614",
+    "lemme": "כָּלִבּוֹ",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Calebite ou descendant de Caleb",
+      "summary_fr": "a Calebite ou descendant de Caleb",
+      "definition_fr": "probablement par transcription erronée pour כָּלֵבִי; patronymiquement de H3612 (כָּלֵב);\na Calebite ou descendant de Caleb\nÉquivalents KJV (traduits) : de la maison de Caleb.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Calébite, de la famille de Caleb",
+      "summary_fr": "Calébite, de la famille de Caleb",
+      "definition_fr": "En 1 Samuel 25:3, la lecture massorétique donne une forme de gentilé qui rattache Nabal à Caleb. Le texte consonantique a une autre forme, que les traditions d’interprétation ont comprise différemment.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.bj.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.25.3"
+        ],
+        "formes": {
+          "1Sam.25.3": [
+            {
+              "forme": "כָלִבִּֽי",
+              "lemme_annoté": "3614",
+              "morphologie": "HNgmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3617",
+    "variant": "H3617",
+    "lemme": "כָּלָה",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a achèvement; adverbe, complètement; aussi destruction",
+      "summary_fr": "a achèvement; adverbe, complètement; aussi destruction",
+      "definition_fr": "à partir H3615 (כָּלָה);\na achèvement; adverbe, complètement; aussi destruction\nÉquivalents KJV (traduits) : tout, (soyez, tout à fait) consumer, la consommation (ption), a été déterminé, (complet, complet) fin, débarras.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "achèvement, destruction complète",
+      "summary_fr": "achèvement, destruction complète",
+      "definition_fr": "Le nom peut désigner la fin d’une action, comme le tir achevé en 1 Samuel 20:33, ou une consommation complète. En 2 Chroniques 12:12, il se rapporte à une destruction qui n’est pas totale.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.bk.ab",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.20.33",
+          "2Chr.12.12"
+        ],
+        "formes": {
+          "1Sam.20.33": [
+            {
+              "forme": "כָ֥לָה",
+              "lemme_annoté": "3617",
+              "morphologie": "HNcfsa"
+            }
+          ],
+          "2Chr.12.12": [
+            {
+              "forme": "לְ/כָלָ֑ה",
+              "lemme_annoté": "l/3617",
+              "morphologie": "HR/Ncfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3732",
+    "variant": "H3732",
+    "lemme": "כַּפְתֹּרִי",
+    "statut": "ambigu",
+    "avant": {
+      "gloss_fr": "a Caphtorite (collectivement) ou natif de Caphtor",
+      "summary_fr": "a Caphtorite (collectivement) ou natif de Caphtor",
+      "definition_fr": "le procès-verbal H3731 (כַּפְתֹּר);\na Caphtorite (collectivement) ou natif de Caphtor\nÉquivalents KJV (traduits) : Caphthorim, Caphtorim(-s).",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Caphtorites, peuple de Caphtor",
+      "summary_fr": "Caphtorites, peuple de Caphtor",
+      "definition_fr": "Gentilé au pluriel pour les gens issus de Caphtor. Deutéronome 2:23 rattache leur origine à ce lieu. Le BDB le rapproche de la Crète, identification qui demeure discutée.",
+      "review_status": "ambigu"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.cx.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Deut.2.23",
+          "Gen.10.14"
+        ],
+        "formes": {
+          "Deut.2.23": [
+            {
+              "forme": "כַּפְתֹּרִים֙",
+              "lemme_annoté": "3732",
+              "morphologie": "HNgmpa"
+            }
+          ],
+          "Gen.10.14": [
+            {
+              "forme": "כַּפְתֹּרִֽים",
+              "lemme_annoté": "3732",
+              "morphologie": "HNgmpa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3757",
+    "variant": "H3757",
+    "lemme": "כַּרְמִי",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Karmite ou descendant de Karmi",
+      "summary_fr": "a Karmite ou descendant de Karmi",
+      "definition_fr": "Patinymiquement de H3756 (כַּרְמִי);\na Karmite ou descendant de Karmi\nÉquivalents KJV (traduits) : Carmites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "Karmites, clan de Karmi",
+      "summary_fr": "Karmites, clan de Karmi",
+      "definition_fr": "Gentilé collectif de la famille de Karmi dans le recensement de Ruben en Nombres 26:6.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.dd.ad",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "Num.26.6"
+        ],
+        "formes": {
+          "Num.26.6": [
+            {
+              "forme": "הַ/כַּרְמִֽי",
+              "lemme_annoté": "d/3757",
+              "morphologie": "HTd/Ngmsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  },
+  {
+    "strong": "H3762",
+    "variant": "H3762",
+    "lemme": "כַּרְמְלִית",
+    "statut": "corrigé",
+    "avant": {
+      "gloss_fr": "a Karmelites ou habitant féminin de Karmel",
+      "summary_fr": "a Karmelites ou habitant féminin de Karmel",
+      "definition_fr": "féminin de H3761 (כַּרְמְלִי);\na Karmelites ou habitant féminin de Karmel\nÉquivalents KJV (traduits) : Carmélites.",
+      "review_status": null
+    },
+    "après": {
+      "gloss_fr": "femme originaire de Carmel",
+      "summary_fr": "femme originaire de Carmel",
+      "definition_fr": "Gentilé féminin appliqué à Abigaïl en 1 Samuel 27:3 et 1 Chroniques 3:1. Le lieu associé au récit de Nabal se trouve en Juda.",
+      "review_status": "corrigé"
+    },
+    "preuve": {
+      "bdb": {
+        "id": "k.dd.ag",
+        "url": "https://github.com/openscriptures/HebrewLexicon/blob/21c9add13bc727d3a951361778e97e3ff7afd1ce/BrownDriverBriggs.xml"
+      },
+      "wlc": {
+        "occurrences": [
+          "1Sam.27.3",
+          "1Chr.3.1"
+        ],
+        "formes": {
+          "1Sam.27.3": [
+            {
+              "forme": "הַֽ/כַּרְמְלִֽית",
+              "lemme_annoté": "d/3762",
+              "morphologie": "HTd/Ngfsa"
+            }
+          ],
+          "1Chr.3.1": [
+            {
+              "forme": "הַֽ/כַּרְמְלִֽית",
+              "lemme_annoté": "d/3762",
+              "morphologie": "HTd/Ngfsa"
+            }
+          ]
+        },
+        "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc"
+      }
+    },
+    "justification": "Sens du BDB comparé à la forme et au contexte des références citées. La définition détaille la décision et les éventuelles réserves."
+  }
+]

@@ -112,3 +112,7 @@ Le lot a révisé 267 définitions, corrigé cinq translittérations grecques et
 ## Vérification intégrale et corrections à partir de `41f9710`
 
 Quatre variantes clôturées sur le lemme, la transcription, les champs français, les associations présentes et le contexte philologique et théologique. Trois notices françaises ont été révisées. Trois associations ont été rectifiées dans les Actes et dans Luc et le texte Segond est conservé. Les autres contrôles structurels et révisions précédents ne sont pas inclus dans le compteur intégral. [Registre et preuves](audit/verification-integrale.json)
+
+## Suite depuis `e16f0ae`
+
+2 487 définitions modifiées, 18 versets corrigés et 27 écarts historiques entre stockage et affichage résorbés. Onze variantes sont intégralement vérifiées dans le périmètre documenté. [Audit, preuves et compteurs](audit/AUDIT-SUITE-E16F0AE.md)

@@ -141,11 +141,12 @@ def proof_index(source, french):
         if key[1] >= len(active):
             continue
         if all(active[key[1]].get(f) == after[f] for f in FRENCH_FIELDS if f in after):
-            matches[key].add(path)
+            if row.get("portee") != "correction_formelle":
+                matches[key].add(path)
             before = row.get("ancienne_valeur") or row.get("avant")
             if isinstance(before, dict) and any(f in before and f in after and before[f] != after[f] for f in FRENCH_FIELDS):
                 corrected.add(key)
-        else:
+        elif row.get("portee") != "correction_formelle":
             drift.add(key)
     return matches, drift, corrected
 
@@ -273,31 +274,11 @@ def audit_variants(source, french, upstream, proofs, drift, lsj, batch_size, out
     return dict(summary), dict(flags), dict(levels), batches
 
 
-def display_alignment_rules():
-    js = (ROOT / "docs" / "app.js").read_text(encoding="utf-8")
-    match = re.search(r"function applyAlignmentCorrections\(verse\)\{\s*const fixes=(\{.*?\});", js, re.S)
-    if not match:
-        raise ValueError("Bloc de corrections au rendu introuvable dans app.js.")
-    return json.loads(match[1])
-
-
-def displayed_links(items, rules):
-    active = [list(item["strong"]) for item in items]
-    for word, remove, add in rules:
-        index = next((i for i, t in enumerate(items) if t["text"] == word), None)
-        if index is None:
-            index = next((i for i, t in enumerate(items) if word in t["text"]), None)
-        if index is not None:
-            ids = [v for v in active[index] if v not in remove]
-            active[index] = list(dict.fromkeys([*ids, *add]))
-    return active
-
-
 def audit_links(books, source, greek, hebrew, output):
     observed = defaultdict(set)
     segments = defaultdict(lambda: defaultdict(list))
-    counts = Counter()
-    rules = display_alignment_rules()
+    # L’application rend les identifiants stockés directement.
+    counts = Counter(associations_modifiees_au_rendu=0)
     with gzip.open(output / "associations.csv.gz", "wt", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(("reference", "index_segment", "segment", "strong", "comparaison_au_verset", "signal", "presence"))
@@ -306,19 +287,13 @@ def audit_links(books, source, greek, hebrew, output):
                 counts["versets_controles_automatiquement"] += 1
                 ref = verse["ref"]
                 counts["texte_concatene_divergent"] += "".join(t["text"] for t in verse["tokens"]) != verse["text"]
-                display = displayed_links(verse["tokens"], rules.get(ref, ()))
                 for i, item in enumerate(verse["tokens"]):
                     text = item["text"]
-                    for strong in dict.fromkeys([*item["strong"], *display[i]]):
-                        stored = strong in item["strong"]
-                        shown = strong in display[i]
-                        counts["associations_controlees_automatiquement"] += stored
-                        counts["associations_effectives_controlees_automatiquement"] += shown
-                        counts["associations_modifiees_au_rendu"] += stored != shown
-                        if stored:
-                            observed[strong].add(ref)
-                        if shown:
-                            segments[strong][ref].append(text)
+                    for strong in dict.fromkeys(item["strong"]):
+                        counts["associations_controlees_automatiquement"] += 1
+                        counts["associations_effectives_controlees_automatiquement"] += 1
+                        observed[strong].add(ref)
+                        segments[strong][ref].append(text)
                         reference = (greek if strong.startswith("G") else hebrew).get(ref)
                         if strong not in source or not LINK_PREFIX.fullmatch(strong):
                             label = "identifiant_introuvable_ou_invalide"
@@ -331,10 +306,10 @@ def audit_links(books, source, greek, hebrew, output):
                         signal = "segment_vide" if not text.strip() else (
                             "ponctuation_seule" if not any(c.isalnum() for c in text) else ""
                         )
-                        counts[f"{strong[:1]}:{label}"] += shown
+                        counts[f"{strong[:1]}:{label}"] += 1
                         if signal:
-                            counts[signal] += shown
-                        writer.writerow((ref, i, text, strong, label, signal, "brut_et_affiche" if stored and shown else "brut_seul" if stored else "affiche_seul"))
+                            counts[signal] += 1
+                        writer.writerow((ref, i, text, strong, label, signal, "brut_et_affiche"))
     concordance = load("concordance")
     counts["paires_verset_strong_divergentes"] = sum(
         len(observed[k] ^ set(concordance.get(k, []))) for k in observed.keys() | concordance.keys()

@@ -23,31 +23,7 @@ window.addEventListener('pagehide', saveReadingPosition);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'hidden') saveReadingPosition();
 });
-function applyAlignmentCorrections(verse){
-  const fixes={
-    "2Chr.7.8":[["venue",["H1419"],["H935"]],["grande",["H3966"],["H1419"]],["environs",["H935"],[]]],
-    "Jer.10.22":[["entendre",["H935"],[]],["vient",["H776"],["H935"]],["du",[],["H776"]]],
-    "Isa.41.10":[["viens",["H637"],[]],["Je",["H637"],[]]],
-    "Isa.41.14":[["viens",["H589"],[]],["Je",[],["H589"]]],
-    "Eccl.2.24":[["vient",["H1931"],[]]],
-    "Judg.16.5":[["vient",["H4100"],[]],["d’où",[],["H4100"]]],
-    "Judg.16.6":[["vient",["H4100"],[]],["d’où",[],["H4100"]]],
-    "Judg.16.15":[["vient",["H4100"],[]],["d’où",[],["H4100"]]],
-    "Eccl.7.10":[["vient",["H4100"],[]],["D’où",[],["H4100"]]],
-    "Gen.42.14":[["viens",["H559"],[]]],
-    "1Thess.2.6":[["vient",["G1537"],[]],["des",[],["G1537"]]],
-    "Rom.2.29":[["vient",["G1537"],[]],["des",[],["G1537"]]],
-    "Gal.6.1":[["vient",["G2532"],[]]],
-    "Zech.13.6":[["aux",[],["H996"]]]
-  };
-  for(const [word,remove,add] of fixes[verse.ref]||[]){
-    const token=verse.tokens.find(t=>t.text===word)||verse.tokens.find(t=>t.text.includes(word));
-    if(!token)continue;
-    token.strong=token.strong.filter(id=>!remove.includes(id));
-    for(const id of add)if(!token.strong.includes(id))token.strong.push(id);
-  }
-}
-async function read(b=book,c=chapter,v=0,restoreY=null){let seq=++readSeq;book=b;chapter=Number(c);selected=Number(v);chapters();$('#reading').hidden=false;$('#results').hidden=true;$('#title').innerHTML=esc(name(book))+' <em>'+chapter+'</em>';$('#testament').textContent=books.findIndex(x=>x.id===book)<39?'ANCIEN TESTAMENT':'NOUVEAU TESTAMENT';$('.chapterhead .eyebrow').textContent='LOUIS SEGOND 1910';$('#verses').textContent='Chargement…';try{rows=await data(book);if(seq!==readSeq)return;rows.forEach(applyAlignmentCorrections);let vs=rows.filter(x=>x.chapter===chapter);$('#verses').innerHTML=vs.map(x=>`<p class="verse ${x.verse===selected?'selected':''}" id="v${x.verse}"><span class="verse-number">${x.verse}</span>${x.tokens.map(t=>t.text?(t.strong.length?`<button class="word" data-strong="${esc(t.strong.join(','))}" title="${esc(t.strong.join(' · '))}">${esc(t.text)}</button>`:esc(t.text)):'').join('')}${x.tokens.some(t=>t.strong.length)?'':'<span class="unmapped"> — Strong non balisé dans la source</span>'}</p>`).join('');const ref=book+'.'+chapter+'.'+(selected||vs[0].verse);history.replaceState(null,'','#'+ref);$('#prev').disabled=book===books[0].id&&chapter===1;$('#next').disabled=book===books.at(-1).id&&chapter===books.at(-1).chapters;requestAnimationFrame(()=>{if(seq!==readSeq)return;if(restoreY!==null)window.scrollTo(0,restoreY);else if(selected)$('#v'+selected)?.scrollIntoView({block:'center',behavior:'instant'});else window.scrollTo(0,0);displayedPassage={ref,sequence:seq};saveReadingPosition()})}catch(e){$('#verses').textContent=e.message}}
+async function read(b=book,c=chapter,v=0,restoreY=null){let seq=++readSeq;book=b;chapter=Number(c);selected=Number(v);chapters();$('#reading').hidden=false;$('#results').hidden=true;$('#title').innerHTML=esc(name(book))+' <em>'+chapter+'</em>';$('#testament').textContent=books.findIndex(x=>x.id===book)<39?'ANCIEN TESTAMENT':'NOUVEAU TESTAMENT';$('.chapterhead .eyebrow').textContent='LOUIS SEGOND 1910';$('#verses').textContent='Chargement…';try{rows=await data(book);if(seq!==readSeq)return;let vs=rows.filter(x=>x.chapter===chapter);$('#verses').innerHTML=vs.map(x=>`<p class="verse ${x.verse===selected?'selected':''}" id="v${x.verse}"><span class="verse-number">${x.verse}</span>${x.tokens.map(t=>t.text?(t.strong.length?`<button class="word" data-strong="${esc(t.strong.join(','))}" title="${esc(t.strong.join(' · '))}">${esc(t.text)}</button>`:esc(t.text)):'').join('')}${x.tokens.some(t=>t.strong.length)?'':'<span class="unmapped"> — Strong non balisé dans la source</span>'}</p>`).join('');const ref=book+'.'+chapter+'.'+(selected||vs[0].verse);history.replaceState(null,'','#'+ref);$('#prev').disabled=book===books[0].id&&chapter===1;$('#next').disabled=book===books.at(-1).id&&chapter===books.at(-1).chapters;requestAnimationFrame(()=>{if(seq!==readSeq)return;if(restoreY!==null)window.scrollTo(0,restoreY);else if(selected)$('#v'+selected)?.scrollIntoView({block:'center',behavior:'instant'});else window.scrollTo(0,0);displayedPassage={ref,sequence:seq};saveReadingPosition()})}catch(e){$('#verses').textContent=e.message}}
 async function navigateRef(ref){const [b,c,v]=ref.split('.');if(innerWidth<901)$('#lexicon').classList.remove('open');await read(b,c,v)}
 function frenchBrief(t,v){if(!t||t.variant!==v)return "";const editorial=t.summary_method?.startsWith("résumé éditorial"),brief=editorial?t.summary_fr:t.gloss_fr;if(!brief)return "";const credit=t.lexical_reference?"Glose éditoriale avec source lexicale":editorial?"Résumé éditorial assisté par IA":"Glose française automatique";return "<section class=\"french-brief\" lang=\"fr\"><div class=\"label\">LE SENS EN BREF</div><p>"+esc(brief.trim())+"</p><small>"+credit+" · à lire dans le contexte du verset.</small></section>"}
 function frenchDefinitionCredit(entry){
