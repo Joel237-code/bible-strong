@@ -7,3 +7,9 @@
 | H8 | « active of participle of » contient vraisemblablement un « of » surnuméraire. | L’indication de forme active du participe et le renvoi H6 sont conservés. |
 | H14 | « rest content will » présente une segmentation incertaine dans la liste KJV. | « se contenter, vouloir » restitue la lecture plausible sans modifier la source anglaise. |
 | G26 | « thusdistinct » réunit deux mots anglais. | Le sens de la phrase est traduit et la graphie anglaise demeure dans la source. |
+| G32 | `Jas.22:25` est une référence suspecte. | Graphie conservée dans les deux variantes. |
+| G45, G48, G49, G50, G51, G52, G53, G54 | Certaines références successives sont juxtaposées sans séparation explicite dans la source. | Séquences de référence conservées telles quelles. |
+| G46 | `Mat.92:6` est une référence suspecte. | Graphie conservée. |
+| G50 | Le renvoi étymologique `(> ἁγνίζω)` est suspect dans cette entrée. | Renvoi reproduit à l’identique. |
+| H65 | La note de translittération est accolée au lemme par le marqueur `xlit`. | Les deux translittérations et la mention de correction sont conservées. |
+| H99 | L’équivalent KJV « pond » et le sens figuré « sad » sont éloignés. | Les deux indications sont traduites dans leurs lignes respectives. |
