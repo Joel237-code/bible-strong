@@ -18,3 +18,5 @@
 | G101 | La source juxtapose une remarque sur Abbott-Smith et un infinitif sans ponctuation intermédiaire. | Les deux éléments sont traduits et un point-virgule les sépare. |
 | G112, G114 | Le repère `__(with)` et le renvoi `I Th 48` sont atypiques. | Repères et renvois reproduits littéralement. |
 | H155, H177 | La ponctuation `; ;` et la graphie « and Israelite » sont atypiques. | La ponctuation de H155 est conservée. H177 garde l’identification comme Israélite. |
+| G126 | Le renvoi « Deiss., BS, 363 J. » ouvre une parenthèse que la source ne referme pas à cet endroit. | Renvoi reproduit à l’identique. |
+| G129 | Le repère `__(with)` apparaît entre (b) et (d) dans les deux variantes. | Repère conservé tel quel. |
