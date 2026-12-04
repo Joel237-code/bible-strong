@@ -1,0 +1,38 @@
+[
+  {
+    "strong": "G1",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Alpha, première lettre de l’alphabet grec.",
+    "proposed_definition_fr": "Α, α, ἄλφα (voir cet article), τό, indéclinable. Alpha, première lettre de l’alphabet grec. Comme signe numérique, ά = 1, α = 1000. Comme préfixe, il semble avoir au moins deux, et peut-être trois, sens distincts : 1. ἀ- (ἀν- devant une voyelle), négatif, comme dans ἄ-γνωστος, ἄ-δικος. 2. ἀ-, ἁ-, copulatif, indiquant la communauté et l’association, comme dans ἁ-πλοῦς, ἀ-κολουθέω, ἀ-δελφός. 3. Une valeur intensive (LS, s. α), comme dans ἀ-τενίζω, est parfois supposée (mais voir Boisacq, à l’article correspondant). (AS)",
+    "note": "Notation numérique à vérifier.",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G2",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Aaron, frère de Moïse.",
+    "proposed_definition_fr": "Ἀαρών (hébreu אַהֲרוֹן), indéclinable (chez FlJ, -ῶνος). Aaron (Exo.4:14 et ailleurs) : Luk.1:5, Act.7:40, Heb.5:4, 7:11, 9:4.† (AS)",
+    "note": "",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G4",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Sans poids, qui ne constitue pas une charge.",
+    "proposed_definition_fr": "αβαρής, -ές (βαρός). Sans poids ; au sens figuré (MM, VGT, voir cet article), qui ne constitue pas une charge : 2Co.11:9.† (AS)",
+    "note": "",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G5",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Père (forme araméenne).",
+    "proposed_definition_fr": "Ἀββά (T, -ᾶ), indéclinable (araméen אַבָּא, forme emphatique de אַב = hébreu אָב, père), employé dans l’expression Ἀ. ὁ παήρ, Abba, Père (voir Swete sur Marc, I.with) : Mrk.14:36, Rom.8:15, Gal.4:6.† (AS)",
+    "note": "παήρ probablement coquille pour πατήρ ; I.with à vérifier.",
+    "status": "pending_semantic_review"
+  }
+]
