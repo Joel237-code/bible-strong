@@ -6,63 +6,23 @@ on:
     paths:
       - 'docs/data/*.json'
       - 'docs/app.js'
-      - 'audit/*.json'
-      - 'scripts/audit_corpus.py'
-      - 'docs/offline-assets.json'
-      - 'scripts/build_audit_inventory.py'
-      - 'scripts/prepare_lexical_enrichment.py'
-      - 'scripts/match_lsj.py'
+      - 'docs/sw.js'
+      - 'scripts/validate_french.py'
       - '.github/workflows/lexicon-audit.yml'
 permissions:
   contents: read
 jobs:
-  inventory:
+  validation:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Build inventory
-        run: python3 scripts/build_audit_inventory.py
-      - name: Match remaining lexical candidates
-        run: python3 scripts/prepare_lexical_enrichment.py
-      - name: Fetch Perseus LSJ for comparison
+      - name: Check JavaScript syntax
         run: |
-          git init -q "$RUNNER_TEMP/perseus-lexica"
-          git -C "$RUNNER_TEMP/perseus-lexica" fetch --depth 1 https://github.com/PerseusDL/lexica.git 1c34cdf756c63cf37db61bd366d733431dbd7aa0
-          git -C "$RUNNER_TEMP/perseus-lexica" checkout --detach FETCH_HEAD
-          git -C "$RUNNER_TEMP/perseus-lexica" rev-parse HEAD > audit/lsj-source-revision.txt
-          python3 scripts/match_lsj.py "$RUNNER_TEMP/perseus-lexica/CTS_XML_TEI/perseus/pdllex/grc/lsj"
-      - name: Compare corpus and progress registers
-        run: |
-          cd "$RUNNER_TEMP"
-          fetch_at() {
-            git init -q "$1"
-            git -C "$1" fetch --depth 1 "$2" "$3"
-            git -C "$1" checkout --detach FETCH_HEAD
-          }
-          fetch_at morphgnt https://github.com/morphgnt/sblgnt.git aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d
-          fetch_at morphhb https://github.com/openscriptures/morphhb.git db6c5c9b46b8f39346f10915ddb1a70dcd429901
-          curl --retry 3 -fsSL 'https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt' -o tbesg.tsv
-          curl --retry 3 -fsSL 'https://raw.githubusercontent.com/openscriptures/strongs/0acd2f251c2d35ff8db2dece4e0593979d3ac223/hebrew/StrongHebrewG.xml' -o strong-hebrew.xml
-          python3 "$GITHUB_WORKSPACE/scripts/audit_corpus.py" \
-            --tbesg tbesg.tsv --hebrew strong-hebrew.xml --morphgnt morphgnt --wlc morphhb/wlc \
-            --lsj perseus-lexica/CTS_XML_TEI/perseus/pdllex/grc/lsj --output corpus-audit
-      - uses: actions/upload-artifact@v4
-        with:
-          name: corpus-audit
-          path: ${{ runner.temp }}/corpus-audit/
-          retention-days: 30
-      - name: Publish summary
-        run: |
-          echo '## Structural inventory (not philological validation)' >> "$GITHUB_STEP_SUMMARY"
-          echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
-          cat audit/inventory.json >> "$GITHUB_STEP_SUMMARY"
-          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: lexicon-inventory
-          path: |
-            audit/*.json
-            audit/*.csv
-            audit/lsj-source-revision.txt
-          retention-days: 30
+          node --check docs/app.js
+          node --check docs/sw.js
+      - name: Validate French data without rewriting it
+        run: python3 scripts/validate_french.py
+      - name: Confirm validation did not modify tracked files
+        if: always()
+        run: git diff --exit-code
