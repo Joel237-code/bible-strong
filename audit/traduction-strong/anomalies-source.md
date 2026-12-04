@@ -20,3 +20,6 @@
 | H155, H177 | La ponctuation `; ;` et la graphie « and Israelite » sont atypiques. | La ponctuation de H155 est conservée. H177 garde l’identification comme Israélite. |
 | G126 | Le renvoi « Deiss., BS, 363 J. » ouvre une parenthèse que la source ne referme pas à cet endroit. | Renvoi reproduit à l’identique. |
 | G129 | Le repère `__(with)` apparaît entre (b) et (d) dans les deux variantes. | Repère conservé tel quel. |
+| H230, H336, H327 | Les équivalents KJV sont éloignés de la définition développée (respectivement « firm » et « be gone », « not » et « island », « mule » et « camel »). | Les deux indications sont traduites dans leurs lignes respectives. |
+| H242 | Le nom Sheerah est suivi de « settled by him » dans la source. | Le masculin du pronom a été conservé. |
+| H323–H324, H368, H415 | La source contient des coquilles ou des mots accolés (« governorof amain », « Maobitish », « god if Jisrael »). | La lecture plausible est traduite. L’anglais est conservé dans les fichiers sources. |
