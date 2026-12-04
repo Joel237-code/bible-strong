@@ -4,9 +4,9 @@
 
 | Corpus | Fragments bilingues | Identifiants Strong | Variantes | Traduites dans cette branche | Restantes |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Grec | 97 | 9 362 | 9 550 | 137 | 9 413 |
-| Hébreu et araméen | 87 | 8 674 | 8 674 | 220 | 8 454 |
-| Total | 184 | 18 036 | 18 224 | 357 | 17 867 |
+| Grec | 97 | 9 362 | 9 550 | 162 | 9 388 |
+| Hébreu et araméen | 87 | 8 674 | 8 674 | 500 | 8 174 |
+| Total | 184 | 18 036 | 18 224 | 662 | 17 562 |
 
 Les 18 224 variantes contiennent **17 895 définitions anglaises distinctes**. La comparaison porte sur les chaînes de définition complètes, caractères et sauts de ligne compris. On relève 205 groupes de doublons et 329 occurrences supplémentaires à texte identique. Les numéros Strong et variantes restent comptés individuellement. Les doublons recensés ont été exportés dans le dossier de travail avec les 184 fragments anglais. Les lots grecs ont notamment réutilisé une seule traduction pour les sources strictement identiques de G32, G39–G40, G68 et G129.
 
@@ -40,8 +40,16 @@ Les inventaires [grec](inventaire-G.tsv) et [hébreu et araméen](inventaire-H.t
 | G121–G129 | 10 | [`7d00b5e`](https://github.com/Joel237-code/bible-strong/commit/7d00b5e91fa4a624b857a51bc20da078bf40fc10) |
 | H191–H199 | 9 | [`8ee66b5`](https://github.com/Joel237-code/bible-strong/commit/8ee66b55094d3a1fa9cb178fdbdf035824da81fb) |
 | H200–H219 | 20 | [`34edd1c`](https://github.com/Joel237-code/bible-strong/commit/34edd1c7516f8fabfcc70e6392bf36c7874dcf03) |
+| H220–H299 | 80 | [`b5bc739`](https://github.com/Joel237-code/bible-strong/commit/b5bc7399709e1cc925da028d5b69b87e2cc3e9ec) |
+| H300–H339 | 40 | [`d4294a7`](https://github.com/Joel237-code/bible-strong/commit/d4294a70b114b21b2fcd677a2b3ad71c36dadca3) |
+| G130–G144 | 15 | [`c3b845a`](https://github.com/Joel237-code/bible-strong/commit/c3b845a287c51d072bb783caa2699aa0a8ea7d26) |
+| H340–H399 | 60 | [`72761b1`](https://github.com/Joel237-code/bible-strong/commit/72761b18c3a6e8145fa529e4ae65f73143efef43) |
+| G145–G154 | 10 | [`7df26fe`](https://github.com/Joel237-code/bible-strong/commit/7df26fe7774d3c4512afc649a7ba9a0ecb88660a) |
+| H400–H419 | 20 | [`82a98b6`](https://github.com/Joel237-code/bible-strong/commit/82a98b6b48c9a5e9c317eb838cb5fd87f2029c92) |
+| H420–H449 | 30 | [`29dfdad`](https://github.com/Joel237-code/bible-strong/commit/29dfdad3242cd6159bf897db0297201d87f78bdd) |
+| H450–H499 | 50 | [`5f8dfd1`](https://github.com/Joel237-code/bible-strong/commit/5f8dfd100fb2c95ed786bb6ec1317d5b0650a464) |
 
-Avancement : **357 / 18 224 variantes (1,96 %)**. Dernier lot terminé : H200–H219. Reprise dans l’ordre des inventaires à G130 et H220. Le lot demandé de 1 000 variantes a commencé par 20 variantes enregistrées sur GitHub. H6435 a déjà été traitée à part. Une variante est comptée lorsque son texte a été traduit directement depuis `definition`, relu face à l’anglais et enregistré dans `definition_fr`. Les traductions historiques, y compris les résultats de `revision-fr-569`, ne comptent pas dans l’avancement. TranslateGemma n’a pas été utilisé.
+Avancement : **662 / 18 224 variantes (3,63 %)**. Cette session a ajouté 305 variantes. Dernier lot terminé : H450–H499. Reprise à G155 et H500. H6435 a déjà été traitée à part. Une variante est comptée lorsque son texte a été traduit directement depuis `definition`, relu face à l’anglais et enregistré dans `definition_fr`. Les traductions historiques, y compris les résultats de `revision-fr-569`, ne comptent pas dans l’avancement. TranslateGemma n’a pas été utilisé.
 
 ## Compatibilité avec `main`
 
