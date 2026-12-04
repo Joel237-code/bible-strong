@@ -11,6 +11,43 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
 
 
+
+def group_strong_tokens(tokens):
+    result = []
+    i = 0
+
+    while i < len(tokens):
+        t = tokens[i]
+        last = result[-1] if result else None
+
+        if (
+            last
+            and last["text"].strip()
+            and last["strong"]
+            and not t["strong"]
+            and t["text"].isspace()
+            and i + 1 < len(tokens)
+        ):
+            nxt = tokens[i + 1]
+
+            if (
+                nxt["text"].strip()
+                and nxt["strong"]
+                and sorted(last["strong"]) == sorted(nxt["strong"])
+            ):
+                last["text"] += t["text"] + nxt["text"]
+                i += 2
+                continue
+
+        result.append({
+            **t,
+            "strong": list(t["strong"])
+        })
+        i += 1
+
+    return result
+
+
 def key(text: str) -> str:
     text = unicodedata.normalize("NFD", text.strip().lower())
     return "".join(c for c in text if unicodedata.category(c) != "Mn")
@@ -23,7 +60,7 @@ labels: dict[str, Counter[str]] = defaultdict(Counter)
 for book in books:
     verses = json.loads((DATA / f"{book['id']}.json").read_text(encoding="utf-8"))
     for verse in verses:
-        for token in verse.get("tokens", []):
+        for token in group_strong_tokens(verse.get("tokens", [])):
             surface = re.sub(r"\s+", " ", token.get("text", "")).strip()
             if not surface or not token.get("strong"):
                 continue
