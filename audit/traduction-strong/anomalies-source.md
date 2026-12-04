@@ -1,0 +1,9 @@
+# Anomalies dans les définitions anglaises
+
+| Entrée | Observation | Traitement dans la traduction |
+| --- | --- | --- |
+| G1, G0001H | Le lemme de la fiche est ἆ, tandis que le texte de la définition commence par ἔα. L’audit philologique antérieur signale cette différence. | Chaque forme reste dans son champ d’origine. |
+| G5 | Le renvoi à Swete se termine par « I.with », locution bibliographique opaque. | Renvoi reproduit à l’identique. |
+| H8 | « active of participle of » contient vraisemblablement un « of » surnuméraire. | L’indication de forme active du participe et le renvoi H6 sont conservés. |
+| H14 | « rest content will » présente une segmentation incertaine dans la liste KJV. | « se contenter, vouloir » restitue la lecture plausible sans modifier la source anglaise. |
+| G26 | « thusdistinct » réunit deux mots anglais. | Le sens de la phrase est traduit et la graphie anglaise demeure dans la source. |
