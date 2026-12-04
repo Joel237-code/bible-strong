@@ -1,0 +1,63 @@
+[
+  {
+    "strong": "G7",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Abia, fils de Roboam.",
+    "proposed_definition_fr": "Ἀβιά (hébreu אֲבִיָּה, אֲבִיָּהוּ), ὁ, indéclinable (chez FlJ, Ἀβίας, -α). Abia, Abija. 1. Fils de Roboam (3Ki.14:1) : Mat.1:7. 2. Prêtre de la lignée d’Éléazar (1Ch.24:3, 10) : Luk.1:5. † (AS)",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G7",
+    "index": 1,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Abia, nom d’une classe sacerdotale.",
+    "proposed_definition_fr": "Ἀβιά (hébreu אֲבִיָּה, אֲבִיָּהוּ), ὁ, indéclinable (chez FlJ, Ἀβίας, -α). Abia, Abija. 1. Fils de Roboam (3Ki.14:1) : Mat.1:7. 2. Prêtre de la lignée d’Éléazar (1Ch.24:3, 10) : Luk.1:5. † (AS)",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G8",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Abiathar, prêtre.",
+    "proposed_definition_fr": "Ἀβιάθαρ, ὁ, indéclinable (hébreu אֶבְיָתָר). Abiathar (1Ki.21:1) : Mrk.2:26.† (AS)",
+    "note": "Numérotation ancienne des livres des Règnes ; relation chronologique avec 1 S 21 à examiner.",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G9",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Abilène, région de l’Anti-Liban.",
+    "proposed_definition_fr": "Ἀβειληνή (T, Rec. Ἀβι-), -ῆς, ἡ (sous-entendu χώρα). Abilène, région de l’Anti-Liban : Luk.3:1.† (AS)",
+    "note": "",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G10",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Abiud, descendant de Zorobabel.",
+    "proposed_definition_fr": "Ἀβιούδ, ὁ, indéclinable (hébreu אֲבִיָּהוּד). Abiud, Abihud : Mat.1:13.† (AS)",
+    "note": "",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G11",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Abraham, patriarche.",
+    "proposed_definition_fr": "Ἀβραάμ (hébreu אַבְרָהָם), ὁ, indéclinable (chez FlJ, Ἄβραμος, -ου; MM, VGT, voir cet article). Abraham (Gen.17:5 et ailleurs) : Mat.1:1, 2 et ailleurs. (AS)",
+    "note": "",
+    "status": "pending_semantic_review"
+  },
+  {
+    "strong": "G12",
+    "index": 0,
+    "file": "lex-G0.json",
+    "proposed_gloss_fr": "Sans fond ; abîme.",
+    "proposed_definition_fr": "ἄ-βυσσος, -ον (ionien βυσσός = βυθός). 1. En grec classique, sans limites, sans fond (par exemple ἄ. πέλαγος, ἄ. πλοῦτος, Æsch.). 2. [Dans la LXX (pour תְּהוֹם, Gen.1:2 et ailleurs ; exceptions : Isa.44:27, Job.41:22 pour צוּלָה, מְצוּלָה, Job.36:16 pour רַחַב) et] dans le NT, comme substantif (MM, VGT, voir cet article), ἡ ἄ. (sous-entendu χώρα), l’abîme : (a) à propos de la mer (Gen.1:2) ; (b) à propos du monde souterrain, séjour des morts : Rom.10:7 (paraphrase de Deu.30:13 LXX) ; comme séjour des démons : Luk.8:31, Rev.9:1, 2, 11, 11:7, 17:8, 20:1, 3 (Cremer, 2). † (AS)",
+    "note": "",
+    "status": "pending_semantic_review"
+  }
+]
