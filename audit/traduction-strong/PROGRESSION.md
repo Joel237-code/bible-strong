@@ -5,8 +5,8 @@
 | Corpus | Fragments bilingues | Identifiants Strong | Variantes | Traduites dans cette branche | Restantes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Grec | 97 | 9 362 | 9 550 | 137 | 9 413 |
-| Hébreu et araméen | 87 | 8 674 | 8 674 | 200 | 8 474 |
-| Total | 184 | 18 036 | 18 224 | 337 | 17 887 |
+| Hébreu et araméen | 87 | 8 674 | 8 674 | 220 | 8 454 |
+| Total | 184 | 18 036 | 18 224 | 357 | 17 867 |
 
 Les 18 224 variantes contiennent **17 895 définitions anglaises distinctes**. La comparaison porte sur les chaînes de définition complètes, caractères et sauts de ligne compris. On relève 205 groupes de doublons et 329 occurrences supplémentaires à texte identique. Les numéros Strong et variantes restent comptés individuellement. Les doublons recensés ont été exportés dans le dossier de travail avec les 184 fragments anglais. Les lots grecs ont notamment réutilisé une seule traduction pour les sources strictement identiques de G32, G39–G40, G68 et G129.
 
@@ -39,8 +39,9 @@ Les inventaires [grec](inventaire-G.tsv) et [hébreu et araméen](inventaire-H.t
 | H176–H190 | 15 | [`ec36af4`](https://github.com/Joel237-code/bible-strong/commit/ec36af4d3d1322c846d80c8d48d36a47d0d8aa46) |
 | G121–G129 | 10 | [`7d00b5e`](https://github.com/Joel237-code/bible-strong/commit/7d00b5e91fa4a624b857a51bc20da078bf40fc10) |
 | H191–H199 | 9 | [`8ee66b5`](https://github.com/Joel237-code/bible-strong/commit/8ee66b55094d3a1fa9cb178fdbdf035824da81fb) |
+| H200–H219 | 20 | [`34edd1c`](https://github.com/Joel237-code/bible-strong/commit/34edd1c7516f8fabfcc70e6392bf36c7874dcf03) |
 
-Avancement : **337 / 18 224 variantes (1,85 %)**. Ces variantes couvrent 328 textes anglais distincts. Dernier lot terminé : H191–H199. Reprise dans l’ordre des inventaires à G130 et H200. H6435 a déjà été traitée à part. Une variante est comptée lorsque son texte a été traduit directement depuis `definition`, relu face à l’anglais et enregistré dans `definition_fr`. Les traductions historiques, y compris les résultats de `revision-fr-569`, ne comptent pas dans l’avancement. TranslateGemma n’a pas été utilisé.
+Avancement : **357 / 18 224 variantes (1,96 %)**. Dernier lot terminé : H200–H219. Reprise dans l’ordre des inventaires à G130 et H220. Le lot demandé de 1 000 variantes a commencé par 20 variantes enregistrées sur GitHub. H6435 a déjà été traitée à part. Une variante est comptée lorsque son texte a été traduit directement depuis `definition`, relu face à l’anglais et enregistré dans `definition_fr`. Les traductions historiques, y compris les résultats de `revision-fr-569`, ne comptent pas dans l’avancement. TranslateGemma n’a pas été utilisé.
 
 ## Compatibilité avec `main`
 
