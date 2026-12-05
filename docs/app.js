@@ -77,6 +77,53 @@ function renderResults(){ $('#resultList').innerHTML=resultRows.slice(0,limit).m
 async function search(q){q=q.trim();if(!q)return;try{const strong=q.toUpperCase().match(/^([GH])0*(\d+)([A-Z]*)$/);if(strong){const id=strong[1]+Number(strong[2])+strong[3];const [con,index]=await Promise.all([data('concordance'),data('search')]);const refs=new Set(con[id]||[]);resultRows=index.filter(([r])=>refs.has(r));entry([id])}else{const ref=q.match(/^(.+?)\s+(\d+)(?:\s*[:.]\s*(\d+))?$/);if(ref){const b=books.find(b=>norm(b.name)===norm(ref[1])||norm(b.id)===norm(ref[1]));if(b&&Number(ref[2])>0&&Number(ref[2])<=b.chapters){const vs=await data(b.id);if(ref[3]&&!vs.some(v=>v.chapter===+ref[2]&&v.verse===+ref[3]))return notify('Ce verset n’existe pas dans cette édition.');return read(b.id,+ref[2],+ref[3]||0)}}searchRows=await data('search');const nq=norm(q);resultRows=searchRows.filter(([r,t])=>norm(t).includes(nq))}limit=50;$('#reading').hidden=true;$('#results').hidden=false;$('#resultCount').textContent=resultRows.length+' versets pour « '+q+' »';renderResults()}catch(e){notify(e.message)}}
 $('#searchForm').onsubmit=e=>{e.preventDefault();search($('#query').value)};$('#book').onchange=()=>read($('#book').value,1);$('#chapter').onchange=()=>read(book,$('#chapter').value);$('#back').onclick=()=>{$('#reading').hidden=false;$('#results').hidden=true};$('#more').onclick=()=>{limit+=50;renderResults()};
 function move(d){let i=books.findIndex(b=>b.id===book),c=chapter+d;if(c<1){i--;c=books[i]?.chapters}if(c>books[i]?.chapters){i++;c=1}if(books[i])read(books[i].id,c)}$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
+
+// Horizontal touch gesture on the reading area; normal taps and vertical scrolling remain native.
+(() => {
+  const reading = $('#reading');
+  let start = null;
+  let suppressClickUntil = 0;
+  const blocked = () => reading.hidden || document.querySelector('dialog[open]') ||
+    (innerWidth < 901 && $('#lexicon').classList.contains('open')) ||
+    Boolean(window.getSelection()?.toString());
+  reading.addEventListener('touchstart', e => {
+    start = null;
+    suppressClickUntil = 0;
+    if (e.touches.length !== 1 || blocked() ||
+        e.target.closest('input, textarea, select, a, [contenteditable], button:not(.word)')) return;
+    const t = e.touches[0];
+    // Leave the browser's edge-swipe navigation alone.
+    if (t.clientX < 24 || t.clientX > innerWidth - 24) return;
+    start = {id:t.identifier, x:t.clientX, y:t.clientY, ref:book+'.'+chapter, time:performance.now()};
+  }, {passive:true});
+  reading.addEventListener('touchmove', e => {
+    if (!start) return;
+    const t = e.touches[0];
+    if (e.touches.length !== 1 || t.identifier !== start.id ||
+        Math.abs(t.clientY - start.y) > 40) start = null;
+  }, {passive:true});
+  reading.addEventListener('touchcancel', () => {start = null;}, {passive:true});
+  reading.addEventListener('touchend', e => {
+    const s = start;
+    start = null;
+    if (!s || e.touches.length || blocked() || s.ref !== book+'.'+chapter ||
+        performance.now() - s.time > 1000) return;
+    const t = Array.from(e.changedTouches).find(t => t.identifier === s.id);
+    if (!t) return;
+    const dx = t.clientX - s.x, dy = t.clientY - s.y;
+    if (Math.abs(dx) < 70 || Math.abs(dy) > 40 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    if (e.cancelable) e.preventDefault();
+    suppressClickUntil = performance.now() + 400;
+    const direction = dx < 0 ? 1 : -1;
+    if (!(direction === 1 ? $('#next') : $('#prev')).disabled) move(direction);
+  }, {passive:false});
+  reading.addEventListener('click', e => {
+    if (performance.now() < suppressClickUntil) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }
+  }, true);
+})();
 let size=21;$('#larger').onclick=()=>document.documentElement.style.setProperty('--size',Math.min(31,++size)+'px');$('#smaller').onclick=()=>document.documentElement.style.setProperty('--size',Math.max(16,--size)+'px');
 document.addEventListener('click',e=>{let w=e.target.closest('[data-strong]');if(w){document.querySelectorAll('.word.active').forEach(x=>x.classList.remove('active'));w.classList.add('active');const verse=Number(w.closest('.verse')?.id.slice(1));entry(w.dataset.strong.split(','),{word:w.textContent.trim(),ref:`${book}.${chapter}.${verse}`})}let r=e.target.closest('[data-ref]');if(r)navigateRef(r.dataset.ref);let a=e.target.closest('.allocc');if(a){$('#query').value=a.dataset.id;search(a.dataset.id);if(innerWidth<901)$('#lexicon').classList.remove('open')}});
 $('#closeLex').onclick=()=>$('#lexicon').classList.remove('open');$('#closeInfo').onclick=()=>$('#info').close();function info(html){$('#infoContent').innerHTML=html;$('#info').showModal()}
