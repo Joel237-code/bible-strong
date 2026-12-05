@@ -78,11 +78,11 @@ async function search(q){q=q.trim();if(!q)return;try{const strong=q.toUpperCase(
 $('#searchForm').onsubmit=e=>{e.preventDefault();search($('#query').value)};$('#book').onchange=()=>read($('#book').value,1);$('#chapter').onchange=()=>read(book,$('#chapter').value);$('#back').onclick=()=>{$('#reading').hidden=false;$('#results').hidden=true};$('#more').onclick=()=>{limit+=50;renderResults()};
 function move(d){let i=books.findIndex(b=>b.id===book),c=chapter+d;if(c<1){i--;c=books[i]?.chapters}if(c>books[i]?.chapters){i++;c=1}if(books[i])read(books[i].id,c)}$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
 
-// Horizontal touch gesture on the reading area; normal taps and vertical scrolling remain native.
+// Direction-locked swipe: preserve native vertical scroll and pinch zoom.
 (() => {
   const reading = $('#reading');
-  let start = null;
-  let suppressClickUntil = 0;
+  reading.style.touchAction = 'pan-y pinch-zoom';
+  let start = null, suppressClickUntil = 0;
   const blocked = () => reading.hidden || document.querySelector('dialog[open]') ||
     (innerWidth < 901 && $('#lexicon').classList.contains('open')) ||
     Boolean(window.getSelection()?.toString());
@@ -90,40 +90,44 @@ function move(d){let i=books.findIndex(b=>b.id===book),c=chapter+d;if(c<1){i--;c
     start = null;
     suppressClickUntil = 0;
     if (e.touches.length !== 1 || blocked() ||
-        e.target.closest('input, textarea, select, a, [contenteditable], button:not(.word)')) return;
+        e.target.closest('input, textarea, select, a, [contenteditable], button:not(.word):not(.carnet-trigger)')) return;
     const t = e.touches[0];
-    // Leave the browser's edge-swipe navigation alone.
-    if (t.clientX < 24 || t.clientX > innerWidth - 24) return;
-    start = {id:t.identifier, x:t.clientX, y:t.clientY, ref:book+'.'+chapter, time:performance.now()};
+    if (t.clientX < 12 || t.clientX > innerWidth - 12) return;
+    start = {id:t.identifier, x:t.clientX, y:t.clientY, ref:book+'.'+chapter, axis:null};
   }, {passive:true});
   reading.addEventListener('touchmove', e => {
     if (!start) return;
     const t = e.touches[0];
-    if (e.touches.length !== 1 || t.identifier !== start.id ||
-        Math.abs(t.clientY - start.y) > 40) start = null;
-  }, {passive:true});
-  reading.addEventListener('touchcancel', () => {start = null;}, {passive:true});
+    if (e.touches.length !== 1 || t.identifier !== start.id || blocked()) {start=null;return;}
+    const x = Math.abs(t.clientX-start.x), y = Math.abs(t.clientY-start.y);
+    if (!start.axis) {
+      if (x >= 10 && x > 1.15*y) start.axis='horizontal';
+      else if (y >= 12 && y >= x) {start=null;return;}
+    }
+    if (start.axis==='horizontal' && e.cancelable) e.preventDefault();
+  }, {passive:false});
+  reading.addEventListener('touchcancel', () => {start=null;}, {passive:true});
   reading.addEventListener('touchend', e => {
-    const s = start;
-    start = null;
-    if (!s || e.touches.length || blocked() || s.ref !== book+'.'+chapter ||
-        performance.now() - s.time > 1000) return;
-    const t = Array.from(e.changedTouches).find(t => t.identifier === s.id);
+    const s=start;
+    start=null;
+    if (!s || e.touches.length || blocked() || s.ref !== book+'.'+chapter) return;
+    const t=Array.from(e.changedTouches).find(t=>t.identifier===s.id);
     if (!t) return;
-    const dx = t.clientX - s.x, dy = t.clientY - s.y;
-    if (Math.abs(dx) < 70 || Math.abs(dy) > 40 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    const dx=t.clientX-s.x, dy=t.clientY-s.y;
+    if (Math.abs(dx)<42 || Math.abs(dx)<1.25*Math.abs(dy)) return;
     if (e.cancelable) e.preventDefault();
-    suppressClickUntil = performance.now() + 400;
-    const direction = dx < 0 ? 1 : -1;
-    if (!(direction === 1 ? $('#next') : $('#prev')).disabled) move(direction);
+    suppressClickUntil=performance.now()+400;
+    const direction=dx<0?1:-1;
+    if (!(direction===1?$('#next'):$('#prev')).disabled) move(direction);
   }, {passive:false});
   reading.addEventListener('click', e => {
-    if (performance.now() < suppressClickUntil) {
+    if (performance.now()<suppressClickUntil) {
       e.preventDefault();
       e.stopImmediatePropagation();
     }
   }, true);
 })();
+
 let size=21;$('#larger').onclick=()=>document.documentElement.style.setProperty('--size',Math.min(31,++size)+'px');$('#smaller').onclick=()=>document.documentElement.style.setProperty('--size',Math.max(16,--size)+'px');
 document.addEventListener('click',e=>{let w=e.target.closest('[data-strong]');if(w){document.querySelectorAll('.word.active').forEach(x=>x.classList.remove('active'));w.classList.add('active');const verse=Number(w.closest('.verse')?.id.slice(1));entry(w.dataset.strong.split(','),{word:w.textContent.trim(),ref:`${book}.${chapter}.${verse}`})}let r=e.target.closest('[data-ref]');if(r)navigateRef(r.dataset.ref);let a=e.target.closest('.allocc');if(a){$('#query').value=a.dataset.id;search(a.dataset.id);if(innerWidth<901)$('#lexicon').classList.remove('open')}});
 $('#closeLex').onclick=()=>$('#lexicon').classList.remove('open');$('#closeInfo').onclick=()=>$('#info').close();function info(html){$('#infoContent').innerHTML=html;$('#info').showModal()}
