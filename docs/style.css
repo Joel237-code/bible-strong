@@ -19,3 +19,16 @@
 @media(min-width:1200px){
   .workspace:has(> #lexicon:not(.open)){grid-template-columns:230px minmax(0,1fr)}
 }
+
+/* Keep the existing reference selectors accessible during reading. */
+@media(min-width:601px){
+  .sidebar{position:sticky;top:0;align-self:start;max-height:100vh;max-height:100dvh;overflow-y:auto}
+}
+@media(max-width:600px){
+  .sidebar{position:sticky;top:0;z-index:4;padding:8px 18px;gap:4px 12px}
+  .sidebar>select{min-width:0;padding:7px 8px;font-size:16px}
+  .sidebar .searchbox input{padding:7px 10px;font-size:16px}
+  .sidebar .searchbox button{padding:4px 10px}
+  .sidebar-bottom{padding-top:0}
+  html{scroll-padding-top:170px}
+}
