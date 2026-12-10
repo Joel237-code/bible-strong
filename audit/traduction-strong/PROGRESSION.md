@@ -63,3 +63,11 @@ La comparaison avec `main` au commit `b2f0ddb8b881872dfc5ed92074a509a417c6050e` 
 - Les sources sont STEPBible TBESG (CC BY 4.0) pour le grec et James Strong / Open Scriptures (CC BY-SA 3.0) pour l’hébreu et l’araméen. Les textes français de ces lots sont des traductions adaptées de ces sources. Voir [les attributions](../../docs/SOURCES.md).
 
 L’application affiche ses crédits à partir des métadonnées historiques. La modification exclusive de `definition_fr` laisse donc subsister des libellés historiques qui peuvent être discordants pour les entrées retraduites, notamment G1 et H2. La traduction de l’ensemble du corpus, la relecture indépendante et le test de l’affichage restent à faire. Les anomalies de l’anglais sont consignées [séparément](anomalies-source.md).
+
+## Sauvegarde du corpus bilingue au 10 décembre 2026
+
+Le [registre des traductions](registre-traductions.json) recense **18 224 variantes**, dont **6 655 traduites** et **11 569 à traduire**. Il réunit les 662 variantes des lots déjà publiés et les 5 993 variantes conservées jusque-là dans les lots locaux. Les prochaines variantes sont G400:0 en grec et H6240:0 en hébreu.
+
+Chaque identifiant associe le numéro Strong et l’index de la variante dans son fichier source, à partir de zéro. Le registre conserve aussi le libellé original de la variante. L’empreinte SHA-256 est calculée sur la chaîne anglaise encodée en UTF-8, avec ses sauts de ligne d’origine.
+
+Les contrôles ont rapproché les définitions anglaises locales des fichiers de la branche, vérifié les 662 traductions déjà publiées et confirmé que chaque variante figure exactement une fois parmi les traductions ou les entrées restantes. Les 5 993 traductions issues des lots locaux restent à relire en profondeur. Les variantes à traduire ont une valeur française nulle. L’intégration du corpus dans l’application reste à faire.
