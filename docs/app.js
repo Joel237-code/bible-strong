@@ -3,7 +3,7 @@ const cache=new Map();async function data(name){if(!cache.has(name))cache.set(na
 let books=[],book='John',chapter=1,selected=1,rows=[],activeStrong='',searchRows=[],resultRows=[],limit=50,lexSeq=0,readSeq=0;
 const notify=t=>{$('#toast').textContent=t;$('#toast').style.display='block';setTimeout(()=>$('#toast').style.display='none',5000)};
 const name=b=>books.find(x=>x.id===b)?.name||b;const refName=r=>{let [b,c,v]=r.split('.');return name(b)+' '+c+':'+v};
-function chapters(){let b=books.find(x=>x.id===book);$('#book').value=book;$('#chapter').innerHTML=Array.from({length:b.chapters},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('');$('#chapter').value=chapter;if($('#positionBook'))$('#positionBook').textContent=b.name;if($('#positionCount'))$('#positionCount').textContent=chapter+' / '+b.chapters;if($('#bookProgress')){$('#bookProgress').max=b.chapters;$('#bookProgress').value=chapter;}}
+function chapters(){let b=books.find(x=>x.id===book);$('#book').value=book;$('#chapter').innerHTML=Array.from({length:b.chapters},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('');$('#chapter').value=chapter;}
 const readingKey = 'bible-strong-reading-position-v1';
 let displayedPassage = null;
 let readingTimer;
