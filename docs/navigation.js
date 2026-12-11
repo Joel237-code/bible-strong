@@ -6,7 +6,7 @@
   while(legacy.firstChild)tools.append(legacy.firstChild);
   legacy.remove();
   let focusBeforePanel=null;
-  function active(id){by('screenTitle').textContent=({navRead:'Bible',navSearch:'Recherche',openAssistant:'Assistant IA',navCarnet:'Carnet',navMore:'Plus'})[id]||'Bible';for(const b of nav.querySelectorAll('button')){if(b.id===id){if(b.getAttribute('aria-current')!=='page')b.setAttribute('aria-current','page')}else if(b.hasAttribute('aria-current'))b.removeAttribute('aria-current')}}
+  function active(id){const title=({navRead:'Bible',navSearch:'Recherche',openAssistant:'Assistant IA',navCarnet:'Carnet',navMore:'Plus'})[id]||'Bible';if(by('screenTitle').textContent!==title)by('screenTitle').textContent=title;for(const b of nav.querySelectorAll('button')){if(b.id===id){if(b.getAttribute('aria-current')!=='page')b.setAttribute('aria-current','page')}else if(b.hasAttribute('aria-current'))b.removeAttribute('aria-current')}}
   function refresh(){if(settings.open){active('navMore');return}if(document.querySelector('dialog.carnet[open]')){active('navCarnet');return}if(lex.classList.contains('open')&&lex.classList.contains('ai-open')){active('openAssistant');return}active(results.hidden?'navRead':'navSearch')}
   function closePanel(){lex.classList.remove('open','ai-expanded')}
   by('navRead').onclick=()=>{closePanel();by('back').click();active('navRead');by('mainContent').focus({preventScroll:true})};
@@ -19,9 +19,9 @@
   const obs=new MutationObserver(records=>{for(const r of records){if(r.target===lex&&r.attributeName==='class'){const wasOpen=(r.oldValue||'').split(' ').includes('open');const isOpen=lex.classList.contains('open');if(!wasOpen&&isOpen){focusBeforePanel=document.activeElement;if(innerWidth<=900||lex.classList.contains('ai-open'))by('closeLex').focus({preventScroll:true})}else if(wasOpen&&!isOpen&&lex.contains(document.activeElement)){if(focusBeforePanel?.isConnected)focusBeforePanel.focus({preventScroll:true});else by('navRead').focus({preventScroll:true})}}}refresh()});
   obs.observe(lex,{attributes:true,attributeFilter:['class'],attributeOldValue:true});
   obs.observe(results,{attributes:true,attributeFilter:['hidden']});
-  new MutationObserver(refresh).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+  new MutationObserver(records=>{if(records.some(r=>r.target.tagName==='DIALOG'))refresh()}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open']});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&lex.classList.contains('open')){closePanel();refresh()}});
   query.addEventListener('focus',()=>active('navSearch'));
-  by('themeQuick').onclick=()=>{const select=document.querySelector('#readingPreferences select');if(!select)return;select.value=document.documentElement.dataset.theme==='dark'?'light':'dark';select.dispatchEvent(new Event('change'))};
+  by('themeQuick').onclick=()=>window.logosPreferences.toggleTheme();
   refresh();
 })();

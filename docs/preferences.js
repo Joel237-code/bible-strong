@@ -11,9 +11,9 @@
   }}
   let state={...defaults};try{state=validate(JSON.parse(localStorage.getItem(key)))}catch{}
   let sync=()=>{};
-  function apply(){const theme=state.theme==='system'?(media.matches?'dark':'light'):state.theme;root.dataset.theme=theme;root.dataset.readingFont=state.font;root.dataset.readingSpacing=state.spacing;root.dataset.strongUnderlines=String(state.underlines);root.style.setProperty('--size',state.size+'px');document.querySelector('meta[name=theme-color]')?.setAttribute('content',theme==='dark'?'#192823':theme==='sepia'?'#e6d9bb':'#234d45');sync()}
+  function apply(){const theme=state.theme==='system'?(media.matches?'dark':'light'):state.theme;root.dataset.theme=theme;root.dataset.readingFont=state.font;root.dataset.readingSpacing=state.spacing;root.dataset.strongUnderlines=String(state.underlines);root.style.setProperty('--size',state.size+'px');document.querySelector('meta[name=theme-color]')?.setAttribute('content',theme==='dark'?'#192823':theme==='sepia'?'#e6d9bb':'#234d45');const quick=document.getElementById('themeQuick');if(quick){quick.textContent=theme==='dark'?'☀':'☾';quick.setAttribute('aria-label',theme==='dark'?'Activer le thème clair':'Activer le thème sombre');quick.setAttribute('aria-pressed',String(theme==='dark'))}sync()}
   function set(patch){state=validate({...state,...patch});try{localStorage.setItem(key,JSON.stringify(state))}catch{}apply()}
-  window.logosPreferences={adjustSize(delta){set({size:state.size+delta})}};
+  window.logosPreferences={adjustSize(delta){set({size:state.size+delta})},toggleTheme(){set({theme:root.dataset.theme==='dark'?'light':'dark'})}};
   apply();media.addEventListener?.('change',()=>{if(state.theme==='system')apply()});
   document.addEventListener('DOMContentLoaded',()=>{
     const host=document.getElementById('readingPreferences');if(!host)return;
@@ -28,6 +28,6 @@
     const line=node('label','Souligner les mots Strong');line.className='preference-check';const checkbox=node('input');checkbox.type='checkbox';checkbox.onchange=()=>set({underlines:checkbox.checked});line.prepend(checkbox);host.append(line);
     const preview=node('p','Au commencement, Dieu créa les cieux et la terre.');preview.className='reading-preview';host.append(preview);
     const reset=node('button','Rétablir les réglages par défaut');reset.type='button';reset.onclick=()=>set(defaults);host.append(reset);
-    sync=()=>{for(const [k,s] of Object.entries(controls))s.value=state[k];slider.value=state.size;output.textContent=state.size+' px';checkbox.checked=state.underlines;document.getElementById('smaller').disabled=state.size<=16;document.getElementById('larger').disabled=state.size>=31};sync();
+    sync=()=>{for(const [k,s] of Object.entries(controls))s.value=state[k];slider.value=state.size;output.textContent=state.size+' px';checkbox.checked=state.underlines;document.getElementById('smaller').disabled=state.size<=16;document.getElementById('larger').disabled=state.size>=31};apply();
   });
 })();
