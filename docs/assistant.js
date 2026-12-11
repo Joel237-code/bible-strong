@@ -12,7 +12,7 @@
   try{history=JSON.parse(localStorage.getItem(store)||'{}')||{}}catch{}
   for(const s of Object.values(history))if(s&&typeof s==='object')delete s.busy;
   const persist=()=>{try{localStorage.setItem(store,JSON.stringify(history))}catch{}};
-  const show=ai=>{if(!ai)aside.classList.remove('ai-expanded');aside.classList.toggle('ai-open',ai);lex.hidden=ai;panel.hidden=!ai;lt.setAttribute('aria-pressed',String(!ai));at.setAttribute('aria-pressed',String(ai));if(ai)render()};
+  const show=ai=>{document.querySelector('#lexPanelTitle').textContent=ai?'Assistant IA':'Lexique Strong';if(!ai)aside.classList.remove('ai-expanded');aside.classList.toggle('ai-open',ai);lex.hidden=ai;panel.hidden=!ai;lt.setAttribute('aria-pressed',String(!ai));at.setAttribute('aria-pressed',String(ai));if(ai)render()};
   lt.onclick=()=>show(false);at.onclick=()=>show(true);
   function config(){
     const d=el('dialog',null,'ai-config');const label=el('label','Adresse HTTPS du serveur IA');
