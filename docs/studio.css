@@ -86,3 +86,6 @@ html[data-theme=light] .lex-original summary,html[data-theme=light] .lex-count,h
 @media(max-width:900px){body>.primary-nav{position:fixed;top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));left:10px;right:10px;width:auto;max-width:none;transform:none;margin:0;z-index:8}html[data-theme=dark] body>.primary-nav,html[data-theme=sepia] body>.primary-nav{background:var(--glass-fill)}body>.primary-nav button{min-width:0;white-space:normal}}
 @media(max-width:360px){body>.primary-nav{left:6px;right:6px}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){@media(max-width:900px){html[data-theme] body>.primary-nav{background:var(--studio-card)}}}
+
+/* Search lives exclusively in its dedicated screen. */
+header{justify-content:space-between}#results #searchForm{width:100%;max-width:680px;margin:20px 0 24px}#results .searchbox{display:flex;align-items:stretch;border-radius:12px;min-height:48px}#results .searchbox input{flex:1;min-width:0;padding:12px 14px}#results .searchbox button{font-size:14px;font-weight:600;padding:8px 14px;min-height:44px;color:var(--studio-active)}main:has(#results:not([hidden])) .readingbar{display:none}@media(max-width:900px){header{justify-content:space-between}#results .searchbox input{font-size:16px}#results .searchbox button{font-size:12px;padding:8px 10px}}
