@@ -6,7 +6,7 @@
   while(legacy.firstChild)tools.append(legacy.firstChild);
   legacy.remove();
   let focusBeforePanel=null;
-  function active(id){for(const b of nav.querySelectorAll('button')){if(b.id===id){if(b.getAttribute('aria-current')!=='page')b.setAttribute('aria-current','page')}else if(b.hasAttribute('aria-current'))b.removeAttribute('aria-current')}}
+  function active(id){by('screenTitle').textContent=({navRead:'Bible',navSearch:'Recherche',openAssistant:'Assistant IA',navCarnet:'Carnet',navMore:'Plus'})[id]||'Bible';for(const b of nav.querySelectorAll('button')){if(b.id===id){if(b.getAttribute('aria-current')!=='page')b.setAttribute('aria-current','page')}else if(b.hasAttribute('aria-current'))b.removeAttribute('aria-current')}}
   function refresh(){if(settings.open){active('navMore');return}if(document.querySelector('dialog.carnet[open]')){active('navCarnet');return}if(lex.classList.contains('open')&&lex.classList.contains('ai-open')){active('openAssistant');return}active(results.hidden?'navRead':'navSearch')}
   function closePanel(){lex.classList.remove('open','ai-expanded')}
   by('navRead').onclick=()=>{closePanel();by('back').click();active('navRead');by('mainContent').focus({preventScroll:true})};
@@ -22,5 +22,6 @@
   new MutationObserver(refresh).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open']});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&lex.classList.contains('open')){closePanel();refresh()}});
   query.addEventListener('focus',()=>active('navSearch'));
+  by('themeQuick').onclick=()=>{const select=document.querySelector('#readingPreferences select');if(!select)return;select.value=document.documentElement.dataset.theme==='dark'?'light':'dark';select.dispatchEvent(new Event('change'))};
   refresh();
 })();
