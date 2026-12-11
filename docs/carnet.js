@@ -212,6 +212,18 @@
       }
     } catch (error) { report(error); }
   }
+  window.bibleCarnet = {async appendAI(ref, ids, text) {
+    if (!validRef(ref) || typeof text !== 'string' || !text.trim()) throw Error('Note invalide.');
+    const [id,c,v] = ref.split('.');
+    const verses = await data(id);
+    if (!verses.some(row => row.chapter === +c && row.verse === +v)) throw Error('Verset introuvable.');
+    const addition = '— Étude IA · ' + ids.join(', ') + ' —\n' + text;
+    update(current => {
+      const entry = current.verses[ref] || {categories: [], note: ''};
+      if (!entry.note.includes(addition)) entry.note = [entry.note, addition].filter(Boolean).join('\n\n');
+      current.verses[ref] = entry;
+    });
+  }};
   const launcher = button('Mes versets', show);
   document.querySelector('.readingbar > div').prepend(launcher);
   const verses = document.querySelector('#verses');
