@@ -1,0 +1,2 @@
+# Lot 006 — Personnalisation
+Thèmes clair (par défaut), sombre, sépia et système. Taille 16–31 px synchronisée avec A−/A+, police classique/moderne, trois interlignes, soulignement Strong optionnel sans désactiver les liens. Aperçu et réinitialisation dans Plus. Stockage local séparé; aucun changement au carnet ni aux données. CSS adapté au glossaire, carnet, IA et surlignages. Cache shell v77. Syntaxe JS vérifiée; contraste calculé et essais visuels, clavier, persistance et hors ligne non encore effectués.
