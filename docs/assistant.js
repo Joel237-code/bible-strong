@@ -67,8 +67,9 @@
       const result=await response.json();
       if(!response.ok)throw Error(result.error||'Assistant indisponible.');
       if(typeof result.answer==='string')return {text:result.answer,sources:research.flatMap(r=>r.sources||[])};
-      if(!Array.isArray(result.tools)||!result.tools.length||round===2)throw Error('Recherche incomplète. Réessayez avec une question plus précise.');
-      for(const call of result.tools.slice(0,4)){if(++calls>8)break;progress('Consultation : '+call.name);research.push(await researchTool(call))}
+      if((!Array.isArray(result.tools)||!result.tools.length)&&(!Array.isArray(result.serverResults)||!result.serverResults.length)||round===2)throw Error('Recherche incomplète. Réessayez avec une question plus précise.');
+      for(const item of (result.serverResults||[]).slice(0,4)){if(++calls>8)break;research.push(item);progress('Consultation : '+item.name)}
+      for(const call of (result.tools||[]).slice(0,4)){if(++calls>8)break;progress('Consultation : '+call.name);research.push(await researchTool(call))}
     }
     throw Error('Limite de recherche atteinte.');
   }
@@ -111,7 +112,7 @@
     d.onclose=()=>d.remove();document.body.append(d);d.showModal();
   }
   function sourceList(sources){
-    const unique=[...new Map(sources.map(s=>[s.kind+'|'+(s.ref||s.id||s.label),s])).values()];const box=el('details',null,'ai-sources');box.append(el('summary','Données supplémentaires consultées ('+unique.length+')'));for(const s of unique){if(s.kind==='verse'){const a=el('a',s.label);a.href='#'+s.ref;a.onclick=e=>{e.preventDefault();navigateRef(s.ref)};box.append(a)}else if(s.kind==='strong')box.append(btn(s.label,()=>entry([s.id])));else box.append(el('p',s.label))}return box;
+    const unique=[...new Map(sources.map(s=>[s.kind+'|'+(s.ref||s.id||s.label),s])).values()];const box=el('details',null,'ai-sources');box.append(el('summary','Données supplémentaires consultées ('+unique.length+')'));for(const s of unique){if(s.kind==='verse'){const a=el('a',s.label);a.href='#'+s.ref;a.onclick=e=>{e.preventDefault();navigateRef(s.ref)};box.append(a)}else if(s.kind==='strong')box.append(btn(s.label,()=>entry([s.id])));else if(s.kind==='scientific'){const a=el('a',s.label+' — '+s.license);a.href=s.link;a.target='_blank';a.rel='noopener noreferrer';box.append(a)}else box.append(el('p',s.label))}return box;
   }
 
   function render(){
