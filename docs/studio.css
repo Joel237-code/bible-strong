@@ -1,5 +1,5 @@
 /* Modern Study — approved visual direction, Logos green palette. */
-:root{--studio-bg:#edf1ed;--studio-side:#e7ede8;--studio-card:#fff;--studio-border:#dce4dd;--studio-text:#20352c;--studio-muted:#60736a;--studio-active:#234d45;--studio-soft:#e3eee6;--studio-radius:16px;--studio-shadow:0 2px 8px #183b2610;--studio-sidebar:248px;--studio-top:76px}
+:root{--studio-bg:#f5f7f6;--studio-side:#fafbf9;--studio-card:#ffffff;--studio-border:#e1e7e3;--studio-text:#20302a;--studio-muted:#52665c;--studio-active:#234d45;--studio-soft:#edf4ef;--studio-radius:16px;--studio-shadow:0 2px 8px #183b2610;--studio-sidebar:248px;--studio-top:76px}
 html[data-theme=dark]{--studio-bg:#14201c;--studio-side:#192923;--studio-card:#22332c;--studio-border:#40564a;--studio-text:#e6ede7;--studio-muted:#b3c2b9;--studio-active:#acd5b9;--studio-soft:#30473a;--studio-shadow:none}
 html[data-theme=sepia]{--studio-bg:#ece0c6;--studio-side:#e8d9ba;--studio-card:#faf2e2;--studio-border:#d6c6a9;--studio-text:#443a2b;--studio-muted:#665d4e;--studio-active:#365648;--studio-soft:#e5dfc5}
 body{background:var(--studio-bg);color:var(--studio-text);font:14px/1.6 system-ui,sans-serif}
@@ -25,3 +25,23 @@ main,.workspace:has(> #lexicon:not(.open)) main{width:100%;max-width:100%;min-wi
 
 /* Stabilisation des thèmes et des états après la refonte. */
 html[data-strong-underlines=false] .word:not(.active):not(:hover){border-bottom-color:transparent}.verse.selected[data-highlight]{background-color:var(--carnet-highlight)}.lex-lemma-head .lemma[dir=rtl]{text-align:right}.searchbox input{min-width:0}#lexicon.ai-open.open:not(.ai-expanded):has(#strongTabs[hidden]){position:fixed;inset:0 0 0 var(--studio-sidebar);height:100dvh;max-height:100dvh;width:auto;max-width:none;padding:24px max(24px,calc((100vw - var(--studio-sidebar) - 820px)/2));border-radius:0;z-index:7}html[data-theme=dark] .primary-nav button:not([aria-current]){color:var(--studio-text)}html[data-theme=dark] .primary-nav button[aria-current=page]{background:#365b48;color:#fff}html[data-theme=dark] .searchbox{background:var(--studio-side)}html[data-theme=dark] .word.active,html[data-theme=dark] .word:hover{color:#d5f0df}html[data-theme=dark] .carnet .highlight-palette label{color:var(--studio-text)}@media(max-width:900px){#lexicon.ai-open.open:not(.ai-expanded):has(#strongTabs[hidden]){inset:0;padding:14px 16px 0;z-index:10}}
+
+/* Refined light palette: neutral white surfaces, restrained green accents. */
+html[data-theme=light]{--paper:#fff;--panel:#fff;--surface:#fff;--ink:#20302a;--muted:#52665c;--line:#e1e7e3;--soft:#edf4ef}
+html[data-theme=light] .sidebar{background:var(--studio-side)}
+html[data-theme=light] .primary-nav button:not([aria-current]){color:#34463e}
+html[data-theme=light] .searchbox{background:#f7f9f8}
+html[data-theme=light] .searchbox input{background:transparent}
+html[data-theme=light] .searchbox input::placeholder{color:#65776d}
+html[data-theme=light] .verse.selected{background:#eff6f1;border-left-color:#67977b}
+html[data-theme=light] .word.active,html[data-theme=light] .word:hover{background:#e2f0e5;color:#234d45}
+html[data-theme=light] .lex-selection,html[data-theme=light] .ai-context,html[data-theme=light] .ai-bubble.user,html[data-theme=light] .carnet-stats>div,html[data-theme=light] .carnet-scripture{background:#f0f5f1}
+html[data-theme=light] .lex-fr-section .fr{background:#fff;border-color:#e1e7e3}
+html[data-theme=light] .carnet-tags span{background:var(--carnet-highlight,#edf4ef)}
+html[data-theme=light] .ai-composer,html[data-theme=light] .lexbar{background:#fff}
+html[data-theme=light] .strong-tabs button[aria-pressed=true]{background:#edf4ef;color:#234d45}
+html[data-theme=light] .verse[data-highlight]{background-color:var(--carnet-highlight)}
+html[data-theme=light] .book-position{box-shadow:none;background:#fff}
+html[data-theme=light] .primary-nav button[aria-current=page]{box-shadow:none}
+html[data-theme=light] .sidebar .chapter-nav button:hover{background:#edf4ef}
+html[data-theme=light] .lex-original summary,html[data-theme=light] .lex-count,html[data-theme=light] .lex-language{color:#52665c}
