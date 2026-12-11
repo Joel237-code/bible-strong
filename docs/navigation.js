@@ -7,7 +7,7 @@
   legacy.remove();
   let focusBeforePanel=null;
   function active(id){const title=({navRead:'Bible',navSearch:'Recherche',openAssistant:'Assistant IA',navCarnet:'Carnet',navMore:'Plus'})[id]||'Bible';if(by('screenTitle').textContent!==title)by('screenTitle').textContent=title;for(const b of nav.querySelectorAll('button')){if(b.id===id){if(b.getAttribute('aria-current')!=='page')b.setAttribute('aria-current','page')}else if(b.hasAttribute('aria-current'))b.removeAttribute('aria-current')}}
-  function refresh(){if(settings.open){active('navMore');return}if(document.querySelector('dialog.carnet[open]')){active('navCarnet');return}if(lex.classList.contains('open')&&lex.classList.contains('ai-open')){active('openAssistant');return}active(results.hidden?'navRead':'navSearch')}
+  function refresh(){const sheet=lex.classList.contains('open')&&!lex.classList.contains('ai-open');const backdrop=by('glassBackdrop');if(backdrop.hidden===sheet)backdrop.hidden=!sheet;if(settings.open){active('navMore');return}if(document.querySelector('dialog.carnet[open]')){active('navCarnet');return}if(lex.classList.contains('open')&&lex.classList.contains('ai-open')){active('openAssistant');return}active(results.hidden?'navRead':'navSearch')}
   function closePanel(){lex.classList.remove('open','ai-expanded')}
   by('navRead').onclick=()=>{closePanel();by('back').click();active('navRead');by('mainContent').focus({preventScroll:true})};
   by('navSearch').onclick=()=>{closePanel();by('reading').hidden=true;results.hidden=false;active('navSearch');window.scrollTo(0,0);query.focus({preventScroll:true})};
@@ -22,6 +22,7 @@
   new MutationObserver(records=>{if(records.some(r=>r.target.tagName==='DIALOG'))refresh()}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open']});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&lex.classList.contains('open')){closePanel();refresh()}});
   query.addEventListener('focus',()=>active('navSearch'));
+  by('glassBackdrop').onclick=()=>{closePanel();refresh()};
   by('themeQuick').onclick=()=>window.logosPreferences.toggleTheme();
   refresh();
 })();
