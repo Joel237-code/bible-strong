@@ -28,7 +28,7 @@
 
   // Render only DOM nodes; never interpret model output as HTML.
   const aliases={'Gn':'Gen','Ge':'Gen','Ex':'Exod','Lv':'Lev','Nb':'Num','Dt':'Deut','Jos':'Josh','Jg':'Judg','Rt':'Ruth','1 S':'1Sam','2 S':'2Sam','1 R':'1Kgs','2 R':'2Kgs','1 Ch':'1Chr','2 Ch':'2Chr','Ps':'Ps','Pr':'Prov','Ec':'Eccl','Ct':'Song','Es':'Isa','Is':'Isa','Jr':'Jer','Ez':'Ezek','Dn':'Dan','Mt':'Matt','Mc':'Mark','Lc':'Luke','Jn':'John','Ac':'Acts','Rm':'Rom','Ro':'Rom','1 Co':'1Cor','2 Co':'2Cor','Ga':'Gal','Ep':'Eph','Ph':'Phil','Col':'Col','He':'Heb','Hb':'Heb','Jc':'Jas','1 P':'1Pet','2 P':'2Pet','1 Jn':'1John','2 Jn':'2John','3 Jn':'3John','Ap':'Rev'};
-  const rxEscape=s=>s.replace(/[.*+?^\${}()|[\]\\]/g,'\\  function render(){');
+  const rxEscape=s=>Array.from(s,c=>'\\^$.*+?()[]{}|'.includes(c)?'\\'+c:c).join('');
   function inline(parent, value){
     const map=new Map(Object.entries(aliases).map(([k,v])=>[norm(k),v]));
     for(const b of books){map.set(norm(b.id),b.id);map.set(norm(b.name),b.id)}
@@ -58,21 +58,77 @@
     }return root;
   }
 
+
+  async function askAgent(url,ctx,messages,progress){
+    const history=messages.slice(-12).map(({role,text})=>({role,text}));
+    const research=[];let calls=0;
+    for(let round=0;round<3;round++){
+      const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:ctx,messages:history,agent:true,research}),signal:AbortSignal.timeout(60000)});
+      const result=await response.json();
+      if(!response.ok)throw Error(result.error||'Assistant indisponible.');
+      if(typeof result.answer==='string')return {text:result.answer,sources:research.flatMap(r=>r.sources||[])};
+      if(!Array.isArray(result.tools)||!result.tools.length||round===2)throw Error('Recherche incomplète. Réessayez avec une question plus précise.');
+      for(const call of result.tools.slice(0,4)){if(++calls>8)break;progress('Consultation : '+call.name);research.push(await researchTool(call))}
+    }
+    throw Error('Limite de recherche atteinte.');
+  }
+  async function researchTool(call){
+    const args=call.args||{}, sources=[], result={name:call.name,args,result:null,sources};
+    const [con,index]=await Promise.all([data('concordance'),data('search')]);const texts=new Map(index);
+    const bookId=String(args.book||'');const book=books.find(b=>b.id===bookId||norm(b.name)===norm(bookId));
+    const page=(rows)=>rows.slice(Math.min(10000,Math.max(0,Number(args.offset)||0)),Math.min(10000,Math.max(0,Number(args.offset)||0))+30);
+    const verseRows=refs=>refs.map(ref=>({ref,label:refName(ref),text:texts.get(ref)||''}));
+    try{
+      if(call.name==='strong'){
+        const ids=[...new Set((Array.isArray(args.ids)?args.ids:[]).map(x=>String(x).toUpperCase().replace(/^([GH])0+/,'$1')).filter(x=>/^[GH]\d{1,5}$/.test(x)))].slice(0,4);
+        result.result=await Promise.all(ids.map(async id=>{const b=id[0]+Math.floor(Number(id.slice(1))/100);const [en,fr]=await Promise.all([data('lex-'+b).catch(()=>({})),data('lex-fr-'+b).catch(()=>({}))]);const variants=(en[id]||[]).map((e,i)=>({lemma:e.lemma,trans:e.trans,variant:e.variant,english:e.definition,french:fr[id]?.[i]?.variant===e.variant?fr[id][i].definition_fr:null}));if(variants.length)sources.push({label:'Lexique '+id,kind:'strong',id});return {id,variants,totalOccurrences:(con[id]||[]).length}}));
+      }else if(call.name==='occurrences'){
+        const id=String(args.id||'').toUpperCase().replace(/^([GH])0+/,'$1');if(!/^[GH]\d{1,5}$/.test(id))throw Error('Identifiant invalide.');
+        if(bookId&&!book)throw Error('Livre inconnu.');
+        let refs=(con[id]||[]).filter(r=>!book||r.startsWith(book.id+'.'));const q=norm(String(args.query||'').trim());if(q)refs=refs.filter(r=>norm(texts.get(r)||'').includes(q));
+        const rows=verseRows(page(refs));result.result={total:refs.length,rows};sources.push(...rows.map(r=>({label:r.label,kind:'verse',ref:r.ref})));
+      }else if(call.name==='passage'){
+        if(!book)throw Error('Livre inconnu.');const c=Number(args.chapter),start=Math.max(1,Number(args.start)||1),end=Math.min(start+29,Number(args.end)||start);if(!Number.isInteger(c)||c<1||c>book.chapters)throw Error('Chapitre invalide.');
+        const rows=verseRows(index.filter(([ref])=>{const [b,ch,v]=ref.split('.');return b===book.id&&+ch===c&&+v>=start&&+v<=end}).map(([r])=>r));result.result=rows;sources.push(...rows.map(r=>({label:r.label,kind:'verse',ref:r.ref})));
+      }else if(call.name==='search'){
+        const q=norm(String(args.query||'').trim());if(q.length<2||q.length>120)throw Error('Recherche trop courte ou longue.');if(bookId&&!book)throw Error('Livre inconnu.');
+        const refs=index.filter(([r,t])=>(!book||r.startsWith(book.id+'.'))&&norm(t).includes(q)).map(([r])=>r);const rows=verseRows(page(refs));result.result={total:refs.length,rows};sources.push(...rows.map(r=>({label:r.label,kind:'verse',ref:r.ref})));
+      }else if(call.name==='lexical_search'){
+        const q=norm(String(args.query||'').trim());if(q.length<2||q.length>80)throw Error('Terme invalide.');
+        const entries=await data('renderings-fr');const matches=Object.entries(entries).filter(([id,value])=>(!['G','H'].includes(args.language)||id.startsWith(args.language))&&(value[1]||[]).some(([word])=>norm(word).includes(q))).map(([id,value])=>({id,total:value[0],renderings:value[1].slice(0,8)}));result.result={total:matches.length,rows:page(matches)};
+        sources.push({label:'Rendus français Strong (index local)',kind:'index'});
+      }else throw Error('Outil inconnu.');
+    }catch(e){result.result={error:e.message}}
+    // Limit document payloads and explicitly flag truncation.
+    if(JSON.stringify(result.result).length>26000){result.result={error:'Résultat trop volumineux : réduire les identifiants ou la plage.'};result.sources=[]}
+    return result;
+  }
+  function showHistory(){
+    const d=el('dialog',null,'ai-config ai-history');d.append(el('h3','Mes recherches IA'),btn('Fermer',()=>d.close()));
+    const items=Object.entries(history).filter(([k,s])=>Array.isArray(s?.messages)&&s.messages.length).sort((a,b)=>(b[1].updated||0)-(a[1].updated||0));
+    if(!items.length)d.append(el('p','Aucune conversation enregistrée.'));
+    for(const [key,s] of items){const [ids,ref]=key.split('|');const row=el('div',null,'ai-history-row');row.append(btn(ids+(ref?' · '+refName(ref):''),async()=>{d.close();await entry(ids.split(','),s.selection||{ref:ref||null});show(true)}),el('p',s.messages.find(m=>m.role==='user')?.text?.slice(0,140)||''));d.append(row)}
+    d.onclose=()=>d.remove();document.body.append(d);d.showModal();
+  }
+  function sourceList(sources){
+    const unique=[...new Map(sources.map(s=>[s.kind+'|'+(s.ref||s.id||s.label),s])).values()];const box=el('details',null,'ai-sources');box.append(el('summary','Données supplémentaires consultées ('+unique.length+')'));for(const s of unique){if(s.kind==='verse'){const a=el('a',s.label);a.href='#'+s.ref;a.onclick=e=>{e.preventDefault();navigateRef(s.ref)};box.append(a)}else if(s.kind==='strong')box.append(btn(s.label,()=>entry([s.id])));else box.append(el('p',s.label))}return box;
+  }
+
   function render(){
     if(!session)return;const s=session, sel=selection;panel.replaceChildren();
-    const header=el('div',null,'ai-head');header.append(el('h3','✦ Assistant d’étude biblique'),btn('⚙ Connexion',config));panel.append(header);
+    const header=el('div',null,'ai-head');header.append(el('h3','✦ Assistant d’étude biblique'),btn('Historique',showHistory),btn('⚙ Connexion',config));panel.append(header);
     panel.append(el('p',sel.ids.join(' · ')+(sel.word?' — '+sel.word:'')+(sel.ref?' · '+refName(sel.ref):''),'ai-context'));
     const status=el('p',navigator.onLine?'Les questions et le contexte biblique sont transmis au fournisseur IA.':'Hors connexion — historique consultable.','ai-status');panel.append(status);
     const messages=el('div',null,'ai-messages');messages.setAttribute('aria-live','polite');
-    for(const m of s.messages){const bubble=el('div',null,'ai-bubble '+m.role);bubble.append(el('strong',m.role==='user'?'Vous':'Assistant'),m.role==='assistant'?formatted(m.text):el('p',m.text));if(m.role==='assistant'){const actions=el('div',null,'ai-actions');actions.append(btn('Copier',async()=>{try{await navigator.clipboard.writeText(m.text);notify('Réponse copiée.')}catch{notify('Copie indisponible.')}}));if(sel.ref)actions.append(btn('Enregistrer dans mes notes',async()=>{try{await window.bibleCarnet.appendAI(sel.ref,sel.ids,m.text);notify('Réponse ajoutée au carnet.')}catch(err){notify(err.message||'Enregistrement impossible.')}}));bubble.append(actions)}messages.append(bubble)}if(pending.has(s))messages.append(el('p','Recherche en cours…','ai-status'));panel.append(messages);
+    for(const m of s.messages){const bubble=el('div',null,'ai-bubble '+m.role);bubble.append(el('strong',m.role==='user'?'Vous':'Assistant'),m.role==='assistant'?formatted(m.text):el('p',m.text));if(m.role==='assistant'){const actions=el('div',null,'ai-actions');actions.append(btn('Copier',async()=>{try{await navigator.clipboard.writeText(m.text);notify('Réponse copiée.')}catch{notify('Copie indisponible.')}}));if(sel.ref)actions.append(btn('Enregistrer dans mes notes',async()=>{try{await window.bibleCarnet.appendAI(sel.ref,sel.ids,m.text);notify('Réponse ajoutée au carnet.')}catch(err){notify(err.message||'Enregistrement impossible.')}}));bubble.append(actions);if(Array.isArray(m.sources)&&m.sources.length)bubble.append(sourceList(m.sources))}messages.append(bubble)}if(pending.has(s))messages.append(el('p',s.progress||'Recherche en cours…','ai-status'));panel.append(messages);
     const form=el('form',null,'ai-form'), input=el('textarea');input.placeholder='Posez votre question…';input.maxLength=2000;input.rows=3;input.setAttribute('aria-label','Question biblique');const send=el('button','Envoyer');send.type='submit';send.disabled=pending.has(s);form.append(input,send);
     const shortcuts=el('div',null,'ai-shortcuts');for(const q of ['Quel est le sens dans ce passage ?','Analyse linguistique et grammaticale','Approfondir le sens théologique','Comparer les occurrences bibliques'])shortcuts.append(btn(q,()=>{input.value=q;input.focus()}));if(!s.messages.length)panel.append(shortcuts);
     panel.append(form,btn('Nouvelle conversation',()=>{if(pending.has(s)||!confirm('Effacer cette conversation locale ?'))return;s.messages=[];persist();render()}),el('small','Les réponses IA peuvent contenir des erreurs. Vérifiez les références et les sources.'));
     form.onsubmit=async e=>{e.preventDefault();const q=input.value.trim(),url=endpoint();if(!q||pending.has(s))return;if(!navigator.onLine){notify('Connexion Internet nécessaire.');return}if(s.messages.length>=40){notify('Commencez une nouvelle conversation.');return}
       s.messages.push({role:'user',text:q});pending.add(s);render();
-      try{const ctx=await contextFor(sel,q);const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:ctx,messages:s.messages.slice(-12).map(({role,text})=>({role,text}))}),signal:AbortSignal.timeout(60000)});const result=await response.json();if(!response.ok||typeof result.answer!=='string')throw Error(result.error||'Assistant indisponible.');s.messages.push({role:'assistant',text:result.answer});}
-      catch(err){s.messages.pop();notify(err.message||'La connexion a échoué.');}finally{pending.delete(s);persist();if(session===s&&!panel.hidden)render()}
+      try{const ctx=await contextFor(sel,q);const result=await askAgent(url,ctx,s.messages,p=>{s.progress=p;if(session===s&&!panel.hidden)render()});s.messages.push({role:'assistant',text:result.text,sources:result.sources});s.updated=Date.now();}
+      catch(err){s.messages.pop();notify(err.message||'La connexion a échoué.');}finally{pending.delete(s);delete s.progress;persist();if(session===s&&!panel.hidden)render()}
     };
   }
-  window.strongAssistant={select(ids,context){selection={ids:[...ids],word:context?.word||null,ref:context?.ref||null};const key=ids.join(',')+'|'+(selection.ref||'');session=history[key]||{messages:[]};history[key]=session;tabs.hidden=false;show(false)}};
+  window.strongAssistant={select(ids,context){selection={ids:[...ids],word:context?.word||null,ref:context?.ref||null};const key=ids.join(',')+'|'+(selection.ref||'');session=history[key]||{messages:[]};history[key]=session;session.selection=selection;tabs.hidden=false;show(false)}};
 })();

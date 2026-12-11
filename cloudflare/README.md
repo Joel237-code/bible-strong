@@ -6,3 +6,6 @@ Le panneau est intégré à GitHub Pages mais ne génère pas de réponses tant 
 4. Ajouter un binding de limitation de débit AI_LIMITER (par exemple 5 requêtes par minute par IP). Le Worker refuse les appels si ce binding manque.
 5. Dans Bible App, ouvrir un mot, onglet Assistant IA, Connexion, saisir l’URL HTTPS du Worker.
 Ne jamais publier la clé. CORS n’est pas une authentification : avant d’ouvrir un service public, prévoir une protection anti-abus et un plafond de quota global chez le fournisseur; ne pas activer de facturation si l’objectif est zéro euro. Les questions et le contexte sont transmis au fournisseur; les notes personnelles ne sont pas envoyées.
+
+## Agent de recherche
+Remplacer le code du Worker par la version actuelle et déployer. Les variables et le binding existants restent inchangés. Le navigateur exécute les recherches dans les données locales, puis transmet les résultats à Gemini. Au maximum trois appels IA par question et huit recherches ; le dernier appel peut encore demander un outil, auquel cas l’application signale une recherche incomplète. Les sources affichées sont les documents supplémentaires récupérés par le navigateur, pas une preuve que chaque affirmation du modèle est exacte. Le service ne consulte pas Internet. La limite IP s’applique à chaque appel HTTP, pas à chaque question.
