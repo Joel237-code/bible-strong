@@ -1,0 +1,2 @@
+# Lot UX/UI 001
+Audit statique HTML/CSS/JS : l'assistant dépendait d'un mot, la nouvelle conversation effaçait l'ancienne, la saisie défilait avec le transcript, plusieurs commandes étaient petites. Corrections : accès global, études distinctes, historique conservé, saisie stable, plein écran, brouillon restauré sur erreur, contraste et tailles améliorés. Aucun changement de données ou de serveur. Vérification syntaxique JS uniquement. Tests navigateur/mobile, clavier, focus et accessibilité complète restent à faire. Aucun skill externe installé.
