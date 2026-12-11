@@ -89,3 +89,28 @@ html[data-theme=light] .lex-original summary,html[data-theme=light] .lex-count,h
 
 /* Search lives exclusively in its dedicated screen. */
 header{justify-content:space-between}#results #searchForm{width:100%;max-width:680px;margin:20px 0 24px}#results .searchbox{display:flex;align-items:stretch;border-radius:12px;min-height:48px}#results .searchbox input{flex:1;min-width:0;padding:12px 14px}#results .searchbox button{font-size:14px;font-weight:600;padding:8px 14px;min-height:44px;color:var(--studio-active)}main:has(#results:not([hidden])) .readingbar{display:none}@media(max-width:900px){header{justify-content:space-between}#results .searchbox input{font-size:16px}#results .searchbox button{font-size:12px;padding:8px 10px}}
+
+/* Reading: no redundant screen-title header. Search: one sticky top search bar. */
+#searchHeader[hidden]{display:none!important}
+body:not(.search-view){--studio-top:0px}
+#searchHeader:not([hidden]){display:flex;justify-content:center;height:68px;min-height:0;padding:10px 24px}
+#searchHeader #searchForm{width:100%;max-width:680px;margin:0 auto}
+#searchHeader .searchbox{display:flex;align-items:stretch;min-height:44px}
+#searchHeader .searchbox input{flex:1;min-width:0;padding:10px 14px}
+#searchHeader .searchbox button{font-size:13px;font-weight:600;padding:8px 14px;min-height:44px;color:var(--studio-active)}
+.readingbar>div{display:flex;align-items:center;gap:4px}
+.readingbar #themeQuick{min-width:36px;min-height:36px;font-size:20px;line-height:1;border:0;background:transparent;box-shadow:none}
+body.search-view .readingbar{display:none}
+@media(min-width:901px){body:not(.search-view) .workspace{padding-top:14px}}
+@media(max-width:900px){
+ body:not(.search-view) .sidebar{top:env(safe-area-inset-top,0px)}
+ body:not(.search-view) .workspace{padding-top:calc(10px + env(safe-area-inset-top,0px))}
+ body:not(.search-view) .sidebar{margin-bottom:8px}
+ body.search-view .sidebar{display:none}
+ #searchHeader:not([hidden]){height:calc(62px + env(safe-area-inset-top,0px));padding:calc(8px + env(safe-area-inset-top,0px)) 12px 8px}
+ #searchHeader .searchbox input{font-size:16px}
+ #searchHeader .searchbox button{font-size:12px;padding:8px 10px}
+ body:not(.search-view) .readingbar{min-height:34px}
+ html:has(body:not(.search-view)){scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+ html:has(body.search-view){scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+}
