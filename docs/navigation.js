@@ -10,7 +10,7 @@
   function refresh(){if(settings.open){active('navMore');return}if(document.querySelector('dialog.carnet[open]')){active('navCarnet');return}if(lex.classList.contains('open')&&lex.classList.contains('ai-open')){active('openAssistant');return}active(results.hidden?'navRead':'navSearch')}
   function closePanel(){lex.classList.remove('open','ai-expanded')}
   by('navRead').onclick=()=>{closePanel();by('back').click();active('navRead');by('mainContent').focus({preventScroll:true})};
-  by('navSearch').onclick=()=>{closePanel();query.focus({preventScroll:true});query.scrollIntoView({block:'nearest'});active('navSearch')};
+  by('navSearch').onclick=()=>{closePanel();by('reading').hidden=true;results.hidden=false;active('navSearch');window.scrollTo(0,0);query.focus({preventScroll:true})};
   by('navCarnet').onclick=()=>{closePanel();window.bibleCarnet.show();refresh()};
   by('navMore').onclick=()=>{closePanel();settings.showModal();refresh()};
   by('closeNavSettings').onclick=()=>settings.close();

@@ -17,8 +17,9 @@
   function config(){
     const d=el('dialog',null,'ai-config');const label=el('label','Adresse HTTPS du serveur IA');
     const input=el('input');input.type='url';input.placeholder='https://…workers.dev';input.value=endpoint();label.append(input);
-    d.append(el('h3','Connexion à l’assistant'),el('p','Le serveur doit être déployé avant utilisation. Aucune clé API ne doit être saisie ici.'),label,btn('Enregistrer',()=>{try{const u=new URL(input.value);if(u.protocol!=='https:'||u.username||u.password)throw Error();localStorage.setItem(endpointKey,u.href);d.close();render()}catch{input.setCustomValidity('Adresse HTTPS valide requise');input.reportValidity()}}),btn('Connexion par défaut',()=>{localStorage.removeItem(endpointKey);d.close();render()}),btn('Fermer',()=>d.close()));input.oninput=()=>input.setCustomValidity('');d.onclose=()=>d.remove();document.body.append(d);d.showModal();
+    d.append(el('h3','Connexion à l’assistant'),el('p','Le serveur doit être déployé avant utilisation. Aucune clé API ne doit être saisie ici.'),label,btn('Enregistrer',()=>{try{const u=new URL(input.value);if(u.protocol!=='https:'||u.username||u.password)throw Error();localStorage.setItem(endpointKey,u.href);d.close();if(session&&!panel.hidden)render()}catch{input.setCustomValidity('Adresse HTTPS valide requise');input.reportValidity()}}),btn('Connexion par défaut',()=>{localStorage.removeItem(endpointKey);d.close();if(session&&!panel.hidden)render()}),btn('Fermer',()=>d.close()));input.oninput=()=>input.setCustomValidity('');d.onclose=()=>d.remove();document.body.append(d);d.showModal();
   }
+  document.querySelector('#aiConnection').onclick=()=>{document.querySelector('#navSettings').close();config()};
   async function contextFor(sel,question){
     const ids=[...new Set([...sel.ids,...(question.match(/\b[GH]\d{1,5}\b/gi)||[]).map(x=>x.toUpperCase())])].slice(0,6);
     const [con,index]=await Promise.all([data('concordance'),data('search')]);const texts=new Map(index);
@@ -121,7 +122,7 @@
 
   function render(){
     if(!session)return;const s=session, sel=selection;panel.replaceChildren();
-    const header=el('div',null,'ai-head');header.append(el('h3','✦ Assistant d’étude biblique'),btn('Nouvelle étude',()=>fresh(sel)),btn('Historique',showHistory),...(sel.ids.length?[btn(aside.classList.contains('ai-expanded')?'Réduire':'Plein écran',()=>{aside.classList.toggle('ai-expanded');render()})]:[]),btn('⚙ Connexion',config));panel.append(header);
+    const header=el('div',null,'ai-head');header.append(el('h3','✦ Assistant d’étude biblique'),btn('Nouvelle étude',()=>fresh(sel)),btn('Historique',showHistory),...(sel.ids.length?[btn(aside.classList.contains('ai-expanded')?'Réduire':'Plein écran',()=>{aside.classList.toggle('ai-expanded');render()})]:[]));panel.append(header);
     panel.append(el('p',sel.ids.length?sel.ids.join(' · ')+(sel.word?' — '+sel.word:'')+(sel.ref?' · '+refName(sel.ref):''):'Étude libre · Bible, Strong et LSJ','ai-context'));
     const status=el('p',navigator.onLine?'Les questions et le contexte biblique sont transmis au fournisseur IA.':'Hors connexion — historique consultable.','ai-status');panel.append(status);
     const messages=el('div',null,'ai-messages');messages.setAttribute('aria-live','polite');
