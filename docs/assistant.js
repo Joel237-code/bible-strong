@@ -12,7 +12,7 @@
   try{history=JSON.parse(localStorage.getItem(store)||'{}')||{}}catch{}
   for(const s of Object.values(history))if(s&&typeof s==='object')delete s.busy;
   const persist=()=>{try{localStorage.setItem(store,JSON.stringify(history))}catch{}};
-  const show=ai=>{aside.classList.toggle('ai-open',ai);lex.hidden=ai;panel.hidden=!ai;lt.setAttribute('aria-pressed',String(!ai));at.setAttribute('aria-pressed',String(ai));if(ai)render()};
+  const show=ai=>{if(!ai)aside.classList.remove('ai-expanded');aside.classList.toggle('ai-open',ai);lex.hidden=ai;panel.hidden=!ai;lt.setAttribute('aria-pressed',String(!ai));at.setAttribute('aria-pressed',String(ai));if(ai)render()};
   lt.onclick=()=>show(false);at.onclick=()=>show(true);
   function config(){
     const d=el('dialog',null,'ai-config');const label=el('label','Adresse HTTPS du serveur IA');
@@ -121,7 +121,7 @@
 
   function render(){
     if(!session)return;const s=session, sel=selection;panel.replaceChildren();
-    const header=el('div',null,'ai-head');header.append(el('h3','✦ Assistant d’étude biblique'),btn('Nouvelle étude',()=>fresh(sel)),btn('Historique',showHistory),btn(aside.classList.contains('ai-expanded')?'Réduire':'Plein écran',()=>{aside.classList.toggle('ai-expanded');render()}),btn('⚙ Connexion',config));panel.append(header);
+    const header=el('div',null,'ai-head');header.append(el('h3','✦ Assistant d’étude biblique'),btn('Nouvelle étude',()=>fresh(sel)),btn('Historique',showHistory),...(sel.ids.length?[btn(aside.classList.contains('ai-expanded')?'Réduire':'Plein écran',()=>{aside.classList.toggle('ai-expanded');render()})]:[]),btn('⚙ Connexion',config));panel.append(header);
     panel.append(el('p',sel.ids.length?sel.ids.join(' · ')+(sel.word?' — '+sel.word:'')+(sel.ref?' · '+refName(sel.ref):''):'Étude libre · Bible, Strong et LSJ','ai-context'));
     const status=el('p',navigator.onLine?'Les questions et le contexte biblique sont transmis au fournisseur IA.':'Hors connexion — historique consultable.','ai-status');panel.append(status);
     const messages=el('div',null,'ai-messages');messages.setAttribute('aria-live','polite');

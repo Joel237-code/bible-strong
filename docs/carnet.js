@@ -212,7 +212,7 @@
       }
     } catch (error) { report(error); }
   }
-  window.bibleCarnet = {async appendAI(ref, ids, text) {
+  window.bibleCarnet = {show, async appendAI(ref, ids, text) {
     if (!validRef(ref) || typeof text !== 'string' || !text.trim()) throw Error('Note invalide.');
     const [id,c,v] = ref.split('.');
     const verses = await data(id);
@@ -224,8 +224,7 @@
       current.verses[ref] = entry;
     });
   }};
-  const launcher = button('Mes versets', show);
-  document.querySelector('.readingbar > div').prepend(launcher);
+  // Le carnet est désormais accessible depuis la navigation principale.
   const verses = document.querySelector('#verses');
   function paintHighlights(state) {
     for (const trigger of verses.querySelectorAll('.carnet-trigger')) {

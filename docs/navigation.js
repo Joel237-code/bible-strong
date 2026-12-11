@@ -1,0 +1,26 @@
+(() => {
+  const by=id=>document.getElementById(id);
+  const nav=document.querySelector('.primary-nav'), lex=by('lexicon'), results=by('results'), query=by('query');
+  const settings=by('navSettings'), tools=by('settingsTools');
+  const legacy=by('legacyTools');
+  while(legacy.firstChild)tools.append(legacy.firstChild);
+  legacy.remove();
+  let focusBeforePanel=null;
+  function active(id){for(const b of nav.querySelectorAll('button')){if(b.id===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}}
+  function refresh(){if(settings.open){active('navMore');return}if(document.querySelector('dialog.carnet[open]')){active('navCarnet');return}if(lex.classList.contains('open')&&lex.classList.contains('ai-open')){active('openAssistant');return}active(results.hidden?'navRead':'navSearch')}
+  function closePanel(){lex.classList.remove('open','ai-expanded')}
+  by('navRead').onclick=()=>{closePanel();by('back').click();active('navRead');by('mainContent').focus({preventScroll:true})};
+  by('navSearch').onclick=()=>{closePanel();query.focus({preventScroll:true});query.scrollIntoView({block:'nearest'});active('navSearch')};
+  by('navCarnet').onclick=()=>{closePanel();window.bibleCarnet.show();refresh()};
+  by('navMore').onclick=()=>{closePanel();settings.showModal();refresh()};
+  by('closeNavSettings').onclick=()=>settings.close();
+  for(const id of ['install','sources'])by(id).addEventListener('click',()=>settings.close(),{capture:true});
+  settings.addEventListener('close',refresh);
+  const obs=new MutationObserver(records=>{for(const r of records){if(r.target===lex&&r.attributeName==='class'){const wasOpen=(r.oldValue||'').split(' ').includes('open');const isOpen=lex.classList.contains('open');if(!wasOpen&&isOpen){focusBeforePanel=document.activeElement;if(innerWidth<=900||lex.classList.contains('ai-open'))by('closeLex').focus({preventScroll:true})}else if(wasOpen&&!isOpen&&lex.contains(document.activeElement)){if(focusBeforePanel?.isConnected)focusBeforePanel.focus({preventScroll:true});else by('navRead').focus({preventScroll:true})}}}refresh()});
+  obs.observe(lex,{attributes:true,attributeFilter:['class'],attributeOldValue:true});
+  obs.observe(results,{attributes:true,attributeFilter:['hidden']});
+  new MutationObserver(refresh).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&lex.classList.contains('open')){closePanel();refresh()}});
+  query.addEventListener('focus',()=>active('navSearch'));
+  refresh();
+})();

@@ -1,0 +1,2 @@
+# Lot 003 — Navigation
+Navigation principale à cinq destinations, barre fixe mobile, navigation desktop, accès carnet direct et panneau Plus. Réutilise les actions existantes; icônes SVG locales, états courants, retour lecture et gestion partielle du focus. Corrige le bouton plein écran inutile en étude libre. Cache shell v74. Vérifications syntaxiques JavaScript uniquement. Tests navigateur, clavier, lecteur d’écran et PWA à réaliser. Pas de modification des données, du Worker ou d’Oracle.
