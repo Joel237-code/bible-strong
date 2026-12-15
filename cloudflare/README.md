@@ -12,3 +12,25 @@ Remplacer le code du Worker par la version actuelle et déployer. Les variables 
 
 ## Sources scientifiques Oracle
 Binding VPC RESEARCH_API et secret RESEARCH_API_KEY. LSJ disponible si ces deux éléments sont configurés. BDB désactivé par défaut : ENABLE_BDB=true uniquement après vérification de la licence exacte et des attributions. Les autres corpus restent désactivés. Les recherches serveur utilisent exclusivement le chemin fixe /lexicon/search et des paramètres bornés. Les extraits LSJ issus de Perseus sont attribués, avec lien vers la révision source et licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Import XML aplati non intégralement vérifié, extraits limités à 3500 caractères par article. Aucun diagnostic public /research-health dans cette version. Les résultats retournent au navigateur puis à Gemini au tour suivant ; ils ne constituent pas une preuve d’exactitude des analyses. Le quota existant reste applicable.
+
+
+## Recherche Internet facultative
+
+Le panneau propose une case « Rechercher sur Internet ». Elle est désactivée
+par défaut. Lorsqu’elle est cochée, le Worker transmet la question à l’API de
+recherche de Wikipédia francophone et à Crossref. Les résultats sont des extraits
+et des métadonnées bibliographiques, sans lecture automatique des articles complets.
+Les liens sont affichés sous la réponse. Les notes personnelles ne sont pas
+envoyées à ces deux services. Gemini reçoit toujours le contexte de la demande.
+
+Déployer la nouvelle version de worker.js dans le Worker existant avant
+d’utiliser la case. Les secrets, le modèle et la limitation de débit existants
+restent nécessaires. Aucun abonnement de recherche supplémentaire n’est requis
+par ce code. Les conditions et limites des services publics peuvent évoluer.
+
+Test local des échanges simulés, avec Node 20 ou plus récent :
+
+    node scripts/test-web-search.mjs
+
+Ce test vérifie le comportement du Worker avec des réponses simulées. Il ne
+valide pas les accès réseau ni la configuration Cloudflare en production.

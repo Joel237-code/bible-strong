@@ -66,16 +66,17 @@
   }
 
 
-  async function askAgent(url,ctx,messages,progress){
+  async function askAgent(url,ctx,messages,progress,webSearch=false){
     const history=messages.slice(-8).map(({role,text})=>({role,text}));
     const research=[];let calls=0;
     const question=history.at(-1)?.text||'';
     const useTools=!ctx.entries.length||/occurrence|concordance|cherche|recherche|tous les|comparer|compare|lsj|bdb|bibliograph|références|versets|exhaustiv/i.test(question);
     for(let round=0;round<3;round++){
-      const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:ctx,messages:history,agent:useTools,research}),signal:AbortSignal.timeout(60000)});
+      const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:ctx,messages:history,agent:useTools,webSearch,research}),signal:AbortSignal.timeout(60000)});
       const result=await response.json();
+      if(webSearch&&response.ok&&result.webSearchPerformed!==true)throw Error('Recherche Internet indisponible sur ce serveur.');
       if(!response.ok)throw Error(result.error||'Assistant indisponible.');
-      if(typeof result.answer==='string')return {text:result.answer,sources:research.flatMap(r=>r.sources||[])};
+      if(typeof result.answer==='string')return {text:result.answer,sources:[...research.flatMap(r=>r.sources||[]),...(result.sources||[])]};
       if((!Array.isArray(result.tools)||!result.tools.length)&&(!Array.isArray(result.serverResults)||!result.serverResults.length)||round===2)throw Error('Recherche incomplète. Réessayez avec une question plus précise.');
       for(const item of (result.serverResults||[]).slice(0,4)){if(++calls>8)break;research.push(item);progress('Consultation : '+item.name)}
       const localCalls=(result.tools||[]).slice(0,Math.max(0,Math.min(4,8-calls)));calls+=localCalls.length;if(localCalls.length){progress('Consultation des sources bibliques…');research.push(...await Promise.all(localCalls.map(researchTool)))}
@@ -124,7 +125,7 @@
     d.onclose=()=>d.remove();document.body.append(d);d.showModal();
   }
   function sourceList(sources){
-    const unique=[...new Map(sources.map(s=>[s.kind+'|'+(s.ref||s.id||s.label),s])).values()];const box=el('details',null,'ai-sources');box.append(el('summary','Données supplémentaires consultées ('+unique.length+')'));for(const s of unique){if(s.kind==='verse'){const a=el('a',s.label);a.href='#'+s.ref;a.onclick=e=>{e.preventDefault();aside.classList.remove('open','ai-expanded');navigateRef(s.ref)};box.append(a)}else if(s.kind==='strong')box.append(btn(s.label,()=>entry([s.id])));else if(s.kind==='scientific'){const a=el('a',s.label+' — '+s.license);a.href=s.link;a.target='_blank';a.rel='noopener noreferrer';box.append(a)}else box.append(el('p',s.label))}return box;
+    const unique=[...new Map(sources.map(s=>[s.kind+'|'+(s.ref||s.id||s.label),s])).values()];const box=el('details',null,'ai-sources');box.append(el('summary','Données supplémentaires consultées ('+unique.length+')'));for(const s of unique){if(s.kind==='verse'){const a=el('a',s.label);a.href='#'+s.ref;a.onclick=e=>{e.preventDefault();aside.classList.remove('open','ai-expanded');navigateRef(s.ref)};box.append(a)}else if(s.kind==='strong')box.append(btn(s.label,()=>entry([s.id])));else if(s.kind==='scientific'||s.kind==='web'){const a=el('a',s.label+(s.license?' — '+s.license:''));a.href=s.link;a.target='_blank';a.rel='noopener noreferrer';box.append(a)}else box.append(el('p',s.label))}return box;
   }
 
   function render(){
@@ -136,12 +137,13 @@
     for(const m of s.messages){const bubble=el('div',null,'ai-bubble '+m.role);bubble.append(el('strong',m.role==='user'?'Vous':'Assistant'),m.role==='assistant'?formatted(m.text):el('p',m.text));if(m.role==='assistant'){const actions=el('div',null,'ai-actions');actions.append(btn('Copier',async()=>{try{await navigator.clipboard.writeText(m.text);notify('Réponse copiée.')}catch{notify('Copie indisponible.')}}));if(sel.ref)actions.append(btn('Enregistrer dans mes notes',async()=>{try{await window.bibleCarnet.appendAI(sel.ref,sel.ids,m.text);notify('Réponse ajoutée au carnet.')}catch(err){notify(err.message||'Enregistrement impossible.')}}));bubble.append(actions);if(Array.isArray(m.sources)&&m.sources.length)bubble.append(sourceList(m.sources))}messages.append(bubble)}if(pending.has(s))messages.append(el('p',s.progress||'Recherche en cours…','ai-status'));panel.append(messages);
     const form=el('form',null,'ai-form'), input=el('textarea');input.placeholder='Posez votre question…';input.maxLength=2000;input.rows=2;input.value=drafts.get(s)||'';input.oninput=()=>drafts.set(s,input.value);input.setAttribute('aria-label','Question biblique');const send=el('button','Envoyer');send.type='submit';send.disabled=pending.has(s);form.append(input,send);
     const shortcuts=el('div',null,'ai-shortcuts');for(const q of ['Quel est le sens dans ce passage ?','Analyse linguistique et grammaticale','Approfondir le sens théologique','Comparer les occurrences bibliques'])shortcuts.append(btn(q,()=>{input.value=q;drafts.set(s,q);input.focus()}));if(!s.messages.length){if(!sel.ids.length){shortcuts.replaceChildren();for(const q of ['Étudie Jean 1:1','Compare les mots grecs pour amour','Recherche les passages sur la foi'])shortcuts.append(btn(q,()=>{input.value=q;drafts.set(s,q);input.focus()}))}messages.append(shortcuts)}
-    const composer=el('div',null,'ai-composer');composer.append(form,el('small','Les réponses IA peuvent contenir des erreurs. Vérifiez les références et les sources.'));panel.append(composer);messages.scrollTop=messages.scrollHeight;
+    const composer=el('div',null,'ai-composer');const webLabel=el('label',null,'ai-web-option'),webInput=el('input');webInput.type='checkbox';webInput.checked=s.webSearch===true;webInput.onchange=()=>{s.webSearch=webInput.checked;persist()};webLabel.append(webInput,document.createTextNode(' Rechercher sur Internet (Wikipédia et Crossref)'));composer.append(form,webLabel,el('small','La question est envoyée à ces services si la recherche Internet est activée.'),el('small','Les réponses IA peuvent contenir des erreurs. Vérifiez les références et les sources.'));panel.append(composer);messages.scrollTop=messages.scrollHeight;
     form.onsubmit=async e=>{e.preventDefault();const q=input.value.trim(),url=endpoint();if(!q||pending.has(s))return;if(!navigator.onLine){notify('Connexion Internet nécessaire.');return}if(s.messages.length>=40){notify('Commencez une nouvelle conversation.');return}
       drafts.delete(s);s.messages.push({role:'user',text:q});pending.add(s);render();
-      try{const ctx=await contextFor(sel,q);const result=await askAgent(url,ctx,s.messages,p=>{s.progress=p;if(session===s&&!panel.hidden)render()});s.messages.push({role:'assistant',text:result.text,sources:result.sources});s.updated=Date.now();}
+      try{const ctx=await contextFor(sel,q);const result=await askAgent(url,ctx,s.messages,p=>{s.progress=p;if(session===s&&!panel.hidden)render()},s.webSearch===true);s.messages.push({role:'assistant',text:result.text,sources:result.sources});s.updated=Date.now();}
       catch(err){s.messages.pop();drafts.set(s,q);notify(err.message||'La connexion a échoué.');}finally{pending.delete(s);delete s.progress;persist();if(session===s&&!panel.hidden)render()}
     };
   }
   window.strongAssistant={select(ids,context){selection={ids:[...ids],word:context?.word||null,ref:context?.ref||null};aside.classList.remove('ai-expanded');const key=ids.join(',')+'|'+(selection.ref||'');session=history[key]||{messages:[]};history[key]=session;session.selection=selection;tabs.hidden=false;show(false)}};
 })();
+
