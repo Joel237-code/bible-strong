@@ -22,9 +22,14 @@
   document.querySelector('#aiConnection').onclick=()=>{document.querySelector('#navSettings').close();config()};
   async function contextFor(sel,question){
     const ids=[...new Set([...sel.ids,...(question.match(/\b[GH]\d{1,5}\b/gi)||[]).map(x=>x.toUpperCase())])].slice(0,6);
-    const [con,index]=await Promise.all([data('concordance'),data('search')]);const texts=new Map(index);
-    const entries=await Promise.all(ids.map(async id=>{const bucket=id[0]+Math.floor(Number(id.slice(1))/100);const [en,fr]=await Promise.all([data('lex-'+bucket).catch(()=>({})),data('lex-fr-'+bucket).catch(()=>({}))]);const refs=con[id]||[];return {id,variants:(en[id]||[]).map((e,i)=>({lemma:e.lemma,trans:e.trans,variant:e.variant,english:e.definition,french:fr[id]?.[i]?.variant===e.variant?fr[id][i].definition_fr:null})),totalOccurrences:refs.length,occurrences:refs.slice(0,24).map(ref=>({ref,text:texts.get(ref)||''}))}}));
-    let passage=[];if(sel.ref){const [b,c,v]=sel.ref.split('.');for(let i=Math.max(1,+v-3);i<=+v+3;i++){const ref=b+'.'+c+'.'+i;if(texts.has(ref))passage.push({ref,text:texts.get(ref)})}}
+    const entries=await Promise.all(ids.map(async id=>{
+      const bucket=id[0]+Math.floor(parseInt(id.slice(1),10)/100);
+      const [en,fr,study]=await Promise.all([data('lex-'+bucket).catch(()=>({})),data('lex-fr-'+bucket).catch(()=>({})),data('study-'+bucket).catch(()=>({}))]);
+      const item=study[id]||{};
+      return {id,variants:(en[id]||[]).map((e,i)=>({lemma:e.lemma,trans:e.trans,variant:e.variant,english:e.definition,french:fr[id]?.[i]?.variant===e.variant?fr[id][i].definition_fr:null})),totalOccurrences:(item.refs||[]).length,occurrences:(item.preview||[]).map(([ref,text])=>({ref,text}))};
+    }));
+    let passage=[];
+    if(sel.ref){const [b,c,v]=sel.ref.split('.');const rows=await data(b).catch(()=>[]);passage=rows.filter(x=>x.chapter===+c&&x.verse>=Math.max(1,+v-3)&&x.verse<=+v+3).map(x=>({ref:b+'.'+c+'.'+x.verse,text:x.tokens.map(t=>t.text||'').join('')}))}
     return {selected:sel,passage,entries};
   }
 
@@ -62,29 +67,31 @@
 
 
   async function askAgent(url,ctx,messages,progress){
-    const history=messages.slice(-12).map(({role,text})=>({role,text}));
+    const history=messages.slice(-8).map(({role,text})=>({role,text}));
     const research=[];let calls=0;
+    const question=history.at(-1)?.text||'';
+    const useTools=!ctx.entries.length||/occurrence|concordance|cherche|recherche|tous les|comparer|compare|lsj|bdb|bibliograph|références|versets|exhaustiv/i.test(question);
     for(let round=0;round<3;round++){
-      const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:ctx,messages:history,agent:true,research}),signal:AbortSignal.timeout(60000)});
+      const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:ctx,messages:history,agent:useTools,research}),signal:AbortSignal.timeout(60000)});
       const result=await response.json();
       if(!response.ok)throw Error(result.error||'Assistant indisponible.');
       if(typeof result.answer==='string')return {text:result.answer,sources:research.flatMap(r=>r.sources||[])};
       if((!Array.isArray(result.tools)||!result.tools.length)&&(!Array.isArray(result.serverResults)||!result.serverResults.length)||round===2)throw Error('Recherche incomplète. Réessayez avec une question plus précise.');
       for(const item of (result.serverResults||[]).slice(0,4)){if(++calls>8)break;research.push(item);progress('Consultation : '+item.name)}
-      for(const call of (result.tools||[]).slice(0,4)){if(++calls>8)break;progress('Consultation : '+call.name);research.push(await researchTool(call))}
+      const localCalls=(result.tools||[]).slice(0,Math.max(0,Math.min(4,8-calls)));calls+=localCalls.length;if(localCalls.length){progress('Consultation des sources bibliques…');research.push(...await Promise.all(localCalls.map(researchTool)))}
     }
     throw Error('Limite de recherche atteinte.');
   }
   async function researchTool(call){
     const args=call.args||{}, sources=[], result={name:call.name,args,result:null,sources};
-    const [con,index]=await Promise.all([data('concordance'),data('search')]);const texts=new Map(index);
+    const [con,index]=await Promise.all([call.name==='occurrences'?data('concordance'):Promise.resolve({}),['occurrences','passage','search'].includes(call.name)?data('search'):Promise.resolve([])]);const texts=new Map(index);
     const bookId=String(args.book||'');const book=books.find(b=>b.id===bookId||norm(b.name)===norm(bookId));
     const page=(rows)=>rows.slice(Math.min(10000,Math.max(0,Number(args.offset)||0)),Math.min(10000,Math.max(0,Number(args.offset)||0))+30);
     const verseRows=refs=>refs.map(ref=>({ref,label:refName(ref),text:texts.get(ref)||''}));
     try{
       if(call.name==='strong'){
         const ids=[...new Set((Array.isArray(args.ids)?args.ids:[]).map(x=>String(x).toUpperCase().replace(/^([GH])0+/,'$1')).filter(x=>/^[GH]\d{1,5}$/.test(x)))].slice(0,4);
-        result.result=await Promise.all(ids.map(async id=>{const b=id[0]+Math.floor(Number(id.slice(1))/100);const [en,fr]=await Promise.all([data('lex-'+b).catch(()=>({})),data('lex-fr-'+b).catch(()=>({}))]);const variants=(en[id]||[]).map((e,i)=>({lemma:e.lemma,trans:e.trans,variant:e.variant,english:e.definition,french:fr[id]?.[i]?.variant===e.variant?fr[id][i].definition_fr:null}));if(variants.length)sources.push({label:'Lexique '+id,kind:'strong',id});return {id,variants,totalOccurrences:(con[id]||[]).length}}));
+        result.result=await Promise.all(ids.map(async id=>{const b=id[0]+Math.floor(Number(id.slice(1))/100);const [en,fr]=await Promise.all([data('lex-'+b).catch(()=>({})),data('lex-fr-'+b).catch(()=>({}))]);const variants=(en[id]||[]).map((e,i)=>({lemma:e.lemma,trans:e.trans,variant:e.variant,english:e.definition,french:fr[id]?.[i]?.variant===e.variant?fr[id][i].definition_fr:null}));if(variants.length)sources.push({label:'Lexique '+id,kind:'strong',id});return {id,variants,totalOccurrences:((await data('study-'+b).catch(()=>({})))[id]?.refs||[]).length}}));
       }else if(call.name==='occurrences'){
         const id=String(args.id||'').toUpperCase().replace(/^([GH])0+/,'$1');if(!/^[GH]\d{1,5}$/.test(id))throw Error('Identifiant invalide.');
         if(bookId&&!book)throw Error('Livre inconnu.');
