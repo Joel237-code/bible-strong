@@ -72,6 +72,10 @@ function frenchDefinitionCredit(entry){
   return "Adaptation française d’après "+esc(source.source)+", "+esc(source.id)+(source.license?" · "+esc(source.license):"")+(entry.complement_lsj?" · LSJ "+esc(entry.complement_lsj.id):"")+". "+review;
 }
 function frequentRenderings(id,renderings){const [total=0,rows=[]]=renderings[id]||[];if(!rows.length)return "";return `<section class="renderings"><div class="label">RENDUS LES PLUS FRÉQUENTS DANS LA SEGOND</div><div class="rendering-list">${rows.map(([word,count],i)=>`<span class="rendering ${i===0?'primary':''}">${esc(word)} <b>${count}</b></span>`).join('')}</div><small>Comptage automatique des ${total.toLocaleString('fr-FR')} expressions balisées regroupées · formes regroupées sans tenir compte des majuscules ni des accents.</small></section>`}
+function briefFrenchSense(translated){
+  return [translated?.summary_fr,translated?.gloss_expanded_fr,translated?.gloss_fr]
+    .find(value=>typeof value==='string'&&value.trim())?.trim()||'';
+}
 async function entry(ids,context=null){
   const seq=++lexSeq;activeStrong=ids[0];window.strongAssistant?.select(ids,context);
   const panel=$('#lexicon'), content=$('#lexContent');panel.classList.add('open');content.textContent='Chargement du lexique…';content.setAttribute('aria-busy','true');
@@ -92,7 +96,7 @@ async function entry(ids,context=null){
         const translated=french[id]?.[variantIndex];
         markup+=`<article class="lex-entry">${entries.length>1?`<div class="lex-variant">Variante ${variantIndex+1} sur ${entries.length} · ${esc(e.variant)}</div>`:''}
           <div class="lex-lemma-head"><h2 class="lemma" dir="${id[0]==='H'?'rtl':'ltr'}" lang="${id[0]==='G'?'grc':'he'}">${esc(e.lemma)}</h2><div class="trans">${esc(e.trans)}</div></div>
-          <div class="lex-fr-section"><h3>Traduction française</h3><div class="fr" lang="fr">${translated&&translated.variant===e.variant?`<p class="definition">${esc(translated.definition_fr)}</p><small>${frenchDefinitionCredit(translated)}</small>`:'Traduction non chargée. Vérifiez la connexion ou téléchargez la nouvelle version pour lire hors ligne.'}</div></div>
+          <div class="lex-fr-section"><h3>Traduction française</h3><div class="fr" lang="fr">${translated&&translated.variant===e.variant?`<div class="lex-brief"><h4>Sens en bref</h4><p>${esc(briefFrenchSense(translated)||"Sens bref indisponible.")}</p></div><h4 class="lex-definition-heading">Définition détaillée</h4><p class="definition">${esc(translated.definition_fr)}</p><small>${frenchDefinitionCredit(translated)}</small>`:'Traduction non chargée. Vérifiez la connexion ou téléchargez la nouvelle version pour lire hors ligne.'}</div></div>
           <details class="lex-details lex-original"><summary>Définition originale en anglais</summary><div class="lex-original-body" lang="en"><strong>${esc(e.gloss)}</strong><p class="definition">${esc(e.definition)}</p></div></details></article>`;
       }
       markup+=frequentRenderings(id,renderings);
