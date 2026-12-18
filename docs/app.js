@@ -76,7 +76,21 @@ function briefFrenchSense(translated){
   return [translated?.summary_fr,translated?.gloss_expanded_fr,translated?.gloss_fr]
     .find(value=>typeof value==='string'&&value.trim())?.trim()||'';
 }
+// G2424G–J share a definition. G2424K contains a misplaced entry for Joses.
+// Keep the source records intact and restrict this view to the known set.
+function displayEntries(id,rows,translations,context){
+  const pairs=rows.map((e,i)=>({e,translated:translations?.[i]}));
+  if(id!=='G2424'||rows.map(e=>e.variant).join('|')!=='G2424G =|G2424H = a Name of|G2424I = the Greek of|G2424J = a Name of|G2424K =')return pairs;
+  const word=context?.word?.trim().toLowerCase();
+  const joshua=word==='josué'||['Acts.7.45','Heb.4.8'].includes(context?.ref);
+  const {e,translated}=pairs[joshua?2:0];
+  const summary_fr=joshua?'Josué':word==='jésus'?'Jésus':'Jésus ou Josué, selon le passage';
+  const definition_fr='Le nom grec Ἰησοῦς correspond aux formes hébraïques Yéshoua et Yéhoshoua. Il désigne notamment Jésus-Christ (Matthieu 1:21) et Josué (Actes 7:45 et Hébreux 4:8). Il est aussi porté par Jésus, surnommé Justus (Colossiens 4:11).';
+  return [{e,translated:translated?.variant===e.variant?{...translated,summary_fr,definition_fr}:null,
+    credit:'Synthèse des variantes de G2424 d’après la définition anglaise.'}];
+}
 async function entry(ids,context=null){
+  ids=[...new Set(ids)];
   const seq=++lexSeq;activeStrong=ids[0];window.strongAssistant?.select(ids,context);
   const panel=$('#lexicon'), content=$('#lexContent');panel.classList.add('open');content.textContent='Chargement du lexique…';content.setAttribute('aria-busy','true');
   panel.scrollTop=0;content.scrollTop=0;
@@ -92,11 +106,11 @@ async function entry(ids,context=null){
       const entries=chunk[id], total=(con[id]||[]).length;
       markup+=`<section class="lex-group" id="lex-group-${groupIndex}" aria-label="Entrée ${esc(id)}"><div class="lex-group-head"><span class="pill">${esc(id)}</span><span class="lex-language">${id[0]==='G'?'Grec':'Hébreu / araméen'}</span><span class="lex-count">${total.toLocaleString('fr-FR')} verset${total!==1?'s':''}</span></div>`;
       if(!entries?.length){markup+=`<p class="lex-missing">Entrée ${esc(id)} indisponible.</p></section>`;continue}
-      for(const [variantIndex,e] of entries.entries()){
-        const translated=french[id]?.[variantIndex];
-        markup+=`<article class="lex-entry">${entries.length>1?`<div class="lex-variant">Variante ${variantIndex+1} sur ${entries.length} · ${esc(e.variant)}</div>`:''}
+      const visible=displayEntries(id,entries,french[id],context);
+      for(const [variantIndex,{e,translated,credit}] of visible.entries()){
+        markup+=`<article class="lex-entry">${visible.length>1?`<div class="lex-variant">Variante ${variantIndex+1} sur ${visible.length} · ${esc(e.variant)}</div>`:''}
           <div class="lex-lemma-head"><h2 class="lemma" dir="${id[0]==='H'?'rtl':'ltr'}" lang="${id[0]==='G'?'grc':'he'}">${esc(e.lemma)}</h2><div class="trans">${esc(e.trans)}</div></div>
-          <div class="lex-fr-section"><h3>Traduction française</h3><div class="fr" lang="fr">${translated&&translated.variant===e.variant?`<div class="lex-brief"><h4>Sens en bref</h4><p>${esc(briefFrenchSense(translated)||"Sens bref indisponible.")}</p></div><h4 class="lex-definition-heading">Définition détaillée</h4><p class="definition">${esc(translated.definition_fr)}</p><small>${frenchDefinitionCredit(translated)}</small>`:'Traduction non chargée. Vérifiez la connexion ou téléchargez la nouvelle version pour lire hors ligne.'}</div></div>
+          <div class="lex-fr-section"><h3>Traduction française</h3><div class="fr" lang="fr">${translated&&translated.variant===e.variant?`<div class="lex-brief"><h4>Sens en bref</h4><p>${esc(briefFrenchSense(translated)||"Sens bref indisponible.")}</p></div><h4 class="lex-definition-heading">Définition détaillée</h4><p class="definition">${esc(translated.definition_fr)}</p><small>${credit||frenchDefinitionCredit(translated)}</small>`:'Traduction non chargée. Vérifiez la connexion ou téléchargez la nouvelle version pour lire hors ligne.'}</div></div>
           <details class="lex-details lex-original"><summary>Définition originale en anglais</summary><div class="lex-original-body" lang="en"><strong>${esc(e.gloss)}</strong><p class="definition">${esc(e.definition)}</p></div></details></article>`;
       }
       markup+=frequentRenderings(id,renderings);
@@ -172,5 +186,3 @@ let installPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDef
 $('#offline').onclick=async()=>{const btn=$('#offline');btn.disabled=true;try{if(!('serviceWorker'in navigator))throw Error('Le hors connexion n’est pas disponible dans ce navigateur.');await navigator.serviceWorker.ready;const assets=await fetch('./offline-assets.json',{cache:'no-store'}).then(r=>r.json());const c=await caches.open('logos-data-fr-v48');let n=0;for(const u of assets){const response=await fetch(u,{cache:'reload'});if(!response.ok)throw Error('Téléchargement interrompu. Réessayez avec une connexion stable.');await c.put(u,response);$('#offlineStatus').textContent=++n+' / '+assets.length;btn.textContent='Téléchargement… '+Math.round(n/assets.length*100)+' %'}await c.put('./offline-complete',new Response('yes'));btn.textContent='✓ Hors ligne · actualiser';$('#offlineStatus').textContent='Bible et lexiques enregistrés sur cet appareil.';notify('Téléchargement terminé : lecture hors connexion prête.')}catch(e){notify(e.message);btn.textContent='↓ Réessayer le téléchargement'}finally{btn.disabled=false}};
 if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
 (async()=>{try{books=await data('books');$('#book').innerHTML=books.map((b,i)=>`<option value="${b.id}">${b.name}</option>`).join('');const linked=location.hash.slice(1);const saved=getReadingPosition();const useSaved=!linked||linked===saved?.ref;const m=(linked||(typeof saved?.ref==='string'?saved.ref:'')).match(/^([\w]+)\.(\d+)\.(\d+)$/);if(m&&books.some(b=>b.id===m[1]&&+m[2]<=b.chapters&&+m[2]>0)){book=m[1];chapter=+m[2];selected=+m[3]}const restoreY=useSaved&&m&&saved?.ref===m[0]&&Number.isFinite(saved.y)&&saved.y>=0?saved.y:null;await read(book,chapter,selected,restoreY);if('serviceWorker'in navigator){const c=await caches.open('logos-data-fr-v48');if(await c.match('./offline-complete')){$('#offline').textContent='✓ Hors ligne · actualiser';$('#offlineStatus').textContent='Bible et lexiques enregistrés.'}}}catch(e){$('#verses').textContent='Impossible de charger le texte : '+e.message;console.error(e)}})();
-
-
